@@ -3102,5 +3102,31 @@
   "team": null,
   "posted": true,
   "msg": "1576662933604401216"
+ },
+ {
+  "ticker": "KXNFLSPREAD-26NOV29NYJMIA-NYJ8",
+  "side": "Yes",
+  "label": "NYJ by 8+",
+  "stat": "spread",
+  "strike": 7.5,
+  "cost": 46,
+  "fee": 2.0,
+  "p": 55.9,
+  "edge": 9.9,
+  "ev": 16.4,
+  "at": "2026-11-29T18:28:23+00:00",
+  "date": "2026-11-29",
+  "q": 1,
+  "clock": "7:57",
+  "score": "NYJ 3, MIA 0",
+  "game": "NYJ @ MIA",
+  "home": "MIA",
+  "away": "NYJ",
+  "week": 12,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": null,
+  "team": "NYJ",
+  "posted": true,
+  "msg": "1576666151553994843"
  }
 ]
