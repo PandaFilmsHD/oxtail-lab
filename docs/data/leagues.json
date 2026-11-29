@@ -5,8 +5,8 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 12,
-   "at": "2026-11-29T22:09:17Z",
-   "champ_pct": 17.6,
+   "at": "2026-11-29T22:19:40Z",
+   "champ_pct": 17.5,
    "todo": [
     {
      "urgent": false,
@@ -43,14 +43,14 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 12,
-   "at": "2026-11-29T22:09:40Z",
-   "champ_pct": 10.5,
+   "at": "2026-11-29T22:20:05Z",
+   "champ_pct": 10.6,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Bo Nix, drop Mac Jones",
-     "detail": "Real upgrade: about +7.8 pts a week in your lineup the rest of the way, title odds +5.6%.",
+     "detail": "Real upgrade: about +7.8 pts a week in your lineup the rest of the way, title odds +5.8%.",
      "tab": "waivers"
     },
     {
@@ -64,7 +64,7 @@
      "urgent": false,
      "icon": "\ud83e\udd1d",
      "title": "Offer Josh Downs for Deshaun Watson (the glitch b1tch)",
-     "detail": "Title odds +5.0%. Would you do Josh Downs for Deshaun Watson? I think Watson is just sitting on your bench.",
+     "detail": "Title odds +4.6%. Would you do Josh Downs for Deshaun Watson? I think Watson is just sitting on your bench.",
      "tab": "trades"
     },
     {
@@ -81,8 +81,8 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 12,
-   "at": "2026-11-29T22:09:51Z",
-   "champ_pct": 0.0,
+   "at": "2026-11-29T22:20:17Z",
+   "champ_pct": 0.1,
    "todo": [
     {
      "urgent": false,
@@ -112,8 +112,8 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 12,
-   "at": "2026-11-29T22:09:28Z",
-   "champ_pct": 22.9,
+   "at": "2026-11-29T22:19:53Z",
+   "champ_pct": 23.0,
    "todo": [
     {
      "urgent": true,
@@ -126,7 +126,7 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Seahawks D/ST, drop Commanders D/ST",
-     "detail": "Real upgrade: about +1.1 pts a week in your lineup the rest of the way, title odds +1.9%.",
+     "detail": "Real upgrade: about +1.2 pts a week in your lineup the rest of the way, title odds +1.7%.",
      "tab": "waivers"
     },
     {
