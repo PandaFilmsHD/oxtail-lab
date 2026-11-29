@@ -4360,5 +4360,40 @@
    28.2
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLREC-26NOV29NYJMIA-MIACDOUGLAS7-4",
+  "side": "No",
+  "label": "Caleb Douglas under 4 catches",
+  "stat": "rec",
+  "strike": 3.5,
+  "cost": 52,
+  "fee": 2.0,
+  "p": 65.4,
+  "edge": 13.4,
+  "ev": 21.1,
+  "at": "2026-11-29T19:50:43+00:00",
+  "date": "2026-11-29",
+  "q": 2,
+  "clock": "0:00",
+  "score": "NYJ 17, MIA 3",
+  "game": "NYJ @ MIA",
+  "home": "MIA",
+  "away": "NYJ",
+  "week": 12,
+  "how": "\ud83e\uddee Halftime re-sim: the rest of the game from NYJ 17, MIA 3 (model trained on 10 seasons of play-by-play)",
+  "player": "Caleb Douglas",
+  "team": "MIA",
+  "had": 1.0,
+  "proj_full": 3.8,
+  "proj_left": 2.4,
+  "line": 4,
+  "need": 2.5,
+  "range": [
+   1.0,
+   2.0,
+   3.1
+  ],
+  "posted": false
  }
 ]
