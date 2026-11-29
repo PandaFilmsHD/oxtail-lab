@@ -298,22 +298,32 @@ def kbuy(p, c):
 
 
 def weather(team, kick):
-    """Forecast wind (mph) and temp at kickoff from Open-Meteo. None if indoors or unavailable."""
+    """Forecast wind (mph), temp and rain chance at kickoff. Open-Meteo first (3 tries), then the National Weather Service. None if indoors."""
     if team in ROOF or team not in LOC:
         return None
-    try:
-        import requests
-        t = datetime.datetime.fromisoformat(kick.replace("Z", "+00:00"))
-        if (t - datetime.datetime.now(datetime.timezone.utc)).days > 7:
-            return None
-        lat, lon = LOC[team]
-        r = requests.get("https://api.open-meteo.com/v1/forecast", params={"latitude": lat, "longitude": lon, "hourly": "wind_speed_10m,temperature_2m,precipitation_probability",
-                         "wind_speed_unit": "mph", "temperature_unit": "fahrenheit", "timezone": "UTC", "start_date": t.date().isoformat(), "end_date": t.date().isoformat()}, timeout=20)
-        h = r.json()["hourly"]; i = min(range(len(h["time"])), key=lambda j: abs(datetime.datetime.fromisoformat(h["time"][j] + "+00:00") - t))
-        return {"wind": round(h["wind_speed_10m"][i]), "temp": round(h["temperature_2m"][i]), "rain": h["precipitation_probability"][i]}
-    except Exception:
+    import requests, time as _t
+    t = datetime.datetime.fromisoformat(kick.replace("Z", "+00:00"))
+    if (t - datetime.datetime.now(datetime.timezone.utc)).days > 7:
         return None
-
+    lat, lon = LOC[team]
+    for i in range(3):
+        try:
+            r = requests.get("https://api.open-meteo.com/v1/forecast", params={"latitude": lat, "longitude": lon, "hourly": "wind_speed_10m,temperature_2m,precipitation_probability",
+                             "wind_speed_unit": "mph", "temperature_unit": "fahrenheit", "timezone": "UTC", "start_date": t.date().isoformat(), "end_date": t.date().isoformat()}, timeout=20)
+            h = r.json()["hourly"]; j = min(range(len(h["time"])), key=lambda j: abs(datetime.datetime.fromisoformat(h["time"][j] + "+00:00") - t))
+            return {"wind": round(h["wind_speed_10m"][j]), "temp": round(h["temperature_2m"][j]), "rain": h["precipitation_probability"][j], "src": "open-meteo"}
+        except Exception as ex:
+            print(f"props_lab: weather {team} try {i + 1} failed ({type(ex).__name__})"); _t.sleep(2 * (i + 1))
+    try:   # backup: National Weather Service hourly forecast
+        hd = {"User-Agent": "oxtail-lab (github.com/PandaFilmsHD/oxtail-lab)"}
+        pt_ = requests.get(f"https://api.weather.gov/points/{lat:.4f},{lon:.4f}", headers=hd, timeout=20).json()
+        per = requests.get(pt_["properties"]["forecastHourly"], headers=hd, timeout=20).json()["properties"]["periods"]
+        q = min(per, key=lambda x: abs(datetime.datetime.fromisoformat(x["startTime"]) - t))
+        wind = int(re.findall(r"\d+", q.get("windSpeed") or "0")[-1])
+        return {"wind": wind, "temp": q.get("temperature"), "rain": (q.get("probabilityOfPrecipitation") or {}).get("value") or 0, "src": "nws"}
+    except Exception as ex:
+        print(f"props_lab: weather {team} unavailable ({type(ex).__name__})")
+        return None
 
 def main():
     U = load(D / "usage.json", {}); DIST = load(D / "prop_dists.json", {}); RAW = load(D / "props_raw.json", {}) or {}
