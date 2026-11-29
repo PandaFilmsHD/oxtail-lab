@@ -4185,5 +4185,40 @@
    1.8
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLREC-26NOV29NOCIN-NOCOLAVE12-3",
+  "side": "No",
+  "label": "Chris Olave under 3 catches",
+  "stat": "rec",
+  "strike": 2.5,
+  "cost": 23,
+  "fee": 2.0,
+  "p": 33.6,
+  "edge": 10.6,
+  "ev": 34.6,
+  "at": "2026-11-29T19:37:50+00:00",
+  "date": "2026-11-29",
+  "q": 3,
+  "clock": "12:51",
+  "score": "NO 0, CIN 9",
+  "game": "NO @ CIN",
+  "home": "CIN",
+  "away": "NO",
+  "week": 12,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": "Chris Olave",
+  "team": "NO",
+  "had": 1.0,
+  "proj_full": 6.2,
+  "proj_left": 3.1,
+  "line": 3,
+  "need": 1.5,
+  "range": [
+   1.3,
+   2.5,
+   4.0
+  ],
+  "posted": false
  }
 ]
