@@ -5591,5 +5591,40 @@
    1.2
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLREC-26NOV29SEASF-SFKALLEN10-2",
+  "side": "No",
+  "label": "Keenan Allen under 2 catches",
+  "stat": "rec",
+  "strike": 1.5,
+  "cost": 19,
+  "fee": 2.0,
+  "p": 32.6,
+  "edge": 13.6,
+  "ev": 55.3,
+  "at": "2026-11-29T23:07:01+00:00",
+  "date": "2026-11-29",
+  "q": 3,
+  "clock": "13:37",
+  "score": "SEA 17, SF 3",
+  "game": "SEA @ SF",
+  "home": "SF",
+  "away": "SEA",
+  "week": 12,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": "Keenan Allen",
+  "team": "SF",
+  "had": 1.0,
+  "proj_full": 3.1,
+  "proj_left": 1.9,
+  "line": 2,
+  "need": 0.5,
+  "range": [
+   0.0,
+   1.6,
+   2.9
+  ],
+  "posted": false
  }
 ]
