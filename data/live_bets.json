@@ -5355,5 +5355,31 @@
   "team": null,
   "posted": true,
   "msg": "1576719973567434914"
+ },
+ {
+  "ticker": "KXNFLTOTAL-26NOV29SEASF-38",
+  "side": "No",
+  "label": "SEA @ SF under 37.5",
+  "stat": "total",
+  "strike": 37.5,
+  "cost": 51,
+  "fee": 2.0,
+  "p": 62.7,
+  "edge": 11.7,
+  "ev": 18.3,
+  "at": "2026-11-29T22:03:33+00:00",
+  "date": "2026-11-29",
+  "q": 2,
+  "clock": "13:19",
+  "score": "SEA 0, SF 3",
+  "game": "SEA @ SF",
+  "home": "SF",
+  "away": "SEA",
+  "week": 12,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": null,
+  "team": null,
+  "posted": true,
+  "msg": "1576720301583245383"
  }
 ]
