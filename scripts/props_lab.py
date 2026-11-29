@@ -702,6 +702,8 @@ def main():
                     e_ = math.exp(b_ * det["feat"].get(c_, 0)) - 1
                     if abs(e_) >= 0.02:
                         eff.append((abs(e_), f"{'⬆️' if e_ > 0 else '⬇️'} {FEAT_TXT[c_]}: {round(100 * e_):+d}%"))
+            for e_, t_ in det.get("scheme_why") or []:
+                eff.append((abs(e_), f"🛡️ Scheme: {t_}: {round(100 * e_):+d}%"))
             for _, t_ in sorted(eff, reverse=True)[:4]:
                 W_.append(t_)
             if L_.get("it"):

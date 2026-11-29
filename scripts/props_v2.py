@@ -67,6 +67,11 @@ class V2:
         self.RB_MARGIN = FITS.get('rush_yds|RB', {}).get('margin_gs', 0.0127)   # exp(c * margin) on RB rush yds in the sims
         self._def = self._build_def()
         self._vac = {}
+        try:   # scheme layer (fit_scheme.py): blitz / pressure / box this season, man coverage last season
+            import pathlib, json as _j
+            self.SC = _j.loads((pathlib.Path(__file__).resolve().parent.parent / 'data' / 'scheme.json').read_text())
+        except Exception:
+            self.SC = None
 
     # ---------------- helpers ----------------
     def _weeks(self, p, before):
@@ -150,6 +155,47 @@ class V2:
         self._vac[ck] = v
         return v
 
+    # ---------------- scheme matchup (stage C) ----------------
+    SC_TXT = {'d_blitz': 'blitzes', 'd_press': 'gets pressure', 'd_box': 'stacks the box', 'd_heavy': 'uses 8-man boxes', 'd_man_prev': 'plays man coverage', 'sp_man_x': 'man coverage fit'}
+
+    def scheme(self, p, st, opp):
+        """(multiplier, [(effect, text)]) from the defense's scheme. 1.0 when no data or no fit for this stat."""
+        S = self.SC
+        fit = (S or {}).get('fit', {}).get(f"{st}|{p.get('pos')}") if S else None
+        d = (S or {}).get('teams', {}).get(opp) if S else None
+        if not fit or not d:
+            return 1.0, []
+        lg = S['lg']; x = {}
+        for c in fit['cols']:
+            if c in ('d_blitz', 'd_press', 'd_heavy'):
+                x[c] = (d.get(c[2:], lg[c[2:]]) - lg[c[2:]]) * 10
+            elif c == 'd_box':
+                x[c] = d.get('box', lg['box']) - lg['box']
+            elif c == 'd_man_prev':
+                x[c] = ((d.get('man_prev') or lg['man_prev'] or 0) - (lg['man_prev'] or 0)) * 10
+            elif c == 'sp_man_x':
+                mp = (d.get('man_prev') or lg['man_prev'] or 0) - (lg['man_prev'] or 0)
+                x[c] = S.get('players', {}).get(self.key(p.get('name')), 0.0) * mp * 100
+        for c, (a, b_) in (S.get('clip') or {}).items():
+            if c in x:
+                x[c] = min(max(x[c], a), b_)
+        lo, hi = S.get('cap', [0.9, 1.1])
+        m = float(np.clip(math.exp(sum(b * x[c] for c, b in zip(fit['cols'], fit['b']))), lo, hi))
+        why = []
+        for c, b in zip(fit['cols'], fit['b']):
+            e = math.exp(b * x[c]) - 1
+            if abs(e) >= 0.015:
+                if c == 'sp_man_x':
+                    t = f"{opp} played man {round(100 * d.get('man_prev', 0))}% last year (league {round(100 * lg['man_prev'])}%), and he {'gets more' if x[c] * b > 0 else 'gets fewer'} looks vs man"
+                elif c == 'd_box':
+                    t = f"{opp} puts {d['box']:.1f} in the box on runs (league {lg['box']:.1f})"
+                else:
+                    k_ = c[2:].replace('_prev', '')
+                    v = d.get(k_ if k_ != 'man' else 'man_prev', 0)
+                    t = f"{opp} {self.SC_TXT[c]} {round(100 * v)}% of the time (league {round(100 * (lg.get(k_) if k_ != 'man' else lg['man_prev']))}%)"
+                why.append((e, t))
+        return m, why
+
     # ---------------- the projection ----------------
     def our_mean(self, p, st, detail=False):
         pos = p.get('pos'); fit = self.F.get(f'{st}|{pos}')
@@ -192,9 +238,12 @@ class V2:
                     wind10=min(max(wind - 10, 0), 25) / 10, cold40=min(max(40 - temp, 0), 40) / 10, icpt=1.0)
         xb = [feat[c] for c in fit['colsB']]
         mult = math.exp(float(np.dot(fit['bB'], xb)))
+        opp_ = L.get('opp') or (wk[-1].get('opp') if wk else None)
+        sm, swhy = self.scheme(p, st, opp_) if opp_ else (1.0, [])
+        mult *= sm
         mu = muA * mult
         if detail:
-            return dict(mu=mu, muA=muA, mult=mult, n=n, feat={c: round(v, 4) for c, v in zip(fit['colsB'], xb)})
+            return dict(mu=mu, muA=muA, mult=mult, n=n, feat={c: round(v, 4) for c, v in zip(fit['colsB'], xb)}, scheme=sm, scheme_why=swhy)
         return mu
 
     # ---------------- distributions ----------------

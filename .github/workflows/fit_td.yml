@@ -21,12 +21,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install pandas numpy scikit-learn
+      - run: pip install pandas numpy scikit-learn pyarrow requests
       - name: Train and backtest
-        run: python -u scripts/fit_td.py && python scripts/fit_carries.py
+        run: python -u scripts/fit_td.py && python scripts/fit_carries.py && (python scripts/fit_scheme.py || echo "scheme failed")
       - name: Save
         run: |
           git config user.name "oxtail-bot"; git config user.email "bot@users.noreply.github.com"
-          git add data/td_model.json data/td_report.json data/prop_dists.json data/carries_report.json
+          git add data/td_model.json data/td_report.json data/prop_dists.json data/carries_report.json data/scheme.json
           git commit -m "TD model refit" || exit 0
           for i in 1 2 3; do git pull --rebase -q origin main && git push -q && break; sleep 5; done
