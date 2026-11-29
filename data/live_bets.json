@@ -4622,5 +4622,40 @@
    0.9
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLPASSTDS-26NOV29NELAC-NETDEVITO16-1",
+  "side": "No",
+  "label": "Tommy DeVito under 1 pass TDs",
+  "stat": "pass_tds",
+  "strike": 0.5,
+  "cost": 32,
+  "fee": 2.0,
+  "p": 44.9,
+  "edge": 12.9,
+  "ev": 32.1,
+  "at": "2026-11-29T21:09:51+00:00",
+  "date": "2026-11-29",
+  "q": 1,
+  "clock": "12:52",
+  "score": "NE 0, LAC 0",
+  "game": "NE @ LAC",
+  "home": "LAC",
+  "away": "NE",
+  "week": 12,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": "Tommy DeVito",
+  "team": "NE",
+  "had": 0.0,
+  "proj_full": 0.9,
+  "proj_left": 0.9,
+  "line": 1,
+  "need": 0.5,
+  "range": [
+   0.0,
+   1.0,
+   1.7
+  ],
+  "posted": false
  }
 ]
