@@ -1249,7 +1249,7 @@ def main():
     box_in = {(v.get("team"), str(w["w"])) for v in (U.get("players") or {}).values() for w in v.get("weeks", []) if "pts" in w}
     rec = {"props": [0, 0, 0.0], "games": [0, 0, 0.0], "auto_games": [0, 0, 0.0], "auto_props": [0, 0, 0.0], "kalshi": [0, 0, 0.0], "weeks": {}}
     PC = load(D / "props_close.json", {}) or {}
-    MKR = {"Pass yds": "player_pass_yds", "Pass TDs": "player_pass_tds", "Rush yds": "player_rush_yds", "Rec yds": "player_reception_yds", "Catches": "player_receptions", "Anytime TD": "td"}
+    MKR = {"Pass yds": "player_pass_yds", "Pass TDs": "player_pass_tds", "Rush yds": "player_rush_yds", "Rec yds": "player_reception_yds", "Catches": "player_receptions", "Carries": "player_rush_attempts", "Anytime TD": "td"}
     def game_clv(x, Lh, La):
         """Closing (nflverse, last line before kickoff) no-vig chance of OUR bet at OUR number, and the EV that implies at the price we got."""
         nv = lambda a_, b_: imp_p(a_ or -110) / (imp_p(a_ or -110) + imp_p(b_ or -110))
@@ -1268,7 +1268,7 @@ def main():
         return {"q": round(100 * q, 1), "ev": round(100 * (q * dec(x["price"]) - 1), 1), "pts": round(100 * q - x["p_mkt"], 1),
                 "close": Lh.get("ml") if x["kind"] == "ml" else Lh.get("spread") if x["kind"] == "spr" else Lh.get("total")}
     def prop_clv(w_, x):
-        c = ((PC.get("props") or {}).get(x.get("event")) or {}).get(x["player"], {}).get(MKR[x["market"]]) if str(PC.get("week")) == w_ else None
+        c = ((PC.get("props") or {}).get(x.get("event")) or {}).get(x["player"], {}).get(MKR.get(x["market"])) if str(PC.get("week")) == w_ and MKR.get(x["market"]) else None
         if not c:
             return None
         if x["market"] == "Anytime TD":
