@@ -4150,5 +4150,40 @@
    32.2
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLREC-26NOV29NYGIND-INDDBURKS80-3",
+  "side": "Yes",
+  "label": "Deion Burks 3+ catches",
+  "stat": "rec",
+  "strike": 2.5,
+  "cost": 18,
+  "fee": 2.0,
+  "p": 30.3,
+  "edge": 12.3,
+  "ev": 51.4,
+  "at": "2026-11-29T19:35:15+00:00",
+  "date": "2026-11-29",
+  "q": 2,
+  "clock": "0:00",
+  "score": "NYG 20, IND 23",
+  "game": "NYG @ IND",
+  "home": "IND",
+  "away": "NYG",
+  "week": 12,
+  "how": "\ud83e\uddee Halftime re-sim: the rest of the game from NYG 20, IND 23 (model trained on 10 seasons of play-by-play)",
+  "player": "Deion Burks",
+  "team": "IND",
+  "had": 1.0,
+  "proj_full": 1.6,
+  "proj_left": 0.8,
+  "line": 3,
+  "need": 1.5,
+  "range": [
+   0.0,
+   0.0,
+   1.8
+  ],
+  "posted": false
  }
 ]
