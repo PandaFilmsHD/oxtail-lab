@@ -4936,5 +4936,31 @@
   "team": "WAS",
   "posted": true,
   "msg": "1576712248158724110"
+ },
+ {
+  "ticker": "KXNFLSPREAD-26NOV29NELAC-LAC8",
+  "side": "Yes",
+  "label": "LAC by 8+",
+  "stat": "spread",
+  "strike": 7.5,
+  "cost": 25,
+  "fee": 2.0,
+  "p": 34.9,
+  "edge": 9.9,
+  "ev": 29.1,
+  "at": "2026-11-29T21:37:56+00:00",
+  "date": "2026-11-29",
+  "q": 1,
+  "clock": "3:15",
+  "score": "NE 0, LAC 7",
+  "game": "NE @ LAC",
+  "home": "LAC",
+  "away": "NE",
+  "week": 12,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": null,
+  "team": "LAC",
+  "posted": true,
+  "msg": "1576713856892412145"
  }
 ]
