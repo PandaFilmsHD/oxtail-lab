@@ -5,14 +5,14 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 12,
-   "at": "2026-11-29T22:58:11Z",
-   "champ_pct": 17.4,
+   "at": "2026-11-29T23:07:44Z",
+   "champ_pct": 17.3,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Darren Waller, drop Michael Mayer",
-     "detail": "Real upgrade: about +1.6 pts a week in your lineup the rest of the way.",
+     "detail": "Real upgrade: about +1.5 pts a week in your lineup the rest of the way.",
      "tab": "waivers"
     },
     {
@@ -26,7 +26,7 @@
      "urgent": false,
      "icon": "\ud83e\udd1d",
      "title": "Offer KC Concepcion for Caleb Douglas (Faiz's Fantastic Team)",
-     "detail": "Title odds +1.9%. Would you do KC Concepcion for Caleb Douglas? I think Concepcion slides right into your FLEX spot, and you're deep at WR so you can cover Douglas' spot.",
+     "detail": "Title odds +2.0%. Would you do KC Concepcion for Caleb Douglas? I think Concepcion slides right into your FLEX spot, and you're deep at WR so you can cover Douglas' spot.",
      "tab": "trades"
     },
     {
@@ -43,14 +43,14 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 12,
-   "at": "2026-11-29T22:58:29Z",
-   "champ_pct": 10.9,
+   "at": "2026-11-29T23:08:08Z",
+   "champ_pct": 10.8,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Bo Nix, drop Mac Jones",
-     "detail": "Real upgrade: about +7.8 pts a week in your lineup the rest of the way, title odds +6.2%.",
+     "detail": "Real upgrade: about +7.8 pts a week in your lineup the rest of the way, title odds +5.9%.",
      "tab": "waivers"
     },
     {
@@ -64,7 +64,7 @@
      "urgent": false,
      "icon": "\ud83e\udd1d",
      "title": "Offer Josh Downs for Deshaun Watson (the glitch b1tch)",
-     "detail": "Title odds +4.8%. Would you do Josh Downs for Deshaun Watson? I think Watson is just sitting on your bench.",
+     "detail": "Title odds +5.4%. Would you do Josh Downs for Deshaun Watson? I think Watson is just sitting on your bench.",
      "tab": "trades"
     },
     {
@@ -81,14 +81,14 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 12,
-   "at": "2026-11-29T22:58:37Z",
+   "at": "2026-11-29T23:08:20Z",
    "champ_pct": 0.1,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Caleb Douglas, drop DeMario Douglas",
-     "detail": "Breakout radar gives him 63% to become a weekly starter. Cheap lottery ticket for DeMario Douglas.",
+     "detail": "Breakout radar gives him 64% to become a weekly starter. Cheap lottery ticket for DeMario Douglas.",
      "tab": "waivers"
     },
     {
@@ -112,8 +112,8 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 12,
-   "at": "2026-11-29T22:58:20Z",
-   "champ_pct": 23.0,
+   "at": "2026-11-29T23:07:56Z",
+   "champ_pct": 22.8,
    "todo": [
     {
      "urgent": true,
@@ -126,21 +126,21 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Seahawks D/ST, drop Commanders D/ST",
-     "detail": "Real upgrade: about +1.2 pts a week in your lineup the rest of the way, title odds +1.6%.",
+     "detail": "Real upgrade: about +1.5 pts a week in your lineup the rest of the way, title odds +1.4%.",
      "tab": "waivers"
-    },
-    {
-     "urgent": false,
-     "icon": "\ud83e\udd14",
-     "title": "Toss-up at FLEX: Rhamondre Stevenson or Jaylen Warren",
-     "detail": "Rhamondre Stevenson 14.2 vs Jaylen Warren 13.2. Keeping Rhamondre Stevenson gives you a 54% chance to win vs 53% with Jaylen Warren.",
-     "tab": "home"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd1d",
      "title": "Offer Luther Burden III + Christian McCaffrey for Dak Prescott + Trey McBride (Tyler's Talented Team)",
-     "detail": "Title odds +7.3%. Would you do Luther Burden III and Christian McCaffrey for Dak Prescott and Trey McBride? I think it bumps your lineup about 0.6 pts a week, and Burden slides right into your WR spot over Washington.",
+     "detail": "Title odds +7.7%. Would you do Luther Burden III and Christian McCaffrey for Dak Prescott and Trey McBride? I think it bumps your lineup about 1.2 pts a week, and Burden slides right into your WR spot over Washington.",
+     "tab": "trades"
+    },
+    {
+     "urgent": true,
+     "icon": "\u23f3",
+     "title": "Trade deadline in 3 days",
+     "detail": "After that, trades lock for the season. Send any offers you want before then.",
      "tab": "trades"
     }
    ]
