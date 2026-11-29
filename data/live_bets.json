@@ -3224,5 +3224,40 @@
    239.9
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLPASSYDS-26NOV29NOCIN-NOTSHOUGH6-275",
+  "side": "Yes",
+  "label": "Tyler Shough 275+ pass yds",
+  "stat": "pass_yds",
+  "strike": 274.5,
+  "cost": 32,
+  "fee": 2.0,
+  "p": 46.9,
+  "edge": 14.9,
+  "ev": 38.0,
+  "at": "2026-11-29T18:36:08+00:00",
+  "date": "2026-11-29",
+  "q": 1,
+  "clock": "0:00",
+  "score": "NO 0, CIN 6",
+  "game": "NO @ CIN",
+  "home": "CIN",
+  "away": "NO",
+  "week": 12,
+  "how": "\ud83e\uddee End of Q1 re-sim: the rest of the game from NO 0, CIN 6 (model trained on 10 seasons of play-by-play)",
+  "player": "Tyler Shough",
+  "team": "NO",
+  "had": 60.0,
+  "proj_full": 243.0,
+  "proj_left": 213.4,
+  "line": 275,
+  "need": 214.5,
+  "range": [
+   159.2,
+   208.8,
+   263.0
+  ],
+  "posted": false
  }
 ]
