@@ -5,14 +5,14 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 12,
-   "at": "2026-11-29T18:19:24Z",
+   "at": "2026-11-29T18:29:59Z",
    "champ_pct": 16.5,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at D: 49ers D/ST or Seahawks D/ST",
-     "detail": "49ers D/ST 7.0 vs Seahawks D/ST 7.0. Matchups: 49ers D/ST vs #23, Seahawks D/ST vs #2 (32 = easiest).",
+     "detail": "49ers D/ST 7.0 vs Seahawks D/ST 6.9. Matchups: 49ers D/ST vs #23, Seahawks D/ST vs #2 (32 = easiest).",
      "tab": "home"
     },
     {
@@ -36,21 +36,21 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 12,
-   "at": "2026-11-29T18:19:48Z",
+   "at": "2026-11-29T18:30:23Z",
    "champ_pct": 10.6,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Bo Nix, drop Mac Jones",
-     "detail": "Real upgrade: about +8.2 pts a week in your lineup the rest of the way, title odds +6.1%.",
+     "detail": "Real upgrade: about +8.2 pts a week in your lineup the rest of the way, title odds +5.7%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
-     "title": "Toss-up at FLEX: Rashee Rice or Travis Etienne Jr.",
-     "detail": "Rashee Rice 11.0 vs Travis Etienne Jr. 10.6. Rashee Rice is safer (floor 11.3 vs 7.1).",
+     "title": "Toss-up at WR: KC Concepcion or Rashee Rice",
+     "detail": "KC Concepcion 11.2 vs Rashee Rice 11.0. Rashee Rice has the higher ceiling (15.8 vs 11.7). Go with him if you need a big week.",
      "tab": "home"
     },
     {
@@ -74,21 +74,21 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 12,
-   "at": "2026-11-29T18:19:59Z",
+   "at": "2026-11-29T18:30:36Z",
    "champ_pct": 0.0,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Caleb Douglas, drop DeMario Douglas",
-     "detail": "Breakout radar gives him 63% to become a weekly starter. Cheap lottery ticket for DeMario Douglas.",
+     "detail": "Breakout radar gives him 64% to become a weekly starter. Cheap lottery ticket for DeMario Douglas.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Tony Pollard or Kyren Williams",
-     "detail": "Tony Pollard 15.1 vs Kyren Williams 15.0. Matchups: Tony Pollard vs #3, Kyren Williams vs #24 (32 = easiest).",
+     "detail": "Tony Pollard 15.2 vs Kyren Williams 15.0. Matchups: Tony Pollard vs #3, Kyren Williams vs #24 (32 = easiest).",
      "tab": "home"
     },
     {
@@ -105,21 +105,21 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 12,
-   "at": "2026-11-29T18:19:35Z",
-   "champ_pct": 22.7,
+   "at": "2026-11-29T18:30:11Z",
+   "champ_pct": 22.3,
    "todo": [
     {
      "urgent": true,
      "icon": "\ud83e\ude79",
      "title": "Colston Loveland might not play (3%)",
-     "detail": "Stream Mike Gesicki this week: add him, drop Colston Loveland (+8.0 pts). Grab your guy back after if he's still there.",
+     "detail": "Stream Dalton Kincaid this week: add him, drop Colston Loveland (+7.9 pts). Grab your guy back after if he's still there.",
      "tab": "home"
     },
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Seahawks D/ST, drop Commanders D/ST",
-     "detail": "Real upgrade: about +1.5 pts a week in your lineup the rest of the way, title odds +1.6%.",
+     "detail": "Real upgrade: about +1.5 pts a week in your lineup the rest of the way, title odds +1.4%.",
      "tab": "waivers"
     },
     {
