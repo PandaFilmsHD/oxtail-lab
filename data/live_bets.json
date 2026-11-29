@@ -5014,5 +5014,40 @@
   "team": null,
   "posted": true,
   "msg": "1576715786486153267"
+ },
+ {
+  "ticker": "KXNFLPASSYDS-26NOV29NELAC-NETDEVITO16-200",
+  "side": "Yes",
+  "label": "Tommy DeVito 200+ pass yds",
+  "stat": "pass_yds",
+  "strike": 199.5,
+  "cost": 29,
+  "fee": 2.0,
+  "p": 42.7,
+  "edge": 13.7,
+  "ev": 37.9,
+  "at": "2026-11-29T21:49:27+00:00",
+  "date": "2026-11-29",
+  "q": 2,
+  "clock": "14:56",
+  "score": "NE 7, LAC 7",
+  "game": "NE @ LAC",
+  "home": "LAC",
+  "away": "NE",
+  "week": 12,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": "Tommy DeVito",
+  "team": "NE",
+  "had": 31.0,
+  "proj_full": 182.3,
+  "proj_left": 137.7,
+  "line": 200,
+  "need": 168.5,
+  "range": [
+   91.0,
+   154.1,
+   211.0
+  ],
+  "posted": false
  }
 ]
