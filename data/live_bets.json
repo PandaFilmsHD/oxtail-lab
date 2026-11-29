@@ -5329,5 +5329,31 @@
    4.1
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLTOTAL-26NOV29WASARI-29",
+  "side": "No",
+  "label": "WAS @ ARI under 28.5",
+  "stat": "total",
+  "strike": 28.5,
+  "cost": 24,
+  "fee": 2.0,
+  "p": 36.9,
+  "edge": 12.9,
+  "ev": 42.1,
+  "at": "2026-11-29T22:02:15+00:00",
+  "date": "2026-11-29",
+  "q": 2,
+  "clock": "11:10",
+  "score": "WAS 0, ARI 0",
+  "game": "WSH @ ARI",
+  "home": "ARI",
+  "away": "WAS",
+  "week": 12,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": null,
+  "team": null,
+  "posted": true,
+  "msg": "1576719973567434914"
  }
 ]
