@@ -4962,5 +4962,31 @@
   "team": "LAC",
   "posted": true,
   "msg": "1576713856892412145"
+ },
+ {
+  "ticker": "KXNFLGAME-26NOV29WASARI-WAS",
+  "side": "No",
+  "label": "WAS to lose",
+  "stat": "ml",
+  "strike": null,
+  "cost": 21,
+  "fee": 2.0,
+  "p": 31.4,
+  "edge": 10.4,
+  "ev": 36.3,
+  "at": "2026-11-29T21:39:15+00:00",
+  "date": "2026-11-29",
+  "q": 1,
+  "clock": "8:17",
+  "score": "WAS 0, ARI 0",
+  "game": "WSH @ ARI",
+  "home": "ARI",
+  "away": "WAS",
+  "week": 12,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": null,
+  "team": "WAS",
+  "posted": true,
+  "msg": "1576714184517886005"
  }
 ]
