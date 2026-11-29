@@ -102,7 +102,7 @@ def text_role(tx, name):
     a = re.escape(abbr(name)); full = re.escape(name); r = []
     if re.search(rf"\b{a} pass", tx): r.append("passer")
     if re.search(rf"(?:pass[^.]*? to|intended for) {a}\b", tx): r.append("receiver")
-    if re.search(rf"(?:^|\. |\) ){a} (?:up the middle|left|right|scrambles|kneels|rushe?s?|for|to the|middle)", tx) and "passer" not in r: r.append("rusher")
+    if re.search(rf"(?:^|\.\s+|\)\s+){a} (?:up the middle|left|right|scrambles|kneels|rushe?s?|for|to the|middle)", tx) and "passer" not in r: r.append("rusher")
     if re.search(rf"\b{a} (?:extra point|kicks? is|\d+ yard field goal)|\({a} kick\)|{full} \d+ Yd Field Goal", tx, re.I): r.append("kicker")
     if re.search(rf"\b{a} FUMBLES", tx): r.append("fumbler")
     return r
