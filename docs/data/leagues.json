@@ -36,7 +36,7 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 12,
-   "at": "2026-11-29T16:47:28Z",
+   "at": "2026-11-29T17:08:07Z",
    "champ_pct": 10.6,
    "todo": [
     {
@@ -56,12 +56,12 @@
     {
      "urgent": false,
      "icon": "\ud83e\udd1d",
-     "title": "Offer Josh Downs for Bryce Young (Omar's Otherworldly Team)",
-     "detail": "Title odds +5.0%. Would you do Josh Downs for Bryce Young? I think Young is just sitting on your bench.",
+     "title": "Offer Josh Downs for Deshaun Watson (the glitch b1tch)",
+     "detail": "Title odds +4.8%. Would you do Josh Downs for Deshaun Watson? I think Watson is just sitting on your bench.",
      "tab": "trades"
     },
     {
-     "urgent": false,
+     "urgent": true,
      "icon": "\u23f3",
      "title": "Trade deadline in 3 days",
      "detail": "After that, trades lock for the season. Send any offers you want before then.",
@@ -92,7 +92,7 @@
      "tab": "home"
     },
     {
-     "urgent": false,
+     "urgent": true,
      "icon": "\u23f3",
      "title": "Trade deadline in 3 days",
      "detail": "After that, trades lock for the season. Send any offers you want before then.",
@@ -105,7 +105,7 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 12,
-   "at": "2026-11-29T16:47:20Z",
+   "at": "2026-11-29T17:07:56Z",
    "champ_pct": 22.3,
    "todo": [
     {
@@ -119,7 +119,7 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Seahawks D/ST, drop Commanders D/ST",
-     "detail": "Real upgrade: about +1.5 pts a week in your lineup the rest of the way, title odds +1.9%.",
+     "detail": "Real upgrade: about +1.5 pts a week in your lineup the rest of the way, title odds +1.8%.",
      "tab": "waivers"
     },
     {
@@ -130,7 +130,7 @@
      "tab": "trades"
     },
     {
-     "urgent": false,
+     "urgent": true,
      "icon": "\u23f3",
      "title": "Trade deadline in 3 days",
      "detail": "After that, trades lock for the season. Send any offers you want before then.",
