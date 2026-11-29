@@ -5,21 +5,28 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 12,
-   "at": "2026-11-29T21:49:00Z",
+   "at": "2026-11-29T21:58:58Z",
    "champ_pct": 17.5,
    "todo": [
     {
      "urgent": false,
+     "icon": "\ud83d\udce5",
+     "title": "Claim Darren Waller, drop Michael Mayer",
+     "detail": "Real upgrade: about +1.6 pts a week in your lineup the rest of the way.",
+     "tab": "waivers"
+    },
+    {
+     "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at D: 49ers D/ST or Seahawks D/ST",
-     "detail": "49ers D/ST 6.9 vs Seahawks D/ST 6.9. Matchups: 49ers D/ST vs #23, Seahawks D/ST vs #2 (32 = easiest).",
+     "detail": "49ers D/ST 7.0 vs Seahawks D/ST 6.9. Matchups: 49ers D/ST vs #23, Seahawks D/ST vs #2 (32 = easiest).",
      "tab": "home"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd1d",
      "title": "Offer KC Concepcion for Caleb Douglas (Faiz's Fantastic Team)",
-     "detail": "Title odds +1.8%. Would you do KC Concepcion for Caleb Douglas? I think Concepcion slides right into your FLEX spot, and you're deep at WR so you can cover Douglas' spot.",
+     "detail": "Title odds +2.0%. Would you do KC Concepcion for Caleb Douglas? I think Concepcion slides right into your FLEX spot, and you're deep at WR so you can cover Douglas' spot.",
      "tab": "trades"
     },
     {
@@ -36,7 +43,7 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 12,
-   "at": "2026-11-29T21:49:20Z",
+   "at": "2026-11-29T21:59:20Z",
    "champ_pct": 10.6,
    "todo": [
     {
@@ -74,8 +81,8 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 12,
-   "at": "2026-11-29T21:49:30Z",
-   "champ_pct": 0.0,
+   "at": "2026-11-29T21:59:34Z",
+   "champ_pct": 0.1,
    "todo": [
     {
      "urgent": false,
@@ -105,8 +112,8 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 12,
-   "at": "2026-11-29T21:49:10Z",
-   "champ_pct": 22.8,
+   "at": "2026-11-29T21:59:08Z",
+   "champ_pct": 22.9,
    "todo": [
     {
      "urgent": true,
@@ -119,7 +126,7 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Seahawks D/ST, drop Commanders D/ST",
-     "detail": "Real upgrade: about +1.2 pts a week in your lineup the rest of the way, title odds +1.5%.",
+     "detail": "Real upgrade: about +1.1 pts a week in your lineup the rest of the way, title odds +1.9%.",
      "tab": "waivers"
     },
     {
