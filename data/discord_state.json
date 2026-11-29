@@ -589,6 +589,11 @@
    "at": "2026-11-29T21:11:11.190138+00:00",
    "n": 9,
    "sha256": "099d9e55b47b70572702295cd186c5fb0520ddf305cbaf843370529af2990983"
+  },
+  {
+   "at": "2026-11-29T22:11:22.933330+00:00",
+   "n": 14,
+   "sha256": "92181c151c7dbe447bc11051288c651dcf0fa67ba21052dd418334fff450e88e"
   }
  ],
  "kal_best": [
@@ -769,11 +774,21 @@
   "11|KA|KXNFLTOTAL-26NOV23CINWAS-54|Yes",
   "12|KA|KXNFLPASSTDS-26NOV25GBLAR-LARMSTAFFORD9-1|Yes",
   "12|KA|KXNFLPASSYDS-26NOV27DENPIT-PITMRUDOLPH2-100|Yes",
+  "12|KA|KXNFLPASSYDS-26NOV29ATLMIN-ATLMPENIX9-200|Yes",
+  "12|KA|KXNFLPASSYDS-26NOV29ATLMIN-ATLMPENIX9-225|Yes",
+  "12|KA|KXNFLPASSYDS-26NOV29NOCIN-NOTSHOUGH6-175|Yes",
+  "12|KA|KXNFLPASSYDS-26NOV29NOCIN-NOTSHOUGH6-200|Yes",
+  "12|KA|KXNFLPASSYDS-26NOV29NOCIN-NOTSHOUGH6-225|Yes",
   "12|KA|KXNFLREC-26NOV26CHIDET-CHICLOVELAND84-6|Yes",
   "12|KA|KXNFLREC-26NOV26CHIDET-DETASTBROWN14-10|Yes",
   "12|KA|KXNFLREC-26NOV26KCBUF-BUFKCOLEMAN0-2|Yes",
   "12|KA|KXNFLREC-26NOV26KCBUF-KCXWORTHY1-2|Yes",
   "12|KA|KXNFLREC-26NOV26KCBUF-KCXWORTHY1-3|Yes",
+  "12|KA|KXNFLREC-26NOV29NOCIN-CINMGESICKI88-3|No",
+  "12|KA|KXNFLREC-26NOV29NOCIN-NOCOLAVE12-6|Yes",
+  "12|KA|KXNFLREC-26NOV29TENJAC-JACBSTRANGE85-4|No",
+  "12|KA|KXNFLREC-26NOV29TENJAC-JACJCAMERON19-3|No",
+  "12|KA|KXNFLREC-26NOV29TENJAC-JACJCAMERON19-5|No",
   "12|KA|KXNFLRECYDS-26NOV25GBLAR-LARDALLEN87-30|Yes",
   "12|KA|KXNFLRECYDS-26NOV25GBLAR-LARKWILLIAMS23-50|No",
   "12|KA|KXNFLRECYDS-26NOV25GBLAR-LARKWILLIAMS23-60|No",
@@ -795,6 +810,26 @@
   "12|KA|KXNFLRECYDS-26NOV26PHIDAL-DALBSPANNFORD89-30|Yes",
   "12|KA|KXNFLRECYDS-26NOV26PHIDAL-DALKTURPIN9-20|No",
   "12|KA|KXNFLRECYDS-26NOV26PHIDAL-DALKTURPIN9-40|No",
+  "12|KA|KXNFLRECYDS-26NOV29BALHOU-HOUMHARRISON18-25|No",
+  "12|KA|KXNFLRECYDS-26NOV29BALHOU-HOUMHARRISON18-30|No",
+  "12|KA|KXNFLRECYDS-26NOV29BALHOU-HOUMHARRISON18-40|No",
+  "12|KA|KXNFLRECYDS-26NOV29BALHOU-HOUMHARRISON18-50|No",
+  "12|KA|KXNFLRECYDS-26NOV29NOCIN-CINMGESICKI88-40|No",
+  "12|KA|KXNFLRECYDS-26NOV29NOCIN-CINMGESICKI88-50|No",
+  "12|KA|KXNFLRECYDS-26NOV29NOCIN-CINMGESICKI88-60|No",
+  "12|KA|KXNFLRECYDS-26NOV29NOCIN-NOCOLAVE12-90|Yes",
+  "12|KA|KXNFLRECYDS-26NOV29NOCIN-NODVELE14-40|Yes",
+  "12|KA|KXNFLRECYDS-26NOV29NOCIN-NODVELE14-50|Yes",
+  "12|KA|KXNFLRECYDS-26NOV29TENJAC-JACBSTRANGE85-40|No",
+  "12|KA|KXNFLRECYDS-26NOV29TENJAC-JACBSTRANGE85-60|No",
+  "12|KA|KXNFLRECYDS-26NOV29TENJAC-JACBTHOMAS7-30|No",
+  "12|KA|KXNFLRECYDS-26NOV29TENJAC-JACBTHOMAS7-40|No",
+  "12|KA|KXNFLRECYDS-26NOV29TENJAC-JACBTHOMAS7-50|No",
+  "12|KA|KXNFLRECYDS-26NOV29TENJAC-JACBTHOMAS7-60|No",
+  "12|KA|KXNFLRECYDS-26NOV29TENJAC-JACJCAMERON19-40|No",
+  "12|KA|KXNFLRECYDS-26NOV29TENJAC-JACJCAMERON19-60|No",
+  "12|KA|KXNFLRECYDS-26NOV29TENJAC-JACJMEYERS3-50|No",
+  "12|KA|KXNFLRECYDS-26NOV29TENJAC-JACJMEYERS3-60|No",
   "12|KA|KXNFLRSHYDS-26NOV25GBLAR-GBCBROOKS30-15|Yes",
   "12|KA|KXNFLRSHYDS-26NOV25GBLAR-GBCBROOKS30-20|Yes",
   "12|KA|KXNFLRSHYDS-26NOV26CHIDET-DETJGIBBS0-70|No",
@@ -1114,6 +1149,54 @@
    "u": 0.852,
    "win": true
   },
+  "KXNFLGAME-26NOV29BALHOU-HOU|Yes": {
+   "actual": "23.0-26.0",
+   "kind": "game",
+   "u": 1.128,
+   "win": true
+  },
+  "KXNFLGAME-26NOV29NOCIN-NO|Yes": {
+   "actual": "9.0-19.0",
+   "kind": "game",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLGAME-26NOV29NYGIND-NYG|No": {
+   "actual": "34.0-30.0",
+   "kind": "game",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLGAME-26NOV29NYJMIA-MIA|Yes": {
+   "actual": "23.0-12.0",
+   "kind": "game",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLGAME-26NOV29TENJAC-TEN|Yes": {
+   "actual": "20.0-37.0",
+   "kind": "game",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLPASSTDS-26NOV29BALHOU-BALJBRISSETT7-1|No": {
+   "actual": 1,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLPASSTDS-26NOV29NYGIND-INDARICHARDSON5-1|No": {
+   "actual": 0,
+   "kind": "player",
+   "u": 0.786,
+   "win": true
+  },
+  "KXNFLPASSTDS-26NOV29NYJMIA-MIAKMCCORD14-1|Yes": {
+   "actual": 1,
+   "kind": "player",
+   "u": 1.703,
+   "win": true
+  },
   "KXNFLPASSYDS-26NOV22MINSF-MINKCOUSINS8-250|No": {
    "actual": 235,
    "kind": "player",
@@ -1170,6 +1253,66 @@
   },
   "KXNFLPASSYDS-26NOV27DENPIT-PITMRUDOLPH2-275|Yes": {
    "actual": 142,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLPASSYDS-26NOV29ATLMIN-ATLMPENIX9-275|Yes": {
+   "actual": 175,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLPASSYDS-26NOV29ATLMIN-MINKCOUSINS8-175|No": {
+   "actual": 186,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLPASSYDS-26NOV29BALHOU-BALJBRISSETT7-225|No": {
+   "actual": 251,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLPASSYDS-26NOV29BALHOU-HOUCSTROUD7-375|Yes": {
+   "actual": 346,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLPASSYDS-26NOV29NOCIN-NOTSHOUGH6-275|Yes": {
+   "actual": 238,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLPASSYDS-26NOV29NYGIND-INDARICHARDSON5-125|No": {
+   "actual": 198,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLPASSYDS-26NOV29NYGIND-NYGJMCCARTHY9-350|Yes": {
+   "actual": 268,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLPASSYDS-26NOV29NYJMIA-MIAKMCCORD14-175|Yes": {
+   "actual": 218,
+   "kind": "player",
+   "u": 1.128,
+   "win": true
+  },
+  "KXNFLPASSYDS-26NOV29TENJAC-JACTLAWRENCE16-225|No": {
+   "actual": 258,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLPASSYDS-26NOV29TENJAC-TENCWARD1-200|No": {
+   "actual": 253,
    "kind": "player",
    "u": -1,
    "win": false
@@ -1232,6 +1375,54 @@
    "actual": 1,
    "kind": "player",
    "u": 0.754,
+   "win": true
+  },
+  "KXNFLREC-26NOV29ATLMIN-MINAJONES33-2|Yes": {
+   "actual": 3,
+   "kind": "player",
+   "u": 1.273,
+   "win": true
+  },
+  "KXNFLREC-26NOV29ATLMIN-MINJJEFFERSON18-4|No": {
+   "actual": 8,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLREC-26NOV29BALHOU-BALZFLOWERS4-5|No": {
+   "actual": 5,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLREC-26NOV29NOCIN-CINMGESICKI88-3|No": {
+   "actual": 1,
+   "kind": "player",
+   "u": 1.273,
+   "win": true
+  },
+  "KXNFLREC-26NOV29NOCIN-NOCOLAVE12-3|No": {
+   "actual": 7,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLREC-26NOV29NYGIND-INDDBURKS80-3|Yes": {
+   "actual": 1,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLREC-26NOV29NYJMIA-MIACDOUGLAS7-4|No": {
+   "actual": 3,
+   "kind": "player",
+   "u": 0.852,
+   "win": true
+  },
+  "KXNFLREC-26NOV29NYJMIA-MIAOGORDON0-5|Yes": {
+   "actual": 7,
+   "kind": "player",
+   "u": 2.226,
    "win": true
   },
   "KXNFLRECYDS-26NOV22MINSF-MINJJEFFERSON18-60|No": {
@@ -1332,6 +1523,72 @@
   },
   "KXNFLRECYDS-26NOV27DENPIT-PITRDOWDLE13-5|Yes": {
    "actual": 3,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLRECYDS-26NOV29ATLMIN-MINAJONES33-5|Yes": {
+   "actual": 10,
+   "kind": "player",
+   "u": 1.564,
+   "win": true
+  },
+  "KXNFLRECYDS-26NOV29ATLMIN-MINJJEFFERSON18-60|No": {
+   "actual": 74,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLRECYDS-26NOV29BALHOU-HOUDMONTGOMERY32-15|Yes": {
+   "actual": 14,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLRECYDS-26NOV29NOCIN-CINMGESICKI88-30|No": {
+   "actual": 11,
+   "kind": "player",
+   "u": 1.083,
+   "win": true
+  },
+  "KXNFLRECYDS-26NOV29NOCIN-NODVELE14-20|No": {
+   "actual": 27,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLRECYDS-26NOV29NOCIN-NOJTYSON0-70|No": {
+   "actual": 38,
+   "kind": "player",
+   "u": 0.887,
+   "win": true
+  },
+  "KXNFLRECYDS-26NOV29NYGIND-INDDBURKS80-20|Yes": {
+   "actual": 17,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLRECYDS-26NOV29NYJMIA-MIAMWASHINGTON6-40|Yes": {
+   "actual": 13,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLRECYDS-26NOV29TENJAC-JACBSTRANGE85-60|No": {
+   "actual": 58,
+   "kind": "player",
+   "u": 1.778,
+   "win": true
+  },
+  "KXNFLRECYDS-26NOV29TENJAC-JACJCAMERON19-40|No": {
+   "actual": 58,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLRECYDS-26NOV29TENJAC-JACJMEYERS3-50|No": {
+   "actual": 60,
    "kind": "player",
    "u": -1,
    "win": false
@@ -1450,6 +1707,96 @@
    "u": -1,
    "win": false
   },
+  "KXNFLRSHYDS-26NOV29ATLMIN-ATLMPENIX9-10|Yes": {
+   "actual": 17,
+   "kind": "player",
+   "u": 0.818,
+   "win": true
+  },
+  "KXNFLRSHYDS-26NOV29BALHOU-BALDHENRY22-50|No": {
+   "actual": 83,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLRSHYDS-26NOV29BALHOU-BALJBRISSETT7-5|Yes": {
+   "actual": 4,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLRSHYDS-26NOV29BALHOU-HOUDMONTGOMERY32-40|Yes": {
+   "actual": 35,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLRSHYDS-26NOV29NOCIN-CINCBROWN30-15|No": {
+   "actual": 27,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLRSHYDS-26NOV29NOCIN-NOTSHOUGH6-20|No": {
+   "actual": 17,
+   "kind": "player",
+   "u": 1.128,
+   "win": true
+  },
+  "KXNFLRSHYDS-26NOV29NYGIND-INDARICHARDSON5-60|No": {
+   "actual": 53,
+   "kind": "player",
+   "u": 3.0,
+   "win": true
+  },
+  "KXNFLRSHYDS-26NOV29NYGIND-INDJTAYLOR28-150|Yes": {
+   "actual": 133,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLRSHYDS-26NOV29NYGIND-NYGDSINGLETARY26-40|Yes": {
+   "actual": 29,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLRSHYDS-26NOV29NYJMIA-MIAOGORDON0-40|No": {
+   "actual": 65,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLRSHYDS-26NOV29NYJMIA-NYJBALLEN0-15|No": {
+   "actual": 54,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLRSHYDS-26NOV29NYJMIA-NYJBHALL20-40|No": {
+   "actual": 23,
+   "kind": "player",
+   "u": 1.128,
+   "win": true
+  },
+  "KXNFLRSHYDS-26NOV29TENJAC-JACTLAWRENCE16-5|Yes": {
+   "actual": 1,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLRSHYDS-26NOV29TENJAC-TENCWARD1-40|Yes": {
+   "actual": 43,
+   "kind": "player",
+   "u": 1.083,
+   "win": true
+  },
+  "KXNFLRSHYDS-26NOV29TENJAC-TENTPOLLARD20-90|Yes": {
+   "actual": 75,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
   "KXNFLSPREAD-26NOV22MINSF-SF8|Yes": {
    "actual": "10.0-35.0",
    "kind": "game",
@@ -1496,6 +1843,36 @@
    "actual": "14.0-28.0",
    "kind": "game",
    "u": 0.754,
+   "win": true
+  },
+  "KXNFLSPREAD-26NOV29BALHOU-HOU8|Yes": {
+   "actual": "23.0-26.0",
+   "kind": "game",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLSPREAD-26NOV29NOCIN-CIN3|No": {
+   "actual": "9.0-19.0",
+   "kind": "game",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLSPREAD-26NOV29NYGIND-IND4|Yes": {
+   "actual": "34.0-30.0",
+   "kind": "game",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLSPREAD-26NOV29NYJMIA-NYJ8|Yes": {
+   "actual": "23.0-12.0",
+   "kind": "game",
+   "u": 1.083,
+   "win": true
+  },
+  "KXNFLSPREAD-26NOV29TENJAC-JAC8|Yes": {
+   "actual": "20.0-37.0",
+   "kind": "game",
+   "u": 0.786,
    "win": true
   },
   "KXNFLTOTAL-26NOV22MINSF-55|No": {
@@ -1545,12 +1922,42 @@
    "kind": "game",
    "u": 1.703,
    "win": true
+  },
+  "KXNFLTOTAL-26NOV29BALHOU-43|No": {
+   "actual": "23.0-26.0",
+   "kind": "game",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLTOTAL-26NOV29NOCIN-43|No": {
+   "actual": "9.0-19.0",
+   "kind": "game",
+   "u": 2.125,
+   "win": true
+  },
+  "KXNFLTOTAL-26NOV29NYGIND-52|No": {
+   "actual": "34.0-30.0",
+   "kind": "game",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLTOTAL-26NOV29NYJMIA-30|Yes": {
+   "actual": "23.0-12.0",
+   "kind": "game",
+   "u": 0.923,
+   "win": true
+  },
+  "KXNFLTOTAL-26NOV29TENJAC-51|No": {
+   "actual": "20.0-37.0",
+   "kind": "game",
+   "u": -1,
+   "win": false
   }
  },
  "live_rec": {
-  "l": 45,
-  "u": 36.201,
-  "w": 34
+  "l": 86,
+  "u": 22.956,
+  "w": 55
  },
  "msgs": [
   {
@@ -2762,6 +3169,31 @@
    "at": "2026-11-29T21:11:14.318949+00:00",
    "ch": "RESULTS",
    "id": "1576707129925177709"
+  },
+  {
+   "at": "2026-11-29T22:11:23.318409+00:00",
+   "ch": "RECEIPTS",
+   "id": "1576722269621854249"
+  },
+  {
+   "at": "2026-11-29T22:11:24.722700+00:00",
+   "ch": "RESULTS",
+   "id": "1576722275447738544"
+  },
+  {
+   "at": "2026-11-29T22:11:25.561605+00:00",
+   "ch": "RESULTS",
+   "id": "1576722279235330089"
+  },
+  {
+   "at": "2026-11-29T22:11:26.507080+00:00",
+   "ch": "RESULTS",
+   "id": "1576722283043618931"
+  },
+  {
+   "at": "2026-11-29T22:11:27.374370+00:00",
+   "ch": "RESULTS",
+   "id": "1576722286717837447"
   }
  ],
  "parlay_days": {
@@ -2931,10 +3363,11 @@
      "type": "prop"
     },
     {
+     "actual": 60,
      "kick": "2026-11-29T18:00:00Z",
      "label": "Jakobi Meyers Over 22.5 rec yds",
      "p": 83.8,
-     "res": null,
+     "res": true,
      "type": "prop"
     }
    ],
@@ -2954,10 +3387,11 @@
      "type": "prop"
     },
     {
+     "actual": 60,
      "kick": "2026-11-29T18:00:00Z",
      "label": "Jakobi Meyers Over 22.5 rec yds",
      "p": 83.8,
-     "res": null,
+     "res": true,
      "type": "prop"
     }
    ],
@@ -2977,10 +3411,11 @@
      "type": "prop"
     },
     {
+     "actual": 6,
      "kick": "2026-11-29T18:00:00Z",
      "label": "Jakobi Meyers Over 2.5 catches",
      "p": 77.1,
-     "res": null,
+     "res": true,
      "type": "prop"
     },
     {
@@ -3153,20 +3588,28 @@
    "week": "11"
   },
   "Brian Thomas Jr|Catches": {
+   "actual": 1,
    "at": "2026-11-29T16:28:27.959635+00:00",
    "ch": "best",
+   "graded_at": "2026-11-29T22:11:22.933330+00:00",
    "kick": "2026-11-29T18:00:00Z",
    "price": -130,
+   "result": "loss",
    "text": "Brian Thomas Jr Over 1.5 catches",
+   "u": -1,
    "units": 1,
    "week": "12"
   },
   "Brian Thomas Jr|Rec yds": {
+   "actual": 7,
    "at": "2026-11-29T16:28:27.959635+00:00",
    "ch": "best",
+   "graded_at": "2026-11-29T22:11:22.933330+00:00",
    "kick": "2026-11-29T18:00:00Z",
    "price": -114,
+   "result": "loss",
    "text": "Brian Thomas Jr Over 18.5 rec yds",
+   "u": -1,
    "units": 1,
    "week": "12"
   },
@@ -3198,11 +3641,15 @@
    "week": "11"
   },
   "G|CIN|tot|Under": {
+   "actual": null,
    "at": "2026-11-29T16:28:27.959635+00:00",
    "ch": "best",
+   "graded_at": "2026-11-29T22:11:22.933330+00:00",
    "kick": "2026-11-29T18:00:00Z",
    "price": -115,
+   "result": "win",
    "text": "NO @ CIN: Under 48.5",
+   "u": 0.435,
    "units": 0.5,
    "week": "12"
   },
@@ -3256,20 +3703,28 @@
    "week": "11"
   },
   "Jakobi Meyers|Catches": {
+   "actual": 6,
    "at": "2026-11-29T16:28:27.959635+00:00",
    "ch": "best",
+   "graded_at": "2026-11-29T22:11:22.933330+00:00",
    "kick": "2026-11-29T18:00:00Z",
    "price": -130,
+   "result": "win",
    "text": "Jakobi Meyers Over 3.5 catches",
+   "u": 0.769,
    "units": 1,
    "week": "12"
   },
   "Jakobi Meyers|Rec yds": {
+   "actual": 60,
    "at": "2026-11-29T16:28:27.959635+00:00",
    "ch": "best",
+   "graded_at": "2026-11-29T22:11:22.933330+00:00",
    "kick": "2026-11-29T18:00:00Z",
    "price": -110,
+   "result": "win",
    "text": "Jakobi Meyers Over 51.5 rec yds",
+   "u": 0.909,
    "units": 1,
    "week": "12"
   },
@@ -4292,7 +4747,7 @@
   "2026-11-27": 1,
   "2026-11-28": 1
  },
- "receipt_at": "2026-11-29T21:11:11.190138+00:00",
+ "receipt_at": "2026-11-29T22:11:22.933330+00:00",
  "receipted": [
   "Anthony Gould|Rec yds",
   "Anthony Richardson|Rush yds",
@@ -4378,6 +4833,7 @@
   "KA|KXNFLPASSYDS-26NOV29ATLMIN-ATLMPENIX9-200|Yes",
   "KA|KXNFLPASSYDS-26NOV29ATLMIN-ATLMPENIX9-225|Yes",
   "KA|KXNFLPASSYDS-26NOV29BALHOU-BALJBRISSETT7-225|No",
+  "KA|KXNFLPASSYDS-26NOV29LVCLE-CLEDWATSON4-150|Yes",
   "KA|KXNFLPASSYDS-26NOV29LVCLE-CLEDWATSON4-225|Yes",
   "KA|KXNFLPASSYDS-26NOV29LVCLE-CLEDWATSON4-250|Yes",
   "KA|KXNFLPASSYDS-26NOV29LVCLE-CLEDWATSON4-275|Yes",
@@ -4443,6 +4899,8 @@
   "KA|KXNFLREC-26NOV29LVCLE-LVMMAYER87-3|No",
   "KA|KXNFLREC-26NOV29LVCLE-LVMMAYER87-4|No",
   "KA|KXNFLREC-26NOV29LVCLE-LVMMAYER87-5|No",
+  "KA|KXNFLREC-26NOV29LVCLE-LVTTUCKER1-3|No",
+  "KA|KXNFLREC-26NOV29LVCLE-LVTTUCKER1-6|No",
   "KA|KXNFLREC-26NOV29NELAC-NEERARIDON82-3|Yes",
   "KA|KXNFLREC-26NOV29NOCIN-CINJCHASE1-11|Yes",
   "KA|KXNFLREC-26NOV29NOCIN-CINMGESICKI88-3|No",
@@ -4488,6 +4946,7 @@
   "KA|KXNFLREC-26NOV29TENJAC-TENXRESTREPO87-2|Yes",
   "KA|KXNFLREC-26NOV29WASARI-ARITMCBRIDE85-5|No",
   "KA|KXNFLREC-26NOV29WASARI-WASCOKONKWO85-5|Yes",
+  "KA|KXNFLREC-26NOV30CARTB-CARTMCMILLAN4-4|No",
   "KA|KXNFLRECYDS-26NOV22MINSF-MINJJEFFERSON18-70|No",
   "KA|KXNFLRECYDS-26NOV22MINSF-MINJJEFFERSON18-80|No",
   "KA|KXNFLRECYDS-26NOV22MINSF-MINJJENNINGS14-25|No",
@@ -4589,6 +5048,7 @@
   "KA|KXNFLRECYDS-26NOV29LVCLE-CLEJJEUDY3-40|No",
   "KA|KXNFLRECYDS-26NOV29LVCLE-CLEJJEUDY3-50|No",
   "KA|KXNFLRECYDS-26NOV29LVCLE-CLEKCONCEPCION1-20|Yes",
+  "KA|KXNFLRECYDS-26NOV29LVCLE-CLEKCONCEPCION1-30|Yes",
   "KA|KXNFLRECYDS-26NOV29LVCLE-CLEKCONCEPCION1-50|Yes",
   "KA|KXNFLRECYDS-26NOV29LVCLE-LVAJEANTY2-40|No",
   "KA|KXNFLRECYDS-26NOV29LVCLE-LVAJEANTY2-50|No",
@@ -4693,12 +5153,17 @@
   "KA|KXNFLRECYDS-26NOV29WASARI-ARISFEHOKO80-70|No",
   "KA|KXNFLRECYDS-26NOV29WASARI-WASTBURKS13-50|No",
   "KA|KXNFLRECYDS-26NOV29WASARI-WASTBURKS13-60|No",
+  "KA|KXNFLRECYDS-26NOV30CARTB-CARDWALLER88-50|No",
   "KA|KXNFLRECYDS-26NOV30CARTB-CARJMETCHIE13-10|Yes",
   "KA|KXNFLRECYDS-26NOV30CARTB-CARJMETCHIE13-15|Yes",
   "KA|KXNFLRECYDS-26NOV30CARTB-CARJMETCHIE13-20|Yes",
+  "KA|KXNFLRECYDS-26NOV30CARTB-CARTTREMBLE82-30|No",
   "KA|KXNFLRECYDS-26NOV30CARTB-CARTTREMBLE82-40|No",
   "KA|KXNFLRECYDS-26NOV30CARTB-CARTTREMBLE82-50|No",
+  "KA|KXNFLRECYDS-26NOV30CARTB-TBCGODWIN14-40|Yes",
   "KA|KXNFLRECYDS-26NOV30CARTB-TBCGODWIN14-50|Yes",
+  "KA|KXNFLRECYDS-26NOV30CARTB-TBCOTTON88-30|Yes",
+  "KA|KXNFLRECYDS-26NOV30CARTB-TBCOTTON88-40|Yes",
   "KA|KXNFLRECYDS-26NOV30CARTB-TBTHURST17-50|No",
   "KA|KXNFLRECYDS-26NOV30CARTB-TBTHURST17-60|No",
   "KA|KXNFLRECYDS-26NOV30CARTB-TBTJOHNSON15-10|Yes",
@@ -4762,8 +5227,10 @@
   "KA|KXNFLRSHYDS-26NOV29ATLMIN-ATLKHERBERT25-20|Yes",
   "KA|KXNFLRSHYDS-26NOV29ATLMIN-ATLKHERBERT25-25|Yes",
   "KA|KXNFLRSHYDS-26NOV29LVCLE-CLEDSAMPSON22-10|Yes",
+  "KA|KXNFLRSHYDS-26NOV29LVCLE-CLEDSAMPSON22-15|Yes",
   "KA|KXNFLRSHYDS-26NOV29LVCLE-CLEQJUDKINS10-50|No",
   "KA|KXNFLRSHYDS-26NOV29LVCLE-CLEQJUDKINS10-60|No",
+  "KA|KXNFLRSHYDS-26NOV29LVCLE-LVAJEANTY2-70|Yes",
   "KA|KXNFLRSHYDS-26NOV29LVCLE-LVMWASHINGTON4-15|Yes",
   "KA|KXNFLRSHYDS-26NOV29LVCLE-LVMWASHINGTON4-30|Yes",
   "KA|KXNFLRSHYDS-26NOV29LVCLE-LVMWASHINGTON4-40|Yes",
@@ -4807,6 +5274,8 @@
   "KA|KXNFLRSHYDS-26NOV29WASARI-WASJDANIELS5-15|Yes",
   "KA|KXNFLRSHYDS-26NOV29WASARI-WASJDANIELS5-20|Yes",
   "KA|KXNFLRSHYDS-26NOV30CARTB-CARBYOUNG9-20|Yes",
+  "KA|KXNFLRSHYDS-26NOV30CARTB-TBBMAYFIELD6-25|Yes",
+  "KA|KXNFLRSHYDS-26NOV30CARTB-TBBMAYFIELD6-30|Yes",
   "KA|KXNFLRSHYDS-26NOV30CARTB-TBKGAINWELL1-40|Yes",
   "KA|KXNFLSPREAD-26NOV23CINWAS-CIN2|Yes",
   "KA|KXNFLSPREAD-26NOV23CINWAS-CIN3|Yes",
@@ -4944,10 +5413,10 @@
   "Zonovan Knight|Catches"
  ],
  "record": {
-  "l": 11,
+  "l": 13,
   "p": 0,
-  "u": 3.299,
-  "w": 12
+  "u": 3.412,
+  "w": 15
  },
  "record_by": {
   "best": {
@@ -4974,6 +5443,7 @@
   "2026-11-26T18:00:00Z": "2026-11-26T22:12:28.359586+00:00",
   "2026-11-26T21:30:00Z": "2026-11-27T06:03:44.324354+00:00",
   "2026-11-27T01:20:00Z": "2026-11-27T06:03:44.324354+00:00",
-  "2026-11-27T20:00:00Z": "2026-11-29T07:30:01.213130+00:00"
+  "2026-11-27T20:00:00Z": "2026-11-29T07:30:01.213130+00:00",
+  "2026-11-29T18:00:00Z": "2026-11-29T22:11:22.933330+00:00"
  }
 }
