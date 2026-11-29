@@ -4220,5 +4220,40 @@
    4.0
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLRSHYDS-26NOV29NOCIN-CINCBROWN30-15",
+  "side": "No",
+  "label": "Chase Brown under 15 rush yds",
+  "stat": "rush_yds",
+  "strike": 14.5,
+  "cost": 15,
+  "fee": 1.0,
+  "p": 30.9,
+  "edge": 15.9,
+  "ev": 93.0,
+  "at": "2026-11-29T19:39:08+00:00",
+  "date": "2026-11-29",
+  "q": 3,
+  "clock": "11:58",
+  "score": "NO 0, CIN 9",
+  "game": "NO @ CIN",
+  "home": "CIN",
+  "away": "NO",
+  "week": 12,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": "Chase Brown",
+  "team": "CIN",
+  "had": 10.0,
+  "proj_full": 49.6,
+  "proj_left": 19.3,
+  "line": 15,
+  "need": 4.5,
+  "range": [
+   2.4,
+   12.7,
+   28.9
+  ],
+  "posted": false
  }
 ]
