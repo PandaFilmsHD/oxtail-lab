@@ -5,14 +5,14 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 12,
-   "at": "2026-11-29T19:59:05Z",
-   "champ_pct": 16.6,
+   "at": "2026-11-29T20:08:54Z",
+   "champ_pct": 16.8,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at D: 49ers D/ST or Seahawks D/ST",
-     "detail": "49ers D/ST 7.0 vs Seahawks D/ST 6.9. Matchups: 49ers D/ST vs #23, Seahawks D/ST vs #2 (32 = easiest).",
+     "detail": "49ers D/ST 6.9 vs Seahawks D/ST 6.9. Matchups: 49ers D/ST vs #23, Seahawks D/ST vs #2 (32 = easiest).",
      "tab": "home"
     },
     {
@@ -23,7 +23,7 @@
      "tab": "trades"
     },
     {
-     "urgent": false,
+     "urgent": true,
      "icon": "\u23f3",
      "title": "Trade deadline in 3 days",
      "detail": "After that, trades lock for the season. Send any offers you want before then.",
@@ -36,28 +36,28 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 12,
-   "at": "2026-11-29T19:59:22Z",
-   "champ_pct": 10.9,
+   "at": "2026-11-29T20:09:12Z",
+   "champ_pct": 11.0,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Bo Nix, drop Mac Jones",
-     "detail": "Real upgrade: about +8.2 pts a week in your lineup the rest of the way, title odds +5.7%.",
+     "detail": "Real upgrade: about +7.8 pts a week in your lineup the rest of the way, title odds +5.8%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at WR: KC Concepcion or Rashee Rice",
-     "detail": "KC Concepcion 11.3 vs Rashee Rice 11.0. Rashee Rice has the higher ceiling (15.8 vs 11.7). Go with him if you need a big week.",
+     "detail": "KC Concepcion 11.3 vs Rashee Rice 10.9. Rashee Rice has the higher ceiling (15.8 vs 11.7). Go with him if you need a big week.",
      "tab": "home"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd1d",
-     "title": "Offer Josh Downs for Deshaun Watson (the glitch b1tch)",
-     "detail": "Title odds +5.2%. Would you do Josh Downs for Deshaun Watson? I think Watson is just sitting on your bench.",
+     "title": "Offer Josh Downs for Bryce Young (Omar's Otherworldly Team)",
+     "detail": "Title odds +5.4%. Would you do Josh Downs for Bryce Young? I think Young is just sitting on your bench.",
      "tab": "trades"
     },
     {
@@ -74,21 +74,21 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 12,
-   "at": "2026-11-29T19:59:30Z",
-   "champ_pct": 0.1,
+   "at": "2026-11-29T20:09:22Z",
+   "champ_pct": 0.0,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Caleb Douglas, drop DeMario Douglas",
-     "detail": "Breakout radar gives him 65% to become a weekly starter. Cheap lottery ticket for DeMario Douglas.",
+     "detail": "Breakout radar gives him 83% to become a weekly starter. Cheap lottery ticket for DeMario Douglas.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
-     "title": "Toss-up at FLEX: Tony Pollard or Kyren Williams",
-     "detail": "Tony Pollard 15.0 vs Kyren Williams 15.0. Matchups: Tony Pollard vs #3, Kyren Williams vs #24 (32 = easiest).",
+     "title": "Toss-up at FLEX: Kyren Williams or Tony Pollard",
+     "detail": "Kyren Williams 15.1 vs Tony Pollard 15.0. Tony Pollard has the higher ceiling (23.9 vs 19.6). Go with him if you need a big week.",
      "tab": "home"
     },
     {
@@ -105,8 +105,8 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 12,
-   "at": "2026-11-29T19:59:14Z",
-   "champ_pct": 22.4,
+   "at": "2026-11-29T20:09:03Z",
+   "champ_pct": 23.0,
    "todo": [
     {
      "urgent": true,
@@ -119,14 +119,14 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Seahawks D/ST, drop Commanders D/ST",
-     "detail": "Real upgrade: about +1.2 pts a week in your lineup the rest of the way, title odds +1.3%.",
+     "detail": "Real upgrade: about +1.2 pts a week in your lineup the rest of the way, title odds +1.6%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd1d",
      "title": "Offer Luther Burden III + Christian McCaffrey for Dak Prescott + Trey McBride (Tyler's Talented Team)",
-     "detail": "Title odds +8.4%. Would you do Luther Burden III and Christian McCaffrey for Dak Prescott and Trey McBride? I think it bumps your lineup about 1.2 pts a week, and Burden slides right into your WR spot over Washington.",
+     "detail": "Title odds +7.9%. Would you do Luther Burden III and Christian McCaffrey for Dak Prescott and Trey McBride? I think it bumps your lineup about 0.7 pts a week, and Burden slides right into your WR spot over Washington.",
      "tab": "trades"
     },
     {
