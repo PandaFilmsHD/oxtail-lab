@@ -4430,5 +4430,31 @@
    0.8
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLGAME-26NOV29NOCIN-NO",
+  "side": "Yes",
+  "label": "NO to win",
+  "stat": "ml",
+  "strike": null,
+  "cost": 7,
+  "fee": 1.0,
+  "p": 17.8,
+  "edge": 10.8,
+  "ev": 122.9,
+  "at": "2026-11-29T19:55:52+00:00",
+  "date": "2026-11-29",
+  "q": 3,
+  "clock": "3:37",
+  "score": "NO 3, CIN 9",
+  "game": "NO @ CIN",
+  "home": "CIN",
+  "away": "NO",
+  "week": 12,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": null,
+  "team": "NO",
+  "posted": true,
+  "msg": "1576688165748613314"
  }
 ]
