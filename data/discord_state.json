@@ -2370,6 +2370,21 @@
    "at": "2026-11-29T07:30:04.643376+00:00",
    "ch": "RESULTS",
    "id": "1576500480249561121"
+  },
+  {
+   "at": "2026-11-29T08:26:53.932203+00:00",
+   "ch": "KALSHI",
+   "id": "1576514779940655208"
+  },
+  {
+   "at": "2026-11-29T08:26:54.771309+00:00",
+   "ch": "KALSHI",
+   "id": "1576514783144976396"
+  },
+  {
+   "at": "2026-11-29T08:26:55.688496+00:00",
+   "ch": "KALSHI",
+   "id": "1576514787334950973"
   }
  ],
  "parlay_days": {
@@ -2539,6 +2554,18 @@
    "week": "11",
    "who": "George Kittle"
   },
+  "KA|KXNFLREC-26NOV29LVCLE-CLEHFANNIN44-4|No": {
+   "at": "2026-11-29T08:26:53.649800+00:00",
+   "day": "2026-11-29",
+   "week": "12",
+   "who": "Harold Fannin Jr."
+  },
+  "KA|KXNFLREC-26NOV29NOCIN-CINTHIGGINS5-5|Yes": {
+   "at": "2026-11-29T08:26:53.649800+00:00",
+   "day": "2026-11-29",
+   "week": "12",
+   "who": "Tee Higgins"
+  },
   "KA|KXNFLREC-26NOV29TENJAC-JACJCAMERON19-3|No": {
    "at": "2026-11-28T08:23:14.672051+00:00",
    "day": "2026-11-28",
@@ -2562,6 +2589,12 @@
    "day": "2026-11-28",
    "week": "12",
    "who": "Marvin Harrison Jr."
+  },
+  "KA|KXNFLRECYDS-26NOV29LVCLE-CLEJJEUDY3-20|No": {
+   "at": "2026-11-29T08:26:53.649800+00:00",
+   "day": "2026-11-29",
+   "week": "12",
+   "who": "Jerry Jeudy"
   },
   "KA|KXNFLRECYDS-26NOV29TENJAC-JACBTHOMAS7-25|No": {
    "at": "2026-11-27T15:38:36.114045+00:00",
@@ -2991,6 +3024,26 @@
    "units": 1,
    "week": "11"
   },
+  "KA|KXNFLREC-26NOV29LVCLE-CLEHFANNIN44-4|No": {
+   "at": "2026-11-29T08:26:53.649800+00:00",
+   "ch": "kalshi",
+   "cost": 31,
+   "fee": 1.5,
+   "kick": "2026-11-30T01:20:00Z",
+   "text": "Harold Fannin Jr. under 4 catches",
+   "units": 1,
+   "week": "12"
+  },
+  "KA|KXNFLREC-26NOV29NOCIN-CINTHIGGINS5-5|Yes": {
+   "at": "2026-11-29T08:26:53.649800+00:00",
+   "ch": "kalshi",
+   "cost": 44,
+   "fee": 1.7,
+   "kick": "2026-11-29T18:00:00Z",
+   "text": "Tee Higgins 5+ catches",
+   "units": 1,
+   "week": "12"
+  },
   "KA|KXNFLREC-26NOV29TENJAC-JACJCAMERON19-3|No": {
    "at": "2026-11-28T08:23:14.672051+00:00",
    "ch": "kalshi",
@@ -3238,6 +3291,16 @@
    "fee": 1.7,
    "kick": "2026-11-29T18:00:00Z",
    "text": "Marvin Harrison Jr. under 25 rec yds",
+   "units": 1,
+   "week": "12"
+  },
+  "KA|KXNFLRECYDS-26NOV29LVCLE-CLEJJEUDY3-20|No": {
+   "at": "2026-11-29T08:26:53.649800+00:00",
+   "ch": "kalshi",
+   "cost": 44,
+   "fee": 1.7,
+   "kick": "2026-11-30T01:20:00Z",
+   "text": "Jerry Jeudy under 20 rec yds",
    "units": 1,
    "week": "12"
   },
