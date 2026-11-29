@@ -5,8 +5,8 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 12,
-   "at": "2026-11-29T21:39:02Z",
-   "champ_pct": 17.4,
+   "at": "2026-11-29T21:49:00Z",
+   "champ_pct": 17.5,
    "todo": [
     {
      "urgent": false,
@@ -36,7 +36,7 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 12,
-   "at": "2026-11-29T21:39:26Z",
+   "at": "2026-11-29T21:49:20Z",
    "champ_pct": 10.6,
    "todo": [
     {
@@ -74,7 +74,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 12,
-   "at": "2026-11-29T21:39:37Z",
+   "at": "2026-11-29T21:49:30Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -105,7 +105,7 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 12,
-   "at": "2026-11-29T21:39:15Z",
+   "at": "2026-11-29T21:49:10Z",
    "champ_pct": 22.8,
    "todo": [
     {
@@ -119,21 +119,21 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Seahawks D/ST, drop Commanders D/ST",
-     "detail": "Real upgrade: about +1.2 pts a week in your lineup the rest of the way, title odds +1.4%.",
+     "detail": "Real upgrade: about +1.2 pts a week in your lineup the rest of the way, title odds +1.5%.",
      "tab": "waivers"
+    },
+    {
+     "urgent": false,
+     "icon": "\ud83e\udd14",
+     "title": "Toss-up at FLEX: Rhamondre Stevenson or Jaylen Warren",
+     "detail": "Rhamondre Stevenson 13.9 vs Jaylen Warren 13.2. Keeping Rhamondre Stevenson gives you a 53% chance to win vs 52% with Jaylen Warren.",
+     "tab": "home"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd1d",
      "title": "Offer Luther Burden III + Christian McCaffrey for Dak Prescott + Trey McBride (Tyler's Talented Team)",
-     "detail": "Title odds +7.8%. Would you do Luther Burden III and Christian McCaffrey for Dak Prescott and Trey McBride? I think it bumps your lineup about 0.6 pts a week, and Burden slides right into your WR spot over Washington.",
-     "tab": "trades"
-    },
-    {
-     "urgent": true,
-     "icon": "\u23f3",
-     "title": "Trade deadline in 3 days",
-     "detail": "After that, trades lock for the season. Send any offers you want before then.",
+     "detail": "Title odds +7.9%. Would you do Luther Burden III and Christian McCaffrey for Dak Prescott and Trey McBride? I think it bumps your lineup about 0.6 pts a week, and Burden slides right into your WR spot over Washington.",
      "tab": "trades"
     }
    ]
