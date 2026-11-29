@@ -4657,5 +4657,40 @@
    1.7
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLRSHYDS-26NOV29NELAC-LACOHAMPTON8-140",
+  "side": "Yes",
+  "label": "Omarion Hampton 140+ rush yds",
+  "stat": "rush_yds",
+  "strike": 139.5,
+  "cost": 7,
+  "fee": 1.0,
+  "p": 20.0,
+  "edge": 13.0,
+  "ev": 150.5,
+  "at": "2026-11-29T21:17:30+00:00",
+  "date": "2026-11-29",
+  "q": 1,
+  "clock": "9:48",
+  "score": "NE 0, LAC 0",
+  "game": "NE @ LAC",
+  "home": "LAC",
+  "away": "NE",
+  "week": 12,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": "Omarion Hampton",
+  "team": "LAC",
+  "had": 20.0,
+  "proj_full": 75.0,
+  "proj_left": 82.3,
+  "line": 140,
+  "need": 119.5,
+  "range": [
+   34.1,
+   65.5,
+   107.1
+  ],
+  "posted": false
  }
 ]
