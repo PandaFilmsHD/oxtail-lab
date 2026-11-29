@@ -1,5 +1,5 @@
 {
- "at": "2026-11-29T21:11:11+00:00",
+ "at": "2026-11-29T21:21:03+00:00",
  "buckets": {
   "GL|tot": {
    "evidence": 0.024,
@@ -362,13 +362,13 @@
    "u": 1.7
   },
   "LV|ml|Yes|50-75c": {
-   "evidence": 0.014,
+   "evidence": 0.023,
    "hit_pct": 100.0,
-   "k": 1.039,
-   "n": 1,
-   "price_pct": 55.0,
-   "said_pct": 66.7,
-   "u": 0.75
+   "k": 1.076,
+   "n": 2,
+   "price_pct": 53.5,
+   "said_pct": 64.3,
+   "u": 1.61
   },
   "LV|ml|Yes|<25c": {
    "evidence": 0.079,
@@ -560,13 +560,13 @@
    "u": 1.89
   },
   "LV|spread|Yes|50-75c": {
-   "evidence": 0.012,
-   "hit_pct": 0.0,
-   "k": 0.934,
-   "n": 1,
-   "price_pct": 50.0,
-   "said_pct": 60.9,
-   "u": -1.0
+   "evidence": 0.032,
+   "hit_pct": 50.0,
+   "k": 0.962,
+   "n": 2,
+   "price_pct": 52.5,
+   "said_pct": 65.2,
+   "u": -0.25
   },
   "LV|spread|Yes|<25c": {
    "evidence": 0.055,
@@ -578,13 +578,13 @@
    "u": -1.0
   },
   "LV|total|No|25-50c": {
-   "evidence": 0.043,
-   "hit_pct": 75.0,
-   "k": 1.08,
-   "n": 4,
-   "price_pct": 44.7,
-   "said_pct": 55.2,
-   "u": 2.45
+   "evidence": 0.052,
+   "hit_pct": 80.0,
+   "k": 1.135,
+   "n": 5,
+   "price_pct": 42.8,
+   "said_pct": 53.2,
+   "u": 4.15
   },
   "LV|total|No|50-75c": {
    "evidence": 0.026,
