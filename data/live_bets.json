@@ -4517,5 +4517,40 @@
   "team": "MIN",
   "posted": true,
   "msg": "1576688496117153975"
+ },
+ {
+  "ticker": "KXNFLRSHYDS-26NOV29TENJAC-JACTLAWRENCE16-5",
+  "side": "Yes",
+  "label": "Trevor Lawrence 5+ rush yds",
+  "stat": "rush_yds",
+  "strike": 4.5,
+  "cost": 35,
+  "fee": 2.0,
+  "p": 48.4,
+  "edge": 13.4,
+  "ev": 30.9,
+  "at": "2026-11-29T20:01:02+00:00",
+  "date": "2026-11-29",
+  "q": 3,
+  "clock": "7:56",
+  "score": "TEN 16, JAX 31",
+  "game": "TEN @ JAX",
+  "home": "JAX",
+  "away": "TEN",
+  "week": 12,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": "Trevor Lawrence",
+  "team": "JAX",
+  "had": 2.0,
+  "proj_full": 10.5,
+  "proj_left": 3.6,
+  "line": 5,
+  "need": 2.5,
+  "range": [
+   0.0,
+   2.1,
+   10.4
+  ],
+  "posted": false
  }
 ]
