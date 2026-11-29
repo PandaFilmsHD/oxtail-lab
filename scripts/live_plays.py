@@ -18,6 +18,7 @@ SITE = "https://pandafilmshd.github.io/oxtail-lab/"
 DEF_PLAYS = ("sack", "interception", "fumble recovery (opponent)", "safety", "blocked", "fumble return", "defensive")
 TEAM_FIX = {"WAS": "WSH"}
 SC = {}
+ESPN = {}  # name -> ESPN live fantasy points
 SCD = {}   # D/ST overrides (ESPN pointsOverrides for slot 16)
 TOT = {}
 GOT = {}
@@ -50,6 +51,8 @@ def load_lineups():
                 continue
             p = byid[pid]
             team = TEAM_FIX.get(p["nfl"], p["nfl"])
+            if len(_) >= 1 and isinstance(_[0], (int, float)):
+                ESPN[p["n"]] = float(_[0])   # ESPN's own live fantasy points (refreshed every ~7 min by the update run)
             if p["pos"] == "D":
                 dst[team] = {"name": p["n"], "side": side}
             else:
@@ -58,6 +61,13 @@ def load_lineups():
     SC = (M.get("settings") or {}).get("scoring") or {}
     SCD = (M.get("settings") or {}).get("scoring_d") or {}
     return people, dst, (L.get("summary") or {}).get("this_week", {}).get("opponent", "opponent")
+
+
+def cur(name, pos=None):
+    """Points so far: ESPN's live number for D/STs (points/yards allowed only ESPN knows), our play count for everyone else."""
+    if (pos == "D" or "D/ST" in name) and name in ESPN:
+        return ESPN[name]
+    return TOT.get(name, 0)
 
 
 def relevant_events(sb, teams):
@@ -228,7 +238,7 @@ def run():
     TOT, GOT = {}, {}
     print(f"watching {len(people)} players and {len(dst)} D/STs")
     while time.time() - t0 < 5.6 * 3600:
-        if time.time() - last_load > 600:
+        if time.time() - last_load > 300:
             try:
                 people, dst, opp_name = load_lineups()
             except Exception as ex:
@@ -252,9 +262,9 @@ def run():
                 continue   # don't announce breaks that already happened before we started watching
             sc_ = " ".join(f"{x['team']['abbreviation']} {x.get('score', 0)}" for x in c["competitors"])
             ha_ = [x["team"]["abbreviation"] for x in c["competitors"]]
-            mine_ = [(x["name"], TOT.get(x["name"], 0)) for x in people.values() if x["side"] == "me" and x["team"] in ha_] + [(v["name"], TOT.get(v["name"], 0)) for t, v in dst.items() if v["side"] == "me" and t in ha_]
-            me_tot = sum(v for k, v in TOT.items() if any(x["name"] == k and x["side"] == "me" for x in list(people.values()) + list(dst.values())))
-            op_tot = sum(v for k, v in TOT.items() if any(x["name"] == k and x["side"] == "opp" for x in list(people.values()) + list(dst.values())))
+            mine_ = [(x["name"], cur(x["name"])) for x in people.values() if x["side"] == "me" and x["team"] in ha_] + [(v["name"], cur(v["name"], "D")) for t, v in dst.items() if v["side"] == "me" and t in ha_]
+            me_tot = sum(cur(x["name"]) for x in people.values() if x["side"] == "me") + sum(cur(v["name"], "D") for v in dst.values() if v["side"] == "me")
+            op_tot = sum(cur(x["name"]) for x in people.values() if x["side"] == "opp") + sum(cur(v["name"], "D") for v in dst.values() if v["side"] == "opp")
             body = " · ".join(f"{n.split()[-1] if 'D/ST' not in n else n} {v:.1f}" for n, v in mine_) or "No starters of yours in this one"
             send(f"⏱️ {lab_}: {sc_}", f"{body}\nMatchup so far: you about {me_tot:.1f}, {opp_name} about {op_tot:.1f}", priority=3, click=SITE + "#home", tag=f"brk{e['id']}{lab_}")
             sent_breaks = True
@@ -288,7 +298,7 @@ def run():
                         if old and abs((pts or 0) - old[0]) >= 0.05:
                             last = h["name"].split()[-1] if h["pos"] != "D" else h["name"]
                             diff = (pts or 0) - old[0]
-                            send(("" if h["side"] == "me" else f"😬 {opp_name} · ") + f"↩️ {last} {old[1]} overturned" + (f": {lab}" if lab else "") + f"  {diff:+.1f}", f"{clean(final_text(txt0))}\n{last} {TOT.get(h['name'], 0):.1f} pts today · {e.get('shortName', '')}", priority=3, click=SITE + "#home", tag=f"play{pid}{h['side']}")
+                            send(("" if h["side"] == "me" else f"😬 {opp_name} · ") + f"↩️ {last} {old[1]} overturned" + (f": {lab}" if lab else "") + f"  {diff:+.1f}", f"{clean(final_text(txt0))}\n{last} {cur(h['name'], h['pos']):.1f} pts today · {e.get('shortName', '')}", priority=3, click=SITE + "#home", tag=f"play{pid}{h['side']}")
                             sent += 1
                         continue
                     if h["pos"] == "QB":   # QBs: only the big stuff, or the phone never stops buzzing
@@ -302,7 +312,7 @@ def run():
                     txt = final_text(p.get("text")).strip()
                     last = h["name"].split()[-1] if h["pos"] != "D" else h["name"]
                     title = f"{icon} {last}" + (f" {lab}" if lab else "") + (f"  {pts:+.1f}" if pts else "")
-                    body = f"{clean(txt)}\nQ{q} {clk} · {last} {TOT.get(h['name'], 0):.1f} pts today · {e.get('shortName', '')}"
+                    body = f"{clean(txt)}\nQ{q} {clk} · {last} {cur(h['name'], h['pos']):.1f} pts today · {e.get('shortName', '')}"
                     send(title, body, priority=3, click=SITE + "#home", tag=f"play{pid}{h['side']}")
                     sent += 1
         first = False
