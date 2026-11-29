@@ -1,29 +1,29 @@
 {
  "RB": {
-  "test_n": 5449,
+  "test_n": 5466,
   "test_seasons": "2023-2026",
   "td_rate": 24.0,
-  "logloss_model": 0.4732,
-  "logloss_base": 0.4954,
-  "brier_model": 0.1543,
-  "brier_base": 0.1607,
-  "auc_model": 0.759,
-  "auc_base": 0.736,
+  "logloss_model": 0.4726,
+  "logloss_base": 0.4949,
+  "brier_model": 0.1541,
+  "brier_base": 0.1605,
+  "auc_model": 0.76,
+  "auc_base": 0.737,
   "calibration": [
    [
     7.5,
     5.0,
-    1149
+    1161
    ],
    [
     14.2,
     15.0,
-    1883
+    1886
    ],
    [
     24.5,
-    28.4,
-    790
+    28.5,
+    789
    ],
    [
     34.6,
@@ -32,26 +32,26 @@
    ],
    [
     44.9,
-    42.2,
-    446
+    42.1,
+    447
    ],
    [
-    60.8,
-    57.9,
-    580
+    60.9,
+    58.1,
+    582
    ]
   ],
   "weights": {
-   "car_sh": 0.497,
-   "imp": 0.192,
-   "tgt_sh": 0.152,
-   "td_rate": 0.141,
+   "car_sh": 0.498,
+   "imp": 0.193,
+   "tgt_sh": 0.151,
+   "td_rate": 0.14,
    "ez_tgt": -0.048,
    "opp": 0.043,
-   "rz_car": -0.042,
+   "rz_car": -0.043,
    "team_rz": 0.037,
-   "gl_car": -0.022,
-   "rz_tgt": -0.006
+   "gl_car": -0.021,
+   "rz_tgt": -0.005
   },
   "by_season": [
    [
@@ -71,70 +71,70 @@
    ],
    [
     2026,
-    0.4675,
-    0.487
+    0.4643,
+    0.4843
    ]
   ],
   "calibration_check": {
-   "logloss_raw": 0.4765,
-   "logloss_calibrated": 0.4753,
-   "a": 1.275,
-   "b": 0.319
+   "logloss_raw": 0.4754,
+   "logloss_calibrated": 0.4741,
+   "a": 1.278,
+   "b": 0.321
   }
  },
  "WR": {
-  "test_n": 8748,
+  "test_n": 8778,
   "test_seasons": "2023-2026",
   "td_rate": 18.2,
-  "logloss_model": 0.4326,
+  "logloss_model": 0.4325,
   "logloss_base": 0.4471,
-  "brier_model": 0.1367,
+  "brier_model": 0.1366,
   "brier_base": 0.1404,
   "auc_model": 0.716,
-  "auc_base": 0.689,
+  "auc_base": 0.688,
   "calibration": [
    [
     7.7,
     6.3,
-    2449
+    2458
    ],
    [
     14.1,
-    14.1,
-    3432
+    14.2,
+    3450
    ],
    [
     24.7,
-    28.4,
-    1418
+    28.3,
+    1424
    ],
    [
-    34.2,
-    36.2,
+    34.3,
+    36.4,
     880
    ],
    [
     44.1,
-    38.3,
+    38.0,
     389
    ],
    [
-    55.9,
-    46.1,
-    180
+    56.0,
+    46.3,
+    177
    ]
   ],
   "weights": {
    "tgt_sh": 0.482,
    "imp": 0.174,
-   "td_rate": 0.119,
-   "car_sh": 0.042,
-   "ez_tgt": 0.036,
+   "td_rate": 0.118,
+   "car_sh": 0.043,
+   "ez_tgt": 0.037,
    "rz_tgt": -0.027,
    "gl_car": -0.024,
-   "team_rz": -0.011,
-   "rz_car": -0.003,
-   "opp": 0.002
+   "team_rz": -0.013,
+   "opp": 0.003,
+   "rz_car": -0.003
   },
   "by_season": [
    [
@@ -154,37 +154,37 @@
    ],
    [
     2026,
-    0.4205,
-    0.4391
+    0.4198,
+    0.4389
    ]
   ],
   "calibration_check": {
-   "logloss_raw": 0.4188,
-   "logloss_calibrated": 0.4187,
-   "a": 1.06,
-   "b": 0.037
+   "logloss_raw": 0.4186,
+   "logloss_calibrated": 0.4185,
+   "a": 1.059,
+   "b": 0.035
   }
  },
  "TE": {
-  "test_n": 4438,
+  "test_n": 4450,
   "test_seasons": "2023-2026",
-  "td_rate": 15.0,
-  "logloss_model": 0.3956,
-  "logloss_base": 0.4064,
-  "brier_model": 0.1203,
-  "brier_base": 0.1229,
+  "td_rate": 14.9,
+  "logloss_model": 0.3949,
+  "logloss_base": 0.4057,
+  "brier_model": 0.12,
+  "brier_base": 0.1227,
   "auc_model": 0.686,
   "auc_base": 0.647,
   "calibration": [
    [
     8.0,
     7.0,
-    1605
+    1622
    ],
    [
     13.8,
-    14.7,
-    1835
+    14.6,
+    1833
    ],
    [
     24.3,
@@ -193,31 +193,31 @@
    ],
    [
     33.5,
-    36.6,
-    216
+    36.4,
+    214
    ],
    [
     44.5,
-    34.7,
-    75
+    35.1,
+    74
    ]
   ],
   "weights": {
    "tgt_sh": 0.387,
-   "imp": 0.213,
-   "car_sh": 0.106,
+   "imp": 0.214,
+   "car_sh": 0.105,
    "td_rate": 0.064,
-   "ez_tgt": 0.045,
+   "ez_tgt": 0.046,
    "team_rz": -0.026,
-   "rz_car": 0.024,
-   "gl_car": -0.02,
-   "rz_tgt": -0.01,
-   "opp": 0.01
+   "rz_car": 0.025,
+   "gl_car": -0.021,
+   "opp": 0.01,
+   "rz_tgt": -0.01
   },
   "by_season": [
    [
     2023,
-    0.3838,
+    0.3837,
     0.3905
    ],
    [
@@ -232,15 +232,15 @@
    ],
    [
     2026,
-    0.4084,
-    0.4244
+    0.4048,
+    0.4208
    ]
   ],
   "calibration_check": {
-   "logloss_raw": 0.4138,
-   "logloss_calibrated": 0.4148,
-   "a": 1.121,
-   "b": 0.094
+   "logloss_raw": 0.4125,
+   "logloss_calibrated": 0.4133,
+   "a": 1.122,
+   "b": 0.092
   }
  }
 }
