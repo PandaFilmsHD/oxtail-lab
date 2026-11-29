@@ -18,6 +18,7 @@ SITE = "https://pandafilmshd.github.io/oxtail-lab/"
 DEF_PLAYS = ("sack", "interception", "fumble recovery (opponent)", "safety", "blocked", "fumble return", "defensive")
 TEAM_FIX = {"WAS": "WSH"}
 SC = {}
+SCD = {}   # D/ST overrides (ESPN pointsOverrides for slot 16)
 TOT = {}
 GOT = {}
 BREAKS, WATCHED = set(), set()
@@ -53,8 +54,9 @@ def load_lineups():
                 dst[team] = {"name": p["n"], "side": side}
             else:
                 people[str(pid)] = {"name": p["n"], "pos": p["pos"], "team": team, "side": side}
-    global SC
+    global SC, SCD
     SC = (M.get("settings") or {}).get("scoring") or {}
+    SCD = (M.get("settings") or {}).get("scoring_d") or {}
     return people, dst, (L.get("summary") or {}).get("this_week", {}).get("opponent", "opponent")
 
 
@@ -151,6 +153,8 @@ def play_points(p, h, aid, sc):
     td = bool(p.get("scoringPlay")) and "touchdown" in tl
     role = h.get("role") or " ".join(str(pa.get("type") or "").lower() for pa in p.get("participants") or [] if str(((pa.get("athlete") or {}).get("id")) or "") == aid)
     if h["pos"] == "D":
+        # D/ST points live in ESPN's slot-16 overrides; standard values if the league file predates that
+        S = lambda k, d=0.0: float(SCD[str(k)]) if str(k) in SCD else ({99: 1, 95: 2, 96: 2, 97: 2, 98: 2, 103: 6, 104: 6, 93: 6}.get(k, d) if not SCD else float(sc.get(str(k), d) or 0))
         if "sack" in ty or "sack" in tl: return S(99), "sack"
         if "interception" in ty: return S(95) + (S(104, 6) if td else 0), "INT" + (" TD" if td else "")
         if "fumble" in ty and "opponent" in ty: return S(96) + (S(103, 6) if td else 0), "fumble rec"

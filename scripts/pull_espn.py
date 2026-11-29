@@ -102,12 +102,15 @@ def pull_league(LEAGUE, games, abbr, want_team=None):
     po_teams = ss["playoffTeamCount"]
 
     st_ = d["settings"]
-    scoring = {}
+    scoring, scoring_d = {}, {}
     for it in (st_.get("scoringSettings") or {}).get("scoringItems", []):
         scoring[str(it["statId"])] = it.get("points", 0)
+        ov = (it.get("pointsOverrides") or {}).get("16")   # D/ST slot: ESPN puts sacks, fumble recoveries etc. here
+        if ov is not None:
+            scoring_d[str(it["statId"])] = ov
     slot_names = {0: "QB", 2: "RB", 3: "RB/WR", 4: "WR", 5: "WR/TE", 6: "TE", 7: "OP", 16: "D", 17: "K", 20: "BE", 21: "IR", 23: "FLEX"}
     slots = {slot_names.get(int(k), k): v for k, v in (st_.get("rosterSettings") or {}).get("lineupSlotCounts", {}).items() if v}
-    settings = {"name": st_.get("name"), "teams": st_.get("size") or len(d["teams"]), "scoring": scoring,
+    settings = {"name": st_.get("name"), "teams": st_.get("size") or len(d["teams"]), "scoring": scoring, "scoring_d": scoring_d,
                 "ppr": scoring.get("53", 0), "pass_td": scoring.get("4", 4), "slots": slots, "playoff_teams": po_teams, "reg_end": reg_end,
                 "playoff_matchup_length": ss.get("playoffMatchupPeriodLength", 1), "tiebreak": ss.get("playoffSeedingRule"),
                 "trade_deadline": (st_.get("tradeSettings") or {}).get("deadlineDate"), "veto_votes": (st_.get("tradeSettings") or {}).get("vetoVotesRequired"),
