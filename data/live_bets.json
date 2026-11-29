@@ -3128,5 +3128,31 @@
   "team": "NYJ",
   "posted": true,
   "msg": "1576666151553994843"
+ },
+ {
+  "ticker": "KXNFLTOTAL-26NOV29ATLMIN-46",
+  "side": "No",
+  "label": "ATL @ MIN under 45.5",
+  "stat": "total",
+  "strike": 45.5,
+  "cost": 35,
+  "fee": 2.0,
+  "p": 45.0,
+  "edge": 10.0,
+  "ev": 21.6,
+  "at": "2026-11-29T18:30:59+00:00",
+  "date": "2026-11-29",
+  "q": 1,
+  "clock": "2:06",
+  "score": "ATL 0, MIN 14",
+  "game": "ATL @ MIN",
+  "home": "MIN",
+  "away": "ATL",
+  "week": 12,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": null,
+  "team": null,
+  "posted": true,
+  "msg": "1576666803839701064"
  }
 ]
