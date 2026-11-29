@@ -4395,5 +4395,40 @@
    3.1
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLPASSTDS-26NOV29NYGIND-INDARICHARDSON5-1",
+  "side": "No",
+  "label": "Anthony Richardson Sr. under 1 pass TDs",
+  "stat": "pass_tds",
+  "strike": 0.5,
+  "cost": 54,
+  "fee": 2.0,
+  "p": 69.7,
+  "edge": 15.7,
+  "ev": 24.5,
+  "at": "2026-11-29T19:54:33+00:00",
+  "date": "2026-11-29",
+  "q": 3,
+  "clock": "10:31",
+  "score": "NYG 20, IND 23",
+  "game": "NYG @ IND",
+  "home": "IND",
+  "away": "NYG",
+  "week": 12,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": "Anthony Richardson Sr.",
+  "team": "IND",
+  "had": 0.0,
+  "proj_full": 0.8,
+  "proj_left": 0.3,
+  "line": 1,
+  "need": 0.5,
+  "range": [
+   0.0,
+   0.0,
+   0.8
+  ],
+  "posted": false
  }
 ]
