@@ -4988,5 +4988,31 @@
   "team": "WAS",
   "posted": true,
   "msg": "1576714184517886005"
+ },
+ {
+  "ticker": "KXNFLTOTAL-26NOV29NELAC-41",
+  "side": "No",
+  "label": "NE @ LAC under 40.5",
+  "stat": "total",
+  "strike": 40.5,
+  "cost": 53,
+  "fee": 2.0,
+  "p": 68.7,
+  "edge": 15.7,
+  "ev": 24.8,
+  "at": "2026-11-29T21:45:37+00:00",
+  "date": "2026-11-29",
+  "q": 2,
+  "clock": "15:00",
+  "score": "NE 0, LAC 7",
+  "game": "NE @ LAC",
+  "home": "LAC",
+  "away": "NE",
+  "week": 12,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": null,
+  "team": null,
+  "posted": true,
+  "msg": "1576715786486153267"
  }
 ]
