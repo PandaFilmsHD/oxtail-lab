@@ -3844,5 +3844,31 @@
   "team": null,
   "posted": true,
   "msg": "1576676195859169493"
+ },
+ {
+  "ticker": "KXNFLGAME-26NOV29NYJMIA-MIA",
+  "side": "Yes",
+  "label": "MIA to win",
+  "stat": "ml",
+  "strike": null,
+  "cost": 14,
+  "fee": 1.0,
+  "p": 22.7,
+  "edge": 8.7,
+  "ev": 51.1,
+  "at": "2026-11-29T19:17:16+00:00",
+  "date": "2026-11-29",
+  "q": 2,
+  "clock": "7:11",
+  "score": "NYJ 3, MIA 0",
+  "game": "NYJ @ MIA",
+  "home": "MIA",
+  "away": "NYJ",
+  "week": 12,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": null,
+  "team": "MIA",
+  "posted": true,
+  "msg": "1576678452961091626"
  }
 ]
