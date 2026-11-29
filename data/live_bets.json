@@ -4325,5 +4325,40 @@
    50.9
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLRSHYDS-26NOV29NYJMIA-NYJBALLEN0-15",
+  "side": "No",
+  "label": "Braelon Allen under 15 rush yds",
+  "stat": "rush_yds",
+  "strike": 14.5,
+  "cost": 27,
+  "fee": 2.0,
+  "p": 50.3,
+  "edge": 23.3,
+  "ev": 73.3,
+  "at": "2026-11-29T19:48:08+00:00",
+  "date": "2026-11-29",
+  "q": 2,
+  "clock": "0:00",
+  "score": "NYJ 17, MIA 3",
+  "game": "NYJ @ MIA",
+  "home": "MIA",
+  "away": "NYJ",
+  "week": 12,
+  "how": "\ud83e\uddee Halftime re-sim: the rest of the game from NYJ 17, MIA 3 (model trained on 10 seasons of play-by-play)",
+  "player": "Braelon Allen",
+  "team": "NYJ",
+  "had": 2.0,
+  "proj_full": 49.6,
+  "proj_left": 18.8,
+  "line": 15,
+  "need": 12.5,
+  "range": [
+   2.4,
+   12.4,
+   28.2
+  ],
+  "posted": false
  }
 ]
