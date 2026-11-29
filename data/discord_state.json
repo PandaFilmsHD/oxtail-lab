@@ -574,6 +574,11 @@
    "at": "2026-11-29T20:30:37.447569+00:00",
    "n": 3,
    "sha256": "16b176c1cce97d5c667ae7ffd58a6d6d0e28881c039d85e75465323ec7113aaa"
+  },
+  {
+   "at": "2026-11-29T20:40:28.632354+00:00",
+   "n": 1,
+   "sha256": "c482e49f05a5a7f4e6ea4e734515c8889e378b238f0953541072d4e3a0a38f48"
   }
  ],
  "kal_best": [
@@ -2694,6 +2699,11 @@
    "at": "2026-11-29T20:30:38.620604+00:00",
    "ch": "KALSHI",
    "id": "1576696916673298473"
+  },
+  {
+   "at": "2026-11-29T20:40:29.036393+00:00",
+   "ch": "RECEIPTS",
+   "id": "1576699392230949020"
   }
  ],
  "parlay_days": {
@@ -4224,7 +4234,7 @@
   "2026-11-27": 1,
   "2026-11-28": 1
  },
- "receipt_at": "2026-11-29T20:30:37.447569+00:00",
+ "receipt_at": "2026-11-29T20:40:28.632354+00:00",
  "receipted": [
   "Anthony Gould|Rec yds",
   "Anthony Richardson|Rush yds",
@@ -4851,6 +4861,7 @@
   "Tommy DeVito|Pass yds",
   "Tony Pollard|Carries",
   "Tony Pollard|Rush yds",
+  "Tory Horton|Catches",
   "Travis Hunter|Catches",
   "Travis Kelce|Catches",
   "Trevor Lawrence|Pass yds",
