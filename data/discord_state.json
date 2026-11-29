@@ -527,6 +527,11 @@
    "at": "2026-11-29T16:28:27.959635+00:00",
    "n": 8,
    "sha256": "d41ca68b8c81ac2f65d0c795ce0010552f988078de08b7b422c76f3b01bfa3a6"
+  },
+  {
+   "at": "2026-11-29T16:39:16.592030+00:00",
+   "n": 5,
+   "sha256": "0357293ef77f832152ecea2b25d9162a34e9f77849bd9632466ed37a65f83f0f"
   }
  ],
  "kal_best": [
@@ -794,10 +799,12 @@
   "KA|KXNFLREC-26NOV26CHIDET-DETJGIBBS0-3|No",
   "KA|KXNFLREC-26NOV26KCBUF-BUFKCOLEMAN0-2|Yes",
   "KA|KXNFLREC-26NOV26KCBUF-KCXWORTHY1-3|Yes",
+  "KA|KXNFLREC-26NOV29NOCIN-CINJCHASE1-11|Yes",
   "KA|KXNFLREC-26NOV29NOCIN-CINMGESICKI88-3|No",
   "KA|KXNFLREC-26NOV29NOCIN-CINTHIGGINS5-5|Yes",
   "KA|KXNFLREC-26NOV29NOCIN-NOCOLAVE12-6|Yes",
   "KA|KXNFLREC-26NOV29NOCIN-NOCOLAVE12-7|Yes",
+  "KA|KXNFLREC-26NOV29NYGIND-INDTWARREN84-5|Yes",
   "KA|KXNFLREC-26NOV29NYGIND-NYGTJOHNSON84-1|Yes",
   "KA|KXNFLREC-26NOV29TENJAC-JACBSTRANGE85-3|No",
   "KA|KXNFLREC-26NOV29TENJAC-JACJCAMERON19-3|No",
@@ -2504,6 +2511,16 @@
    "at": "2026-11-29T16:28:31.095157+00:00",
    "ch": "PARLAYS",
    "id": "1576635983871352844"
+  },
+  {
+   "at": "2026-11-29T16:39:16.932279+00:00",
+   "ch": "RECEIPTS",
+   "id": "1576638692494409789"
+  },
+  {
+   "at": "2026-11-29T16:39:17.835588+00:00",
+   "ch": "KALSHI",
+   "id": "1576638695824433194"
   }
  ],
  "parlay_days": {
@@ -3975,7 +3992,7 @@
   "2026-11-27": 1,
   "2026-11-28": 1
  },
- "receipt_at": "2026-11-29T16:28:27.959635+00:00",
+ "receipt_at": "2026-11-29T16:39:16.592030+00:00",
  "receipted": [
   "Anthony Gould|Rec yds",
   "Anthony Richardson|Rush yds",
@@ -3988,6 +4005,7 @@
   "Brian Thomas Jr|Catches",
   "Brian Thomas Jr|Rec yds",
   "Caleb Douglas|Catches",
+  "Calvin Ridley|Catches",
   "Cam Skattebo|Carries",
   "Chris Godwin|Catches",
   "Christian McCaffrey|Rec yds",
@@ -4014,7 +4032,9 @@
   "G|TB|tot|Under",
   "G|WAS|tot|Under",
   "Hunter Henry|Rec yds",
+  "Ja'Marr Chase|Anytime TD",
   "Ja'Marr Chase|Catches",
+  "Ja'Marr Chase|Rec yds",
   "Jakobi Meyers|Anytime TD",
   "Jakobi Meyers|Catches",
   "Jakobi Meyers|Rec yds",
@@ -4114,6 +4134,7 @@
   "KA|KXNFLREC-26NOV29LVCLE-LVJNAILOR9-2|No",
   "KA|KXNFLREC-26NOV29NOCIN-CINJCHASE1-11|Yes",
   "KA|KXNFLREC-26NOV29NOCIN-CINMGESICKI88-3|No",
+  "KA|KXNFLREC-26NOV29NOCIN-CINMGESICKI88-4|No",
   "KA|KXNFLREC-26NOV29NOCIN-CINTHIGGINS5-3|Yes",
   "KA|KXNFLREC-26NOV29NOCIN-CINTHIGGINS5-5|Yes",
   "KA|KXNFLREC-26NOV29NOCIN-CINTHIGGINS5-6|Yes",
@@ -4535,6 +4556,7 @@
   "Michael Pittman Jr.|Catches",
   "Mike Evans|Catches",
   "Mike Evans|Rec yds",
+  "Mike Gesicki|Rec yds",
   "Nico Collins|Catches",
   "Nico Collins|Rec yds",
   "Omarion Hampton|Rush yds",
