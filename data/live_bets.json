@@ -3870,5 +3870,40 @@
   "team": "MIA",
   "posted": true,
   "msg": "1576678452961091626"
+ },
+ {
+  "ticker": "KXNFLRECYDS-26NOV29NOCIN-NODVELE14-20",
+  "side": "No",
+  "label": "Devaughn Vele under 20 rec yds",
+  "stat": "rec_yds",
+  "strike": 19.5,
+  "cost": 23,
+  "fee": 2.0,
+  "p": 33.9,
+  "edge": 10.9,
+  "ev": 35.6,
+  "at": "2026-11-29T19:21:08+00:00",
+  "date": "2026-11-29",
+  "q": 2,
+  "clock": "0:00",
+  "score": "NO 0, CIN 9",
+  "game": "NO @ CIN",
+  "home": "CIN",
+  "away": "NO",
+  "week": 12,
+  "how": "\ud83e\uddee Halftime re-sim: the rest of the game from NO 0, CIN 9 (model trained on 10 seasons of play-by-play)",
+  "player": "Devaughn Vele",
+  "team": "NO",
+  "had": 19.0,
+  "proj_full": 37.3,
+  "proj_left": 23.8,
+  "line": 20,
+  "need": 0.5,
+  "range": [
+   0.0,
+   13.8,
+   35.6
+  ],
+  "posted": false
  }
 ]
