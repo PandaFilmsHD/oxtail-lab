@@ -5381,5 +5381,40 @@
   "team": null,
   "posted": true,
   "msg": "1576720301583245383"
+ },
+ {
+  "ticker": "KXNFLPASSTDS-26NOV29WASARI-ARIJJOHNSON11-2",
+  "side": "Yes",
+  "label": "Josh Johnson 2+ pass TDs",
+  "stat": "pass_tds",
+  "strike": 1.5,
+  "cost": 35,
+  "fee": 2.0,
+  "p": 48.4,
+  "edge": 13.4,
+  "ev": 30.9,
+  "at": "2026-11-29T22:42:52+00:00",
+  "date": "2026-11-29",
+  "q": 2,
+  "clock": "0:00",
+  "score": "WAS 7, ARI 7",
+  "game": "WSH @ ARI",
+  "home": "ARI",
+  "away": "WAS",
+  "week": 12,
+  "how": "\ud83e\uddee Halftime re-sim: the rest of the game from WAS 7, ARI 7 (model trained on 10 seasons of play-by-play)",
+  "player": "Josh Johnson",
+  "team": "ARI",
+  "had": 1.0,
+  "proj_full": 1.0,
+  "proj_left": 0.6,
+  "line": 2,
+  "need": 0.5,
+  "range": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "posted": false
  }
 ]
