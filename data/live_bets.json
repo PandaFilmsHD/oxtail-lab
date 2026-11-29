@@ -3259,5 +3259,40 @@
    263.0
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLRECYDS-26NOV29NOCIN-NOJTYSON0-70",
+  "side": "No",
+  "label": "Jordyn Tyson under 70 rec yds",
+  "stat": "rec_yds",
+  "strike": 69.5,
+  "cost": 51,
+  "fee": 2.0,
+  "p": 79.2,
+  "edge": 28.2,
+  "ev": 49.4,
+  "at": "2026-11-29T18:38:43+00:00",
+  "date": "2026-11-29",
+  "q": 2,
+  "clock": "15:00",
+  "score": "NO 0, CIN 6",
+  "game": "NO @ CIN",
+  "home": "CIN",
+  "away": "NO",
+  "week": 12,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": "Jordyn Tyson",
+  "team": "NO",
+  "had": 10.0,
+  "proj_full": 46.5,
+  "proj_left": 39.4,
+  "line": 70,
+  "need": 59.5,
+  "range": [
+   15.3,
+   32.2,
+   54.4
+  ],
+  "posted": false
  }
 ]
