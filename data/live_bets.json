@@ -3687,5 +3687,31 @@
    1.7
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLGAME-26NOV29BALHOU-HOU",
+  "side": "Yes",
+  "label": "HOU to win",
+  "stat": "ml",
+  "strike": null,
+  "cost": 45,
+  "fee": 2.0,
+  "p": 55.3,
+  "edge": 10.3,
+  "ev": 17.6,
+  "at": "2026-11-29T18:47:50+00:00",
+  "date": "2026-11-29",
+  "q": 2,
+  "clock": "15:00",
+  "score": "BAL 7, HOU 3",
+  "game": "BAL @ HOU",
+  "home": "HOU",
+  "away": "BAL",
+  "week": 12,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": null,
+  "team": "HOU",
+  "posted": true,
+  "msg": "1576671048647049400"
  }
 ]
