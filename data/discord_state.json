@@ -496,6 +496,11 @@
    "at": "2026-11-29T08:58:03.936658+00:00",
    "n": 4,
    "sha256": "6fbb10ed06f91083996b0a748a5f2c4bffb85625222804689530d11635d80986"
+  },
+  {
+   "at": "2026-11-29T10:26:12.160507+00:00",
+   "n": 5,
+   "sha256": "5cbe6215913cefa0370948d43e9c730676c27db1a8b9676024b356021eabfab4"
   }
  ],
  "kal_best": [
@@ -2395,6 +2400,11 @@
    "at": "2026-11-29T08:58:05.072041+00:00",
    "ch": "RECEIPTS",
    "id": "1576522625784619098"
+  },
+  {
+   "at": "2026-11-29T10:26:12.479745+00:00",
+   "ch": "RECEIPTS",
+   "id": "1576544804924563478"
   }
  ],
  "parlay_days": {
@@ -3743,11 +3753,12 @@
   "2026-11-26": 1,
   "2026-11-27": 1
  },
- "receipt_at": "2026-11-29T08:58:03.936658+00:00",
+ "receipt_at": "2026-11-29T10:26:12.160507+00:00",
  "receipted": [
   "Anthony Gould|Rec yds",
   "Anthony Richardson|Rush yds",
   "Blake Corum|Rush yds",
+  "Braelon Allen|Carries",
   "Brenton Strange|Catches",
   "Brenton Strange|Rec yds",
   "Brian Thomas Jr|Anytime TD",
@@ -3757,6 +3768,7 @@
   "Cam Skattebo|Carries",
   "Chris Godwin|Catches",
   "Christian McCaffrey|Rec yds",
+  "Chuba Hubbard|Carries",
   "Dalton Kincaid|Catches",
   "Dalton Schultz|Rec yds",
   "Darius Cooper|Catches",
@@ -4024,6 +4036,7 @@
   "KA|KXNFLRECYDS-26NOV29NYGIND-NYGDMOONEY17-60|No",
   "KA|KXNFLRECYDS-26NOV29NYGIND-NYGTJOHNSON84-20|No",
   "KA|KXNFLRECYDS-26NOV29NYGIND-NYGTJOHNSON84-25|No",
+  "KA|KXNFLRECYDS-26NOV29NYGIND-NYGTJOHNSON84-30|No",
   "KA|KXNFLRECYDS-26NOV29NYJMIA-MIACDOUGLAS7-20|Yes",
   "KA|KXNFLRECYDS-26NOV29NYJMIA-MIAMWASHINGTON6-40|Yes",
   "KA|KXNFLRECYDS-26NOV29NYJMIA-MIAMWASHINGTON6-50|Yes",
@@ -4073,6 +4086,7 @@
   "KA|KXNFLRECYDS-26NOV29WASARI-ARISFEHOKO80-40|No",
   "KA|KXNFLRECYDS-26NOV29WASARI-ARISFEHOKO80-50|No",
   "KA|KXNFLRECYDS-26NOV29WASARI-ARISFEHOKO80-60|No",
+  "KA|KXNFLRECYDS-26NOV30CARTB-CARTTREMBLE82-40|No",
   "KA|KXNFLRECYDS-26NOV30CARTB-TBCGODWIN14-50|Yes",
   "KA|KXNFLRECYDS-26NOV30CARTB-TBTHURST17-50|No",
   "KA|KXNFLRECYDS-26NOV30CARTB-TBTHURST17-60|No",
@@ -4286,6 +4300,7 @@
   "Ted Hurst III|Catches",
   "Ted Hurst III|Rec yds",
   "Tommy DeVito|Pass yds",
+  "Tony Pollard|Carries",
   "Tony Pollard|Rush yds",
   "Travis Hunter|Catches",
   "Travis Kelce|Catches",
