@@ -2911,5 +2911,40 @@
    266.8
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLRSHYDS-26NOV29ATLMIN-ATLKHERBERT25-20",
+  "side": "Yes",
+  "label": "Khalil Herbert 20+ rush yds",
+  "stat": "rush_yds",
+  "strike": 19.5,
+  "cost": 16,
+  "fee": 1.0,
+  "p": 35.8,
+  "edge": 19.8,
+  "ev": 110.3,
+  "at": "2026-11-29T18:12:58+00:00",
+  "date": "2026-11-29",
+  "q": 1,
+  "clock": "10:00",
+  "score": "ATL 0, MIN 7",
+  "game": "ATL @ MIN",
+  "home": "MIN",
+  "away": "ATL",
+  "week": 12,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": "Khalil Herbert",
+  "team": "ATL",
+  "had": 0.0,
+  "proj_full": 17.2,
+  "proj_left": 15.8,
+  "line": 20,
+  "need": 19.5,
+  "range": [
+   4.0,
+   12.2,
+   27.1
+  ],
+  "posted": false
  }
 ]
