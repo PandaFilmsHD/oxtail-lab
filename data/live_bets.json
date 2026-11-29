@@ -4290,5 +4290,40 @@
    11.2
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLRECYDS-26NOV29ATLMIN-MINJJEFFERSON18-60",
+  "side": "No",
+  "label": "Justin Jefferson under 60 rec yds",
+  "stat": "rec_yds",
+  "strike": 59.5,
+  "cost": 19,
+  "fee": 2.0,
+  "p": 28.9,
+  "edge": 9.9,
+  "ev": 37.5,
+  "at": "2026-11-29T19:45:34+00:00",
+  "date": "2026-11-29",
+  "q": 3,
+  "clock": "12:31",
+  "score": "ATL 7, MIN 14",
+  "game": "ATL @ MIN",
+  "home": "MIN",
+  "away": "ATL",
+  "week": 12,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": "Justin Jefferson",
+  "team": "MIN",
+  "had": 47.0,
+  "proj_full": 90.7,
+  "proj_left": 39.3,
+  "line": 60,
+  "need": 12.5,
+  "range": [
+   9.7,
+   27.2,
+   50.9
+  ],
+  "posted": false
  }
 ]
