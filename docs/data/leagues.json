@@ -5,14 +5,14 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 12,
-   "at": "2026-11-29T17:38:08Z",
+   "at": "2026-11-29T18:08:30Z",
    "champ_pct": 16.6,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at D: 49ers D/ST or Seahawks D/ST",
-     "detail": "49ers D/ST 6.9 vs Seahawks D/ST 6.8. Matchups: 49ers D/ST vs #23, Seahawks D/ST vs #2 (32 = easiest).",
+     "detail": "49ers D/ST 7.0 vs Seahawks D/ST 7.0. Matchups: 49ers D/ST vs #23, Seahawks D/ST vs #2 (32 = easiest).",
      "tab": "home"
     },
     {
@@ -36,28 +36,28 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 12,
-   "at": "2026-11-29T17:38:25Z",
-   "champ_pct": 10.7,
+   "at": "2026-11-29T18:08:55Z",
+   "champ_pct": 10.5,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Bo Nix, drop Mac Jones",
-     "detail": "Real upgrade: about +8.2 pts a week in your lineup the rest of the way, title odds +5.7%.",
+     "detail": "Real upgrade: about +8.2 pts a week in your lineup the rest of the way, title odds +6.0%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Rashee Rice or Travis Etienne Jr.",
-     "detail": "Rashee Rice 11.0 vs Travis Etienne Jr. 10.8. Rashee Rice is safer (floor 11.3 vs 7.1).",
+     "detail": "Rashee Rice 11.0 vs Travis Etienne Jr. 10.6. Rashee Rice is safer (floor 11.3 vs 7.1).",
      "tab": "home"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd1d",
-     "title": "Offer Josh Downs for Bryce Young (Omar's Otherworldly Team)",
-     "detail": "Title odds +5.5%. Would you do Josh Downs for Bryce Young? I think Young is just sitting on your bench.",
+     "title": "Offer Josh Downs for Deshaun Watson (the glitch b1tch)",
+     "detail": "Title odds +5.0%. Would you do Josh Downs for Deshaun Watson? I think Watson is just sitting on your bench.",
      "tab": "trades"
     },
     {
@@ -74,7 +74,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 12,
-   "at": "2026-11-29T17:38:33Z",
+   "at": "2026-11-29T18:09:07Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -87,8 +87,8 @@
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
-     "title": "Toss-up at FLEX: Kyren Williams or Tony Pollard",
-     "detail": "Kyren Williams 15.0 vs Tony Pollard 14.8. Tony Pollard has the higher ceiling (23.9 vs 19.6). Go with him if you need a big week.",
+     "title": "Toss-up at FLEX: Tony Pollard or Kyren Williams",
+     "detail": "Tony Pollard 15.1 vs Kyren Williams 15.0. Matchups: Tony Pollard vs #3, Kyren Williams vs #24 (32 = easiest).",
      "tab": "home"
     },
     {
@@ -105,14 +105,14 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 12,
-   "at": "2026-11-29T17:38:16Z",
-   "champ_pct": 22.3,
+   "at": "2026-11-29T18:08:42Z",
+   "champ_pct": 22.7,
    "todo": [
     {
      "urgent": true,
      "icon": "\ud83e\ude79",
      "title": "Colston Loveland might not play (3%)",
-     "detail": "Stream Mike Gesicki this week: add him, drop Colston Loveland (+8.2 pts). Grab your guy back after if he's still there.",
+     "detail": "Stream Mike Gesicki this week: add him, drop Colston Loveland (+8.0 pts). Grab your guy back after if he's still there.",
      "tab": "home"
     },
     {
@@ -125,8 +125,8 @@
     {
      "urgent": false,
      "icon": "\ud83e\udd1d",
-     "title": "Offer Christian McCaffrey for Dak Prescott + Trey McBride (Tyler's Talented Team)",
-     "detail": "Title odds +9.9%. Would you do Christian McCaffrey for Dak Prescott and Trey McBride? I think McCaffrey slides right into your RB spot over Corum, and you turn two guys into the best player in the deal and open a roster spot for a waiver pickup.",
+     "title": "Offer Luther Burden III + Christian McCaffrey for Dak Prescott + Trey McBride (Tyler's Talented Team)",
+     "detail": "Title odds +8.6%. Would you do Luther Burden III and Christian McCaffrey for Dak Prescott and Trey McBride? I think it bumps your lineup about 1.5 pts a week, and Burden slides right into your WR spot over Washington.",
      "tab": "trades"
     },
     {
