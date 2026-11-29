@@ -3460,5 +3460,31 @@
    157.5
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLTOTAL-26NOV29NYGIND-52",
+  "side": "No",
+  "label": "NYG @ IND under 51.5",
+  "stat": "total",
+  "strike": 51.5,
+  "cost": 51,
+  "fee": 2.0,
+  "p": 69.7,
+  "edge": 18.7,
+  "ev": 31.5,
+  "at": "2026-11-29T18:43:56+00:00",
+  "date": "2026-11-29",
+  "q": 2,
+  "clock": "14:21",
+  "score": "NYG 6, IND 7",
+  "game": "NYG @ IND",
+  "home": "IND",
+  "away": "NYG",
+  "week": 12,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": null,
+  "team": null,
+  "posted": true,
+  "msg": "1576670063006584835"
  }
 ]
