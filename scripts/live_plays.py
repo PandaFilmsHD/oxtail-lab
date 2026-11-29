@@ -346,8 +346,34 @@ def dry():
     print("push test:", send("🏈 Oxtail Lab test", "If you see this, play pushes can reach your phone.", click=SITE + "#home", tag="livetest"))
 
 
+def audit(name):
+    """Every play in today's games that mentions a player (by text or participant id), whether we matched it, and the points we gave."""
+    people, dst, _ = load_lineups()
+    tgt = [(a, x) for a, x in people.items() if name.lower() in x["name"].lower()]
+    print("tracked:", tgt)
+    if not tgt:
+        return
+    aid, x = tgt[0]; last = x["name"].split()[-1]
+    for e, st, _ in relevant_events(get(SB), {x["team"]}):
+        s = get(SUM.format(e["id"])); ha = [c["team"]["abbreviation"] for c in e["competitions"][0]["competitors"]]
+        tot = 0
+        for off, p in all_plays(s):
+            ids = [str(((pa.get("athlete") or {}).get("id")) or "") for pa in p.get("participants") or []]
+            if aid in ids or last in (p.get("text") or ""):
+                hs = [h for h in match(off, p, people, dst, ha) if h["name"] == x["name"]]
+                pts, lab = play_points(p, hs[0], aid, SC) if hs else (None, "NOT MATCHED")
+                tot += pts or 0
+                print(f"{'OK ' if hs else 'MISS'} {pts} | {lab} | sp={p.get('scoringPlay')} type={(p.get('type') or {}).get('text')} | parts={[(pa.get('type'), (pa.get('athlete') or {}).get('id')) for pa in p.get('participants') or []]} | {(p.get('text') or '')[:140]}")
+        print(e["shortName"], "our total", round(tot, 1))
+        for pl in ((s.get("scoringPlays") or [])):
+            if last in (pl.get("text") or ""):
+                print("SCORING PLAY:", pl.get("id"), pl.get("text"), "| in drives:", any(q.get("id") == pl.get("id") for _, q in all_plays(s)))
+
+
 if __name__ == "__main__":
-    if "--probe" in sys.argv:
+    if "--audit" in sys.argv:
+        audit(sys.argv[sys.argv.index("--audit") + 1])
+    elif "--probe" in sys.argv:
         probe()
     elif "--dry" in sys.argv:
         dry()
