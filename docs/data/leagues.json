@@ -5,16 +5,9 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 12,
-   "at": "2026-11-30T18:51:53Z",
-   "champ_pct": 17.7,
+   "at": "2026-11-30T19:19:40Z",
+   "champ_pct": 18.1,
    "todo": [
-    {
-     "urgent": false,
-     "icon": "\ud83d\udce5",
-     "title": "Claim AJ Barner, drop Michael Mayer",
-     "detail": "Real upgrade: about +1.4 pts a week in your lineup the rest of the way.",
-     "tab": "waivers"
-    },
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
@@ -26,7 +19,7 @@
      "urgent": false,
      "icon": "\ud83e\udd1d",
      "title": "Offer KC Concepcion for Caleb Douglas (Faiz's Fantastic Team)",
-     "detail": "Title odds +2.1%. Would you do KC Concepcion for Caleb Douglas? I think Concepcion slides right into your FLEX spot.",
+     "detail": "Title odds +2.4%. Would you do KC Concepcion for Caleb Douglas? I think Concepcion slides right into your FLEX spot.",
      "tab": "trades"
     },
     {
@@ -43,28 +36,28 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 12,
-   "at": "2026-11-30T18:52:19Z",
+   "at": "2026-11-30T19:20:02Z",
    "champ_pct": 11.7,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Bo Nix, drop Mac Jones",
-     "detail": "Real upgrade: about +7.3 pts a week in your lineup the rest of the way, title odds +5.4%.",
+     "detail": "Real upgrade: about +7.3 pts a week in your lineup the rest of the way, title odds +5.2%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at WR: Rashee Rice or KC Concepcion",
-     "detail": "Rashee Rice 10.9 vs KC Concepcion 10.3. Keeping Rashee Rice gives you a 58% chance to win vs 57% with KC Concepcion.",
+     "detail": "Rashee Rice 10.9 vs KC Concepcion 10.2. Keeping Rashee Rice gives you a 58% chance to win vs 57% with KC Concepcion.",
      "tab": "home"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd1d",
      "title": "Offer Josh Downs for Deshaun Watson (the glitch b1tch)",
-     "detail": "Title odds +3.9%. Would you do Josh Downs for Deshaun Watson? I think Watson is just sitting on your bench.",
+     "detail": "Title odds +3.5%. Would you do Josh Downs for Deshaun Watson? I think Watson is just sitting on your bench.",
      "tab": "trades"
     },
     {
@@ -81,7 +74,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 12,
-   "at": "2026-11-30T18:52:32Z",
+   "at": "2026-11-30T19:20:12Z",
    "champ_pct": 0.1,
    "todo": [
     {
@@ -95,7 +88,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Tony Pollard or Kyren Williams",
-     "detail": "Tony Pollard 14.6 vs Kyren Williams 13.7. Keeping Tony Pollard gives you a 69% chance to win vs 68% with Kyren Williams.",
+     "detail": "Tony Pollard 14.6 vs Kyren Williams 13.7. Keeping Tony Pollard gives you a 70% chance to win vs 69% with Kyren Williams.",
      "tab": "home"
     },
     {
@@ -112,8 +105,8 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 12,
-   "at": "2026-11-30T18:52:06Z",
-   "champ_pct": 24.5,
+   "at": "2026-11-30T19:19:50Z",
+   "champ_pct": 24.6,
    "todo": [
     {
      "urgent": true,
@@ -126,14 +119,14 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Seahawks D/ST, drop Commanders D/ST",
-     "detail": "Real upgrade: about +1.4 pts a week in your lineup the rest of the way, title odds +1.9%.",
+     "detail": "Real upgrade: about +1.4 pts a week in your lineup the rest of the way, title odds +1.6%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd1d",
-     "title": "Offer Jordyn Tyson + Christian McCaffrey for Dak Prescott + Trey McBride (Tyler's Talented Team)",
-     "detail": "Title odds +8.7%. Would you do Jordyn Tyson and Christian McCaffrey for Dak Prescott and Trey McBride? I think Tyson slides right into your WR spot over Williams, and you're deep at QB so you can cover Prescott's spot.",
+     "title": "Offer Saquon Barkley + Jaylen Warren for Brock Bowers (Ethan)",
+     "detail": "Title odds +6.8%. Would you do Saquon Barkley and Jaylen Warren for Brock Bowers? I think Warren slides right into your FLEX spot, and you get depth for injuries and byes down the stretch.",
      "tab": "trades"
     },
     {
