@@ -44,8 +44,11 @@ def f(x):
 def prices(m, c):
     """(open, kick) as (yes_bid, yes_ask) pairs, both strictly before kickoff"""
     kick = ts(m.get("expected_expiration_time") or m["close_time"]) - 3 * 3600
-    rows = [r for r in (c.get("h") or []) if r[0] and r[0] <= kick and f(r[2]) and f(r[1]) is not None]
-    rows = [r for r in rows if 0 < f(r[2]) < 1]
+    # real two-sided quotes only: many hourly candles are empty books (bid 0 / ask 99c), which are not prices anyone could trade
+    rows = [r for r in (c.get("h") or []) if r[0] and r[0] <= kick and f(r[2]) and f(r[1])]
+    rows = [r for r in rows if 0 < f(r[1]) < f(r[2]) < 1 and f(r[2]) - f(r[1]) <= 0.08]
+    if rows and kick - rows[-1][0] > 3 * 3600:      # last real quote must be within 3h of kickoff
+        rows = []
     if not rows:
         return None, None, kick
     o, k = rows[0], rows[-1]
