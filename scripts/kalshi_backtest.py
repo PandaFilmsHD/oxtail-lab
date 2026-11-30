@@ -8,7 +8,7 @@ Prices used (never anything after kickoff, props keep trading in-game):
   open  = first hourly ask after the market opened, still before kickoff
   kick  = last hourly ask that closed before kickoff  (kickoff = Kalshi's expected expiration minus 3h)
 Buying YES pays the YES ask; buying NO pays 1 minus the YES bid. Maker orders: no fee (we rest 1c under, so this is the
-optimistic case; taker fee 7% x p x (1-p) is reported too).
+optimistic case; taker fee ceil(7 x contracts x p x (1-p)) cents per $25 order is reported too). Voided props pay 50c.
 
   python scripts/kalshi_backtest.py            prints the report and writes data/kalshi_backtest.json
 """
@@ -85,7 +85,7 @@ def main():
     rows, miss = [], collections.Counter()
     for t, m in M.items():
         st = STAT.get(m["series"])
-        if not st or t not in C or m.get("result") not in ("yes", "no"):
+        if not st or t not in C or m.get("result") not in ("yes", "no", "scalar"):
             continue
         ev = m["event_ticker"].split("-")[1]                  # 25DEC29LAATL
         teams = ev[7:]
@@ -116,7 +116,7 @@ def main():
                 continue
             b = next((b for b in B if mu <= b["hi"]), B[-1])
             p = float(np.mean(mu * np.array(b["ratios"]) > line))
-        rows.append({"t": t, "st": st, "pos": pos, "line": line, "p": p, "y": m["result"] == "yes", "open": o, "kick": k,
+        rows.append({"t": t, "st": st, "pos": pos, "line": line, "p": p, "y": 1.0 if m["result"] == "yes" else 0.0 if m["result"] == "no" else float(m.get("settlement_value_dollars") or 0.5), "open": o, "kick": k,
                      "vol": f(m.get("volume_fp") or m.get("volume")) or 0, "week": r["week"], "season": r["season"]})
     print(f"matched {len(rows)} markets; unmatched {dict(miss)}")
     out = {"n": len(rows), "by": {}}
@@ -125,9 +125,10 @@ def main():
         bid, ask = x[when]
         c = ask if side == "Y" else 1 - bid
         q = x["p"] if side == "Y" else 1 - x["p"]
-        win = x["y"] if side == "Y" else not x["y"]
-        cost = c + (0.07 * c * (1 - c) if fee else 0)
-        return c, q, (1 - cost) if win else -cost, cost
+        pay = x["y"] if side == "Y" else 1 - x["y"]
+        n_ = max(1, round(25 / max(c, 0.01)))   # $25 order; Kalshi rounds the taker fee UP per order
+        cost = c + (math.ceil(7 * n_ * c * (1 - c) - 1e-9) / 100 / n_ if fee else 0)
+        return c, q, pay - cost, cost
 
     for when in ("open", "kick"):
         for fee in (False, True):
@@ -154,7 +155,7 @@ def main():
         for i in range(0, 31):
             s_ = i / 20; ll = 0.0
             for c, q, y in xs:
-                z = min(max(c + s_ * (q - c), .01), .99); ll += math.log(z if y else 1 - z)
+                z = min(max(c + s_ * (q - c), .01), .99); ll += y * math.log(z) + (1 - y) * math.log(1 - z)
             best = max(best or (ll, s_), (ll, s_))
         return best[1]
     cal = collections.defaultdict(list)

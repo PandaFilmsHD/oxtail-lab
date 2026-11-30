@@ -1386,6 +1386,43 @@ def main():
                                               "type": "game", "kind": "ml", "home": g_.get("home"), "away": g_.get("away"), "strat": "ml_fade", "paper": True,
                                               "first": FQ[t_]["mid"], "mid_24h": round(mid, 3), "at": now.isoformat()}
     (ROOT / "data" / "kal_first.json").write_text(json.dumps(FQ, separators=(",", ":")))
+    # ml_book: Kalshi moneyline vs the sportsbooks' no-vig price in the last 3h before kickoff (research Nov 30 2026:
+    #   +24% on 112 games but likely luck, true edge at most ~1%). Buy whichever side Kalshi has 1c+ cheaper than the books.
+    try:
+        go_age = (now - datetime.datetime.fromisoformat(str(GO.get("at")).replace("Z", "+00:00"))).total_seconds() / 3600
+    except Exception:
+        go_age = 99
+    if go_age <= 2:
+        nvp = {}
+        for g in (GO.get("games") or {}).values():
+            h, a = FULL.get(g["home"]), FULL.get(g["away"])
+            ps = []
+            for bk in (g.get("books") or {}).get("h2h", []):
+                pr = {FULL.get(o["name"]): o["price"] for o in bk["outcomes"]}
+                if pr.get(h) and pr.get(a):
+                    ih, ia = imp_p(pr[h]), imp_p(pr[a]); ps.append(ih / (ih + ia))
+            if h and a and len(ps) >= 2:
+                ps.sort(); m_ = ps[len(ps) // 2] if len(ps) % 2 else (ps[len(ps) // 2 - 1] + ps[len(ps) // 2]) / 2
+                nvp[h] = m_; nvp[a] = 1 - m_
+        for g_ in (KAL.get("games") or {}).values():
+            kt = kick.get(g_.get("home")) or kick.get(g_.get("away"))
+            if not kt:
+                continue
+            hrs = (datetime.datetime.fromisoformat(kt.replace("Z", "+00:00")) - now).total_seconds() / 3600
+            if not 0 < hrs <= 3:
+                continue
+            for tm_, q_ in (g_.get("ml") or {}).items():
+                t_, b_, a_ = q_.get("ticker"), q_.get("bid"), q_.get("ask")
+                bp = nvp.get(tm_)
+                if bp is None or not (t_ and b_ and a_ and 0 < b_ < a_ < 1 and a_ - b_ <= 0.08):
+                    continue
+                if any(k_.startswith(f"PP|ml_book|{t_}|") for k_ in wk):
+                    continue
+                base = {"kick": kt, "type": "game", "home": g_.get("home"), "away": g_.get("away"), "strat": "ml_book", "paper": True, "book_p": round(bp, 3), "at": now.isoformat()}
+                if bp - a_ >= 0.01:
+                    wk[f"PP|ml_book|{t_}|Yes"] = base | {"label": f"{tm_} to win", "side": "Yes", "kind": "ml", "cost": round(100 * a_), "fee": round(100 * kfee(a_), 1)}
+                elif b_ - bp >= 0.01:
+                    wk[f"PP|ml_book|{t_}|No"] = base | {"label": f"{tm_} to win", "side": "No", "kind": "ml_no", "cost": round(100 * (1 - b_)), "fee": round(100 * kfee(1 - b_), 1)}
     stat_by = {}
     for v in (U.get("players") or {}).values():
         for w in v.get("weeks", []):
@@ -1453,8 +1490,8 @@ def main():
                         hm, tt = Lh["pts"] - La["pts"], Lh["pts"] + La["pts"]
                         lab = x["label"]; tm0 = lab.split()[0]
                         mm_ = hm if tm0 == x["home"] else -hm
-                        if x["kind"] == "ml":
-                            x["result"] = None if hm == 0 else mm_ > 0
+                        if x["kind"] in ("ml", "ml_no"):
+                            x["result"] = None if hm == 0 else (mm_ > 0) == (x["kind"] == "ml")
                         elif x["kind"] in ("spread", "spread_no"):
                             sk = float(lab.split(" by ")[-1].replace("+", "")) - 0.5 if "by" in lab else None
                             sk = sk if sk is not None else 0
