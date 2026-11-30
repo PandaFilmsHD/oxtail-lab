@@ -1132,6 +1132,67 @@ PF0 = np.array([TEAMS[t]["pf"] for t in IDS], float)
 REM = [m for m in M["sched"] if CUR <= m[0] <= REG]
 
 
+# ---------------- live points this week (used by the season sim and the live card) ----------------
+import datetime as _dtl
+LV = M.get("live") or {}
+_kick = (json.loads((ROOT / "data" / "usage.json").read_text()).get("kick") or {}).get(str(CUR), {}) if (ROOT / "data" / "usage.json").exists() else {}
+PID = {p["id"]: n for n, p in P.items() if p.get("id") is not None}
+_nowl = _dtl.datetime.now(_dtl.timezone.utc)
+GAME_H = 3.25
+def side_live(t):
+    d_ = LV.get(str(t)) or {}
+    rows, have, rem, var = [], 0.0, 0.0, 0.0
+    n_pre = n_live = 0
+    for pid, sid, pts, played in d_.get("rows") or []:
+        if sid in (20, 21):
+            continue
+        n = PID.get(pid)
+        nfl = P[n]["nfl"] if n else None
+        k_ = _kick.get(nfl)
+        proj = ev(n, CUR) if n else 0.0
+        g_ = (M.get("nfl_now") or {}).get(nfl) or (M.get("nfl_now") or {}).get({"WAS": "WSH", "LA": "LAR"}.get(nfl or "", ""))
+        gdet = None
+        if g_:   # ESPN's real game status beats guessing from the kickoff time
+            k_ = g_.get("kick") or k_
+            gdet = g_.get("detail")
+            if g_["state"] == "pre":
+                state, frac = "pre", 1.0
+            elif g_["state"] == "in":
+                per, clk = int(g_.get("period") or 1), float(g_.get("clock") or 0)
+                state, frac = "live", max(0.0, ((4 - per) * 900 + clk) / 3600) if per <= 4 else 0.02
+            else:
+                state, frac = "done", 0.0
+        elif not k_:
+            state, frac = ("done" if played else "bye"), 0.0
+        else:
+            el = (_nowl - _dtl.datetime.fromisoformat(k_.replace("Z", "+00:00"))).total_seconds() / 3600
+            state = "pre" if el < 0 else "live" if el < GAME_H else "done"
+            frac = 1.0 if el < 0 else max(0.0, 1 - el / GAME_H) if el < GAME_H else 0.0
+        n_pre += state == "pre"; n_live += state == "live"
+        left = proj * frac
+        have += pts; rem += left; var += (p_sd(n, proj) ** 2 * frac) if n and proj > 0 else 0
+        rows.append({"pid": pid, "player": n or f"#{pid}", "pos": P[n]["pos"] if n else "", "nfl": nfl or "", "pts": round(pts, 1), "proj": r1(proj), "left": r1(left), "state": state, "kick": k_,
+                     "slot": sid, "game": gdet, "opp": (g_ or {}).get("opp")})
+    return {"pts": round(d_.get("pts") or have, 1), "left": r1(rem), "var": var, "rows": rows, "pre": n_pre, "live": n_live}
+
+_LIVEW = None
+def live_week():
+    """Teams whose week has started: (points so far + projected rest, spread). Finished weeks have no spread."""
+    global _LIVEW
+    if _LIVEW is None:
+        _LIVEW = {}
+        try:
+            for t_ in IDS:
+                if str(t_) not in LV:
+                    continue
+                d_ = side_live(t_)
+                if any(r_["state"] != "pre" for r_ in d_["rows"]):
+                    _LIVEW[t_] = (d_["pts"] + d_["left"], SD_K * math.sqrt(d_["var"]))
+        except Exception as ex_:
+            print("live week for sims skipped", ex_)
+    return _LIVEW
+
+
 def run(rost, N):
     sc = scen(rost)
     T = len(IDS)
@@ -1145,6 +1206,9 @@ def run(rost, N):
             arr[:, IX[t]] = mu[rng.choice(len(L), N, p=pr)] if len(L) > 1 else mu[0] 
             arr[:, IX[t]] -= LEAK.get(t, 0.0)   # this manager's usual lineup mistakes
         sdv = np.array([team_sd(rost[t], w) for t in IDS])
+        if w == CUR:   # games already played this week count for real
+            for t, (mu_, sd_) in live_week().items():
+                arr[:, IX[t]] = mu_; sdv[IX[t]] = sd_
         S[w] = arr + sdv[None, :] * rng.standard_normal((N, T))
     wins = np.tile(W0, (N, 1)); pf = np.tile(PF0, (N, 1))
     wkwin = np.zeros(T)
@@ -1559,6 +1623,12 @@ try:
             m_, f_ = FI_[pos_]["main"], FI_[pos_]["fill"]
             PROTECT.add(m_)
             FILL_TODO.append({"urgent": False, "icon": "✂️", "title": f"{m_} is back: drop {f_}", "detail": f"{f_} was your fill-in while {m_} sat. You only need one {('D/ST' if pos_ == 'D' else pos_)}, so free up the spot.", "tab": "waivers"})
+        if FI_.get(pos_) and (FI_[pos_].get("main") not in mine_ or FI_[pos_].get("fill") not in mine_) and not (out_ and in_):
+            FI_.pop(pos_, None)   # stale: one of them isn't on the roster anymore
+        if pos_ in ONE_ONLY and not out_ and len(in_) >= 2 and not any(pos_ in (t_.get("pos") or "") or any(x in t_["title"] for x in mine_) for t_ in FILL_TODO):
+            keep_ = max(in_, key=lambda x: ros(x) + po_pts(x)); cut_ = min(in_, key=lambda x: ros(x) + po_pts(x))
+            if keep_ != cut_ and cut_ not in BACK:
+                FILL_TODO.append({"urgent": False, "icon": "✂️", "title": f"Two healthy {('D/STs' if pos_ == 'D' else pos_ + 's')}: drop {cut_}", "detail": f"Keep {keep_} (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.", "tab": "waivers", "pos": pos_})
     _fp.write_text(json.dumps(FI_, separators=(",", ":")))
     if PROTECT:
         print("fill-in rule protects:", sorted(PROTECT))
@@ -1569,10 +1639,19 @@ waivers = []
 for n in fa:
     pos = P[n]["pos"]
     if pos in ONE_ONLY:   # never roster a backup TE/D/K: only a straight swap for the one you have
-        same = sorted([x for x in ROSTER[ME] if P[x]["pos"] == pos and x not in CORE and x not in PROTECT], key=ros)
+        all_ = [x for x in ROSTER[ME] if P[x]["pos"] == pos]
+        same = sorted([x for x in all_ if x not in CORE and x not in PROTECT and x not in BACK and not sits_now(x)], key=ros)
+        fill_for = None
         if not same:
-            continue
-        drop = same[0]
+            hurt_ = [x for x in all_ if x in BACK or sits_now(x)]
+            if not hurt_ or not all_ or len(hurt_) < len(all_) or not bench:
+                continue
+            fill_for = max(hurt_, key=lambda x: ros(x) + po_pts(x))   # our only one is out but coming back: pick up a fill-in, keep him
+            drop = next((x for x in bench if P[x]["pos"] not in ONE_ONLY), None)
+            if not drop:
+                continue
+        else:
+            drop = same[0]
     else:
         if not bench:
             continue
@@ -1582,7 +1661,8 @@ for n in fa:
     r = clone(ROSTER); r[ME].remove(drop); r[ME].append(n)
     waivers.append({"player": n, "pos": pos, "nfl": P[n]["nfl"], "drop": drop, "ros_gain": r1(my_score(r) - MY_BASE),
                     "this_week_gain": r1(lineup(r[ME], CUR) - lineup(ROSTER[ME], CUR)), "ros_ppg": r1(ros_pg(n)),
-                    "playoff_pts": r1(po_pts(n)), "opp16": opp(P[n], SEMI) or "BYE", "opp17": opp(P[n], FINAL) or "BYE", "own_pct": P[n]["own"], "_r": r})
+                    "playoff_pts": r1(po_pts(n)), "opp16": opp(P[n], SEMI) or "BYE", "opp17": opp(P[n], FINAL) or "BYE", "own_pct": P[n]["own"], "_r": r,
+                    "fill_for": fill_for if pos in ONE_ONLY else None})
 waivers = [x for x in waivers if x["ros_gain"] > 0 or (x["this_week_gain"] > 0 and x["ros_gain"] > -3)]
 waivers.sort(key=lambda x: -(x["ros_gain"] + 2 * x["this_week_gain"]))
 waivers = waivers[:12]
@@ -1876,47 +1956,6 @@ if my_game:
 # ---------------- live game day: real points so far + what's left, updated every run during games ----------------
 live_out = None
 try:
-    import datetime as _dtl
-    LV = M.get("live") or {}
-    _kick = (json.loads((ROOT / "data" / "usage.json").read_text()).get("kick") or {}).get(str(CUR), {}) if (ROOT / "data" / "usage.json").exists() else {}
-    PID = {p["id"]: n for n, p in P.items() if p.get("id") is not None}
-    _nowl = _dtl.datetime.now(_dtl.timezone.utc)
-    GAME_H = 3.25
-    def side_live(t):
-        d_ = LV.get(str(t)) or {}
-        rows, have, rem, var = [], 0.0, 0.0, 0.0
-        n_pre = n_live = 0
-        for pid, sid, pts, played in d_.get("rows") or []:
-            if sid in (20, 21):
-                continue
-            n = PID.get(pid)
-            nfl = P[n]["nfl"] if n else None
-            k_ = _kick.get(nfl)
-            proj = ev(n, CUR) if n else 0.0
-            g_ = (M.get("nfl_now") or {}).get(nfl) or (M.get("nfl_now") or {}).get({"WAS": "WSH", "LA": "LAR"}.get(nfl or "", ""))
-            gdet = None
-            if g_:   # ESPN's real game status beats guessing from the kickoff time
-                k_ = g_.get("kick") or k_
-                gdet = g_.get("detail")
-                if g_["state"] == "pre":
-                    state, frac = "pre", 1.0
-                elif g_["state"] == "in":
-                    per, clk = int(g_.get("period") or 1), float(g_.get("clock") or 0)
-                    state, frac = "live", max(0.0, ((4 - per) * 900 + clk) / 3600) if per <= 4 else 0.02
-                else:
-                    state, frac = "done", 0.0
-            elif not k_:
-                state, frac = ("done" if played else "bye"), 0.0
-            else:
-                el = (_nowl - _dtl.datetime.fromisoformat(k_.replace("Z", "+00:00"))).total_seconds() / 3600
-                state = "pre" if el < 0 else "live" if el < GAME_H else "done"
-                frac = 1.0 if el < 0 else max(0.0, 1 - el / GAME_H) if el < GAME_H else 0.0
-            n_pre += state == "pre"; n_live += state == "live"
-            left = proj * frac
-            have += pts; rem += left; var += (p_sd(n, proj) ** 2 * frac) if n and proj > 0 else 0
-            rows.append({"pid": pid, "player": n or f"#{pid}", "pos": P[n]["pos"] if n else "", "nfl": nfl or "", "pts": round(pts, 1), "proj": r1(proj), "left": r1(left), "state": state, "kick": k_,
-                         "slot": sid, "game": gdet, "opp": (g_ or {}).get("opp")})
-        return {"pts": round(d_.get("pts") or have, 1), "left": r1(rem), "var": var, "rows": rows, "pre": n_pre, "live": n_live}
     if my_game and LV and str(ME) in LV and str(o) in LV:
         a_, b_ = side_live(ME), side_live(o)
         started = any(r["state"] != "pre" for r in a_["rows"] + b_["rows"] if r["kick"])
@@ -2015,6 +2054,9 @@ for x in waivers:
         x["verdict"], x["why"] = "CLAIM", f"Breakout radar gives him {b['score']}% to become a weekly starter. Cheap lottery ticket for {x['drop']}."
     else:
         x["verdict"], x["why"] = "SKIP", f"Small upgrade: {x['this_week_gain']:+.1f} this week, about {x['ros_gain'] / WEQ:+.1f} a week after that."
+for x in waivers:
+    if x.get("fill_for"):
+        x["why"] = (x.get("why") or "") + f" Fill-in only: keep {x['fill_for']}, and drop {x['player']} once he's back."
 # ---------------- is he worth your waiver priority? (rolling waivers: a claim sends you to the back of the line) ----------------
 MY_WV = TEAMS[ME].get("waiver"); NT_ = len(TEAMS)
 for x in waivers:
@@ -2060,7 +2102,7 @@ if sw0:
         if not fa_ and x["opp"] == "BYE":   # bye week: stream the best free agent for just this week
             bf = max([n for n, q_ in P.items() if q_["t"] == 0 and q_["pos"] == pos_ and opp(q_, CUR)], key=lambda n: ev(n, CUR), default=None)
             if bf and ev(bf, CUR) > 0:
-                fa_ = {"player": bf, "drop": x["player"] if pos_ in ONE_ONLY else (bench[0] if bench else x["player"]), "this_week_gain": r1(ev(bf, CUR))}
+                fa_ = {"player": bf, "drop": x["player"] if pos_ in ONE_ONLY and x["player"] not in BACK and x["opp"] != "BYE" else (next((b for b in bench if P[b]["pos"] not in ONE_ONLY), None) or x["player"]), "this_week_gain": r1(ev(bf, CUR))}
         alt_ = next((b for b in sw0["bench"] if b["opp"] != "BYE" and b["pos"] in ELIG.get(x["slot"], ()) and b["pts"] > 0), None)
         what = "is on bye" if x["opp"] == "BYE" else f"might not play ({round(100 * x['chance'])}%)"
         likely = x["opp"] != "BYE" and x["chance"] >= 0.5

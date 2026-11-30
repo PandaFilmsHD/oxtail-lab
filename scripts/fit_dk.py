@@ -170,9 +170,9 @@ PA_TIERS = [(0, 0, "89"), (1, 6, "90"), (7, 13, "91"), (14, 17, "92"), (18, 21, 
 
 
 def k_points(df, sc):
-    S = lambda k, d: float(sc.get(k, d))
+    S = lambda k, d: float(sc.get(k, (0 if sc and k in ("85", "88") else d)))   # leagues that don't score misses: no penalty
     return ((df["fg_made_0_19"] + df["fg_made_20_29"] + df["fg_made_30_39"]) * S("80", 3) + df["fg_made_40_49"] * S("77", 4)
-            + df["fg_made_50_59"] * S("198", 5) + df.get("fg_made_60_", 0) * S("201", 5)
+            + df["fg_made_50_59"] * S("198", 5) + df.get("fg_made_60_", 0) * S("201", S("198", 5))
             + df["fg_missed"] * S("85", -1) + df["pat_made"] * S("86", 1) + df["pat_missed"] * S("88", -1))
 
 
