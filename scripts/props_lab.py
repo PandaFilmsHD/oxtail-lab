@@ -306,7 +306,8 @@ def kal_calib(PK):
     for pk in PK.values():
         for k, x in pk.items():
             if k.startswith("KA|") and x.get("graded") and x.get("result") is not None and x.get("cost"):
-                rows.append(((x.get("type") or "prop"), x["cost"] / 100, (x.get("p_raw") or x.get("p") or 0) / 100, bool(x["result"])))
+                t_ = "angle" if x.get("angle") else (x.get("type") or "prop")
+                rows.append((t_, x["cost"] / 100, (x.get("p_raw") or x.get("p") or 0) / 100, bool(x["result"])))
     def fit(xs):
         if not xs:
             return None
@@ -324,9 +325,14 @@ def kal_calib(PK):
         return out
     for t in ("prop", "game"):
         for b in ("lt25", "25-50", "50-75", "75up"):
-            xs = [r for r in rows if (r[0] == "game") == (t == "game") and band(r[1]) == b]
+            xs = [r for r in rows if r[0] == t and band(r[1]) == b]
             sv = fit(xs) if xs else g
             out["bands"][f"{t}|{b}"] = {"n": len(xs), "s": round(min(1.0, max(0.0, (len(xs) * sv + 60 * g) / (len(xs) + 60))), 3)}
+    # weather / schedule angles: one band, prior = full trust (the angle itself was backtested on 10 seasons of closing lines
+    # and is +8.8u, 12-2, with closing-line value on our side), so it only gets shrunk if its own Kalshi results go bad
+    xs = [r for r in rows if r[0] == "angle"]
+    sv = fit(xs) if xs else 1.0
+    out["bands"]["angle"] = {"n": len(xs), "s": round(min(1.0, max(0.0, (len(xs) * sv + 30 * 1.0) / (len(xs) + 30))), 3)}
     out["band"] = band
     return out
 
@@ -337,14 +343,15 @@ def kal_apply(x, CAL):
         return x
     c = x["cost"] / 100
     t = "game" if x.get("type") == "game" else "prop"
-    sv = CAL["bands"].get(f"{t}|{CAL['band'](c)}", {}).get("s", 1.0)
+    sv = CAL["bands"]["angle"]["s"] if x.get("angle") and "angle" in CAL["bands"] else CAL["bands"].get(f"{t}|{CAL['band'](c)}", {}).get("s", 1.0)
     p = c + sv * (x["p"] / 100 - c)
     x["p_raw"], x["cal"] = x["p"], sv
     x["p"] = round(100 * p, 1)
     x["edge"] = round(x["p"] - x["cost"], 1)
     x["ev"] = round(100 * kbuy(p, c), 1)
     if x.get("why"):
-        x["why"] = list(x["why"]) + [f"🎯 Track record: in this price range our Kalshi edges have held up about {round(100 * sv)}% so far, so we count {round(100 * sv)}% of it: {x['p_raw']}% → {x['p']}%."]
+        x["why"] = list(x["why"]) + [(f"🎯 Track record: weather/schedule angle bets have held up, so we count {round(100 * sv)}% of the edge: {x['p_raw']}% → {x['p']}%." if x.get("angle") else
+                                      f"🎯 Track record: in this price range our Kalshi edges have held up about {round(100 * sv)}% so far, so we count {round(100 * sv)}% of it: {x['p_raw']}% → {x['p']}%.")]
     return x
 
 
@@ -629,7 +636,8 @@ def main():
             def kadd(lab, pk_, c_, tick, kind):
                 if c_ and 0.03 <= c_ <= 0.97:
                     KBUY.append({"why": gwhy + [f"💸 Kalshi: this share costs {round(100 * c_)}¢ plus about {round(100 * kfee(c_), 1)}¢ fee. Our sims say {round(100 * pk_)}%." + ("" if (angles or s_angles) else " No weather or schedule angle here, so this edge is Kalshi's price drifting from the sportsbooks' consensus.")], "label": lab, "side": "Yes", "p": round(100 * pk_, 1), "cost": round(100 * c_), "fee": round(100 * kfee(c_), 1), "ev": round(100 * kbuy(pk_, c_), 1),
-                                 "edge": round(100 * (pk_ - c_), 1), "kick": k_, "ticker": tick, "type": "game", "kind": kind, "home": h, "away": a, "game": "-".join(sorted((h, a)))})
+                                 "edge": round(100 * (pk_ - c_), 1), "kick": k_, "ticker": tick, "type": "game", "kind": kind, "home": h, "away": a, "game": "-".join(sorted((h, a))),
+                                 "angle": bool(angles or s_angles)})
             for tm_, q_ in kg.get("ml", {}).items():
                 pw = float(np.mean(mar > 0) + 0.5 * np.mean(mar == 0)) if tm_ == h else float(np.mean(mar < 0) + 0.5 * np.mean(mar == 0))
                 kadd(f"{tm_} to win", pw, q_.get("ask"), q_.get("ticker"), "ml")
@@ -1298,7 +1306,7 @@ def main():
     for x in kal_out["buys"] + kal_out["safe"]:   # Kalshi tracker: 1 unit at the real share price + fee, locked the first time it shows
         kk = f"KA|{x['ticker']}|{x['side']}"
         if kk not in wk and x.get("kick") and x["kick"] > now.isoformat():
-            wk[kk] = {k: x.get(k) for k in ("label", "side", "p", "p_raw", "cal", "cost", "fee", "ev", "edge", "kick", "type", "kind", "player", "team", "market", "strike", "home", "away")} | {"kal": True, "at": now.isoformat()}
+            wk[kk] = {k: x.get(k) for k in ("label", "side", "p", "p_raw", "cal", "angle", "cost", "fee", "ev", "edge", "kick", "type", "kind", "player", "team", "market", "strike", "home", "away")} | {"kal": True, "at": now.isoformat()}
     stat_by = {}
     for v in (U.get("players") or {}).values():
         for w in v.get("weeks", []):
