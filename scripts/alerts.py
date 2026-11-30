@@ -42,6 +42,7 @@ def fire(key, title, body, report, player=None, leagues=(), actions=(), priority
 leagues = json.loads((ROOT / "docs" / "data" / "leagues.json").read_text()).get("leagues", [])
 _U = json.loads((ROOT / "data" / "usage.json").read_text()) if (ROOT / "data" / "usage.json").exists() else {}
 WIN = {}   # kickoff time -> lines for the pre-lock check
+W2 = {}    # kickoff time -> starters ruled out after inactives (last-call alert)
 mine = {}   # player name -> info across leagues
 for L in leagues:
     lid = L["id"]
@@ -143,6 +144,8 @@ for L in leagues:
         if not k_:
             continue
         mins = (datetime.datetime.fromisoformat(k_.replace("Z", "+00:00")) - NOW).total_seconds() / 60
+        if 15 <= mins < 55 and s in starters and (s["inj"] in BAD or s["n"] in byes):   # after inactives (~90 min before): only real problems
+            W2.setdefault(k_, []).append(f"{s['n']} is {'on bye' if s['n'] in byes else STATUS.get(s['inj'], s['inj'])} but starting in {name}")
         if not 55 <= mins <= 125:
             continue
         w_ = WIN.setdefault(k_, {"start": [], "issues": []})
@@ -190,6 +193,13 @@ if PLB.exists():
     _al = sorted(_al, key=lambda a: 0 if a["key"].startswith("kal|") else 1 if a["key"].startswith("prop|") else 2)   # live-price news first
     for a_ in _al[:5]:
         fire(a_["key"], a_["title"], a_["body"], a_["report"], None, (), [{"label": "PROP LAB", "tab": "props"}], 4 if a_["key"].startswith("prop|") else 3)
+
+for k_, iss in W2.items():   # last call after inactives: a starter is out
+    t_ = datetime.datetime.fromisoformat(k_.replace("Z", "+00:00"))
+    lab_ = t_.astimezone(datetime.timezone(datetime.timedelta(hours=-8))).strftime("%-I:%M %p")
+    fire(f"postinact|{k_}|{'|'.join(sorted(iss))}", f"🚨 Inactives are out: fix your lineup before {lab_}", "; ".join(iss[:2]),
+         {"what": " • ".join(iss), "means": "These starters won't play.", "todo": "Swap them out in ESPN now."},
+         None, [], [{"label": "OPEN LINEUP", "tab": "home"}], 5)
 
 for k_, w_ in WIN.items():
     if not w_["start"]:

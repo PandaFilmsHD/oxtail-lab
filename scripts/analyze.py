@@ -1673,7 +1673,7 @@ waivers = waivers[:12]
 # ---------------- playoff streaming plan: best D/ST and K for each of my playoff weeks (free agents + mine), never a backup ----------------
 stream_plan = {}
 try:
-    for pos_ in ("D", "K"):
+    for pos_ in ("D", "K", "TE"):
         mine_ = [n for n in ROSTER[ME] if P[n]["pos"] == pos_]
         pool_ = [n for n, p in P.items() if p["pos"] == pos_ and (p["t"] == 0 or n in mine_)]
         weeks_ = []
@@ -1690,6 +1690,25 @@ try:
         stream_plan[pos_] = {"weeks": weeks_, "tips": tips, "mine": mine_}
 except Exception as ex_:
     print("stream plan failed", ex_)
+# ---------------- playoff stashes: free agents (QB/RB/WR) who'd start for me in the playoff weeks ----------------
+try:
+    _drop = next((b for b in bench if P[b]["pos"] not in ONE_ONLY), None) or next(iter(sorted(
+        [n for n in ROSTER[ME] if P[n]["pos"] not in ONE_ONLY and n not in CORE and n not in BACK and n not in PROTECT], key=lambda n: ros(n) + po_pts(n))), None)
+    if _drop and PLW:
+        cand_ = sorted([n for n in fa if P[n]["pos"] in ("QB", "RB", "WR")], key=lambda n: -po_pts(n))[:40]
+        base_po = {w_: lineup(ROSTER[ME], w_) for w_ in PLW}
+        st_ = []
+        for n in cand_:
+            r_ = [x for x in ROSTER[ME] if x != _drop] + [n]
+            gw = {w_: lineup(r_, w_) - base_po[w_] for w_ in PLW}
+            g_ = sum(gw.values())
+            if g_ >= 3:
+                st_.append({"player": n, "pos": P[n]["pos"], "nfl": P[n]["nfl"], "drop": _drop, "gain": r1(g_), "own_pct": P[n].get("own"),
+                            "weeks": [{"week": w_, "opp": opp(P[n], w_) or "BYE", "gain": r1(gw[w_])} for w_ in PLW]})
+        st_.sort(key=lambda x: -x["gain"])
+        stream_plan["stash"] = st_[:5]
+except Exception as ex_:
+    print("playoff stash failed", ex_)
 # ---------------- waiver blocks: free agents your likely playoff opponents need most ----------------
 blocks = []
 try:
@@ -2119,6 +2138,11 @@ for w in [w for w in waivers if w["verdict"] == "CLAIM"][:2]:
     if any(w["player"] in t["detail"] or w["drop"] in t["detail"] for t in todo):
         continue
     todo.append({"urgent": False, "icon": "📥", "title": f"Claim {w['player']}, drop {w['drop']}", "detail": w["why"], "tab": "waivers"})
+_st = (stream_plan.get("stash") or [])[:1]
+if _st and PLW and CUR >= PLW[0] - 3 and not any(_st[0]["player"] in t_["title"] for t_ in todo):
+    x_ = _st[0]
+    todo.append({"urgent": False, "icon": "🏆", "title": f"Playoff stash: add {x_['player']}, drop {x_['drop']}",
+                 "detail": f"+{x_['gain']} lineup pts over weeks {', '.join(str(w['week']) for w in x_['weeks'])} (" + ", ".join(f"{w['opp']}" for w in x_["weeks"]) + "). Grab him before someone else does.", "tab": "waivers"})
 for t in tossups[:1]:
     if 45 <= t["p_start_better"] <= 55:
         todo.append({"urgent": False, "icon": "🤔", "title": f"Toss-up at {t['slot']}: {t['start']} or {t['alt']}", "detail": f"{t['start']} {t['start_pts']} vs {t['alt']} {t['alt_pts']}. " + " ".join(t["notes"][:1]), "tab": "home"})

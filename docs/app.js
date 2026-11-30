@@ -621,10 +621,12 @@ function renderWaivers() {
       : h('p', { class: 'sub', style: 'margin:0' }, 'Nobody on waivers would crack your likely playoff opponents\' lineups right now. This updates if one of their starters gets hurt.'));
   const ob = $('#blockbox'); if (ob) ob.replaceWith(bb); else $('#wtable').before(bb);
   const SP = D.stream_plan || {};
-  const sp = h('div', { class: 'box', id: 'streambox', style: 'margin-bottom:14px' }, h('h3', {}, '📅 Playoff D/ST and K plan'),
-    h('p', { class: 'sub', style: 'margin:0 0 8px' }, 'Best defense and kicker for each of your playoff weeks. Never more than one of each: swap the Tuesday before.'),
-    ...['D', 'K'].filter(k => SP[k]).map(k => h('div', {}, h('div', { class: 'k', style: 'margin:8px 0 4px;font-weight:800' }, k === 'D' ? '🛡️ DEFENSE' : '🦵 KICKER'),
-      ...(SP[k].tips.length ? SP[k].tips.map(t => h('div', { class: 'k', style: 'color:var(--gold);margin:2px 0' }, '💡 ' + t)) : [h('div', { class: 'k', style: 'margin:2px 0' }, `✅ Your ${k === 'D' ? 'defense' : 'kicker'} is within 1.5 pts of the best option every playoff week. No move needed.`)]),
+  const sp = h('div', { class: 'box', id: 'streambox', style: 'margin-bottom:14px' }, h('h3', {}, '📅 Playoff plan: D/ST, K, TE + stashes'),
+    h('p', { class: 'sub', style: 'margin:0 0 8px' }, 'Best defense, kicker and tight end for each playoff week (never more than one of each: swap the Tuesday before), plus free agents worth stashing now.'),
+    ...(SP.stash && !SP.stash.length ? [h('div', { class: 'k', style: 'margin:8px 0 4px' }, '🏆 No free agent would start for you in the playoff weeks. Your bench is set.')] : []),
+    ...(SP.stash && SP.stash.length ? [h('div', { class: 'k', style: 'margin:8px 0 4px;font-weight:800' }, '🏆 STASH FOR THE PLAYOFFS'), h('div', { class: 'leglist' }, ...SP.stash.map(x => h('div', { class: 'legpick', style: 'cursor:default' }, h('span', { class: 'k', style: 'min-width:58px;color:var(--green)' }, '+' + x.gain), h('span', { class: 'll' }, h('div', { style: 'font-size:12.5px' }, `${x.player} (${x.pos}, ${x.nfl}) · drop ${x.drop} · ${x.own_pct}% rostered`), h('div', { class: 'mut', style: 'font-size:12px' }, x.weeks.map(w => `Wk ${w.week} ${w.opp} ${w.gain >= 0 ? '+' : ''}${w.gain}`).join(' · '))))))] : []),
+    ...['D', 'K', 'TE'].filter(k => SP[k]).map(k => h('div', {}, h('div', { class: 'k', style: 'margin:8px 0 4px;font-weight:800' }, k === 'D' ? '🛡️ DEFENSE' : k === 'K' ? '🦵 KICKER' : '🎯 TIGHT END'),
+      ...(SP[k].tips.length ? SP[k].tips.map(t => h('div', { class: 'k', style: 'color:var(--gold);margin:2px 0' }, '💡 ' + t)) : [h('div', { class: 'k', style: 'margin:2px 0' }, `✅ Your ${k === 'D' ? 'defense' : k === 'K' ? 'kicker' : 'tight end'} is within 1.5 pts of the best option every playoff week. No move needed.`)]),
       h('div', { class: 'leglist' }, ...SP[k].weeks.map(wk => h('div', { class: 'legpick', style: 'cursor:default' }, h('span', { class: 'k', style: 'min-width:58px' }, wk.label),
         h('span', { class: 'll' }, ...wk.options.slice(0, 3).map((o, i) => h('div', { style: 'font-size:12.5px' + (o.mine ? ';color:var(--green)' : '') }, `${i + 1}. ${o.player} ${o.opp} · ${o.pts}${o.mine ? ' (yours)' : ''}`)))))))));
   const os_ = $('#streambox'); if (os_) os_.replaceWith(sp); else $('#wtable').before(sp);
