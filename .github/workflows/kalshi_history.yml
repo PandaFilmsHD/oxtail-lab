@@ -8,7 +8,7 @@ on:
         default: inventory
       n:
         description: "candles: markets per run"
-        default: "3000"
+        default: "8000"
 
 permissions:
   contents: write
@@ -28,9 +28,10 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -q requests
-      - run: python -u scripts/kalshi_history.py --${{ inputs.mode }} ${{ inputs.mode == 'candles' && inputs.n || '' }}
+      - timeout-minutes: 300
+        run: python -u scripts/kalshi_history.py --${{ inputs.mode }} ${{ inputs.mode == 'candles' && inputs.n || '' }}
       - name: Save
-        if: inputs.mode != 'inventory'
+        if: always() && inputs.mode != 'inventory'
         run: |
           git config user.name "oxtail-bot"; git config user.email "oxtail-bot@users.noreply.github.com"
           git add data/kalshi_hist
@@ -39,7 +40,7 @@ jobs:
           for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q && exit 0; sleep $((i*5)); done
           exit 1
       - name: Keep going until every market has candles
-        if: inputs.mode == 'candles'
+        if: always() && inputs.mode == 'candles'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |

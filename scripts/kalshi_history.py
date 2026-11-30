@@ -117,7 +117,9 @@ def candles(limit):
         C.update(got)
         if (i // 100) % 20 == 19:
             json.dump(C, gzip.open(cpath, "wt"), separators=(",", ":")); print(f"  batch {i + 100}/{len(live)}  {time.time() - t0:.0f}s", flush=True)
-    for i, t in enumerate(arch):
+    from concurrent.futures import ThreadPoolExecutor
+
+    def one(t):
         m = M[t]; e = ts(m["close_time"]); o = ts(m.get("open_time") or m["close_time"])
         rec = {}
         for per, start in ((1440, o), (60, e - 36 * 3600)):
@@ -126,9 +128,13 @@ def candles(limit):
                 rec["d" if per == 1440 else "h"] = _rows(j.get("candlesticks"))
             except Exception as ex:
                 rec["err"] = str(ex)[:120]
-        C[t] = rec
-        if i % 500 == 499:
-            json.dump(C, gzip.open(cpath, "wt"), separators=(",", ":")); print(f"  archived {i + 1}/{len(arch)}  {time.time() - t0:.0f}s", flush=True)
+        return t, rec
+
+    with ThreadPoolExecutor(max_workers=8) as ex:        # ~8 at a time, well under Kalshi's public read limit
+        for i, (t, rec) in enumerate(ex.map(one, arch)):
+            C[t] = rec
+            if i % 1000 == 999:
+                json.dump(C, gzip.open(cpath, "wt"), separators=(",", ":")); print(f"  archived {i + 1}/{len(arch)}  {time.time() - t0:.0f}s", flush=True)
     json.dump(C, gzip.open(cpath, "wt"), separators=(",", ":"))
     bad = sum(1 for v in C.values() if v.get("err"))
     print(f"candles saved: {len(C)} markets, {bad} with errors, {time.time() - t0:.0f}s")
