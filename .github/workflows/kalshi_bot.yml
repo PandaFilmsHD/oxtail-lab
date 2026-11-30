@@ -35,13 +35,15 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install -q requests cryptography
+      - run: pip install -q -r requirements.txt
       - name: Run bot
         env:
           KALSHI_ENV: demo
           KALSHI_DEMO_KEY_ID: ${{ secrets.KALSHI_DEMO_KEY_ID }}
           KALSHI_DEMO_PRIVATE_KEY: ${{ secrets.KALSHI_DEMO_PRIVATE_KEY }}
           DISCORD_KALSHI: ${{ secrets.DISCORD_KALSHI }}
+          PUSH_SUB: ${{ secrets.PUSH_SUB }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
         run: python -u scripts/kalshi_bot.py ${{ (github.event_name == 'workflow_dispatch' && inputs.dry) && '--dry' || '' }}
       - name: Save bot state
         run: |

@@ -38,6 +38,8 @@ RULES = {
     "min_lead_min": 20,       # only pregame: kickoff at least this many minutes away
     "max_lead_hours": 36,     # and not more than this far out (lines still move a lot)
     "cancel_before_kick_min": 5,
+    "alert": True,            # @ Alex in #kalshi + phone push for every pick, with the most to pay, so he can place it himself
+    "discord_user_id": "",    # Alex's numeric Discord ID (Developer Mode > right-click name > Copy User ID); blank = no @
     "quote_from": "live",     # price + spread rules use the REAL Kalshi order book (public, no key needed);
                               # orders still go to whatever exchange KALSHI_ENV says. Demo's own book is too thin to mean anything.
 }
@@ -198,7 +200,7 @@ def main():
             pg = (o.get("player"), o["game"])
             per_pg[pg] = per_pg.get(pg, 0) + 1
 
-    new = []
+    new, alerts = [], []
     for x in sorted(picks, key=lambda x: -(x.get("edge") or 0)):
         why = None
         kick = dt.datetime.fromisoformat(x["kick"].replace("Z", "+00:00"))
@@ -255,6 +257,9 @@ def main():
             if dask is not None and dask <= price:
                 post_only = False
         line = f"{tag} {x['label']} ({x['side']}): {n} @ {price}c = ${risk:.2f}, model {x['p']:.1f}%, edge {edge:.1f} pts"
+        max_pay = int(100 * p - R["min_edge"])       # past this price the edge is under our minimum
+        alert = (f"🔔 BUY **{x['label']}** ({x['side'].upper()}) at **{price}¢**, don't pay over **{max_pay}¢**\n"
+                 f"${risk:.2f} = {n} contracts · model {x['p']:.0f}% · edge {edge:.1f} pts · kickoff <t:{int(kick.timestamp())}:t>")
         if dry:
             say("WOULD " + line)
         else:
@@ -267,6 +272,7 @@ def main():
                                 "kick": kick.isoformat(), "count": n, "price": price, "p": x["p"], "risk": round(risk, 2),
                                 "quote": "live" if mq is not m else env, "day": today, "order_id": r.get("order_id"), "at": now.isoformat(timespec="seconds")})
             new.append(line)
+            alerts.append((x, alert, price, max_pay))
         placed_today += risk
         per_game[game] = per_game.get(game, 0) + 1
         if player:
@@ -277,9 +283,25 @@ def main():
     hook = os.getenv("DISCORD_KALSHI")
     if hook and new and not dry:
         try:
-            requests.post(hook, json={"content": "\n".join(new)[:1900]}, timeout=15)
-        except Exception:
-            pass
+            if R["alert"]:
+                uid = str(R.get("discord_user_id") or "").strip()
+                for x, a, _, _ in alerts:     # one message per bet so each one pings
+                    body = {"content": (f"<@{uid}> " if uid else "") + a[:1800],
+                            "allowed_mentions": {"users": [uid]} if uid else {"parse": []}}
+                    requests.post(hook, json=body, timeout=15)
+            else:
+                requests.post(hook, json={"content": "\n".join(new)[:1900]}, timeout=15)
+        except Exception as e:
+            print("discord post failed:", e)
+    if R["alert"] and alerts and not dry:
+        try:
+            sys.path.insert(0, str(ROOT / "scripts"))
+            import notify
+            for x, a, price, max_pay in alerts:
+                notify.send(f"💸 Kalshi: {x['label']}", f"Buy {x['side'].upper()} at {price}¢ (max {max_pay}¢). Model {x['p']:.0f}%.",
+                            tag=f"kal{x['ticker']}"[:60], click=os.getenv("KALSHI_LINK") or None)
+        except Exception as e:
+            print("push failed:", e)
 
 
 def save(S, dry):

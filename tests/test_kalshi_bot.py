@@ -86,7 +86,11 @@ def pick(label, ticker, p, player, game, side="Yes", news=None, hours=3):
 
 def run():
     bot.requests.request = fake_request
-    bot.requests.post = lambda *a, **k: None
+    posted = []
+    bot.requests.post = lambda url, json=None, **k: posted.append(json)
+    os.environ["DISCORD_KALSHI"] = "https://discord.example/hook"
+    sys.modules["notify"] = type(sys)("notify"); pushes = []
+    sys.modules["notify"].send = lambda *a, **k: pushes.append(a)
     os.environ.update(KALSHI_DEMO_KEY_ID="kid", KALSHI_DEMO_PRIVATE_KEY=PEM)
     for k in ("KALSHI_ENV", "KALSHI_LIVE_CONFIRM", "KALSHI_LIVE_KEY_ID", "KALSHI_LIVE_PRIVATE_KEY"):
         os.environ.pop(k, None)
@@ -111,10 +115,21 @@ def run():
     assert a["time_in_force"] == "good_till_canceled" and a["self_trade_prevention_type"] == "maker"
     assert all(o["risk"] <= 200 * 0.02 + 1e-9 for o in state()["orders"]), "2% cap"
     print("ok  limits, skips, pricing, signing")
+    assert len(posted) == len(state()["orders"]) and all("don't pay over" in p_["content"] for p_ in posted), posted
+    assert len(pushes) == len(posted), pushes
+    assert all(p_["allowed_mentions"] == {"parse": []} for p_ in posted), "no ID set: must not ping anyone"
+    print("ok  one Discord alert + one phone push per bet, with the most to pay")
 
     calls.clear(); bot.main()
     assert not orders(), "re-ordered same ticker"
     print("ok  no duplicate orders on rerun")
+
+    # 1b. with an ID set, it @s exactly that user
+    posted.clear()
+    setup([pick("Z", "T-Z", 62, "Z", "ZZ")], cfg={"discord_user_id": "123456789012345678"})
+    bot.main()
+    assert posted and posted[0]["content"].startswith("<@123456789012345678>") and posted[0]["allowed_mentions"] == {"users": ["123456789012345678"]}, posted
+    print("ok  @mentions Alex only")
 
     # 2. a huge demo balance still sizes off the $200 bankroll
     ACCT.update(balance=10_000_00)
