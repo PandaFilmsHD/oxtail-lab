@@ -5941,5 +5941,31 @@
    25.5
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLSPREAD-26NOV29LVCLE-CLE3",
+  "side": "No",
+  "label": "CLE not by 3+",
+  "stat": "spread",
+  "strike": 2.5,
+  "cost": 28,
+  "fee": 2.0,
+  "p": 41.2,
+  "edge": 13.2,
+  "ev": 37.3,
+  "at": "2026-11-30T02:17:11+00:00",
+  "date": "2026-11-29",
+  "q": 2,
+  "clock": "8:49",
+  "score": "LV 0, CLE 0",
+  "game": "LV @ CLE",
+  "home": "CLE",
+  "away": "LV",
+  "week": 12,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": null,
+  "team": "CLE",
+  "posted": true,
+  "msg": "1576784130073698499"
  }
 ]
