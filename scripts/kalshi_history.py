@@ -94,7 +94,8 @@ def candles(limit):
     vol = lambda m: float(m.get("volume_fp") or m.get("volume") or 0)
     rest = [t for t in M if t not in C]
     # recent markets first (fast, 100 per request), then archived ones by volume, biggest first
-    rest.sort(key=lambda t: (M[t].get("src") != "/markets", -vol(M[t])))
+    # recent ones grouped by close time (each batch call shares one time window, so keep same-day markets together)
+    rest.sort(key=lambda t: (M[t].get("src") != "/markets", M[t]["close_time"] if M[t].get("src") == "/markets" else -vol(M[t])))
     todo = rest[:limit]
     print(f"candles: {len(C)} done, {len(todo)} this run, {len(M) - len(C) - len(todo)} left after", flush=True)
     ts = lambda s_: int(dt.datetime.fromisoformat(s_.replace("Z", "+00:00")).timestamp())
@@ -104,8 +105,9 @@ def candles(limit):
     for i in range(0, len(live), 100):
         grp = live[i:i + 100]
         o = min(ts(M[t].get("open_time") or M[t]["close_time"]) for t in grp); e = max(ts(M[t]["close_time"]) for t in grp)
+        e0 = min(ts(M[t]["close_time"]) for t in grp)
         got = {t: {"d": [], "h": []} for t in grp}
-        for per, start in ((1440, o), (60, e - 36 * 3600)):
+        for per, start in ((1440, o), (60, e0 - 36 * 3600)):
             try:
                 j = get("/markets/candlesticks", {"market_tickers": ",".join(grp), "start_ts": start, "end_ts": e, "period_interval": per})
                 for mk in j.get("markets") or []:
