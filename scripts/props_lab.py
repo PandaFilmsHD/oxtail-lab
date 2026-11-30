@@ -644,7 +644,9 @@ def main():
                 if c_ and 0.03 <= c_ <= 0.97:
                     KBUY.append({"why": gwhy + [f"💸 Kalshi: this share costs {round(100 * c_)}¢ plus about {round(100 * kfee(c_), 1)}¢ fee. Our sims say {round(100 * pk_)}%." + ("" if (angles or s_angles) else " No weather or schedule angle here, so this edge is Kalshi's price drifting from the sportsbooks' consensus.")], "label": lab, "side": "Yes", "p": round(100 * pk_, 1), "cost": round(100 * c_), "fee": round(100 * kfee(c_), 1), "ev": round(100 * kbuy(pk_, c_), 1),
                                  "edge": round(100 * (pk_ - c_), 1), "kick": k_, "ticker": tick, "type": "game", "kind": kind, "home": h, "away": a, "game": "-".join(sorted((h, a))),
-                                 "angle": bool(angles or s_angles)})
+                                 "angle": bool(angles) if kind.startswith("total") else bool(s_angles)})   # total angles (weather, SNF/MNF) only count for totals
+                if angles and kind.startswith("total") and "under" in str(KBUY[-1].get("label", "")).lower():
+                    KBUY[-1]["why"] = list(KBUY[-1].get("why") or []) + ["⏰ Bet this early. On Kalshi (2025 to now) these unders made about +10% bought the day before, but only about +5% at kickoff, because the price catches up to the forecast."]
             for tm_, q_ in kg.get("ml", {}).items():
                 pw = float(np.mean(mar > 0) + 0.5 * np.mean(mar == 0)) if tm_ == h else float(np.mean(mar < 0) + 0.5 * np.mean(mar == 0))
                 kadd(f"{tm_} to win", pw, q_.get("ask"), q_.get("ticker"), "ml")

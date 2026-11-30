@@ -201,7 +201,9 @@ def main():
             per_pg[pg] = per_pg.get(pg, 0) + 1
 
     new, alerts = [], []
-    for x in sorted(picks, key=lambda x: -(x.get("edge") or 0)):
+    # weather / SNF-MNF under angles go first: backtested on Kalshi they're +10% the day before but fade to ~+5% by kickoff,
+    # so they shouldn't wait behind props for the daily budget
+    for x in sorted(picks, key=lambda x: (not x.get("angle"), -(x.get("edge") or 0))):
         why = None
         kick = dt.datetime.fromisoformat(x["kick"].replace("Z", "+00:00"))
         lead = (kick - now).total_seconds() / 60
