@@ -250,7 +250,9 @@ def ka_line(x, show_res=False):
         u = (1 / c_ - 1) if x.get("result") else -1 if x.get("result") is False else 0
         money = f" · **{uu(u)}**"
     had = f" · had {x['actual']}" if show_res and x.get("actual") is not None else ""
-    return f"{res} {x.get('label')} at **{x.get('cost')}¢** · {round(x.get('p') or 0)}% · +{x.get('edge')}% edge · +{x.get('ev')}% EV{had}{money}"
+    tk = x.get("ticker") or ""
+    link = f" · [open](https://kalshi.com/events/{'-'.join(tk.split('-')[:2])})" if tk and not show_res else ""
+    return f"{res} {x.get('label')} at **{x.get('cost')}¢** · {round(x.get('p') or 0)}% · +{x.get('edge')}% edge · +{x.get('ev')}% EV{had}{money}{link}"
 
 
 def adj(kind, x, edge):

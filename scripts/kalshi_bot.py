@@ -64,6 +64,12 @@ def rules():
 
 
 # ---------------- Kalshi client ----------------
+def kal_link(ticker):
+    """Kalshi page for the market's event (e.g. KXNFLTOTAL-26DEC06HOUPIT-63 -> kalshi.com/events/KXNFLTOTAL-26DEC06HOUPIT)."""
+    parts = (ticker or "").split("-")
+    return "https://kalshi.com/events/" + ("-".join(parts[:2]) if len(parts) >= 2 else ticker)
+
+
 class Kalshi:
     def __init__(self, env, key_id, pem):
         from cryptography.hazmat.primitives import serialization
@@ -264,8 +270,10 @@ def main():
                 post_only = False
         line = f"{tag} {x['label']} ({x['side']}): {n} @ {price}c = ${risk:.2f}, model {x['p']:.1f}%, edge {edge:.1f} pts"
         max_pay = min(int(100 * p - R["min_edge"]), R["max_price"])   # past this the edge is under our minimum (and never above the price cap)
+        link = kal_link(x["ticker"])
         alert = (f"🔔 BUY **{x['label']}** ({x['side'].upper()}) at **{price}¢**, don't pay over **{max_pay}¢**\n"
-                 f"${risk:.2f} = {n} contracts · model {x['p']:.0f}% · edge {edge:.1f} pts · kickoff <t:{int(kick.timestamp())}:t>")
+                 f"${risk:.2f} = {n} contracts · model {x['p']:.0f}% · edge {edge:.1f} pts · kickoff <t:{int(kick.timestamp())}:t>\n"
+                 f"👉 [Open on Kalshi]({link}) → tap **{x['side'].upper()}**, limit **{max_pay}¢**")
         if dry:
             say("WOULD " + line)
         elif demo_missing:
@@ -320,7 +328,7 @@ def main():
             for x, a, price, max_pay in alerts:
               try:
                 notify.send(f"💸 Kalshi: {x['label']}", f"Buy {x['side'].upper()} at {price}¢ (max {max_pay}¢). Model {x['p']:.0f}%.",
-                            tag=f"kal{x['ticker']}"[:60], click=os.getenv("KALSHI_LINK") or None)
+                            tag=f"kal{x['ticker']}"[:60], click=kal_link(x["ticker"]))
               except Exception as e:
                 print("push failed:", e)
         except Exception as e:

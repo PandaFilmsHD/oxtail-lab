@@ -1319,7 +1319,7 @@ def main():
     for x in kal_out["buys"] + kal_out["safe"]:   # Kalshi tracker: 1 unit at the real share price + fee, locked the first time it shows
         kk = f"KA|{x['ticker']}|{x['side']}"
         if kk not in wk and x.get("kick") and x["kick"] > now.isoformat():
-            wk[kk] = {k: x.get(k) for k in ("label", "side", "p", "p_raw", "cal", "angle", "cost", "fee", "ev", "edge", "kick", "type", "kind", "player", "team", "market", "strike", "home", "away")} | {"kal": True, "at": now.isoformat()}
+            wk[kk] = {k: x.get(k) for k in ("label", "side", "p", "p_raw", "cal", "angle", "cost", "fee", "ev", "edge", "kick", "type", "kind", "player", "team", "market", "strike", "home", "away", "ticker")} | {"kal": True, "at": now.isoformat()}
     # ---- paper tests (Nov 30 2026 research pass): logged at real prices, graded weekly, never posted or bet ----
     # yes_band: yards props, buy YES at 25-40c near kickoff (2025 +11.5% / 2026 +11.5%, no model; 2025 profit came from thin markets)
     # rush_spot: rush yds with a 3+ point model edge when the player's last game was under half the line, or he's new (under 8 games)
