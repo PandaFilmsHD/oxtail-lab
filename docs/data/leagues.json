@@ -25,7 +25,7 @@
     {
      "urgent": true,
      "icon": "\u23f3",
-     "title": "Trade deadline in 3 days",
+     "title": "Trade deadline in 2 days",
      "detail": "After that, trades lock for the season. Send any offers you want before then.",
      "tab": "trades"
     }
@@ -37,7 +37,7 @@
    "team": "Alex's Astounding Team",
    "week": 12,
    "at": "2026-11-30T07:31:49Z",
-   "champ_pct": 11.5,
+   "champ_pct": 11.4,
    "todo": [
     {
      "urgent": false,
@@ -125,8 +125,8 @@
     {
      "urgent": false,
      "icon": "\ud83e\udd1d",
-     "title": "Offer Christian McCaffrey + KC Concepcion for Dak Prescott + Trey McBride (Tyler's Talented Team)",
-     "detail": "Title odds +9.5%. Would you do Christian McCaffrey and KC Concepcion for Dak Prescott and Trey McBride? I think McCaffrey slides right into your RB spot over Corum, and you're deep at QB so you can cover Prescott's spot.",
+     "title": "Offer Luther Burden III + Christian McCaffrey for Dak Prescott + Trey McBride (Tyler's Talented Team)",
+     "detail": "Title odds +7.7%. Would you do Luther Burden III and Christian McCaffrey for Dak Prescott and Trey McBride? I think it bumps your lineup about 1.6 pts a week, and Burden slides right into your WR spot over Washington.",
      "tab": "trades"
     },
     {
