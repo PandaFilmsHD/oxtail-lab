@@ -323,11 +323,18 @@ def kal_calib(PK):
     out = {"n": len(rows), "all": g, "bands": {}}
     if g is None:
         return out
+    # props: start from the 2025 backtest (v2 walk-forward vs ~20k real Kalshi markets at kickoff, kalshi_backtest.py),
+    # worth 300 bets, so live results can still move it. Tested on week 12 (not used to fit): log loss 0.585 vs 0.592.
+    try:
+        BT = json.loads((ROOT / "data" / "kalshi_backtest.json").read_text()).get("calib_s", {})
+    except Exception:
+        BT = {}
     for t in ("prop", "game"):
         for b in ("lt25", "25-50", "50-75", "75up"):
             xs = [r for r in rows if r[0] == t and band(r[1]) == b]
-            sv = fit(xs) if xs else g
-            out["bands"][f"{t}|{b}"] = {"n": len(xs), "s": round(min(1.0, max(0.0, (len(xs) * sv + 60 * g) / (len(xs) + 60))), 3)}
+            prior, w = (BT[b]["s"], 300) if (t == "prop" and b in BT) else (g, 60)
+            sv = fit(xs) if xs else prior
+            out["bands"][f"{t}|{b}"] = {"n": len(xs), "s": round(min(1.0, max(0.0, (len(xs) * sv + w * prior) / (len(xs) + w))), 3)}
     # weather / schedule angles: one band, prior = full trust (the angle itself was backtested on 10 seasons of closing lines
     # and is +8.8u, 12-2, with closing-line value on our side), so it only gets shrunk if its own Kalshi results go bad
     xs = [r for r in rows if r[0] == "angle"]
