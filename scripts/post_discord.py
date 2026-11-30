@@ -120,7 +120,7 @@ def week_picks(PK, wk):
     """Every official pick this week: model props (key 'Player|Market'), game lines (G|...), Kalshi buys (KA|...)."""
     out = {}
     for k, x in (PK.get(str(wk)) or {}).items():
-        if k.startswith(("PA|", "GA|")) or x.get("auto"):
+        if k.startswith(("PA|", "GA|", "PP|")) or x.get("auto") or x.get("paper"):
             continue
         if k.startswith("KA|"):
             out[k] = dict(kind="kalshi", text=x.get("label") or "?", price=f"{x.get('cost')}¢", p=x.get("p"), edge=x.get("edge"), kick=x.get("kick"), at=x.get("at"), raw=x)

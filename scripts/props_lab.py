@@ -640,9 +640,9 @@ def main():
         if kg and kg.get("away") == a:
             gwhy = [f"📊 Market: {h} {-spr:+g}, total {tot:g}. Our sims start from that line, because over 10 seasons nothing beat the closing line on its own."] + [f"📐 {t}" for t in angles + s_angles] + \
                    [f"🎲 50,000 sims: {h} wins {round(100 * p_home_win)}%, average score {a} {np.mean(ap):.1f} to {h} {np.mean(hp):.1f}."]
-            def kadd(lab, pk_, c_, tick, kind):
+            def kadd(lab, pk_, c_, tick, kind, side="Yes"):
                 if c_ and 0.03 <= c_ <= 0.97:
-                    KBUY.append({"why": gwhy + [f"💸 Kalshi: this share costs {round(100 * c_)}¢ plus about {round(100 * kfee(c_), 1)}¢ fee. Our sims say {round(100 * pk_)}%." + ("" if (angles or s_angles) else " No weather or schedule angle here, so this edge is Kalshi's price drifting from the sportsbooks' consensus.")], "label": lab, "side": "Yes", "p": round(100 * pk_, 1), "cost": round(100 * c_), "fee": round(100 * kfee(c_), 1), "ev": round(100 * kbuy(pk_, c_), 1),
+                    KBUY.append({"why": gwhy + [f"💸 Kalshi: this share costs {round(100 * c_)}¢ plus about {round(100 * kfee(c_), 1)}¢ fee. Our sims say {round(100 * pk_)}%." + ("" if (angles or s_angles) else " No weather or schedule angle here, so this edge is Kalshi's price drifting from the sportsbooks' consensus.")], "label": lab, "side": side, "p": round(100 * pk_, 1), "cost": round(100 * c_), "fee": round(100 * kfee(c_), 1), "ev": round(100 * kbuy(pk_, c_), 1),
                                  "edge": round(100 * (pk_ - c_), 1), "kick": k_, "ticker": tick, "type": "game", "kind": kind, "home": h, "away": a, "game": "-".join(sorted((h, a))),
                                  "angle": bool(angles) if kind.startswith("total") else bool(s_angles)})   # total angles (weather, SNF/MNF) only count for totals
                 if angles and kind.startswith("total") and "under" in str(KBUY[-1].get("label", "")).lower():
@@ -657,14 +657,14 @@ def main():
                 m_ = mar if tm_ == h else -mar
                 ps_ = float(np.mean(m_ > sk_))
                 kadd(f"{tm_} by {int(sk_ + 0.5)}+", ps_, q_.get("ask"), q_.get("ticker"), "spread")
-                kadd(f"{tm_} doesn't win by {int(sk_ + 0.5)}+", 1 - ps_, q_.get("no_ask"), q_.get("ticker"), "spread_no")
+                kadd(f"{tm_} doesn't win by {int(sk_ + 0.5)}+", 1 - ps_, q_.get("no_ask"), q_.get("ticker"), "spread_no", "No")
             for q_ in kg.get("total", []):
                 sk_ = q_.get("strike")
                 if sk_ is None:
                     continue
                 po_ = float(np.mean(totl > sk_))
                 kadd(f"{a} @ {h} over {sk_:g}", po_, q_.get("ask"), q_.get("ticker"), "total")
-                kadd(f"{a} @ {h} under {sk_:g}", 1 - po_, q_.get("no_ask"), q_.get("ticker"), "total_no")
+                kadd(f"{a} @ {h} under {sk_:g}", 1 - po_, q_.get("no_ask"), q_.get("ticker"), "total_no", "No")
         games.append({"home": h, "away": a, "kick": k_, "started": started, "spread": spr, "total": tot, "roof": roof, "weather": wx, "angles": angles + s_angles,
                       "sim": {"home_win": round(100 * p_home_win, 1), "home_cover": round(100 * p_home_cover, 1), "over": round(100 * p_over, 1),
                               "home_pts": round(float(np.mean(hp)), 1), "away_pts": round(float(np.mean(ap)), 1), "fair_total": round(float(np.median(totl)), 1),
@@ -1246,9 +1246,13 @@ def main():
 
     # ---------------- record: save picks until kickoff, grade after ----------------
     PK = load(D / "props_picks.json", {}) or {}
+    for pk_ in PK.values():   # one-time fix: under / "doesn't win by" Kalshi buys were saved with side Yes (they are NO buys)
+        for v_ in pk_.values():   # (fixed in place, keys unchanged, so Discord doesn't re-post anything)
+            if v_.get("kind") in ("spread_no", "total_no") and v_.get("side") == "Yes" and v_.get("kal"):
+                v_["side"] = "No"
     wk = PK.setdefault(cur, {})
     live = {f"{x['player']}|{x['market']}" for x in props if x["grade"]}
-    for k_old in [k for k, v in wk.items() if not k.startswith(("G|", "GA|", "PA|", "PP|")) and k not in live and not v.get("graded") and v.get("kick") and v["kick"] > now.isoformat()]:
+    for k_old in [k for k, v in wk.items() if not k.startswith(("G|", "GA|", "PA|", "PP|", "KA|")) and k not in live and not v.get("graded") and v.get("kick") and v["kick"] > now.isoformat()]:
         del wk[k_old]
     for x in props:
         if x["grade"]:
@@ -1366,7 +1370,7 @@ def main():
     #   2025: +12.2% (105 games), 2026: +21.9% (82); buying the team that rose lost both seasons. Can hurt on real injury news.
     FQ = load(ROOT / "data" / "kal_first.json", {}) or {}
     for g_ in (KAL.get("games") or {}).values():
-        kt = g_.get("at")
+        kt = kick.get(g_.get("home")) or kick.get(g_.get("away"))
         if not kt:
             continue
         hrs = (datetime.datetime.fromisoformat(kt.replace("Z", "+00:00")) - now).total_seconds() / 3600
@@ -1463,7 +1467,12 @@ def main():
                         if (x["team"], w_) not in box_in:
                             continue
                         s_ = stat_by.get((key(x["player"]), w_))
+                        if s_ and not s_.get("snap") and not any(s_.get(f_) for f_ in ("passyd", "rushyd", "recyd", "rec", "car")):
+                            s_ = None   # 0-snap row: he didn't play
                         if not s_:
+                            k2 = x.get("kick")
+                            if k2 and (now - datetime.datetime.fromisoformat(k2.replace("Z", "+00:00"))).days >= 2:
+                                x["result"] = None; x["graded"] = True; x["void"] = True   # didn't play: no bet
                             continue
                         stv = {"Pass yds": s_.get("passyd", 0), "Pass TDs": s_.get("ptd", 0), "Rush yds": s_.get("rushyd", 0), "Carries": s_.get("car", 0), "Rec yds": s_.get("recyd", 0),
                                "Catches": s_.get("rec", 0), "Anytime TD": (s_.get("rutd", 0) or 0) + (s_.get("retd", 0) or 0)}[x["market"]]
