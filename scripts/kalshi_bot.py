@@ -1,0 +1,266 @@
+"""Oxtail Kalshi bot: places Prop Lab's best Kalshi buys as limit orders, with hard safety rules.
+
+DEMO ONLY by default. It talks to Kalshi's demo exchange (fake money) unless BOTH of these are set:
+    KALSHI_ENV=live   and   KALSHI_LIVE_CONFIRM=yes-real-money
+Otherwise it refuses to touch production.
+
+Secrets (GitHub repo > Settings > Secrets and variables > Actions):
+    KALSHI_DEMO_KEY_ID        the Key ID from demo.kalshi.co
+    KALSHI_DEMO_PRIVATE_KEY   the whole text of the .pem file (BEGIN ... END lines included)
+    DISCORD_KALSHI            (optional) posts every order there, tagged [DEMO]
+
+Run:  python scripts/kalshi_bot.py          (places orders)
+      python scripts/kalshi_bot.py --dry    (prints what it would do, places nothing)
+
+Rules live in RULES below and can be overridden in config.json under "bot". Set "enabled": false there to shut it off.
+"""
+import base64, datetime as dt, json, math, os, pathlib, re, sys, time, uuid
+import requests
+
+ROOT = pathlib.Path(__file__).resolve().parents[1]
+PICKS = ROOT / "docs" / "data" / "props_lab.json"
+STATE = ROOT / "data" / "bot_state.json"
+CONFIG = ROOT / "config.json"
+
+RULES = {
+    "enabled": True,          # kill switch
+    "min_price": 35,          # cents. Nothing cheaper (longshots lost 13% in Prop Lab's own history)
+    "max_price": 75,          # cents. No huge favorites
+    "min_edge": 3.0,          # points: our chance minus our limit price (maker orders pay no fee)
+    "bankroll": 1250.0,       # $ the bot treats as its bankroll (min of this and the real balance), so demo sizes match real life
+    "max_bet_pct": 2.0,       # % of bankroll on any one bet: 2% of $1,250 = one $25 unit
+    "kelly_mult": 0.25,       # quarter Kelly, then capped by max_bet_pct
+    "max_day_risk": 100.0,    # $ placed per day (Pacific) = 4 units
+    "week_stop_pct": 15.0,    # stop for the week if bankroll drops this % from the week's start
+    "max_per_player_game": 1,
+    "max_per_game": 3,
+    "max_spread": 3,          # cents between bid and ask; wider = thin market, skip
+    "min_lead_min": 20,       # only pregame: kickoff at least this many minutes away
+    "max_lead_hours": 36,     # and not more than this far out (lines still move a lot)
+    "cancel_before_kick_min": 5,
+}
+SKIP_NEWS = re.compile(r"question|doubt|game.?time|limited|inactive|\bQ\b", re.I)
+HOSTS = {"demo": "https://demo-api.kalshi.co", "live": "https://api.elections.kalshi.com"}
+PREFIX = "/trade-api/v2"
+PT = dt.timezone(dt.timedelta(hours=-8))
+
+
+def load(p, d):
+    try:
+        return json.loads(p.read_text())
+    except Exception:
+        return d
+
+
+def rules():
+    r = dict(RULES)
+    r.update((load(CONFIG, {}) or {}).get("bot") or {})
+    return r
+
+
+# ---------------- Kalshi client ----------------
+class Kalshi:
+    def __init__(self, env, key_id, pem):
+        from cryptography.hazmat.primitives import serialization
+        self.base = HOSTS[env]
+        self.env = env
+        self.key_id = key_id
+        self.key = serialization.load_pem_private_key(pem.encode(), password=None)
+
+    def _sign(self, ts, method, path):
+        from cryptography.hazmat.primitives import hashes
+        from cryptography.hazmat.primitives.asymmetric import padding
+        msg = f"{ts}{method}{path}".encode()
+        sig = self.key.sign(msg, padding.PSS(mgf=padding.MGF1(hashes.SHA256()), salt_length=padding.PSS.DIGEST_LENGTH), hashes.SHA256())
+        return base64.b64encode(sig).decode()
+
+    def req(self, method, path, body=None, params=None):
+        full = PREFIX + path
+        ts = str(int(time.time() * 1000))
+        h = {"KALSHI-ACCESS-KEY": self.key_id, "KALSHI-ACCESS-TIMESTAMP": ts,
+             "KALSHI-ACCESS-SIGNATURE": self._sign(ts, method, full), "Content-Type": "application/json"}
+        r = requests.request(method, self.base + full, headers=h, json=body, params=params, timeout=20)
+        if r.status_code >= 400:
+            raise RuntimeError(f"{method} {path} -> {r.status_code}: {r.text[:300]}")
+        return r.json() if r.text else {}
+
+    def balance(self):
+        """(available cash, total = cash + value of open positions), in dollars.
+        Available cash drops the moment a bet fills, so the weekly stop has to use the total or it fires on every purchase."""
+        j = self.req("GET", "/portfolio/balance")
+        cash = float(j["balance_dollars"]) if "balance_dollars" in j else float(j.get("balance", 0)) / 100
+        return cash, cash + float(j.get("portfolio_value", 0) or 0) / 100
+
+    def market(self, ticker):
+        try:
+            return self.req("GET", f"/markets/{ticker}").get("market")
+        except RuntimeError as e:
+            if "404" in str(e):
+                return None
+            raise
+
+    def buy(self, ticker, side, count, price_c, expire_s):
+        """side 'Yes' -> bid YES at price. side 'No' -> ask YES at (100 - price), which is buying NO at price."""
+        yes_side = "bid" if side == "Yes" else "ask"
+        yes_price = price_c if side == "Yes" else 100 - price_c
+        body = {"ticker": ticker, "client_order_id": f"oxtail-{uuid.uuid4().hex[:20]}", "side": yes_side,
+                "count": f"{count:.2f}", "price": f"{yes_price / 100:.4f}", "time_in_force": "good_till_canceled",
+                "self_trade_prevention_type": "maker", "post_only": True, "expiration_time": int(expire_s),
+                "cancel_order_on_pause": True}
+        return self.req("POST", "/portfolio/events/orders", body)
+
+
+# ---------------- quotes from a market object ----------------
+def cents(m, *keys):
+    for k in keys:
+        v = m.get(k)
+        if v in (None, ""):
+            continue
+        v = float(v)
+        return round(v * 100) if k.endswith("dollars") else round(v)
+    return None
+
+
+def quote(m, side):
+    """best bid / ask in cents for the side we buy"""
+    yb, ya = cents(m, "yes_bid_dollars", "yes_bid"), cents(m, "yes_ask_dollars", "yes_ask")
+    if side == "Yes":
+        return yb, ya
+    nb = 100 - ya if ya else None
+    na = 100 - yb if yb else None
+    return nb, na
+
+
+# ---------------- sizing ----------------
+def size(p, price_c, bank, R):
+    """quarter Kelly on a $1 contract bought at price_c, capped at max_bet_pct of bankroll"""
+    c = price_c / 100
+    f = max(0.0, (p - c) / (1 - c)) * R["kelly_mult"]
+    dollars = min(f, R["max_bet_pct"] / 100) * bank
+    return int(dollars // c)   # whole contracts
+
+
+# ---------------- main ----------------
+def main():
+    dry = "--dry" in sys.argv
+    R = rules()
+    now = dt.datetime.now(dt.timezone.utc)
+    log = []
+    say = lambda s: (print(s), log.append(s))
+
+    if not R["enabled"]:
+        say("bot: disabled in config.json (bot.enabled = false)"); return
+
+    env = os.getenv("KALSHI_ENV", "demo")
+    if env == "live" and os.getenv("KALSHI_LIVE_CONFIRM") != "yes-real-money":
+        say("bot: KALSHI_ENV=live but KALSHI_LIVE_CONFIRM is not set, staying on demo"); env = "demo"
+    kid = os.getenv(f"KALSHI_{env.upper()}_KEY_ID")
+    pem = os.getenv(f"KALSHI_{env.upper()}_PRIVATE_KEY")
+    if not (kid and pem):
+        say(f"bot: no {env} key in secrets (KALSHI_{env.upper()}_KEY_ID / _PRIVATE_KEY), nothing to do"); return
+    K = Kalshi(env, kid, pem)
+    tag = "[DEMO]" if env == "demo" else "[LIVE $]"
+
+    S = load(STATE, {}) or {}
+    S.setdefault("orders", [])
+    cash, total = K.balance()
+    bank = min(cash, R["bankroll"])
+    today = now.astimezone(PT).date().isoformat()
+    week = now.astimezone(PT).strftime("%G-W%V")
+    if S.get("week") != week:
+        S["week"], S["week_start_bank"] = week, total
+    if S.get("env") not in (None, env):
+        S = {"week": week, "week_start_bank": total, "orders": []}   # never mix demo and live history
+    S["env"] = env
+    say(f"bot {tag}: sizing off ${bank:.2f} (cash ${cash:.2f}, account ${total:.2f}, week start ${S['week_start_bank']:.2f})")
+
+    if total < S["week_start_bank"] * (1 - R["week_stop_pct"] / 100):
+        say(f"bot: down {R['week_stop_pct']:.0f}%+ this week, stopped until next week"); save(S, dry); return
+
+    placed_today = sum(o["risk"] for o in S["orders"] if o["day"] == today)
+    picks = (load(PICKS, {}) or {}).get("kalshi", {}).get("buys") or []
+    done = {(o["ticker"], o["side"]) for o in S["orders"]}
+    per_game, per_pg = {}, {}
+    for o in S["orders"]:
+        if o.get("kick", "") > now.isoformat():
+            per_game[o["game"]] = per_game.get(o["game"], 0) + 1
+            pg = (o.get("player"), o["game"])
+            per_pg[pg] = per_pg.get(pg, 0) + 1
+
+    new = []
+    for x in sorted(picks, key=lambda x: -(x.get("edge") or 0)):
+        why = None
+        kick = dt.datetime.fromisoformat(x["kick"].replace("Z", "+00:00"))
+        lead = (kick - now).total_seconds() / 60
+        game, player = x.get("game", "?"), x.get("player")
+        if (x["ticker"], x["side"]) in done: why = "already ordered"
+        elif lead < R["min_lead_min"]: why = "too close to kickoff"
+        elif lead > R["max_lead_hours"] * 60: why = "too far out"
+        elif any(SKIP_NEWS.search(n or "") for n in x.get("news") or []): why = "injury news"
+        elif per_game.get(game, 0) >= R["max_per_game"]: why = "game limit"
+        elif player and per_pg.get((player, game), 0) >= R["max_per_player_game"]: why = "player limit"
+        if why:
+            print(f"  skip {x['label']}: {why}"); continue
+
+        m = K.market(x["ticker"])
+        if not m:
+            print(f"  skip {x['label']}: market not on {env}"); continue
+        if (m.get("status") or "active") not in ("active", "open"):
+            print(f"  skip {x['label']}: market {m.get('status')}"); continue
+        bid, ask = quote(m, x["side"])
+        if not ask:
+            print(f"  skip {x['label']}: no ask"); continue
+        if bid and ask - bid > R["max_spread"]:
+            print(f"  skip {x['label']}: spread {ask - bid}c"); continue
+        price = ask - 1                      # rest one cent under the ask, post-only = maker, no fee
+        if bid and price < bid:
+            price = bid
+        p = x["p"] / 100
+        edge = 100 * p - price
+        if not (R["min_price"] <= price <= R["max_price"]):
+            print(f"  skip {x['label']}: price {price}c outside {R['min_price']}-{R['max_price']}"); continue
+        if edge < R["min_edge"]:
+            print(f"  skip {x['label']}: edge {edge:.1f} at {price}c"); continue
+        n = size(p, price, bank, R)
+        left = R["max_day_risk"] - placed_today
+        n = min(n, int(left * 100 // price))      # trim to what's left of today's budget
+        risk = n * price / 100
+        if n < 1:
+            print(f"  skip {x['label']}: " + ("daily limit reached" if left * 100 < price else "bet rounds to 0 contracts")); continue
+
+        expire = int(kick.timestamp() - 60 * R["cancel_before_kick_min"])
+        line = f"{tag} {x['label']} ({x['side']}): {n} @ {price}c = ${risk:.2f}, model {x['p']:.1f}%, edge {edge:.1f} pts"
+        if dry:
+            say("WOULD " + line)
+        else:
+            try:
+                r = K.buy(x["ticker"], x["side"], n, price, expire)
+            except RuntimeError as e:
+                say(f"  order failed {x['label']}: {e}"); continue
+            say(line + f" | filled {r.get('fill_count', '0')}/{n}")
+            S["orders"].append({"ticker": x["ticker"], "side": x["side"], "label": x["label"], "game": game, "player": player,
+                                "kick": kick.isoformat(), "count": n, "price": price, "p": x["p"], "risk": round(risk, 2),
+                                "day": today, "order_id": r.get("order_id"), "at": now.isoformat(timespec="seconds")})
+            new.append(line)
+        placed_today += risk
+        per_game[game] = per_game.get(game, 0) + 1
+        if player:
+            per_pg[(player, game)] = per_pg.get((player, game), 0) + 1
+
+    say(f"bot: {len(new) if not dry else 'dry run'} new orders, ${placed_today:.2f} placed today of ${R['max_day_risk']:.0f}")
+    save(S, dry)
+    hook = os.getenv("DISCORD_KALSHI")
+    if hook and new and not dry:
+        try:
+            requests.post(hook, json={"content": "\n".join(new)[:1900]}, timeout=15)
+        except Exception:
+            pass
+
+
+def save(S, dry):
+    if not dry:
+        STATE.write_text(json.dumps(S, indent=1))
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,55 @@
+name: Kalshi bot (demo)
+
+# Runs after every "Update league + sims" run, so it always reads fresh Prop Lab picks.
+# Demo only: the live key secrets are deliberately NOT passed in here, so this workflow cannot trade real money
+# even if KALSHI_ENV were flipped. Going live means editing this file on purpose.
+# Kill switch: set "bot": {"enabled": false} in config.json.
+
+on:
+  workflow_run:
+    workflows: ["Update league + sims"]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      dry:
+        description: "Dry run: print what it would do, place nothing"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: kalshi-bot
+  cancel-in-progress: false
+
+jobs:
+  bot:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests cryptography
+      - name: Run bot
+        env:
+          KALSHI_ENV: demo
+          KALSHI_DEMO_KEY_ID: ${{ secrets.KALSHI_DEMO_KEY_ID }}
+          KALSHI_DEMO_PRIVATE_KEY: ${{ secrets.KALSHI_DEMO_PRIVATE_KEY }}
+          DISCORD_KALSHI: ${{ secrets.DISCORD_KALSHI }}
+        run: python -u scripts/kalshi_bot.py ${{ (github.event_name == 'workflow_dispatch' && inputs.dry) && '--dry' || '' }}
+      - name: Save bot state
+        run: |
+          [ -f data/bot_state.json ] || exit 0
+          git config user.name "oxtail-bot"
+          git config user.email "oxtail-bot@users.noreply.github.com"
+          git add data/bot_state.json
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Kalshi bot state [skip ci]"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q && exit 0; sleep $((i*5)); done
+          echo "could not push bot state"; exit 1
