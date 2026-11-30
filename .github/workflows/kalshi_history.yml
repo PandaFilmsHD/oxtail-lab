@@ -12,6 +12,7 @@ on:
 
 permissions:
   contents: write
+  actions: write   # lets a candles run start the next one until everything is pulled
 
 concurrency:
   group: kalshi-history
@@ -20,7 +21,7 @@ concurrency:
 jobs:
   pull:
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    timeout-minutes: 340
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -37,3 +38,11 @@ jobs:
           git commit -q -m "Kalshi history: ${{ inputs.mode }} [skip ci]"
           for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q && exit 0; sleep $((i*5)); done
           exit 1
+      - name: Keep going until every market has candles
+        if: inputs.mode == 'candles'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          left=$(python -c "import gzip,json;M=json.load(gzip.open('data/kalshi_hist/markets.json.gz','rt'));C=json.load(gzip.open('data/kalshi_hist/candles.json.gz','rt'));print(len([t for t in M if t not in C]))")
+          echo "markets left: $left"
+          [ "$left" -gt 0 ] && gh workflow run kalshi_history.yml -f mode=candles -f n=${{ inputs.n }} || echo "all done"
