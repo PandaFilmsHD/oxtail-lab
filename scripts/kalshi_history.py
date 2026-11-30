@@ -91,7 +91,11 @@ def candles(limit):
     M = json.load(gzip.open(OUT / "markets.json.gz", "rt"))
     cpath = OUT / "candles.json.gz"
     C = json.load(gzip.open(cpath, "rt")) if cpath.exists() else {}
-    todo = [t for t in M if t not in C][:limit]
+    vol = lambda m: float(m.get("volume_fp") or m.get("volume") or 0)
+    rest = [t for t in M if t not in C]
+    # recent markets first (fast, 100 per request), then archived ones by volume, biggest first
+    rest.sort(key=lambda t: (M[t].get("src") != "/markets", -vol(M[t])))
+    todo = rest[:limit]
     print(f"candles: {len(C)} done, {len(todo)} this run, {len(M) - len(C) - len(todo)} left after", flush=True)
     ts = lambda s_: int(dt.datetime.fromisoformat(s_.replace("Z", "+00:00")).timestamp())
     t0 = time.time()
@@ -121,8 +125,12 @@ def candles(limit):
 
     def one(t):
         m = M[t]; e = ts(m["close_time"]); o = ts(m.get("open_time") or m["close_time"])
+        if vol(m) < 200:            # barely traded: no real price to backtest against
+            return t, {"skip": "volume under 200"}
         rec = {}
-        for per, start in ((1440, o), (60, e - 36 * 3600)):
+        # player props open on game day, so the 36h hourly window already includes their opening price: skip the daily call
+        pers = ((60, e - 36 * 3600),) if m["series"] not in ("KXNFLGAME", "KXNFLSPREAD", "KXNFLTOTAL") else ((1440, o), (60, e - 36 * 3600))
+        for per, start in pers:
             try:
                 j = get(f"/historical/markets/{t}/candlesticks", {"start_ts": start, "end_ts": e, "period_interval": per})
                 rec["d" if per == 1440 else "h"] = _rows(j.get("candlesticks"))
@@ -130,7 +138,7 @@ def candles(limit):
                 rec["err"] = str(ex)[:120]
         return t, rec
 
-    with ThreadPoolExecutor(max_workers=8) as ex:        # ~8 at a time, well under Kalshi's public read limit
+    with ThreadPoolExecutor(max_workers=4) as ex:        # Kalshi's public limit answers 429 above ~4 requests/s
         for i, (t, rec) in enumerate(ex.map(one, arch)):
             C[t] = rec
             if i % 1000 == 999:

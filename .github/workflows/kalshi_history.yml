@@ -46,4 +46,4 @@ jobs:
         run: |
           left=$(python -c "import gzip,json;M=json.load(gzip.open('data/kalshi_hist/markets.json.gz','rt'));C=json.load(gzip.open('data/kalshi_hist/candles.json.gz','rt'));print(len([t for t in M if t not in C]))")
           echo "markets left: $left"
-          [ "$left" -gt 0 ] && gh workflow run kalshi_history.yml -f mode=candles -f n=${{ inputs.n }} || echo "all done"
+          [ "$left" -gt 0 ] && gh workflow run kalshi_history.yml -f mode=candles -f n=60000 || echo "all done"
