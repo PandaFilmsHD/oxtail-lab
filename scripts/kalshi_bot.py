@@ -38,7 +38,8 @@ RULES = {
     "max_spread": 3,          # cents between bid and ask; wider = thin market, skip
     "min_lead_min": 20,       # only pregame: kickoff at least this many minutes away
     "max_lead_hours": 36,     # and not more than this far out (lines still move a lot)
-    "angle_lead_hours": 48,   # wind unders: buy 24-48h out (Kalshi 2025-26: the under gets ~1c pricier each day toward kickoff)
+    "angle_lead_hours": 72,   # wind unders: buy as soon as the forecast qualifies, up to 72h out (Kalshi 2025-26: under ~1c pricier per day toward kickoff;
+                              # the +3 rung made +17% at T-72 vs +14% at T-24). Further out, forecasts miss too often.
     "cancel_before_kick_min": 5,
     "alert": True,            # @ Alex in #kalshi + phone push for every pick, with the most to pay, so he can place it himself
     "discord_user_id": "",    # Alex's numeric Discord ID (Developer Mode > right-click name > Copy User ID); blank = no @
@@ -221,7 +222,7 @@ def main():
         game, player = x.get("game", "?"), x.get("player")
         if (x["ticker"], x["side"]) in done: why = "already ordered"
         elif lead < R["min_lead_min"]: why = "too close to kickoff"
-        elif lead > (R.get("angle_lead_hours", 48) if x.get("angle") else R["max_lead_hours"]) * 60: why = "too far out"
+        elif lead > (R.get("angle_lead_hours", 72) if x.get("angle") else R["max_lead_hours"]) * 60: why = "too far out"
         elif istot(x.get("label")) and game in tot_game: why = "already have a total in this game"   # one rung per game: stacking the ladder isn't extra edge
         elif any(SKIP_NEWS.search(n or "") for n in x.get("news") or []): why = "injury news"
         elif per_game.get(game, 0) >= R["max_per_game"]: why = "game limit"

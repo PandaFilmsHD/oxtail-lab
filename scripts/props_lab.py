@@ -650,7 +650,7 @@ def main():
                                  "edge": round(100 * (pk_ - c_), 1), "kick": k_, "ticker": tick, "type": "game", "kind": kind, "home": h, "away": a, "game": "-".join(sorted((h, a))),
                                  "angle": (bool(wx_angles) and tick == ang_tick and side == "No") if kind.startswith("total") else bool(s_angles)})   # weather angle: only the one under rung ~3 pts above the total
                 if wx_angles and kind.startswith("total") and tick == ang_tick and side == "No":
-                    KBUY[-1]["why"] = list(KBUY[-1].get("why") or []) + ["⏰ Bet this early, one per game. On Kalshi (2025 to now) wind unders made about +8% at the main line and about +13% on this rung (about 3 pts above the total, ~60¢), bought 24 to 48h out. Only +7 to 11% at kickoff because the price catches up to the forecast."]
+                    KBUY[-1]["why"] = list(KBUY[-1].get("why") or []) + ["⏰ Bet this early, one per game. On Kalshi (2025 to now) wind unders made about +8% at the main line and about +13% on this rung (about 3 pts above the total, ~60¢), bought 1 to 3 days out (the under gets about 1¢ pricier each day). Only +7 to 11% at kickoff because the price catches up to the forecast."]
             for tm_, q_ in kg.get("ml", {}).items():
                 pw = float(np.mean(mar > 0) + 0.5 * np.mean(mar == 0)) if tm_ == h else float(np.mean(mar < 0) + 0.5 * np.mean(mar == 0))
                 kadd(f"{tm_} to win", pw, q_.get("ask"), q_.get("ticker"), "ml")
