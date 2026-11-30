@@ -25,7 +25,7 @@ CONFIG = ROOT / "config.json"
 RULES = {
     "enabled": True,          # kill switch
     "min_price": 35,          # cents. Nothing cheaper (longshots lost 13% in Prop Lab's own history)
-    "max_price": 60,          # cents. Alex's rule: pregame Kalshi only at -150 or better
+    "max_price": 67,          # cents. Alex's bot rule: -200 or better (67c). Edges above 50c are already shrunk hard by the calibration
     "min_edge": 3.0,          # points: our chance minus our limit price (maker orders pay no fee)
     "bankroll": 1250.0,       # $ the bot treats as its bankroll (min of this and the real balance), so demo sizes match real life
     "max_bet_pct": 2.0,       # % of bankroll on any one bet: 2% of $1,250 = one $25 unit
