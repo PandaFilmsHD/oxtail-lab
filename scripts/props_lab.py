@@ -1328,8 +1328,7 @@ def main():
         mins = (datetime.datetime.fromisoformat(x["kick"].replace("Z", "+00:00")) - now).total_seconds() / 60
         c_, b_ = x["cost"] / 100, x.get("bid")
         strat = None
-        if (x["side"] == "Yes" and x.get("market") in ("Rec yds", "Rush yds") and 0.25 <= c_ <= 0.40 and b_ and c_ - b_ <= 0.03
-                and (x.get("vol") or 0) >= 100 and 20 <= mins <= 60):
+        if False:   # yes_band retired Nov 30: its +11.5% came from in-game prices (wrong kickoff times); real kickoffs: +9.5% then -2.0%
             strat = "yes_band"
         elif x.get("market") == "Rush yds" and 20 <= mins <= 36 * 60 and (x.get("p_raw") or x["p"]) - x["cost"] >= 3:
             pu = UP.get(key(x.get("player"))) or {}

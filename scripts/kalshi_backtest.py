@@ -41,9 +41,26 @@ def f(x):
         return None
 
 
+KICKS = json.loads((ROOT / "data" / "nfl_kickoffs.json").read_text()) if (ROOT / "data" / "nfl_kickoffs.json").exists() else {}
+
+
+def kickoff(m):
+    """Real kickoff: first snap from nflverse play-by-play (5 min margin). Kalshi's expected expiration is NOT always kickoff + 3h
+    (for ~40% of yards props it's ~3h later), so the fallback is the earlier of expiration - 3h and close - 3.6h."""
+    ev = m["event_ticker"].split("-")[1]
+    teams = ev[7:]
+    for a_, b_ in FIX.items():
+        teams = teams.replace(a_, b_)
+    yy = 2000 + int(ev[:2]); season = yy if MON.get(ev[2:5], 1) >= 8 else yy - 1
+    t = KICKS.get(f"{season}|{teams}")
+    if t:
+        return ts(t) - 300
+    return min(ts(m.get("expected_expiration_time") or m["close_time"]) - 3 * 3600, ts(m["close_time"]) - 3.6 * 3600)
+
+
 def prices(m, c):
     """(open, kick) as (yes_bid, yes_ask) pairs, both strictly before kickoff"""
-    kick = ts(m.get("expected_expiration_time") or m["close_time"]) - 3 * 3600
+    kick = kickoff(m)
     # real two-sided quotes only: many hourly candles are empty books (bid 0 / ask 99c), which are not prices anyone could trade
     rows = [r for r in (c.get("h") or []) if r[0] and r[0] <= kick and f(r[2]) and f(r[1])]
     rows = [r for r in rows if 0 < f(r[1]) < f(r[2]) < 1 and f(r[2]) - f(r[1]) <= 0.08]
