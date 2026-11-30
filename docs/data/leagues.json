@@ -5,7 +5,7 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 12,
-   "at": "2026-11-30T11:31:20Z",
+   "at": "2026-11-30T12:25:15Z",
    "champ_pct": 16.5,
    "todo": [
     {
@@ -36,8 +36,8 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 12,
-   "at": "2026-11-30T11:31:38Z",
-   "champ_pct": 11.5,
+   "at": "2026-11-30T12:25:32Z",
+   "champ_pct": 11.4,
    "todo": [
     {
      "urgent": false,
@@ -49,15 +49,15 @@
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
-     "title": "Toss-up at FLEX: Travis Etienne Jr. or Rashee Rice",
-     "detail": "Travis Etienne Jr. 11.0 vs Rashee Rice 10.9. Rashee Rice has the higher ceiling (15.8 vs 9.0). Go with him if you need a big week.",
+     "title": "Toss-up at WR: Rashee Rice or KC Concepcion",
+     "detail": "Rashee Rice 10.9 vs KC Concepcion 10.3. Keeping Rashee Rice gives you a 58% chance to win vs 57% with KC Concepcion.",
      "tab": "home"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd1d",
      "title": "Offer Josh Downs for Deshaun Watson (the glitch b1tch)",
-     "detail": "Title odds +4.8%. Would you do Josh Downs for Deshaun Watson? I think Watson is just sitting on your bench.",
+     "detail": "Title odds +4.1%. Would you do Josh Downs for Deshaun Watson? I think Watson is just sitting on your bench.",
      "tab": "trades"
     },
     {
@@ -74,7 +74,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 12,
-   "at": "2026-11-30T11:31:46Z",
+   "at": "2026-11-30T12:25:41Z",
    "champ_pct": 0.1,
    "todo": [
     {
@@ -88,7 +88,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Tony Pollard or Kyren Williams",
-     "detail": "Tony Pollard 14.7 vs Kyren Williams 13.8. Keeping Tony Pollard gives you a 57% chance to win vs 56% with Kyren Williams.",
+     "detail": "Tony Pollard 14.7 vs Kyren Williams 13.8. Keeping Tony Pollard gives you a 70% chance to win vs 69% with Kyren Williams.",
      "tab": "home"
     },
     {
@@ -105,8 +105,8 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 12,
-   "at": "2026-11-30T11:31:29Z",
-   "champ_pct": 23.3,
+   "at": "2026-11-30T12:25:23Z",
+   "champ_pct": 23.4,
    "todo": [
     {
      "urgent": true,
@@ -119,14 +119,14 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Seahawks D/ST, drop Commanders D/ST",
-     "detail": "Real upgrade: about +1.4 pts a week in your lineup the rest of the way, title odds +2.1%.",
+     "detail": "Real upgrade: about +1.4 pts a week in your lineup the rest of the way, title odds +2.0%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd1d",
-     "title": "Offer Luther Burden III + Christian McCaffrey for Dak Prescott + Trey McBride (Tyler's Talented Team)",
-     "detail": "Title odds +7.7%. Would you do Luther Burden III and Christian McCaffrey for Dak Prescott and Trey McBride? I think it bumps your lineup about 1.6 pts a week, and Burden slides right into your WR spot over Washington.",
+     "title": "Offer Christian McCaffrey + KC Concepcion for Dak Prescott + Trey McBride (Tyler's Talented Team)",
+     "detail": "Title odds +9.6%. Would you do Christian McCaffrey and KC Concepcion for Dak Prescott and Trey McBride? I think McCaffrey slides right into your RB spot over Corum, and you're deep at QB so you can cover Prescott's spot.",
      "tab": "trades"
     },
     {

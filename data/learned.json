@@ -1,5 +1,5 @@
 {
- "at": "2026-11-30T11:59:26+00:00",
+ "at": "2026-11-30T12:26:39+00:00",
  "buckets": {
   "GL|tot": {
    "evidence": 0.032,
@@ -47,13 +47,13 @@
    "u": -2.0
   },
   "KA|Catches|Yes|25-50c": {
-   "evidence": 0.077,
-   "hit_pct": 46.2,
-   "k": 1.036,
-   "n": 13,
-   "price_pct": 34.9,
-   "said_pct": 42.6,
-   "u": 3.49
+   "evidence": 0.087,
+   "hit_pct": 42.9,
+   "k": 0.991,
+   "n": 14,
+   "price_pct": 35.8,
+   "said_pct": 43.7,
+   "u": 2.49
   },
   "KA|Catches|Yes|50-75c": {
    "evidence": 0.008,
@@ -164,22 +164,22 @@
    "u": -1.0
   },
   "KA|Rec yds|No|25-50c": {
-   "evidence": 0.106,
-   "hit_pct": 33.3,
-   "k": 0.849,
-   "n": 9,
-   "price_pct": 38.0,
-   "said_pct": 49.2,
-   "u": 0.05
+   "evidence": 0.11,
+   "hit_pct": 40.0,
+   "k": 0.907,
+   "n": 10,
+   "price_pct": 38.3,
+   "said_pct": 49.1,
+   "u": 1.39
   },
   "KA|Rec yds|No|50-75c": {
    "evidence": 0.194,
-   "hit_pct": 63.2,
-   "k": 0.847,
-   "n": 19,
-   "price_pct": 60.8,
-   "said_pct": 71.8,
-   "u": -0.37
+   "hit_pct": 65.0,
+   "k": 0.89,
+   "n": 20,
+   "price_pct": 60.3,
+   "said_pct": 71.1,
+   "u": 0.53
   },
   "KA|Rec yds|No|75c+": {
    "evidence": 0.182,
@@ -299,13 +299,13 @@
    "u": 1.31
   },
   "KA|Rush yds|Yes|<25c": {
-   "evidence": 0.112,
-   "hit_pct": 40.0,
-   "k": 1.211,
-   "n": 15,
-   "price_pct": 19.2,
+   "evidence": 0.14,
+   "hit_pct": 35.3,
+   "k": 1.163,
+   "n": 17,
+   "price_pct": 18.8,
    "said_pct": 26.4,
-   "u": 16.67
+   "u": 14.67
   },
   "KA|spread_no|Yes|25-50c": {
    "evidence": 0.001,
@@ -794,13 +794,13 @@
    "u": 0.67
   },
   "PR|Catches|Over": {
-   "evidence": 0.059,
-   "hit_pct": 54.5,
-   "k": 1.025,
-   "n": 22,
-   "price_pct": 47.0,
-   "said_pct": 52.3,
-   "u": 3.08
+   "evidence": 0.064,
+   "hit_pct": 48.0,
+   "k": 0.946,
+   "n": 25,
+   "price_pct": 47.2,
+   "said_pct": 52.4,
+   "u": 0.08
   },
   "PR|Catches|Under": {
    "evidence": 0.013,
