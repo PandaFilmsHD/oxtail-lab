@@ -1,0 +1,39 @@
+name: Kalshi history (backtest data)
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "inventory | markets | candles"
+        default: inventory
+      n:
+        description: "candles: markets per run"
+        default: "3000"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: kalshi-history
+  cancel-in-progress: false
+
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests
+      - run: python -u scripts/kalshi_history.py --${{ inputs.mode }} ${{ inputs.mode == 'candles' && inputs.n || '' }}
+      - name: Save
+        if: inputs.mode != 'inventory'
+        run: |
+          git config user.name "oxtail-bot"; git config user.email "oxtail-bot@users.noreply.github.com"
+          git add data/kalshi_hist
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Kalshi history: ${{ inputs.mode }} [skip ci]"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q && exit 0; sleep $((i*5)); done
+          exit 1
