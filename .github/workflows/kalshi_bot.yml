@@ -6,9 +6,6 @@ name: Kalshi bot (demo)
 # Kill switch: set "bot": {"enabled": false} in config.json.
 
 on:
-  workflow_run:
-    workflows: ["Update league + sims"]
-    types: [completed]
   workflow_dispatch:
     inputs:
       dry:
@@ -25,7 +22,6 @@ concurrency:
 
 jobs:
   bot:
-    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:

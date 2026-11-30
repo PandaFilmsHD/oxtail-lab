@@ -68,6 +68,12 @@ jobs:
             git fetch origin main && git rebase -X theirs origin/main || { git rebase --abort; git pull --no-rebase -X ours origin main --no-edit; }
             sleep $((i * 3))
           done
+      - name: Kalshi bot (demo) on the fresh picks
+        # workflow_run doesn't fire for runs that another workflow started, so start the bot from here
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run kalshi_bot.yml --ref main -R "$GITHUB_REPOSITORY" -f dry=false || echo "bot dispatch failed"
       - name: Start the live play watcher when a game with your starters is on
         if: always()
         env:
