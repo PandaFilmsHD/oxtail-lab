@@ -822,6 +822,10 @@
   "12|KA|KXNFLPASSYDS-26NOV27DENPIT-PITMRUDOLPH2-100|Yes",
   "12|KA|KXNFLPASSYDS-26NOV29ATLMIN-ATLMPENIX9-200|Yes",
   "12|KA|KXNFLPASSYDS-26NOV29ATLMIN-ATLMPENIX9-225|Yes",
+  "12|KA|KXNFLPASSYDS-26NOV29NELAC-NETDEVITO16-100|Yes",
+  "12|KA|KXNFLPASSYDS-26NOV29NELAC-NETDEVITO16-125|Yes",
+  "12|KA|KXNFLPASSYDS-26NOV29NELAC-NETDEVITO16-200|Yes",
+  "12|KA|KXNFLPASSYDS-26NOV29NELAC-NETDEVITO16-225|Yes",
   "12|KA|KXNFLPASSYDS-26NOV29NOCIN-NOTSHOUGH6-175|Yes",
   "12|KA|KXNFLPASSYDS-26NOV29NOCIN-NOTSHOUGH6-200|Yes",
   "12|KA|KXNFLPASSYDS-26NOV29NOCIN-NOTSHOUGH6-225|Yes",
@@ -830,11 +834,17 @@
   "12|KA|KXNFLREC-26NOV26KCBUF-BUFKCOLEMAN0-2|Yes",
   "12|KA|KXNFLREC-26NOV26KCBUF-KCXWORTHY1-2|Yes",
   "12|KA|KXNFLREC-26NOV26KCBUF-KCXWORTHY1-3|Yes",
+  "12|KA|KXNFLREC-26NOV29NELAC-NEERARIDON82-3|Yes",
   "12|KA|KXNFLREC-26NOV29NOCIN-CINMGESICKI88-3|No",
   "12|KA|KXNFLREC-26NOV29NOCIN-NOCOLAVE12-6|Yes",
+  "12|KA|KXNFLREC-26NOV29SEASF-SEAABARNER88-4|Yes",
+  "12|KA|KXNFLREC-26NOV29SEASF-SEAJSMITHNJIGBA11-11|Yes",
+  "12|KA|KXNFLREC-26NOV29SEASF-SFCMCCAFFREY23-4|No",
+  "12|KA|KXNFLREC-26NOV29SEASF-SFCMCCAFFREY23-5|No",
   "12|KA|KXNFLREC-26NOV29TENJAC-JACBSTRANGE85-4|No",
   "12|KA|KXNFLREC-26NOV29TENJAC-JACJCAMERON19-3|No",
   "12|KA|KXNFLREC-26NOV29TENJAC-JACJCAMERON19-5|No",
+  "12|KA|KXNFLREC-26NOV29WASARI-ARITMCBRIDE85-5|No",
   "12|KA|KXNFLRECYDS-26NOV25GBLAR-LARDALLEN87-30|Yes",
   "12|KA|KXNFLRECYDS-26NOV25GBLAR-LARKWILLIAMS23-50|No",
   "12|KA|KXNFLRECYDS-26NOV25GBLAR-LARKWILLIAMS23-60|No",
@@ -860,12 +870,18 @@
   "12|KA|KXNFLRECYDS-26NOV29BALHOU-HOUMHARRISON18-30|No",
   "12|KA|KXNFLRECYDS-26NOV29BALHOU-HOUMHARRISON18-40|No",
   "12|KA|KXNFLRECYDS-26NOV29BALHOU-HOUMHARRISON18-50|No",
+  "12|KA|KXNFLRECYDS-26NOV29NELAC-NEERARIDON82-10|Yes",
   "12|KA|KXNFLRECYDS-26NOV29NOCIN-CINMGESICKI88-40|No",
   "12|KA|KXNFLRECYDS-26NOV29NOCIN-CINMGESICKI88-50|No",
   "12|KA|KXNFLRECYDS-26NOV29NOCIN-CINMGESICKI88-60|No",
   "12|KA|KXNFLRECYDS-26NOV29NOCIN-NOCOLAVE12-90|Yes",
   "12|KA|KXNFLRECYDS-26NOV29NOCIN-NODVELE14-40|Yes",
   "12|KA|KXNFLRECYDS-26NOV29NOCIN-NODVELE14-50|Yes",
+  "12|KA|KXNFLRECYDS-26NOV29SEASF-SEAABARNER88-25|Yes",
+  "12|KA|KXNFLRECYDS-26NOV29SEASF-SFCMCCAFFREY23-50|No",
+  "12|KA|KXNFLRECYDS-26NOV29SEASF-SFGKITTLE85-20|Yes",
+  "12|KA|KXNFLRECYDS-26NOV29SEASF-SFMEVANS5-25|Yes",
+  "12|KA|KXNFLRECYDS-26NOV29SEASF-SFMEVANS5-40|Yes",
   "12|KA|KXNFLRECYDS-26NOV29TENJAC-JACBSTRANGE85-40|No",
   "12|KA|KXNFLRECYDS-26NOV29TENJAC-JACBSTRANGE85-60|No",
   "12|KA|KXNFLRECYDS-26NOV29TENJAC-JACBTHOMAS7-30|No",
@@ -876,6 +892,10 @@
   "12|KA|KXNFLRECYDS-26NOV29TENJAC-JACJCAMERON19-60|No",
   "12|KA|KXNFLRECYDS-26NOV29TENJAC-JACJMEYERS3-50|No",
   "12|KA|KXNFLRECYDS-26NOV29TENJAC-JACJMEYERS3-60|No",
+  "12|KA|KXNFLRECYDS-26NOV29WASARI-ARISFEHOKO80-10|Yes",
+  "12|KA|KXNFLRECYDS-26NOV29WASARI-ARISFEHOKO80-70|No",
+  "12|KA|KXNFLRECYDS-26NOV29WASARI-WASTBURKS13-50|No",
+  "12|KA|KXNFLRECYDS-26NOV29WASARI-WASTBURKS13-60|No",
   "12|KA|KXNFLRSHYDS-26NOV25GBLAR-GBCBROOKS30-15|Yes",
   "12|KA|KXNFLRSHYDS-26NOV25GBLAR-GBCBROOKS30-20|Yes",
   "12|KA|KXNFLRSHYDS-26NOV26CHIDET-DETJGIBBS0-70|No",
@@ -887,6 +907,23 @@
   "12|KA|KXNFLRSHYDS-26NOV26PHIDAL-DALDPRESCOTT4-40|No",
   "12|KA|KXNFLRSHYDS-26NOV26PHIDAL-PHIWSHIPLEY28-25|Yes",
   "12|KA|KXNFLRSHYDS-26NOV26PHIDAL-PHIWSHIPLEY28-30|Yes",
+  "12|KA|KXNFLRSHYDS-26NOV29NELAC-LACKVIDAL28-10|Yes",
+  "12|KA|KXNFLRSHYDS-26NOV29NELAC-NECKINER9-15|Yes",
+  "12|KA|KXNFLRSHYDS-26NOV29NELAC-NECKINER9-30|Yes",
+  "12|KA|KXNFLRSHYDS-26NOV29NELAC-NECKINER9-40|Yes",
+  "12|KA|KXNFLRSHYDS-26NOV29SEASF-SEAJPRICE8-25|Yes",
+  "12|KA|KXNFLRSHYDS-26NOV29SEASF-SEAJPRICE8-40|Yes",
+  "12|KA|KXNFLRSHYDS-26NOV29SEASF-SEASDARNOLD14-15|Yes",
+  "12|KA|KXNFLRSHYDS-26NOV29SEASF-SEASDARNOLD14-20|Yes",
+  "12|KA|KXNFLRSHYDS-26NOV29SEASF-SEAZCHARBONNET26-30|Yes",
+  "12|KA|KXNFLRSHYDS-26NOV29SEASF-SEAZCHARBONNET26-70|Yes",
+  "12|KA|KXNFLRSHYDS-26NOV29SEASF-SEAZCHARBONNET26-80|Yes",
+  "12|KA|KXNFLRSHYDS-26NOV29WASARI-ARIJJOHNSON11-25|No",
+  "12|KA|KXNFLRSHYDS-26NOV29WASARI-ARITALLGEIER22-15|Yes",
+  "12|KA|KXNFLRSHYDS-26NOV29WASARI-ARITALLGEIER22-40|Yes",
+  "12|KA|KXNFLRSHYDS-26NOV29WASARI-ARITALLGEIER22-50|Yes",
+  "12|KA|KXNFLRSHYDS-26NOV29WASARI-WASAEKELER30-40|Yes",
+  "12|KA|KXNFLRSHYDS-26NOV29WASARI-WASJDANIELS5-15|Yes",
   "12|KA|KXNFLTOTAL-26NOV25GBLAR-46|Yes",
   "12|KA|KXNFLTOTAL-26NOV26KCBUF-42|Yes",
   "12|KA|KXNFLTOTAL-26NOV26KCBUF-45|Yes",
@@ -1288,6 +1325,12 @@
    "u": -1,
    "win": false
   },
+  "KXNFLPASSTDS-26NOV29NELAC-NETDEVITO16-1|No": {
+   "actual": 2,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
   "KXNFLPASSTDS-26NOV29NYGIND-INDARICHARDSON5-1|No": {
    "actual": 0,
    "kind": "player",
@@ -1299,6 +1342,12 @@
    "kind": "player",
    "u": 1.703,
    "win": true
+  },
+  "KXNFLPASSTDS-26NOV29WASARI-ARIJJOHNSON11-2|Yes": {
+   "actual": 1,
+   "kind": "player",
+   "u": -1,
+   "win": false
   },
   "KXNFLPASSYDS-26NOV22MINSF-MINKCOUSINS8-250|No": {
    "actual": 235,
@@ -1380,6 +1429,12 @@
   },
   "KXNFLPASSYDS-26NOV29BALHOU-HOUCSTROUD7-375|Yes": {
    "actual": 346,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLPASSYDS-26NOV29NELAC-NETDEVITO16-200|Yes": {
+   "actual": 188,
    "kind": "player",
    "u": -1,
    "win": false
@@ -1498,6 +1553,18 @@
    "u": -1,
    "win": false
   },
+  "KXNFLREC-26NOV29NELAC-NEERARIDON82-3|Yes": {
+   "actual": 3,
+   "kind": "player",
+   "u": 1.222,
+   "win": true
+  },
+  "KXNFLREC-26NOV29NELAC-NEMHOLLINS13-4|Yes": {
+   "actual": 3,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
   "KXNFLREC-26NOV29NOCIN-CINMGESICKI88-3|No": {
    "actual": 1,
    "kind": "player",
@@ -1526,6 +1593,42 @@
    "actual": 7,
    "kind": "player",
    "u": 2.226,
+   "win": true
+  },
+  "KXNFLREC-26NOV29SEASF-SEAABARNER88-5|Yes": {
+   "actual": 4,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLREC-26NOV29SEASF-SFCMCCAFFREY23-4|No": {
+   "actual": 5,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLREC-26NOV29SEASF-SFDSAMUEL19-6|No": {
+   "actual": 6,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLREC-26NOV29SEASF-SFKALLEN10-2|No": {
+   "actual": 2,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLREC-26NOV29WASARI-ARITMCBRIDE85-6|No": {
+   "actual": 6,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLREC-26NOV29WASARI-WASAWILLIAMS14-5|No": {
+   "actual": 4,
+   "kind": "player",
+   "u": 0.923,
    "win": true
   },
   "KXNFLRECYDS-26NOV22MINSF-MINJJEFFERSON18-60|No": {
@@ -1678,6 +1781,24 @@
    "u": -1,
    "win": false
   },
+  "KXNFLRECYDS-26NOV29SEASF-SFCMCCAFFREY23-15|No": {
+   "actual": 26,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLRECYDS-26NOV29SEASF-SFDSAMUEL19-80|No": {
+   "actual": 87,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLRECYDS-26NOV29SEASF-SFKALLEN10-10|No": {
+   "actual": 13,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
   "KXNFLRECYDS-26NOV29TENJAC-JACBSTRANGE85-60|No": {
    "actual": 58,
    "kind": "player",
@@ -1695,6 +1816,18 @@
    "kind": "player",
    "u": -1,
    "win": false
+  },
+  "KXNFLRECYDS-26NOV29WASARI-ARITMCBRIDE85-40|No": {
+   "actual": 67,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLRECYDS-26NOV29WASARI-WASAWILLIAMS14-40|No": {
+   "actual": 32,
+   "kind": "player",
+   "u": 3.0,
+   "win": true
   },
   "KXNFLRSHYDS-26NOV22MINSF-MINAJONES33-30|No": {
    "actual": 30,
@@ -1834,6 +1967,18 @@
    "u": -1,
    "win": false
   },
+  "KXNFLRSHYDS-26NOV29NELAC-LACKVIDAL28-40|Yes": {
+   "actual": 19,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLRSHYDS-26NOV29NELAC-LACOHAMPTON8-140|Yes": {
+   "actual": 100,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
   "KXNFLRSHYDS-26NOV29NOCIN-CINCBROWN30-15|No": {
    "actual": 27,
    "kind": "player",
@@ -1882,6 +2027,24 @@
    "u": 1.128,
    "win": true
   },
+  "KXNFLRSHYDS-26NOV29SEASF-SEASDARNOLD14-10|Yes": {
+   "actual": 26,
+   "kind": "player",
+   "u": 1.857,
+   "win": true
+  },
+  "KXNFLRSHYDS-26NOV29SEASF-SEAZCHARBONNET26-40|Yes": {
+   "actual": 58,
+   "kind": "player",
+   "u": 3.167,
+   "win": true
+  },
+  "KXNFLRSHYDS-26NOV29SEASF-SFDSAMUEL19-40|Yes": {
+   "actual": 22,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
   "KXNFLRSHYDS-26NOV29TENJAC-JACTLAWRENCE16-5|Yes": {
    "actual": 1,
    "kind": "player",
@@ -1899,6 +2062,24 @@
    "kind": "player",
    "u": -1,
    "win": false
+  },
+  "KXNFLRSHYDS-26NOV29WASARI-ARITALLGEIER22-95|Yes": {
+   "actual": 83,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLRSHYDS-26NOV29WASARI-WASAEKELER30-40|Yes": {
+   "actual": 30,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLRSHYDS-26NOV29WASARI-WASJCROSKEYMERRITT22-40|No": {
+   "actual": 14,
+   "kind": "player",
+   "u": 2.448,
+   "win": true
   },
   "KXNFLSPREAD-26NOV22MINSF-SF8|Yes": {
    "actual": "10.0-35.0",
@@ -2094,9 +2275,9 @@
   }
  },
  "live_rec": {
-  "l": 93,
-  "u": 17.695,
-  "w": 57
+  "l": 111,
+  "u": 12.312,
+  "w": 63
  },
  "msgs": [
   {
@@ -3418,6 +3599,46 @@
    "at": "2026-11-30T03:28:40.214103+00:00",
    "ch": "RECEIPTS",
    "id": "1576802115538518129"
+  },
+  {
+   "at": "2026-11-30T04:05:54.398343+00:00",
+   "ch": "RESULTS",
+   "id": "1576811487249301605"
+  },
+  {
+   "at": "2026-11-30T04:05:55.296625+00:00",
+   "ch": "RESULTS",
+   "id": "1576811490877382707"
+  },
+  {
+   "at": "2026-11-30T04:05:56.207561+00:00",
+   "ch": "RESULTS",
+   "id": "1576811494350389382"
+  },
+  {
+   "at": "2026-11-30T04:05:57.073607+00:00",
+   "ch": "RESULTS",
+   "id": "1576811498364207195"
+  },
+  {
+   "at": "2026-11-30T04:05:57.901716+00:00",
+   "ch": "RESULTS",
+   "id": "1576811501807866018"
+  },
+  {
+   "at": "2026-11-30T04:05:58.873328+00:00",
+   "ch": "RESULTS",
+   "id": "1576811505884733602"
+  },
+  {
+   "at": "2026-11-30T04:05:59.830073+00:00",
+   "ch": "RESULTS",
+   "id": "1576811509399560194"
+  },
+  {
+   "at": "2026-11-30T04:06:00.700239+00:00",
+   "ch": "RESULTS",
+   "id": "1576811513518231633"
   }
  ],
  "parlay_days": {
@@ -3429,9 +3650,9 @@
   "2026-11-29": "2026-11-29T16:28:27.959635+00:00"
  },
  "parlay_rec": {
-  "l": 0,
-  "u": 2.488,
-  "w": 5
+  "l": 1,
+  "u": 2.362,
+  "w": 7
  },
  "parlays": [
   {
@@ -3578,12 +3799,14 @@
    "at": "2026-11-29T16:28:27.959635+00:00",
    "day": "2026-11-29",
    "fair": -249,
+   "graded_at": "2026-11-30T04:05:54.163054+00:00",
    "legs": [
     {
+     "actual": 19,
      "kick": "2026-11-29T21:05:00Z",
      "label": "Kimani Vidal Over 7.5 rush yds",
      "p": 85.2,
-     "res": null,
+     "res": true,
      "type": "prop"
     },
     {
@@ -3596,18 +3819,22 @@
     }
    ],
    "p": 71.4,
+   "result": "win",
+   "u": 0.402,
    "week": "12"
   },
   {
    "at": "2026-11-29T16:28:27.959635+00:00",
    "day": "2026-11-29",
    "fair": -212,
+   "graded_at": "2026-11-30T04:05:54.163054+00:00",
    "legs": [
     {
+     "actual": 19,
      "kick": "2026-11-29T21:05:00Z",
      "label": "Kimani Vidal Over 9.5 rush yds",
      "p": 81.1,
-     "res": null,
+     "res": true,
      "type": "prop"
     },
     {
@@ -3620,18 +3847,22 @@
     }
    ],
    "p": 67.9,
+   "result": "win",
+   "u": 0.472,
    "week": "12"
   },
   {
    "at": "2026-11-29T16:28:27.959635+00:00",
    "day": "2026-11-29",
    "fair": -106,
+   "graded_at": "2026-11-30T04:05:54.163054+00:00",
    "legs": [
     {
+     "actual": 19,
      "kick": "2026-11-29T21:05:00Z",
      "label": "Kimani Vidal Over 7.5 rush yds",
      "p": 85.2,
-     "res": null,
+     "res": true,
      "type": "prop"
     },
     {
@@ -3643,14 +3874,17 @@
      "type": "prop"
     },
     {
+     "actual": 66,
      "kick": "2026-11-29T21:25:00Z",
      "label": "Josh Johnson Over 124.5 pass yds",
      "p": 78.4,
-     "res": null,
+     "res": false,
      "type": "prop"
     }
    ],
    "p": 51.5,
+   "result": "loss",
+   "u": -1,
    "week": "12"
   }
  ],
@@ -4020,11 +4254,15 @@
    "week": "11"
   },
   "Josh Johnson|Pass yds": {
+   "actual": 66,
    "at": "2026-11-29T19:51:07.639146+00:00",
    "ch": "best",
+   "graded_at": "2026-11-30T04:05:54.163054+00:00",
    "kick": "2026-11-29T21:25:00Z",
    "price": -111,
+   "result": "loss",
    "text": "Josh Johnson Over 162.5 pass yds",
+   "u": -1,
    "units": 1,
    "week": "12"
   },
@@ -4794,11 +5032,15 @@
    "week": "12"
   },
   "Kaelon Black|Rush yds": {
+   "actual": 6,
    "at": "2026-11-29T19:51:07.639146+00:00",
    "ch": "best",
+   "graded_at": "2026-11-30T04:05:54.163054+00:00",
    "kick": "2026-11-29T21:25:00Z",
    "price": -107,
+   "result": "loss",
    "text": "Kaelon Black Over 19.5 rush yds",
+   "u": -1,
    "units": 1,
    "week": "12"
   },
@@ -4817,20 +5059,28 @@
    "week": "11"
   },
   "Kimani Vidal|Rush yds": {
+   "actual": 19,
    "at": "2026-11-29T19:31:14.940000+00:00",
    "ch": "best",
+   "graded_at": "2026-11-30T04:05:54.163054+00:00",
    "kick": "2026-11-29T21:05:00Z",
    "price": -114,
+   "result": "loss",
    "text": "Kimani Vidal Over 19.5 rush yds",
+   "u": -1,
    "units": 1,
    "week": "12"
   },
   "Mike Evans|Catches": {
+   "actual": 2,
    "at": "2026-11-29T19:51:07.639146+00:00",
    "ch": "best",
+   "graded_at": "2026-11-30T04:05:54.163054+00:00",
    "kick": "2026-11-29T21:25:00Z",
    "price": -132,
+   "result": "win",
    "text": "Mike Evans Under 4.5 catches",
+   "u": 0.758,
    "units": 1,
    "week": "12"
   },
@@ -4849,20 +5099,28 @@
    "week": "11"
   },
   "Rhamondre Stevenson|Carries": {
+   "actual": 18,
    "at": "2026-11-29T19:31:14.940000+00:00",
    "ch": "best",
+   "graded_at": "2026-11-30T04:05:54.163054+00:00",
    "kick": "2026-11-29T21:05:00Z",
    "price": -132,
+   "result": "loss",
    "text": "Rhamondre Stevenson Under 13.5 carries",
+   "u": -1,
    "units": 1,
    "week": "12"
   },
   "Tommy DeVito|Pass yds": {
+   "actual": 188,
    "at": "2026-11-29T19:31:14.940000+00:00",
    "ch": "best",
+   "graded_at": "2026-11-30T04:05:54.163054+00:00",
    "kick": "2026-11-29T21:05:00Z",
    "price": -114,
+   "result": "win",
    "text": "Tommy DeVito Over 175.5 pass yds",
+   "u": 0.877,
    "units": 1,
    "week": "12"
   },
@@ -4965,11 +5223,15 @@
    "week": "11"
   },
   "Zach Charbonnet|Carries": {
+   "actual": 15,
    "at": "2026-11-29T19:51:07.639146+00:00",
    "ch": "best",
+   "graded_at": "2026-11-30T04:05:54.163054+00:00",
    "kick": "2026-11-29T21:25:00Z",
    "price": -126,
+   "result": "win",
    "text": "Zach Charbonnet Under 15.5 carries",
+   "u": 0.397,
    "units": 0.5,
    "week": "12"
   }
@@ -5694,10 +5956,10 @@
   "Zonovan Knight|Catches"
  ],
  "record": {
-  "l": 13,
+  "l": 17,
   "p": 0,
-  "u": 3.871,
-  "w": 16
+  "u": 1.903,
+  "w": 19
  },
  "record_by": {
   "best": {
@@ -5725,6 +5987,8 @@
   "2026-11-26T21:30:00Z": "2026-11-27T06:03:44.324354+00:00",
   "2026-11-27T01:20:00Z": "2026-11-27T06:03:44.324354+00:00",
   "2026-11-27T20:00:00Z": "2026-11-29T07:30:01.213130+00:00",
-  "2026-11-29T18:00:00Z": "2026-11-29T22:11:22.933330+00:00"
+  "2026-11-29T18:00:00Z": "2026-11-29T22:11:22.933330+00:00",
+  "2026-11-29T21:05:00Z": "2026-11-30T04:05:54.163054+00:00",
+  "2026-11-29T21:25:00Z": "2026-11-30T04:05:54.163054+00:00"
  }
 }
