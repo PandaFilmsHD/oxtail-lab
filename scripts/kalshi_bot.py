@@ -38,6 +38,7 @@ RULES = {
     "max_spread": 3,          # cents between bid and ask; wider = thin market, skip
     "min_lead_min": 20,       # only pregame: kickoff at least this many minutes away
     "max_lead_hours": 36,     # and not more than this far out (lines still move a lot)
+    "angle_lead_hours": 48,   # wind unders: buy 24-48h out (Kalshi 2025-26: the under gets ~1c pricier each day toward kickoff)
     "cancel_before_kick_min": 5,
     "alert": True,            # @ Alex in #kalshi + phone push for every pick, with the most to pay, so he can place it himself
     "discord_user_id": "",    # Alex's numeric Discord ID (Developer Mode > right-click name > Copy User ID); blank = no @
@@ -200,15 +201,18 @@ def main():
     placed_today = sum(o["risk"] for o in S["orders"] if o["day"] == today)
     picks = (load(PICKS, {}) or {}).get("kalshi", {}).get("buys") or []
     done = {(o["ticker"], o["side"]) for o in S["orders"]}
-    per_game, per_pg = {}, {}
+    per_game, per_pg, tot_game = {}, {}, set()
+    istot = lambda lab: " over " in (lab or "") or " under " in (lab or "")
     for o in S["orders"]:
         if o.get("kick", "") > now.isoformat():
             per_game[o["game"]] = per_game.get(o["game"], 0) + 1
+            if istot(o.get("label")):
+                tot_game.add(o["game"])
             pg = (o.get("player"), o["game"])
             per_pg[pg] = per_pg.get(pg, 0) + 1
 
     new, alerts = [], []
-    # weather / SNF-MNF under angles go first: backtested on Kalshi they're +10% the day before but fade to ~+5% by kickoff,
+    # wind/rain under angles go first: one bet per game, +8% at the line / +13% one rung above, best 24-48h out,
     # so they shouldn't wait behind props for the daily budget
     for x in sorted(picks, key=lambda x: (not x.get("angle"), -(x.get("edge") or 0))):
         why = None
@@ -217,7 +221,8 @@ def main():
         game, player = x.get("game", "?"), x.get("player")
         if (x["ticker"], x["side"]) in done: why = "already ordered"
         elif lead < R["min_lead_min"]: why = "too close to kickoff"
-        elif lead > R["max_lead_hours"] * 60: why = "too far out"
+        elif lead > (R.get("angle_lead_hours", 48) if x.get("angle") else R["max_lead_hours"]) * 60: why = "too far out"
+        elif istot(x.get("label")) and game in tot_game: why = "already have a total in this game"   # one rung per game: stacking the ladder isn't extra edge
         elif any(SKIP_NEWS.search(n or "") for n in x.get("news") or []): why = "injury news"
         elif per_game.get(game, 0) >= R["max_per_game"]: why = "game limit"
         elif player and per_pg.get((player, game), 0) >= R["max_per_player_game"]: why = "player limit"
@@ -297,6 +302,8 @@ def main():
             save(S, dry)     # save after every order so a crash later in the run can't cause a repeat
         placed_today += risk
         per_game[game] = per_game.get(game, 0) + 1
+        if istot(x.get("label")):
+            tot_game.add(game)
         if player:
             per_pg[(player, game)] = per_pg.get((player, game), 0) + 1
 

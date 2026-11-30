@@ -558,6 +558,9 @@ def main():
                     lines[t_]["wind"] = wx["wind"]; lines[t_]["temp"] = wx["temp"]
         roof = "dome" if h in ROOF else (L.get("roof") or "outdoors")
         shift, angles = total_shift(wx, roof, L.get("wd"), L.get("gt"))   # wind tiers, rain, SNF/MNF (backtested vs closing lines)
+        # Nov 30 2026 Kalshi check (one bet per game): wind/rain unders +8% at the line, SNF/MNF-only -9% (and 48% unders 2006-15).
+        # SNF/MNF still nudges the sims but no longer makes a play or a Kalshi "angle" buy on its own.
+        wx_angles = [t for t in angles if not t.startswith("SNF/MNF")]
         m_shift, s_angles = spread_shift(cur, spr)                            # weeks 1-4 dogs
         nv2 = lambda x_, y_: imp_p(x_ or -110) / (imp_p(x_ or -110) + imp_p(y_ or -110))
         mar, totl = sample_game(spr, tot, resid, pool, rng, N, t_shift=shift, m_shift=m_shift,
@@ -587,7 +590,7 @@ def main():
                 continue
             pm = imp(dflt) / (imp(dflt) + imp(other))   # the market's chance with the vig taken out (what Kalshi/Polymarket trade near)
             edge = p - pm
-            if edge >= MIN_EDGE and ((side == "tot" and angles) or (side == "spr" and s_angles)):   # only the angles that held up in the backtest create game plays
+            if edge >= MIN_EDGE and ((side == "tot" and wx_angles) or (side == "spr" and s_angles)):   # only the angles that held up in the backtest create game plays
                 plays.append({"why": [f"📐 {t}" for t in angles + s_angles] + [f"🎲 With that shift the sims give {label} {round(100 * p)}% vs the market's {round(100 * pm)}%."], "pick": label, "p": round(100 * p, 1), "p_mkt": round(100 * pm, 1), "edge": round(100 * edge, 1), "max_c": int(100 * p - 2), "kind": side})
         auto = []   # every-bet tracker: on each market, the side the sims like more than DraftKings' no-vig number, at DK's own number and price
         dkb = gdk.get(h, {})
@@ -640,13 +643,14 @@ def main():
         if kg and kg.get("away") == a:
             gwhy = [f"📊 Market: {h} {-spr:+g}, total {tot:g}. Our sims start from that line, because over 10 seasons nothing beat the closing line on its own."] + [f"📐 {t}" for t in angles + s_angles] + \
                    [f"🎲 50,000 sims: {h} wins {round(100 * p_home_win)}%, average score {a} {np.mean(ap):.1f} to {h} {np.mean(hp):.1f}."]
+            ang_tick = min((q_ for q_ in kg.get("total", []) if q_.get("strike") is not None), key=lambda q_: abs(q_["strike"] - (tot + 3)), default={}).get("ticker")
             def kadd(lab, pk_, c_, tick, kind, side="Yes"):
                 if c_ and 0.03 <= c_ <= 0.97:
                     KBUY.append({"why": gwhy + [f"💸 Kalshi: this share costs {round(100 * c_)}¢ plus about {round(100 * kfee(c_), 1)}¢ fee. Our sims say {round(100 * pk_)}%." + ("" if (angles or s_angles) else " No weather or schedule angle here, so this edge is Kalshi's price drifting from the sportsbooks' consensus.")], "label": lab, "side": side, "p": round(100 * pk_, 1), "cost": round(100 * c_), "fee": round(100 * kfee(c_), 1), "ev": round(100 * kbuy(pk_, c_), 1),
                                  "edge": round(100 * (pk_ - c_), 1), "kick": k_, "ticker": tick, "type": "game", "kind": kind, "home": h, "away": a, "game": "-".join(sorted((h, a))),
-                                 "angle": bool(angles) if kind.startswith("total") else bool(s_angles)})   # total angles (weather, SNF/MNF) only count for totals
-                if angles and kind.startswith("total") and "under" in str(KBUY[-1].get("label", "")).lower():
-                    KBUY[-1]["why"] = list(KBUY[-1].get("why") or []) + ["⏰ Bet this early. On Kalshi (2025 to now) these unders made about +10% bought the day before, but only about +5% at kickoff, because the price catches up to the forecast."]
+                                 "angle": (bool(wx_angles) and tick == ang_tick and side == "No") if kind.startswith("total") else bool(s_angles)})   # weather angle: only the one under rung ~3 pts above the total
+                if wx_angles and kind.startswith("total") and tick == ang_tick and side == "No":
+                    KBUY[-1]["why"] = list(KBUY[-1].get("why") or []) + ["⏰ Bet this early, one per game. On Kalshi (2025 to now) wind unders made about +8% at the main line and about +13% on this rung (about 3 pts above the total, ~60¢), bought 24 to 48h out. Only +7 to 11% at kickoff because the price catches up to the forecast."]
             for tm_, q_ in kg.get("ml", {}).items():
                 pw = float(np.mean(mar > 0) + 0.5 * np.mean(mar == 0)) if tm_ == h else float(np.mean(mar < 0) + 0.5 * np.mean(mar == 0))
                 kadd(f"{tm_} to win", pw, q_.get("ask"), q_.get("ticker"), "ml")
