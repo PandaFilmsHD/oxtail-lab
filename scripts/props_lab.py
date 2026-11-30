@@ -925,7 +925,7 @@ def main():
                             n_ = int(round(sk_ + 0.5))
                             KBUY.append({"label": f"{nm} {n_}+ {label.lower()}" if side_k == "Yes" else f"{nm} under {n_} {label.lower()}", "side": side_k, "p": round(100 * pk_, 1),
                                          "cost": round(100 * c_), "fee": round(100 * kfee(c_), 1), "ev": round(100 * ev_k, 1), "edge": round(100 * (pk_ - c_), 1), "kick": k_,
-                                         "ticker": q_.get("ticker"), "type": "prop", "player": nm, "team": tm, "market": label, "strike": sk_, "spread": round(100 * ((q_.get("ask") or 0) - (q_.get("bid") or 0))) if q_.get("bid") else None,
+                                         "ticker": q_.get("ticker"), "type": "prop", "player": nm, "team": tm, "market": label, "strike": sk_, "bid": q_.get("bid"), "vol": q_.get("vol"), "spread": round(100 * ((q_.get("ask") or 0) - (q_.get("bid") or 0))) if q_.get("bid") else None,
                                          "game": "-".join(sorted((tm, lines[tm]["opp"]))), "news": why_news,
                                          "why": whyp + [f"💸 Kalshi: a {side_k} share costs {round(100 * c_)}¢ plus about {round(100 * kfee(c_), 1)}¢ fee. Our sims say it hits {round(100 * pk_)}%, so it's worth about {round(100 * pk_)}¢."]})
                 if not big_gap and st != "td":
@@ -1248,7 +1248,7 @@ def main():
     PK = load(D / "props_picks.json", {}) or {}
     wk = PK.setdefault(cur, {})
     live = {f"{x['player']}|{x['market']}" for x in props if x["grade"]}
-    for k_old in [k for k, v in wk.items() if not k.startswith(("G|", "GA|", "PA|")) and k not in live and not v.get("graded") and v.get("kick") and v["kick"] > now.isoformat()]:
+    for k_old in [k for k, v in wk.items() if not k.startswith(("G|", "GA|", "PA|", "PP|")) and k not in live and not v.get("graded") and v.get("kick") and v["kick"] > now.isoformat()]:
         del wk[k_old]
     for x in props:
         if x["grade"]:
@@ -1316,6 +1316,35 @@ def main():
         kk = f"KA|{x['ticker']}|{x['side']}"
         if kk not in wk and x.get("kick") and x["kick"] > now.isoformat():
             wk[kk] = {k: x.get(k) for k in ("label", "side", "p", "p_raw", "cal", "angle", "cost", "fee", "ev", "edge", "kick", "type", "kind", "player", "team", "market", "strike", "home", "away")} | {"kal": True, "at": now.isoformat()}
+    # ---- paper tests (Nov 30 2026 research pass): logged at real prices, graded weekly, never posted or bet ----
+    # yes_band: yards props, buy YES at 25-40c near kickoff (2025 +11.5% / 2026 +11.5%, no model; 2025 profit came from thin markets)
+    # rush_spot: rush yds with a 3+ point model edge when the player's last game was under half the line, or he's new (under 8 games)
+    #            (2025 weeks 12-22: +19% on 322 bets; not yet checked on 2026)
+    UP = {key(v["name"]): v for v in (U.get("players") or {}).values()}
+    pp_best = {}
+    for x in sorted(KBUY, key=lambda x: -((x.get("p_raw") or x.get("p") or 0) - x.get("cost", 0))):
+        if x.get("type") != "prop" or not x.get("kick") or not x.get("ticker"):
+            continue
+        mins = (datetime.datetime.fromisoformat(x["kick"].replace("Z", "+00:00")) - now).total_seconds() / 60
+        c_, b_ = x["cost"] / 100, x.get("bid")
+        strat = None
+        if (x["side"] == "Yes" and x.get("market") in ("Rec yds", "Rush yds") and 0.25 <= c_ <= 0.40 and b_ and c_ - b_ <= 0.03
+                and (x.get("vol") or 0) >= 100 and 20 <= mins <= 60):
+            strat = "yes_band"
+        elif x.get("market") == "Rush yds" and 20 <= mins <= 36 * 60 and (x.get("p_raw") or x["p"]) - x["cost"] >= 3:
+            pu = UP.get(key(x.get("player"))) or {}
+            wks = [w_ for w_ in pu.get("weeks", []) if w_.get("w") is not None and str(w_["w"]) != str(cur)]
+            last = (wks[-1].get("rushyd") or 0) if wks else None
+            if (last is not None and last < 0.5 * (x.get("strike") or 0)) or len(wks) < 8:
+                strat = "rush_spot"
+        if strat:
+            kk = f"PP|{strat}|{x['ticker']}|{x['side']}"
+            one = (strat, x.get("player"), x.get("market"))      # one rung per player per test (best edge first)
+            if one in pp_best or any(k_.startswith(f"PP|{strat}|") and v_.get("player") == x.get("player") and v_.get("market") == x.get("market") for k_, v_ in wk.items()):
+                continue
+            pp_best[one] = kk
+            if kk not in wk:
+                wk[kk] = {k: x.get(k) for k in ("label", "side", "p", "p_raw", "cost", "fee", "edge", "kick", "type", "kind", "player", "team", "market", "strike", "vol")} | {"strat": strat, "paper": True, "at": now.isoformat()}
     stat_by = {}
     for v in (U.get("players") or {}).values():
         for w in v.get("weeks", []):
@@ -1374,7 +1403,7 @@ def main():
                 s["cn"] += 1; s["cs"] += x["clv"]["ev"] / 100; s["cq"] += (x["clv"]["ev"] / 100) ** 2
     for w_, picks in PK.items():
         for k, x in picks.items():
-            if k.startswith("KA|"):   # Kalshi buys: grade from final scores / box scores, profit at the real share price
+            if k.startswith(("KA|", "PP|")):   # Kalshi buys (and paper tests): grade from final scores / box scores, profit at the real share price
                 if x.get("result") is None:
                     if x["type"] == "game":
                         Lh = (U.get("lines") or {}).get(w_, {}).get(x["home"], {}); La = (U.get("lines") or {}).get(w_, {}).get(x["away"], {})
@@ -1404,6 +1433,10 @@ def main():
                         x["actual"] = stv; x["result"] = (stv > x["strike"]) == (x["side"] == "Yes"); x["graded"] = True
                 if x.get("graded") and x.get("result") is not None:
                     c_ = (x["cost"] + x["fee"]) / 100
+                    if k.startswith("PP|"):
+                        r_ = rec.setdefault("paper", {}).setdefault(x.get("strat", "?"), [0, 0, 0.0])
+                        r_[0 if x["result"] else 1] += 1; r_[2] += (1 / c_ - 1) if x["result"] else -1
+                        continue
                     rec["kalshi"][0 if x["result"] else 1] += 1; rec["kalshi"][2] += (1 / c_ - 1) if x["result"] else -1
                 continue
             if x.get("result") is None:
@@ -1480,7 +1513,7 @@ def main():
             kal_bets.append({"week": w_, "label": x.get("label"), "cost": x.get("cost"), "fee": x.get("fee"), "p": x.get("p"), "p_raw": x.get("p_raw"), "edge": x.get("edge"),
                              "ev": x.get("ev"), "kick": x.get("kick"), "type": x.get("type"), "actual": x.get("actual"), "status": st, "u": round(u_, 3)})
     kal_bets.sort(key=lambda b: (b["kick"] or "", b["label"] or ""))
-    graded = [dict(x, week=w_) for w_, pk in PK.items() for k, x in pk.items() if x.get("graded") and not x.get("auto")]
+    graded = [dict(x, week=w_) for w_, pk in PK.items() for k, x in pk.items() if x.get("graded") and not x.get("auto") and not k.startswith("PP|")]
     rec["auto_open"] = {"games": sum(1 for k, x in wk.items() if k.startswith("GA|") and x.get("tier") == "bet" and not x.get("graded")),
                         "props": sum(1 for k, x in wk.items() if k.startswith("PA|") and x.get("tier") == "bet" and not x.get("graded"))}
     def summ(s):
