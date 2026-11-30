@@ -16,7 +16,7 @@ permissions:
 jobs:
   discord:
     concurrency:
-      group: update
+      group: discord
       cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 10

@@ -63,11 +63,13 @@ jobs:
           git add docs/data data docs/push_key.txt 2>/dev/null || git add docs/data data
           git diff --cached --quiet || git commit -m "Update odds $(date -u +'%Y-%m-%d %H:%M') UTC"
           # if someone pushed code meanwhile, replay our results on top (keep our data files) so alert memory is never lost
+          pushed=no
           for i in 1 2 3 4 5; do
-            git push && break
+            git push && { pushed=yes; break; }
             git fetch origin main && git rebase -X theirs origin/main || { git rebase --abort; git pull --no-rebase -X ours origin main --no-edit; }
             sleep $((i * 3))
           done
+          [ "$pushed" = yes ] || echo "::error::Could not push the new data after 5 tries (site and alert memory not updated this run)"
       - name: Kalshi bot (demo) on the fresh picks
         # workflow_run doesn't fire for runs that another workflow started, so start the bot from here
         if: always()

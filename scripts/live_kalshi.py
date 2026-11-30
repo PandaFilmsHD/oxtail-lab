@@ -13,6 +13,7 @@ Run: python scripts/live_kalshi.py            (loop, until games end)
      python scripts/live_kalshi.py --should-run (prints yes when a game is on or about to start)
      python scripts/live_kalshi.py --dry        (one pass, print what it would flag, no posting)
 """
+from zoneinfo import ZoneInfo
 import datetime, json, math, os, re, subprocess, sys, time
 from pathlib import Path
 import requests
@@ -227,7 +228,7 @@ def scan(PL, seen, per_game, dry=False):
     print(f"{nowu():%H:%M:%S} live games {[g['short'] for g in games]} · kalshi markets {len(mk)} · with projections {sum(1 for x in mk if x['player'] and NK(x['player']) in proj)}")
     picks = []
     stamp = lambda: nowu().isoformat(timespec="seconds")
-    today_pt = lambda: nowu().astimezone(datetime.timezone(datetime.timedelta(hours=-8))).strftime("%Y-%m-%d")
+    today_pt = lambda: nowu().astimezone(ZoneInfo('America/Los_Angeles')).strftime("%Y-%m-%d")
     for g in games:
         f = frac_left(g); F_LEFT = max(f, 1e-3)
         mar = g["hs"] - g["as"]
@@ -359,6 +360,7 @@ def save(picks):
         if r.returncode == 0:
             return
         time.sleep(5 * (i + 1))
+    print("::warning::live bets could not be pushed (will retry next save)")
 
 
 def load_pl():
@@ -385,7 +387,7 @@ def run():
     t0, PL, loaded = time.time(), load_pl(), time.time()
     seen, per_game, buf, last_save, idle = set(), {}, [], time.time(), 0
     for x in (json.loads((D / "live_bets.json").read_text()) if (D / "live_bets.json").exists() else []):
-        if x.get("date") == nowu().astimezone(datetime.timezone(datetime.timedelta(hours=-8))).strftime("%Y-%m-%d"):
+        if x.get("date") == nowu().astimezone(ZoneInfo('America/Los_Angeles')).strftime("%Y-%m-%d"):
             seen.add(f"{x['ticker']}|{x['side']}")
             per_game[x.get("game", "")] = per_game.get(x.get("game", ""), 0)
     while time.time() - t0 < 5.6 * 3600:

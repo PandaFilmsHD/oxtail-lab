@@ -14,7 +14,8 @@ Run:  python scripts/kalshi_bot.py          (places orders)
 
 Rules live in RULES below and can be overridden in config.json under "bot". Set "enabled": false there to shut it off.
 """
-import base64, datetime as dt, json, math, os, pathlib, re, sys, time, uuid
+import base64, datetime as dt, hashlib, json, math, os, pathlib, re, sys, time, uuid
+from zoneinfo import ZoneInfo
 import requests
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
@@ -46,7 +47,7 @@ RULES = {
 SKIP_NEWS = re.compile(r"question|doubt|game.?time|limited|inactive|\bQ\b", re.I)
 HOSTS = {"demo": "https://demo-api.kalshi.co", "live": "https://api.elections.kalshi.com"}
 PREFIX = "/trade-api/v2"
-PT = dt.timezone(dt.timedelta(hours=-8))
+PT = ZoneInfo("America/Los_Angeles")   # handles daylight time
 
 
 def load(p, d):
@@ -112,11 +113,11 @@ class Kalshi:
             raise RuntimeError(f"GET live /markets/{ticker} -> {r.status_code}")
         return r.json().get("market")
 
-    def buy(self, ticker, side, count, price_c, expire_s, post_only=True):
+    def buy(self, ticker, side, count, price_c, expire_s, post_only=True, coid=None):
         """side 'Yes' -> bid YES at price. side 'No' -> ask YES at (100 - price), which is buying NO at price."""
         yes_side = "bid" if side == "Yes" else "ask"
         yes_price = price_c if side == "Yes" else 100 - price_c
-        body = {"ticker": ticker, "client_order_id": f"oxtail-{uuid.uuid4().hex[:20]}", "side": yes_side,
+        body = {"ticker": ticker, "client_order_id": coid or f"oxtail-{uuid.uuid4().hex[:20]}", "side": yes_side,
                 "count": f"{count:.2f}", "price": f"{yes_price / 100:.4f}", "time_in_force": "good_till_canceled",
                 "self_trade_prevention_type": "maker", "post_only": post_only, "expiration_time": int(expire_s),
                 "cancel_order_on_pause": True}
@@ -218,8 +219,11 @@ def main():
             print(f"  skip {x['label']}: {why}"); continue
 
         m = K.market(x["ticker"])                       # must exist + be open where we trade
-        if not m:
+        demo_missing = not m
+        if demo_missing and not (R["quote_from"] == "live" and env != "live"):
             print(f"  skip {x['label']}: market not on {env}"); continue
+        if demo_missing:
+            m = {"status": "active"}                       # alert-only: priced from the real book, no demo order
         if (m.get("status") or "active") not in ("active", "open"):
             print(f"  skip {x['label']}: market {m.get('status')}"); continue
         mq = m
@@ -259,22 +263,30 @@ def main():
             if dask is not None and dask <= price:
                 post_only = False
         line = f"{tag} {x['label']} ({x['side']}): {n} @ {price}c = ${risk:.2f}, model {x['p']:.1f}%, edge {edge:.1f} pts"
-        max_pay = int(100 * p - R["min_edge"])       # past this price the edge is under our minimum
+        max_pay = min(int(100 * p - R["min_edge"]), R["max_price"])   # past this the edge is under our minimum (and never above the price cap)
         alert = (f"🔔 BUY **{x['label']}** ({x['side'].upper()}) at **{price}¢**, don't pay over **{max_pay}¢**\n"
                  f"${risk:.2f} = {n} contracts · model {x['p']:.0f}% · edge {edge:.1f} pts · kickoff <t:{int(kick.timestamp())}:t>")
         if dry:
             say("WOULD " + line)
+        elif demo_missing:
+            if (x["ticker"], x["side"]) not in {tuple(a_) for a_ in S.setdefault("alerted", [])}:
+                say("ALERT ONLY (not on demo) " + line); alerts.append((x, alert, price, max_pay))
+                S["alerted"].append([x["ticker"], x["side"]]); new.append(line)
         else:
+            coid = "oxtail-" + hashlib.sha1(f"{env}|{x['ticker']}|{x['side']}|{today}".encode()).hexdigest()[:24]
             try:
-                r = K.buy(x["ticker"], x["side"], n, price, expire, post_only)
-            except RuntimeError as e:
-                say(f"  order failed {x['label']}: {e}"); continue
+                r = K.buy(x["ticker"], x["side"], n, price, expire, post_only, coid)
+            except (RuntimeError, requests.RequestException) as e:
+                say(f"  order failed {x['label']}: {e}")
+                alerts.append((x, alert, price, max_pay))   # the price came from the real book, so still tell Alex
+                continue
             say(line + f" | filled {r.get('fill_count', '0')}/{n}")
             S["orders"].append({"ticker": x["ticker"], "side": x["side"], "label": x["label"], "game": game, "player": player,
                                 "kick": kick.isoformat(), "count": n, "price": price, "p": x["p"], "risk": round(risk, 2),
                                 "quote": "live" if mq is not m else env, "day": today, "order_id": r.get("order_id"), "at": now.isoformat(timespec="seconds")})
             new.append(line)
             alerts.append((x, alert, price, max_pay))
+            save(S, dry)     # save after every order so a crash later in the run can't cause a repeat
         placed_today += risk
         per_game[game] = per_game.get(game, 0) + 1
         if player:
@@ -287,10 +299,16 @@ def main():
         try:
             if R["alert"]:
                 uid = str(R.get("discord_user_id") or "").strip()
-                for x, a, _, _ in alerts:     # one message per bet so each one pings
+                for x, a, _, _ in alerts:     # one message per bet so each one pings; one failure doesn't drop the rest
                     body = {"content": (f"<@{uid}> " if uid else "") + a[:1800],
                             "allowed_mentions": {"users": [uid]} if uid else {"parse": []}}
-                    requests.post(hook, json=body, timeout=15)
+                    try:
+                        rr = requests.post(hook, json=body, timeout=15)
+                        if rr is not None and getattr(rr, "status_code", 200) >= 300:
+                            print("discord post status", rr.status_code)
+                    except Exception as e:
+                        print("discord post failed:", e)
+                    time.sleep(0 if os.getenv("BOT_TEST") else 1)
             else:
                 requests.post(hook, json={"content": "\n".join(new)[:1900]}, timeout=15)
         except Exception as e:
@@ -300,8 +318,11 @@ def main():
             sys.path.insert(0, str(ROOT / "scripts"))
             import notify
             for x, a, price, max_pay in alerts:
+              try:
                 notify.send(f"💸 Kalshi: {x['label']}", f"Buy {x['side'].upper()} at {price}¢ (max {max_pay}¢). Model {x['p']:.0f}%.",
                             tag=f"kal{x['ticker']}"[:60], click=os.getenv("KALSHI_LINK") or None)
+              except Exception as e:
+                print("push failed:", e)
         except Exception as e:
             print("push failed:", e)
 

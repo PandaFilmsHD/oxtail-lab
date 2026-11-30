@@ -72,13 +72,19 @@ def _webpush(title, body, url, tag, alert=None):
             print("notify: push accepted by", (sub.get("endpoint") or "")[8:30], getattr(r_, "status_code", ""))
             ok = True
         except WebPushException as e:
-            print("notify: web push failed", getattr(e.response, "status_code", ""), str(e)[:120])
+            code = getattr(getattr(e, "response", None), "status_code", "")
+            print("notify: web push failed", code, str(e)[:120], "(phone subscription expired: re-enable alerts on the site and update PUSH_SUB)" if code in (404, 410) else "")
+        except Exception as e:
+            print("notify: web push error", type(e).__name__, str(e)[:120])
     return ok
 
 
 def send(title, body, tags=None, priority=3, click=None, tag=None, alert=None):
     url = click or SITE
-    r = _webpush(title, body, url, tag, alert)
+    try:
+        r = _webpush(title, body, url, tag, alert)
+    except Exception as e:
+        print("notify: push setup failed", type(e).__name__, str(e)[:120]); r = None
     if r:
         print(f"notify (app): {title}")
         return True
@@ -86,7 +92,10 @@ def send(title, body, tags=None, priority=3, click=None, tag=None, alert=None):
     if not topic:
         print("notify: no PUSH_SUB or NTFY_TOPIC set, skipping")
         return False
-    x = requests.post("https://ntfy.sh/", json={"topic": topic, "title": title, "message": body, "tags": tags or [], "priority": priority, "click": url}, timeout=20)
+    try:
+        x = requests.post("https://ntfy.sh/", json={"topic": topic, "title": title, "message": body, "tags": tags or [], "priority": priority, "click": url}, timeout=20)
+    except Exception as e:
+        print("notify (ntfy) failed:", type(e).__name__); return False
     print(f"notify (ntfy): {title} -> {x.status_code}")
     return x.ok
 
