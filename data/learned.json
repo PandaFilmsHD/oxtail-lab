@@ -1,5 +1,5 @@
 {
- "at": "2026-11-30T19:48:58+00:00",
+ "at": "2026-11-30T20:16:34+00:00",
  "buckets": {
   "GL|tot": {
    "evidence": 0.032,
@@ -307,7 +307,7 @@
    "said_pct": 26.4,
    "u": 14.67
   },
-  "KA|spread_no|Yes|25-50c": {
+  "KA|spread_no|No|25-50c": {
    "evidence": 0.001,
    "hit_pct": 100.0,
    "k": 1.025,
@@ -334,7 +334,7 @@
    "said_pct": 26.7,
    "u": -2.0
   },
-  "KA|total_no|Yes|25-50c": {
+  "KA|total_no|No|25-50c": {
    "evidence": 0.051,
    "hit_pct": 77.8,
    "k": 1.198,
@@ -343,7 +343,7 @@
    "said_pct": 48.4,
    "u": 7.32
   },
-  "KA|total_no|Yes|75c+": {
+  "KA|total_no|No|75c+": {
    "evidence": 0.011,
    "hit_pct": 100.0,
    "k": 1.034,
@@ -352,7 +352,7 @@
    "said_pct": 85.1,
    "u": 0.69
   },
-  "KA|total_no|Yes|<25c": {
+  "KA|total_no|No|<25c": {
    "evidence": 0.029,
    "hit_pct": 0.0,
    "k": 0.913,
