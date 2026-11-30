@@ -254,6 +254,8 @@ def ka_line(x, show_res=False):
 
 
 def adj(kind, x, edge):
+    if x.get("p_raw") is not None:   # Kalshi buy already corrected by its own track record in props_lab (kal_calib); don't shrink twice
+        return edge or 0
     return (edge or 0) * learnlib.k_for(LEARN, learnlib.bucket(kind, x))
 
 

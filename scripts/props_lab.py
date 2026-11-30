@@ -297,6 +297,57 @@ def kbuy(p, c):
     return p / (c + kfee(c)) - 1 if c else None
 
 
+def kal_calib(PK):
+    """How much of the model's Kalshi edge has been real, by bet type and price band, from every graded Kalshi buy.
+    s = 1 means trust the model fully, 0 means the market price was right all along. Fit by likelihood, then each band is
+    blended toward the overall fit with 60 bets' worth of weight so thin bands can't swing it. Never above 1 (no boosting)."""
+    import math as _m
+    rows = []
+    for pk in PK.values():
+        for k, x in pk.items():
+            if k.startswith("KA|") and x.get("graded") and x.get("result") is not None and x.get("cost"):
+                rows.append(((x.get("type") or "prop"), x["cost"] / 100, (x.get("p_raw") or x.get("p") or 0) / 100, bool(x["result"])))
+    def fit(xs):
+        if not xs:
+            return None
+        def ll(sv):
+            t = 0.0
+            for _, c, p, y in xs:
+                q = min(max(c + sv * (p - c), 0.01), 0.99)
+                t += _m.log(q if y else 1 - q)
+            return t
+        return max((ll(i / 20), i / 20) for i in range(0, 31))[1]
+    band = lambda c: "lt25" if c < 0.25 else "25-50" if c < 0.5 else "50-75" if c < 0.75 else "75up"
+    g = fit(rows)
+    out = {"n": len(rows), "all": g, "bands": {}}
+    if g is None:
+        return out
+    for t in ("prop", "game"):
+        for b in ("lt25", "25-50", "50-75", "75up"):
+            xs = [r for r in rows if (r[0] == "game") == (t == "game") and band(r[1]) == b]
+            sv = fit(xs) if xs else g
+            out["bands"][f"{t}|{b}"] = {"n": len(xs), "s": round(min(1.0, max(0.0, (len(xs) * sv + 60 * g) / (len(xs) + 60))), 3)}
+    out["band"] = band
+    return out
+
+
+def kal_apply(x, CAL):
+    """pull our chance toward the share price by the learned factor; keep the raw number for future fitting"""
+    if not CAL.get("bands") or x.get("p_raw") is not None:
+        return x
+    c = x["cost"] / 100
+    t = "game" if x.get("type") == "game" else "prop"
+    sv = CAL["bands"].get(f"{t}|{CAL['band'](c)}", {}).get("s", 1.0)
+    p = c + sv * (x["p"] / 100 - c)
+    x["p_raw"], x["cal"] = x["p"], sv
+    x["p"] = round(100 * p, 1)
+    x["edge"] = round(x["p"] - x["cost"], 1)
+    x["ev"] = round(100 * kbuy(p, c), 1)
+    if x.get("why"):
+        x["why"] = list(x["why"]) + [f"🎯 Track record: in this price range our Kalshi edges have held up about {round(100 * sv)}% so far, so we count {round(100 * sv)}% of it: {x['p_raw']}% → {x['p']}%."]
+    return x
+
+
 def weather(team, kick):
     """Forecast wind (mph), temp and rain chance at kickoff. Open-Meteo first (3 tries), then the National Weather Service. None if indoors."""
     if team in ROOF or team not in LOC:
@@ -1236,14 +1287,18 @@ def main():
             if c_.get(g_, 0) < k:
                 out_.append(x); c_[g_] = c_.get(g_, 0) + 1
         return out_
-    kal_out = {"at": KAL.get("at"), "n": len(KBUY),
+    CAL = kal_calib(PK)
+    for x in KBUY:
+        kal_apply(x, CAL)
+    print(f"props_lab: Kalshi calibration from {CAL['n']} graded buys, overall {CAL.get('all')}: " + ", ".join(f"{k} {v['s']}" for k, v in CAL.get("bands", {}).items() if v["n"]))
+    kal_out = {"at": KAL.get("at"), "n": len(KBUY), "calib": {k: v for k, v in CAL.items() if k != "band"},
                "buys": best_per(sorted([x for x in KBUY if 20 <= x["p"] <= 80 and x["edge"] >= 3 and x["ev"] >= 4 and liq(x)], key=lambda x: -x["edge"]))[:40],
                "safe": best_per(sorted([x for x in KBUY if x["p"] > 80 and x["edge"] >= 2.5 and x["ev"] >= 2 and liq(x)], key=lambda x: -x["edge"]))[:20],
                "longs": best_per(sorted([x for x in KBUY if 5 <= x["p"] < 20 and x["ev"] >= 20 and x["edge"] >= 2 and liq(x)], key=lambda x: -x["ev"]), 1)[:15]}
     for x in kal_out["buys"] + kal_out["safe"]:   # Kalshi tracker: 1 unit at the real share price + fee, locked the first time it shows
         kk = f"KA|{x['ticker']}|{x['side']}"
         if kk not in wk and x.get("kick") and x["kick"] > now.isoformat():
-            wk[kk] = {k: x.get(k) for k in ("label", "side", "p", "cost", "fee", "ev", "edge", "kick", "type", "kind", "player", "team", "market", "strike", "home", "away")} | {"kal": True, "at": now.isoformat()}
+            wk[kk] = {k: x.get(k) for k in ("label", "side", "p", "p_raw", "cal", "cost", "fee", "ev", "edge", "kick", "type", "kind", "player", "team", "market", "strike", "home", "away")} | {"kal": True, "at": now.isoformat()}
     stat_by = {}
     for v in (U.get("players") or {}).values():
         for w in v.get("weeks", []):
@@ -1405,7 +1460,7 @@ def main():
             c_ = ((x.get("cost") or 0) + (x.get("fee") or 0)) / 100
             st = "open" if not x.get("graded") else "push" if x.get("result") is None else "won" if x["result"] else "lost"
             u_ = (1 / c_ - 1) if st == "won" and c_ > 0 else -1 if st == "lost" else 0
-            kal_bets.append({"week": w_, "label": x.get("label"), "cost": x.get("cost"), "fee": x.get("fee"), "p": x.get("p"), "edge": x.get("edge"),
+            kal_bets.append({"week": w_, "label": x.get("label"), "cost": x.get("cost"), "fee": x.get("fee"), "p": x.get("p"), "p_raw": x.get("p_raw"), "edge": x.get("edge"),
                              "ev": x.get("ev"), "kick": x.get("kick"), "type": x.get("type"), "actual": x.get("actual"), "status": st, "u": round(u_, 3)})
     kal_bets.sort(key=lambda b: (b["kick"] or "", b["label"] or ""))
     graded = [dict(x, week=w_) for w_, pk in PK.items() for k, x in pk.items() if x.get("graded") and not x.get("auto")]
