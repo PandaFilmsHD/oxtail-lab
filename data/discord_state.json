@@ -929,13 +929,17 @@
   "12|KA|KXNFLRSHYDS-26NOV29WASARI-ARITALLGEIER22-50|Yes",
   "12|KA|KXNFLRSHYDS-26NOV29WASARI-WASAEKELER30-40|Yes",
   "12|KA|KXNFLRSHYDS-26NOV29WASARI-WASJDANIELS5-15|Yes",
+  "12|KA|KXNFLSPREAD-26NOV29LVCLE-CLE15|Yes",
   "12|KA|KXNFLTOTAL-26NOV25GBLAR-46|Yes",
   "12|KA|KXNFLTOTAL-26NOV26KCBUF-42|Yes",
   "12|KA|KXNFLTOTAL-26NOV26KCBUF-45|Yes",
   "12|KA|KXNFLTOTAL-26NOV26KCBUF-57|Yes",
   "12|KA|KXNFLTOTAL-26NOV26KCBUF-60|Yes",
   "12|KA|KXNFLTOTAL-26NOV27DENPIT-26|Yes",
-  "12|KA|KXNFLTOTAL-26NOV27DENPIT-29|Yes"
+  "12|KA|KXNFLTOTAL-26NOV27DENPIT-29|Yes",
+  "12|KA|KXNFLTOTAL-26NOV29LVCLE-32|Yes",
+  "12|KA|KXNFLTOTAL-26NOV29LVCLE-35|Yes",
+  "12|KA|KXNFLTOTAL-26NOV29LVCLE-47|Yes"
  ],
  "kal_shown": [
   "KA|KXNFLPASSTDS-26NOV19INDHOU-INDDJONES17-2|No",
@@ -1281,6 +1285,12 @@
    "kind": "game",
    "u": 1.128,
    "win": true
+  },
+  "KXNFLGAME-26NOV29LVCLE-CLE|Yes": {
+   "actual": "16.0-13.0",
+   "kind": "game",
+   "u": -1,
+   "win": false
   },
   "KXNFLGAME-26NOV29NELAC-NE|Yes": {
    "actual": "35.0-10.0",
@@ -2140,6 +2150,12 @@
    "u": -1,
    "win": false
   },
+  "KXNFLSPREAD-26NOV29LVCLE-CLE3|No": {
+   "actual": "16.0-13.0",
+   "kind": "game",
+   "u": 2.333,
+   "win": true
+  },
   "KXNFLSPREAD-26NOV29NELAC-LAC8|Yes": {
    "actual": "35.0-10.0",
    "kind": "game",
@@ -2236,6 +2252,12 @@
    "u": -1,
    "win": false
   },
+  "KXNFLTOTAL-26NOV29LVCLE-26|No": {
+   "actual": "16.0-13.0",
+   "kind": "game",
+   "u": -1,
+   "win": false
+  },
   "KXNFLTOTAL-26NOV29NELAC-41|No": {
    "actual": "35.0-10.0",
    "kind": "game",
@@ -2280,9 +2302,9 @@
   }
  },
  "live_rec": {
-  "l": 111,
-  "u": 12.312,
-  "w": 63
+  "l": 113,
+  "u": 12.645,
+  "w": 64
  },
  "msgs": [
   {
@@ -3649,6 +3671,21 @@
    "at": "2026-11-30T04:46:02.092963+00:00",
    "ch": "RECEIPTS",
    "id": "1576821585208156193"
+  },
+  {
+   "at": "2026-11-30T05:04:19.302122+00:00",
+   "ch": "RESULTS",
+   "id": "1576826187806806017"
+  },
+  {
+   "at": "2026-11-30T05:04:20.324358+00:00",
+   "ch": "RESULTS",
+   "id": "1576826191300661251"
+  },
+  {
+   "at": "2026-11-30T05:04:21.449030+00:00",
+   "ch": "RESULTS",
+   "id": "1576826196140892181"
   }
  ],
  "parlay_days": {
@@ -4122,11 +4159,15 @@
    "week": "12"
   },
   "G|CLE|tot|Under": {
+   "actual": null,
    "at": "2026-11-29T23:48:46.658407+00:00",
    "ch": "best",
+   "graded_at": "2026-11-30T05:04:19.001302+00:00",
    "kick": "2026-11-30T01:20:00Z",
    "price": -119,
+   "result": "win",
    "text": "LV @ CLE: Under 37.5",
+   "u": 0.42,
    "units": 0.5,
    "week": "12"
   },
@@ -5970,8 +6011,8 @@
  "record": {
   "l": 17,
   "p": 0,
-  "u": 1.903,
-  "w": 19
+  "u": 2.323,
+  "w": 20
  },
  "record_by": {
   "best": {
