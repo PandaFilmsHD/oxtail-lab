@@ -1,0 +1,39 @@
+name: Research pull (NBA Kalshi candles)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: research-nba
+  cancel-in-progress: false
+
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests
+      - name: Hourly candles (game lines)
+        timeout-minutes: 120
+        working-directory: research/nba
+        run: python -u hourly.py 6600 || true
+      - name: 1-minute candles around tip (scratch games first)
+        timeout-minutes: 200
+        working-directory: research/nba
+        run: timeout 11400 python -u lean.py || true
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "oxtail-bot"; git config user.email "oxtail-bot@users.noreply.github.com"
+          git add research/nba/*.json.gz
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Research: NBA Kalshi candles [skip ci]"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q && exit 0; sleep $((i*5)); done
+          exit 1
