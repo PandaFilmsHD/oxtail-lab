@@ -1344,6 +1344,44 @@ def main():
             pp_best[one] = kk
             if kk not in wk:
                 wk[kk] = {k: x.get(k) for k in ("label", "side", "p", "p_raw", "cost", "fee", "edge", "kick", "type", "kind", "player", "team", "market", "strike", "vol")} | {"strat": strat, "paper": True, "at": now.isoformat()}
+    # star_fade: the crowd overbets its star players' props. Top 10% of players by pre-kick Kalshi volume (2025 cutoffs),
+    #   buy NO at 25-50c about an hour before kickoff. 2025: +12.2% (400 bets), 2026: +7.9% (3,098), YES on the same markets loses.
+    STAR = {"Pass yds": 43700, "Rush yds": 30271, "Rec yds": 14925, "Catches": 3461}
+    pvol = {}
+    for nm_k, kp in (KAL.get("props") or {}).items():
+        for mk_, rungs in kp.items():
+            if isinstance(rungs, list):
+                pvol[(nm_k, mk_)] = sum((q.get("vol") or 0) for q in rungs if isinstance(q, dict))
+    for x in KBUY:
+        if x.get("type") != "prop" or x.get("side") != "No" or x.get("market") not in STAR or not x.get("kick") or not x.get("ticker"):
+            continue
+        mins = (datetime.datetime.fromisoformat(x["kick"].replace("Z", "+00:00")) - now).total_seconds() / 60
+        if not (40 <= mins <= 80 and 25 <= x["cost"] <= 50 and pvol.get((key(x.get("player")), x["market"]), 0) >= STAR[x["market"]]):
+            continue
+        if any(k_.startswith("PP|star_fade|") and v_.get("player") == x.get("player") and v_.get("market") == x.get("market") for k_, v_ in wk.items()):
+            continue
+        wk[f"PP|star_fade|{x['ticker']}|No"] = {k: x.get(k) for k in ("label", "side", "p", "p_raw", "cost", "fee", "edge", "kick", "type", "player", "team", "market", "strike")} | {
+            "strat": "star_fade", "paper": True, "at": now.isoformat(), "vol": pvol.get((key(x.get("player")), x["market"]))}
+    # ml_fade: fade early moneyline moves. If a team's price fell 6c+ from its first real quote to ~24h before kickoff, buy it.
+    #   2025: +12.2% (105 games), 2026: +21.9% (82); buying the team that rose lost both seasons. Can hurt on real injury news.
+    FQ = load(ROOT / "data" / "kal_first.json", {}) or {}
+    for g_ in (KAL.get("games") or {}).values():
+        kt = g_.get("at")
+        if not kt:
+            continue
+        hrs = (datetime.datetime.fromisoformat(kt.replace("Z", "+00:00")) - now).total_seconds() / 3600
+        for tm_, q_ in (g_.get("ml") or {}).items():
+            t_, b_, a_ = q_.get("ticker"), q_.get("bid"), q_.get("ask")
+            if not (t_ and b_ and a_ and 0 < b_ < a_ < 1 and a_ - b_ <= 0.08):
+                continue
+            mid = (a_ + b_) / 2
+            if t_ not in FQ and hrs > 0:
+                FQ[t_] = {"mid": round(mid, 3), "at": now.isoformat()}
+            if 22 <= hrs <= 26 and FQ.get(t_) and FQ[t_]["mid"] - mid >= 0.06 and f"PP|ml_fade|{t_}|Yes" not in wk:
+                wk[f"PP|ml_fade|{t_}|Yes"] = {"label": f"{tm_} to win", "side": "Yes", "cost": round(100 * a_), "fee": round(100 * kfee(a_), 1), "kick": kt,
+                                              "type": "game", "kind": "ml", "home": g_.get("home"), "away": g_.get("away"), "strat": "ml_fade", "paper": True,
+                                              "first": FQ[t_]["mid"], "mid_24h": round(mid, 3), "at": now.isoformat()}
+    (ROOT / "data" / "kal_first.json").write_text(json.dumps(FQ, separators=(",", ":")))
     stat_by = {}
     for v in (U.get("players") or {}).values():
         for w in v.get("weeks", []):
