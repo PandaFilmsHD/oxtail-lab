@@ -11,9 +11,13 @@ import collections, gzip, json, pathlib, sys, time
 import requests
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
-OUT = ROOT / "data" / "kalshi_hist"
+import os
+SPORT = (os.getenv("SPORT") or "nfl").lower()          # nfl | cfb | nba
+OUT = ROOT / "data" / ("kalshi_hist" if SPORT == "nfl" else f"kalshi_hist_{SPORT}")
 API = "https://api.elections.kalshi.com/trade-api/v2"
 SERIES = ["KXNFLGAME", "KXNFLSPREAD", "KXNFLTOTAL", "KXNFLPASSYDS", "KXNFLRSHYDS", "KXNFLRECYDS", "KXNFLREC", "KXNFLPASSTDS", "KXNFLANYTD"]
+PREFIX = {"cfb": ("KXNCAAF",), "nba": ("KXNBA",)}
+GAME_LEVEL = lambda ser: any(x in ser for x in ("GAME", "SPREAD", "TOTAL"))
 KEEP = ("ticker", "event_ticker", "title", "yes_sub_title", "subtitle", "floor_strike", "cap_strike", "strike_type", "result", "status",
         "open_time", "close_time", "expected_expiration_time", "expiration_time", "settlement_value_dollars", "volume", "volume_fp",
         "last_price_dollars", "custom_strike")
@@ -41,9 +45,30 @@ def pages(path, params, key="markets"):
             break
 
 
+def discover():
+    """Series tickers for this sport (NFL is fixed; others found by ticker prefix)."""
+    if SPORT == "nfl":
+        return SERIES
+    found = set()
+    for params in ({"category": "Sports"}, {}):
+        try:
+            for x in get("/series", params).get("series") or []:
+                t = x.get("ticker") or ""
+                if t.startswith(PREFIX[SPORT]):
+                    found.add(t); print("  series", t, "|", x.get("title"), flush=True)
+        except Exception as e:
+            print("series list:", e)
+        if found:
+            break
+    ser = sorted(found)
+    if SPORT == "cfb":   # only game lines (the weather-under test), not props
+        ser = [t for t in ser if GAME_LEVEL(t)]
+    return ser
+
+
 def all_settled():
     seen = {}
-    for ser in SERIES:
+    for ser in discover():
         n0 = len(seen)
         for path, extra in (("/markets", {"status": "settled"}), ("/historical/markets", {})):
             try:
@@ -131,7 +156,7 @@ def candles(limit):
             return t, {"skip": "volume under 200"}
         rec = {}
         # player props open on game day, so the 36h hourly window already includes their opening price: skip the daily call
-        pers = ((60, e - 36 * 3600),) if m["series"] not in ("KXNFLGAME", "KXNFLSPREAD", "KXNFLTOTAL") else ((1440, o), (60, e - 36 * 3600))
+        pers = ((60, e - 36 * 3600),) if not GAME_LEVEL(m["series"]) else ((1440, o), (60, e - 36 * 3600))
         for per, start in pers:
             try:
                 j = get(f"/historical/markets/{t}/candlesticks", {"start_ts": start, "end_ts": e, "period_interval": per})

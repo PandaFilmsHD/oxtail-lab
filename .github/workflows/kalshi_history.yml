@@ -9,6 +9,9 @@ on:
       n:
         description: "candles: markets per run"
         default: "8000"
+      sport:
+        description: "nfl | cfb | nba"
+        default: nfl
 
 permissions:
   contents: write
@@ -29,14 +32,16 @@ jobs:
           python-version: "3.12"
       - run: pip install -q requests
       - timeout-minutes: 300
+        env:
+          SPORT: ${{ inputs.sport }}
         run: python -u scripts/kalshi_history.py --${{ inputs.mode }} ${{ inputs.mode == 'candles' && inputs.n || '' }}
       - name: Save
         if: always() && inputs.mode != 'inventory'
         run: |
           git config user.name "oxtail-bot"; git config user.email "oxtail-bot@users.noreply.github.com"
-          git add data/kalshi_hist
+          git add data/kalshi_hist*
           git diff --cached --quiet && exit 0
-          git commit -q -m "Kalshi history: ${{ inputs.mode }} [skip ci]"
+          git commit -q -m "Kalshi history (${{ inputs.sport }}): ${{ inputs.mode }} [skip ci]"
           for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q && exit 0; sleep $((i*5)); done
           exit 1
       - name: Keep going until every market has candles
@@ -44,6 +49,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          left=$(python -c "import gzip,json;M=json.load(gzip.open('data/kalshi_hist/markets.json.gz','rt'));C=json.load(gzip.open('data/kalshi_hist/candles.json.gz','rt'));print(len([t for t in M if t not in C]))")
+          d=data/kalshi_hist; [ "${{ inputs.sport }}" != "nfl" ] && d=data/kalshi_hist_${{ inputs.sport }}
+          left=$(python -c "import gzip,json;M=json.load(gzip.open('$d/markets.json.gz','rt'));C=json.load(gzip.open('$d/candles.json.gz','rt'));print(len([t for t in M if t not in C]))")
           echo "markets left: $left"
-          [ "$left" -gt 0 ] && gh workflow run kalshi_history.yml -f mode=candles -f n=60000 || echo "all done"
+          [ "$left" -gt 0 ] && gh workflow run kalshi_history.yml -f mode=candles -f n=60000 -f sport=${{ inputs.sport }} || echo "all done"
