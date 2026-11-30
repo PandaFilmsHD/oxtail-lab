@@ -689,9 +689,9 @@ def dk_feats(team, w):
     f = {"it": it_t, "opp_it": it_o, "spread": it_t - it_o, "home": home, "dome": dome, "wind": wind, "cold": cold, "opp_backup": _backup_starting(o, w)}
     me_, op_ = _dk_team(team), _dk_team(o)
     lr = DK.get("league_rates", {})
-    for k in ("dd_sack", "dd_int", "dd_fr", "kk_fga", "kk_stall", "kk_acc", "od_fga"):
+    for k in ("dd_sack", "dd_int", "dd_fr", "dd_ya", "kk_fga", "kk_stall", "kk_acc", "od_fga"):
         f[k] = me_.get(k, lr.get(k, 0)) if k != "od_fga" else me_.get(k, lr.get("od_fga", 0))
-    for k in ("oo_sack", "oo_int", "oo_fum"):
+    for k in ("oo_sack", "oo_int", "oo_fum", "oo_ya"):
         f[k] = op_.get(k, lr.get(k, 0))
     return f
 _DK_LVL = {}
@@ -719,6 +719,10 @@ def _dk_dst_raw(team, w):
     pa = m["pa"]["icpt"] + sum(a * b for a, b in zip(m["pa"]["coef"], z))
     cdf = lambda x: 0.5 * (1 + math.erf((x - pa) / (m["pa_sd"] * math.sqrt(2))))
     tier = sum((cdf(hi + 0.5) - cdf(lo - 0.5 if lo > 0 else -99)) * W_["pa"].get(k, 0) for lo, hi, k in m["tiers"])
+    if m.get("ya") and W_.get("ya"):   # yards allowed tiers (ESPN scores these too)
+        ya = m["ya"]["icpt"] + sum(a * b for a, b in zip(m["ya"]["coef"], z))
+        cdy = lambda x: 0.5 * (1 + math.erf((x - ya) / (m["ya_sd"] * math.sqrt(2))))
+        tier += sum((cdy(hi + 0.5) - cdy(lo - 0.5)) * W_["ya"].get(k, 0) for lo, hi, k in m["ya_tiers"])
     return max(0.0, W_["sack"] * part["y_sack"] + W_["int"] * part["y_int"] + W_["fr"] * part["y_fr"] + W_["td"] * part["y_td"] + W_["sfb"] * part["y_sfb"] + tier)
 def _dk_k_raw(team, w):
     f = dk_feats(team, w)
