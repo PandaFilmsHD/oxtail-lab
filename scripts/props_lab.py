@@ -1423,6 +1423,30 @@ def main():
                     wk[f"PP|ml_book|{t_}|Yes"] = base | {"label": f"{tm_} to win", "side": "Yes", "kind": "ml", "cost": round(100 * a_), "fee": round(100 * kfee(a_), 1)}
                 elif b_ - bp >= 0.01:
                     wk[f"PP|ml_book|{t_}|No"] = base | {"label": f"{tm_} to win", "side": "No", "kind": "ml_no", "cost": round(100 * (1 - b_)), "fee": round(100 * kfee(1 - b_), 1)}
+    # def_over: both defenses missing 2.5+ full-time starters (Out/Doubtful, weighted by snap share) -> game total OVER.
+    #   2016-24 vs closing totals: over 59%, +2.5 pts (n=157, 8 of 9 seasons); Kalshi 2025-26: +27% on 36 games. Real edge maybe +5-10%.
+    try:
+        import def_absence
+        DA = (def_absence.get(FULL, cur, now) or {}).get("teams") or {}
+    except Exception as e:
+        print("def_over skipped:", e); DA = {}
+    dix = lambda t: (DA.get({"LA": "LAR"}.get(t, t)) or {}).get("idx", 0.0)
+    for g_ in (KAL.get("games") or {}).values() if DA else []:
+        h, a = g_.get("home"), g_.get("away")
+        kt = kick.get(h) or kick.get(a)
+        if not kt or any(k_.startswith("PP|def_over|") and v_.get("home") == h for k_, v_ in wk.items()):
+            continue
+        hrs = (datetime.datetime.fromisoformat(kt.replace("Z", "+00:00")) - now).total_seconds() / 3600
+        idx = dix(h) + dix(a)
+        if not 3 <= hrs <= 24 or idx < 2.5:
+            continue
+        qs = [q for q in g_.get("total") or [] if q.get("bid") and q.get("ask") and 0.25 <= (q["bid"] + q["ask"]) / 2 <= 0.75 and q["ask"] - q["bid"] <= 0.08]
+        if not qs:
+            continue
+        q = min(qs, key=lambda q: abs((q["bid"] + q["ask"]) / 2 - 0.5))
+        wk[f"PP|def_over|{q['ticker']}|Yes"] = {"label": f"{a} @ {h} over {q['strike']:g}", "side": "Yes", "kind": "total", "type": "game", "home": h, "away": a,
+                                                "cost": round(100 * q["ask"]), "fee": round(100 * kfee(q["ask"]), 1), "kick": kt, "strat": "def_over", "paper": True,
+                                                "def_out": round(idx, 2), "who": [x[0] for t in (h, a) for x in (DA.get({"LA": "LAR"}.get(t, t)) or {}).get("out", [])], "at": now.isoformat()}
     stat_by = {}
     for v in (U.get("players") or {}).values():
         for w in v.get("weeks", []):

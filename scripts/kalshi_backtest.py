@@ -8,7 +8,7 @@ Prices used (never anything after kickoff, props keep trading in-game):
   open  = first hourly ask after the market opened, still before kickoff
   kick  = last hourly ask that closed before kickoff  (kickoff = Kalshi's expected expiration minus 3h)
 Buying YES pays the YES ask; buying NO pays 1 minus the YES bid. Maker orders: no fee (we rest 1c under, so this is the
-optimistic case; taker fee ceil(7 x contracts x p x (1-p)) cents per $25 order is reported too). Voided props pay 50c.
+optimistic case; taker fee ceil(7 x contracts x p x (1-p)) cents per $25 order is reported too). Voided (DNP) props pay their settlement value (about the pregame price).
 
   python scripts/kalshi_backtest.py            prints the report and writes data/kalshi_backtest.json
 """
