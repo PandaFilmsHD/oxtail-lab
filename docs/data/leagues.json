@@ -5,9 +5,16 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 12,
-   "at": "2026-11-30T12:52:48Z",
+   "at": "2026-11-30T13:20:12Z",
    "champ_pct": 16.5,
    "todo": [
+    {
+     "urgent": false,
+     "icon": "\ud83d\udce5",
+     "title": "Claim AJ Barner, drop Michael Mayer",
+     "detail": "Real upgrade: about +1.4 pts a week in your lineup the rest of the way.",
+     "tab": "waivers"
+    },
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
@@ -19,7 +26,7 @@
      "urgent": false,
      "icon": "\ud83e\udd1d",
      "title": "Offer KC Concepcion for Caleb Douglas (Faiz's Fantastic Team)",
-     "detail": "Title odds +2.1%. Would you do KC Concepcion for Caleb Douglas? I think Concepcion slides right into your FLEX spot, and you're deep at WR so you can cover Douglas' spot.",
+     "detail": "Title odds +2.3%. Would you do KC Concepcion for Caleb Douglas? I think Concepcion slides right into your FLEX spot, and you're deep at WR so you can cover Douglas' spot.",
      "tab": "trades"
     },
     {
@@ -36,8 +43,8 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 12,
-   "at": "2026-11-30T12:53:13Z",
-   "champ_pct": 11.4,
+   "at": "2026-11-30T13:20:34Z",
+   "champ_pct": 11.5,
    "todo": [
     {
      "urgent": false,
@@ -50,7 +57,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at WR: Rashee Rice or KC Concepcion",
-     "detail": "Rashee Rice 10.9 vs KC Concepcion 10.3. Keeping Rashee Rice gives you a 58% chance to win vs 57% with KC Concepcion.",
+     "detail": "Rashee Rice 11.0 vs KC Concepcion 10.3. Keeping Rashee Rice gives you a 58% chance to win vs 57% with KC Concepcion.",
      "tab": "home"
     },
     {
@@ -74,7 +81,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 12,
-   "at": "2026-11-30T12:53:26Z",
+   "at": "2026-11-30T13:20:44Z",
    "champ_pct": 0.1,
    "todo": [
     {
@@ -105,7 +112,7 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 12,
-   "at": "2026-11-30T12:53:00Z",
+   "at": "2026-11-30T13:20:23Z",
    "champ_pct": 23.4,
    "todo": [
     {
@@ -119,14 +126,14 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Seahawks D/ST, drop Commanders D/ST",
-     "detail": "Real upgrade: about +1.4 pts a week in your lineup the rest of the way, title odds +1.2%.",
+     "detail": "Real upgrade: about +1.5 pts a week in your lineup the rest of the way, title odds +1.6%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd1d",
      "title": "Offer Christian McCaffrey + KC Concepcion for Dak Prescott + Trey McBride (Tyler's Talented Team)",
-     "detail": "Title odds +9.6%. Would you do Christian McCaffrey and KC Concepcion for Dak Prescott and Trey McBride? I think McCaffrey slides right into your RB spot over Corum, and you're deep at QB so you can cover Prescott's spot.",
+     "detail": "Title odds +9.8%. Would you do Christian McCaffrey and KC Concepcion for Dak Prescott and Trey McBride? I think McCaffrey slides right into your RB spot over Corum, and you're deep at QB so you can cover Prescott's spot.",
      "tab": "trades"
     },
     {
