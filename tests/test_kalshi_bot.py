@@ -25,9 +25,22 @@ ACCT = {"balance": 20000, "portfolio_value": 0}       # cents
 MKT = {}                                              # ticker -> overrides
 
 
+LIVE_BOOK = {}   # ticker -> real-exchange quote overrides
+public = []
+
+
 def fake_request(method, url, headers=None, json=None, params=None, timeout=None):
     host, path = url.split("/trade-api", 1)
     path = "/trade-api" + path
+    if host == bot.HOSTS["live"] and not (headers or {}).get("KALSHI-ACCESS-KEY"):
+        assert method == "GET" and "/markets/" in path, f"unsigned call to live that isn't a market read: {method} {path}"
+        public.append(path)
+        t = path.rsplit("/", 1)[1]
+        if t.endswith("-MISSING"):
+            return Resp(404, {})
+        m = {"ticker": t, "status": "active", "yes_bid_dollars": "0.4700", "yes_ask_dollars": "0.4900"}
+        m.update(LIVE_BOOK.get(t, {}))
+        return Resp(200, {"market": m})
     hosts.append(host)
     sig = base64.b64decode(headers["KALSHI-ACCESS-SIGNATURE"])
     pub.verify(sig, f"{headers['KALSHI-ACCESS-TIMESTAMP']}{method}{path}".encode(),   # raises if signing is wrong
@@ -136,7 +149,23 @@ def run():
     assert spent <= 20 + 1e-9 and spent >= 19, f"daily total {spent}"
     print(f"ok  daily cap: ${spent:.2f} placed of $20")
 
-    # 6. the real defaults: $1,250 bankroll, $25 unit, $100 a day
+    # 6. demo book is thin (30c/60c) but the real book is tight: price + spread come from the real book
+    MKT["T-R"] = {"yes_bid_dollars": "0.3000", "yes_ask_dollars": "0.6000"}
+    LIVE_BOOK["T-R"] = {"yes_bid_dollars": "0.5200", "yes_ask_dollars": "0.5300"}
+    MKT["T-S"] = {"yes_bid_dollars": "0.3000", "yes_ask_dollars": "0.4000"}     # demo ask already under our price
+    LIVE_BOOK["T-S"] = {"yes_bid_dollars": "0.5200", "yes_ask_dollars": "0.5300"}
+    LIVE_BOOK["T-W"] = {"yes_bid_dollars": "0.4000", "yes_ask_dollars": "0.5000"} # wide on the real book too
+    setup([pick("R", "T-R", 62, "R", "J"), pick("S", "T-S", 62, "S", "K"), pick("W", "T-W", 62, "W", "L")])
+    public.clear(); bot.main()
+    r = next(o for o in orders() if o["ticker"] == "T-R")
+    assert r["price"] == "0.5200" and r["post_only"] is True, r                  # 1c under the REAL ask
+    s_ = next(o for o in orders() if o["ticker"] == "T-S")
+    assert s_["post_only"] is False, s_                                          # would cross demo, so take it
+    assert "T-W" not in [o["ticker"] for o in orders()], "real spread 10c should skip"
+    assert public and all(h == bot.HOSTS["demo"] for h in hosts), "signed request went somewhere other than demo"
+    print("ok  prices from the real book, orders on demo, nothing signed to production")
+
+    # 7. the real defaults: $1,250 bankroll, $25 unit, $100 a day
     ACCT.update(balance=500_000, portfolio_value=0)
     tmp = pathlib.Path(tempfile.mkdtemp())
     (tmp / "picks.json").write_text(json.dumps({"kalshi": {"buys": [pick(f"U{i}", f"T-U{i}", 70, f"U{i}", f"H{i}") for i in range(8)]}}))
@@ -148,13 +177,13 @@ def run():
     print(f"ok  real defaults: biggest bet ${max(risks):.2f}, day total ${sum(risks):.2f} of $100")
     ACCT.update(balance=20000)
 
-    # 7. kill switch
+    # 8. kill switch
     setup([pick("K", "T-K", 66, "K", "G")], cfg={"enabled": False})
     bot.main()
     assert not calls, "disabled bot still called Kalshi"
     print("ok  kill switch")
 
-    # 8. live is refused without the confirm phrase, even with live keys present
+    # 9. live is refused without the confirm phrase, even with live keys present
     os.environ.update(KALSHI_ENV="live", KALSHI_LIVE_KEY_ID="kid", KALSHI_LIVE_PRIVATE_KEY=PEM)
     setup([pick("L", "T-L", 66, "L", "G")])
     bot.main()

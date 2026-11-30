@@ -38,6 +38,8 @@ RULES = {
     "min_lead_min": 20,       # only pregame: kickoff at least this many minutes away
     "max_lead_hours": 36,     # and not more than this far out (lines still move a lot)
     "cancel_before_kick_min": 5,
+    "quote_from": "live",     # price + spread rules use the REAL Kalshi order book (public, no key needed);
+                              # orders still go to whatever exchange KALSHI_ENV says. Demo's own book is too thin to mean anything.
 }
 SKIP_NEWS = re.compile(r"question|doubt|game.?time|limited|inactive|\bQ\b", re.I)
 HOSTS = {"demo": "https://demo-api.kalshi.co", "live": "https://api.elections.kalshi.com"}
@@ -99,13 +101,22 @@ class Kalshi:
                 return None
             raise
 
-    def buy(self, ticker, side, count, price_c, expire_s):
+    def public_market(self, ticker):
+        """real-exchange market data, unauthenticated (never signs anything to production)"""
+        r = requests.request("GET", HOSTS["live"] + PREFIX + f"/markets/{ticker}", headers={}, timeout=20)
+        if r.status_code == 404:
+            return None
+        if r.status_code >= 400:
+            raise RuntimeError(f"GET live /markets/{ticker} -> {r.status_code}")
+        return r.json().get("market")
+
+    def buy(self, ticker, side, count, price_c, expire_s, post_only=True):
         """side 'Yes' -> bid YES at price. side 'No' -> ask YES at (100 - price), which is buying NO at price."""
         yes_side = "bid" if side == "Yes" else "ask"
         yes_price = price_c if side == "Yes" else 100 - price_c
         body = {"ticker": ticker, "client_order_id": f"oxtail-{uuid.uuid4().hex[:20]}", "side": yes_side,
                 "count": f"{count:.2f}", "price": f"{yes_price / 100:.4f}", "time_in_force": "good_till_canceled",
-                "self_trade_prevention_type": "maker", "post_only": True, "expiration_time": int(expire_s),
+                "self_trade_prevention_type": "maker", "post_only": post_only, "expiration_time": int(expire_s),
                 "cancel_order_on_pause": True}
         return self.req("POST", "/portfolio/events/orders", body)
 
@@ -202,12 +213,20 @@ def main():
         if why:
             print(f"  skip {x['label']}: {why}"); continue
 
-        m = K.market(x["ticker"])
+        m = K.market(x["ticker"])                       # must exist + be open where we trade
         if not m:
             print(f"  skip {x['label']}: market not on {env}"); continue
         if (m.get("status") or "active") not in ("active", "open"):
             print(f"  skip {x['label']}: market {m.get('status')}"); continue
-        bid, ask = quote(m, x["side"])
+        mq = m
+        if R["quote_from"] == "live" and env != "live":
+            try:
+                mq = K.public_market(x["ticker"])
+            except Exception as e:
+                print(f"  skip {x['label']}: real quote failed ({e})"); continue
+            if not mq or (mq.get("status") or "active") not in ("active", "open"):
+                print(f"  skip {x['label']}: not open on the real exchange"); continue
+        bid, ask = quote(mq, x["side"])
         if not ask:
             print(f"  skip {x['label']}: no ask"); continue
         if bid and ask - bid > R["max_spread"]:
@@ -229,18 +248,24 @@ def main():
             print(f"  skip {x['label']}: " + ("daily limit reached" if left * 100 < price else "bet rounds to 0 contracts")); continue
 
         expire = int(kick.timestamp() - 60 * R["cancel_before_kick_min"])
+        # on demo the price comes from the real book; if demo's own ask is already at/below it, take it (fills at demo's price, which is <= ours)
+        post_only = True
+        if mq is not m:
+            _, dask = quote(m, x["side"])
+            if dask is not None and dask <= price:
+                post_only = False
         line = f"{tag} {x['label']} ({x['side']}): {n} @ {price}c = ${risk:.2f}, model {x['p']:.1f}%, edge {edge:.1f} pts"
         if dry:
             say("WOULD " + line)
         else:
             try:
-                r = K.buy(x["ticker"], x["side"], n, price, expire)
+                r = K.buy(x["ticker"], x["side"], n, price, expire, post_only)
             except RuntimeError as e:
                 say(f"  order failed {x['label']}: {e}"); continue
             say(line + f" | filled {r.get('fill_count', '0')}/{n}")
             S["orders"].append({"ticker": x["ticker"], "side": x["side"], "label": x["label"], "game": game, "player": player,
                                 "kick": kick.isoformat(), "count": n, "price": price, "p": x["p"], "risk": round(risk, 2),
-                                "day": today, "order_id": r.get("order_id"), "at": now.isoformat(timespec="seconds")})
+                                "quote": "live" if mq is not m else env, "day": today, "order_id": r.get("order_id"), "at": now.isoformat(timespec="seconds")})
             new.append(line)
         placed_today += risk
         per_game[game] = per_game.get(game, 0) + 1
