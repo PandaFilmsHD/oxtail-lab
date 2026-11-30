@@ -5,9 +5,16 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 12,
-   "at": "2026-11-30T16:34:48Z",
+   "at": "2026-11-30T17:01:57Z",
    "champ_pct": 17.7,
    "todo": [
+    {
+     "urgent": false,
+     "icon": "\ud83d\udce5",
+     "title": "Claim AJ Barner, drop Michael Mayer",
+     "detail": "Real upgrade: about +1.4 pts a week in your lineup the rest of the way.",
+     "tab": "waivers"
+    },
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
@@ -19,7 +26,7 @@
      "urgent": false,
      "icon": "\ud83e\udd1d",
      "title": "Offer KC Concepcion for Caleb Douglas (Faiz's Fantastic Team)",
-     "detail": "Title odds +2.0%. Would you do KC Concepcion for Caleb Douglas? I think Concepcion slides right into your FLEX spot, and you're deep at WR so you can cover Douglas' spot.",
+     "detail": "Title odds +2.3%. Would you do KC Concepcion for Caleb Douglas? I think Concepcion slides right into your FLEX spot, and you're deep at WR so you can cover Douglas' spot.",
      "tab": "trades"
     },
     {
@@ -36,7 +43,7 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 12,
-   "at": "2026-11-30T16:35:10Z",
+   "at": "2026-11-30T17:02:14Z",
    "champ_pct": 11.7,
    "todo": [
     {
@@ -74,7 +81,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 12,
-   "at": "2026-11-30T16:35:22Z",
+   "at": "2026-11-30T17:02:23Z",
    "champ_pct": 0.1,
    "todo": [
     {
@@ -105,7 +112,7 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 12,
-   "at": "2026-11-30T16:34:59Z",
+   "at": "2026-11-30T17:02:06Z",
    "champ_pct": 24.1,
    "todo": [
     {
@@ -119,7 +126,7 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Seahawks D/ST, drop Commanders D/ST",
-     "detail": "Real upgrade: about +1.4 pts a week in your lineup the rest of the way, title odds +1.4%.",
+     "detail": "Real upgrade: about +1.4 pts a week in your lineup the rest of the way, title odds +1.5%.",
      "tab": "waivers"
     },
     {

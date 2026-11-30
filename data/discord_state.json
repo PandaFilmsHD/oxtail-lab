@@ -650,6 +650,11 @@
    "at": "2026-11-30T08:53:53.924122+00:00",
    "n": 1,
    "sha256": "3179f58a9d8328da5ed806c4f4ee7e624a408d7274ac23313ea2339a4cb35474"
+  },
+  {
+   "at": "2026-11-30T17:03:22.029658+00:00",
+   "n": 1,
+   "sha256": "f18b802f12edb376327b672c2536c6721973cd27b18b33af8342d99c4b512949"
   }
  ],
  "kal_best": [
@@ -3819,6 +3824,11 @@
    "at": "2026-11-30T16:08:55.621635+00:00",
    "ch": "RESULTS",
    "id": "1576993441253163070"
+  },
+  {
+   "at": "2026-11-30T17:03:22.316088+00:00",
+   "ch": "RECEIPTS",
+   "id": "1577007142383259750"
   }
  ],
  "parlay_days": {
@@ -5431,7 +5441,7 @@
   "2026-11-28": 1,
   "2026-11-29": 14
  },
- "receipt_at": "2026-11-30T08:53:53.924122+00:00",
+ "receipt_at": "2026-11-30T17:03:22.029658+00:00",
  "receipted": [
   "Anthony Gould|Rec yds",
   "Anthony Richardson|Rush yds",
@@ -6099,6 +6109,7 @@
   "Kaelon Black|Rush yds",
   "Kaleb Johnson|Rush yds",
   "Kayshon Boutte|Rec yds",
+  "Kenny Gainwell|Carries",
   "Kimani Vidal|Rush yds",
   "Kirk Cousins|Pass yds",
   "Kyle Juszczyk|Catches",
