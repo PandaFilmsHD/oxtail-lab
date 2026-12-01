@@ -5,8 +5,8 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 13,
-   "at": "2026-12-01T19:40:17Z",
-   "champ_pct": 19.8,
+   "at": "2026-12-01T20:07:28Z",
+   "champ_pct": 20.0,
    "todo": [
     {
      "urgent": false,
@@ -34,7 +34,7 @@
      "urgent": false,
      "icon": "\ud83e\udd1d",
      "title": "Offer KC Concepcion for Caleb Douglas (Faiz's Fantastic Team)",
-     "detail": "Title odds +2.2%. Would you do KC Concepcion for Caleb Douglas? I think Concepcion slides right into your FLEX spot.",
+     "detail": "Title odds +2.1%. Would you do KC Concepcion for Caleb Douglas? I think Concepcion slides right into your FLEX spot.",
      "tab": "trades"
     }
    ]
@@ -44,8 +44,8 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-01T19:40:40Z",
-   "champ_pct": 17.1,
+   "at": "2026-12-01T20:07:45Z",
+   "champ_pct": 17.3,
    "todo": [
     {
      "urgent": false,
@@ -82,9 +82,16 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-01T19:40:51Z",
+   "at": "2026-12-01T20:07:54Z",
    "champ_pct": 0.0,
    "todo": [
+    {
+     "urgent": false,
+     "icon": "\ud83d\udce5",
+     "title": "Claim Buccaneers D/ST, drop Bills D/ST",
+     "detail": "Real upgrade: about +1.5 pts a week in your lineup the rest of the way.",
+     "tab": "waivers"
+    },
     {
      "urgent": true,
      "icon": "\u23f3",
@@ -99,7 +106,7 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-01T19:40:29Z",
+   "at": "2026-12-01T20:07:37Z",
    "champ_pct": 21.8,
    "todo": [
     {
@@ -127,7 +134,7 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Seahawks D/ST, drop Commanders D/ST",
-     "detail": "Real upgrade: about +1.9 pts a week in your lineup the rest of the way, title odds +1.8%.",
+     "detail": "Real upgrade: about +1.9 pts a week in your lineup the rest of the way, title odds +2.0%.",
      "tab": "waivers"
     }
    ]
