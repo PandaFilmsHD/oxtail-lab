@@ -5,7 +5,7 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 12,
-   "at": "2026-12-01T02:38:00Z",
+   "at": "2026-12-01T02:47:51Z",
    "champ_pct": 19.1,
    "todo": [
     {
@@ -15,6 +15,13 @@
      "detail": "Keep Seahawks D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
      "pos": "D"
+    },
+    {
+     "urgent": false,
+     "icon": "\ud83d\udce5",
+     "title": "Claim Dalton Schultz, drop Michael Mayer",
+     "detail": "Real upgrade: about +1.1 pts a week in your lineup the rest of the way.",
+     "tab": "waivers"
     },
     {
      "urgent": false,
@@ -29,13 +36,6 @@
      "title": "Offer KC Concepcion for Caleb Douglas (Faiz's Fantastic Team)",
      "detail": "Title odds +2.1%. Would you do KC Concepcion for Caleb Douglas? I think Concepcion slides right into your FLEX spot.",
      "tab": "trades"
-    },
-    {
-     "urgent": true,
-     "icon": "\u23f3",
-     "title": "Trade deadline in 2 days",
-     "detail": "After that, trades lock for the season. Send any offers you want before then.",
-     "tab": "trades"
     }
    ]
   },
@@ -44,14 +44,14 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 12,
-   "at": "2026-12-01T02:38:28Z",
-   "champ_pct": 13.1,
+   "at": "2026-12-01T02:48:13Z",
+   "champ_pct": 13.4,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Bo Nix, drop Mac Jones",
-     "detail": "Real upgrade: about +7.3 pts a week in your lineup the rest of the way, title odds +5.3%.",
+     "detail": "Real upgrade: about +7.3 pts a week in your lineup the rest of the way, title odds +5.4%.",
      "tab": "waivers"
     },
     {
@@ -65,7 +65,7 @@
      "urgent": false,
      "icon": "\ud83e\udd1d",
      "title": "Offer Josh Downs for Tyler Shough (Lo Siento Wilson)",
-     "detail": "Title odds +6.8%. Would you do Josh Downs for Tyler Shough? I think Shough is just sitting on your bench.",
+     "detail": "Title odds +6.9%. Would you do Josh Downs for Tyler Shough? I think Shough is just sitting on your bench.",
      "tab": "trades"
     },
     {
@@ -82,7 +82,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 12,
-   "at": "2026-12-01T02:38:42Z",
+   "at": "2026-12-01T02:48:24Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -113,7 +113,7 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 12,
-   "at": "2026-12-01T02:38:13Z",
+   "at": "2026-12-01T02:48:01Z",
    "champ_pct": 25.4,
    "todo": [
     {
@@ -134,7 +134,7 @@
      "urgent": false,
      "icon": "\ud83e\udd1d",
      "title": "Offer Jordyn Tyson + Christian McCaffrey for Dak Prescott + Trey McBride (Tyler's Talented Team)",
-     "detail": "Title odds +9.6%. Would you do Jordyn Tyson and Christian McCaffrey for Dak Prescott and Trey McBride? I think Tyson slides right into your WR spot over Williams, and you're deep at QB so you can cover Prescott's spot.",
+     "detail": "Title odds +9.5%. Would you do Jordyn Tyson and Christian McCaffrey for Dak Prescott and Trey McBride? I think Tyson slides right into your WR spot over Williams, and you're deep at QB so you can cover Prescott's spot.",
      "tab": "trades"
     },
     {
