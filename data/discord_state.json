@@ -666,6 +666,11 @@
    "at": "2026-12-01T09:43:46.866527+00:00",
    "n": 1,
    "sha256": "3ae33432a62e520cd95d6165923ef2d4942f607dd0d3c6808f5535930259f6d7"
+  },
+  {
+   "at": "2026-12-01T10:44:00.396297+00:00",
+   "n": 1,
+   "sha256": "d93d794e8d6a50326d7f230b8469f622960737fd64394d6a78cfa9e85e12ed75"
   }
  ],
  "kal_best": [
@@ -3954,6 +3959,11 @@
    "at": "2026-12-01T09:43:47.101112+00:00",
    "ch": "RECEIPTS",
    "id": "1577258904709103709"
+  },
+  {
+   "at": "2026-12-01T10:44:00.813781+00:00",
+   "ch": "RECEIPTS",
+   "id": "1577274061279469660"
   }
  ],
  "parlay_days": {
@@ -5621,7 +5631,7 @@
   "2026-11-28": 1,
   "2026-11-29": 14
  },
- "receipt_at": "2026-12-01T09:43:46.866527+00:00",
+ "receipt_at": "2026-12-01T10:44:00.396297+00:00",
  "receipted": [
   "Anthony Gould|Rec yds",
   "Anthony Richardson|Rush yds",
@@ -5655,6 +5665,7 @@
   "Geno Smith|Pass TDs",
   "Germie Bernard|Catches",
   "G|BUF|tot|Under",
+  "G|CHI|tot|Under",
   "G|CIN|tot|Under",
   "G|CLE|tot|Under",
   "G|MIA|tot|Under",
