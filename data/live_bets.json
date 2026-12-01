@@ -6281,5 +6281,40 @@
    20.9
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLRECYDS-26NOV30CARTB-TBCGODWIN14-10",
+  "side": "No",
+  "label": "Chris Godwin Jr. under 10 rec yds",
+  "stat": "rec_yds",
+  "strike": 9.5,
+  "cost": 15,
+  "fee": 1.0,
+  "p": 27.1,
+  "edge": 12.1,
+  "ev": 69.1,
+  "at": "2026-12-01T01:52:19+00:00",
+  "date": "2026-11-30",
+  "q": 2,
+  "clock": "13:46",
+  "score": "CAR 3, TB 0",
+  "game": "CAR @ TB",
+  "home": "TB",
+  "away": "CAR",
+  "week": 12,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": "Chris Godwin Jr.",
+  "team": "TB",
+  "had": 6.0,
+  "proj_full": 30.7,
+  "proj_left": 24.4,
+  "line": 10,
+  "need": 3.5,
+  "range": [
+   1.0,
+   17.9,
+   41.8
+  ],
+  "posted": false
  }
 ]
