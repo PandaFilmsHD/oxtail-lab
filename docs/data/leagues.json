@@ -5,8 +5,8 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 12,
-   "at": "2026-11-30T23:31:38Z",
-   "champ_pct": 18.5,
+   "at": "2026-12-01T00:00:42Z",
+   "champ_pct": 18.8,
    "todo": [
     {
      "urgent": false,
@@ -15,6 +15,13 @@
      "detail": "Keep Seahawks D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
      "pos": "D"
+    },
+    {
+     "urgent": false,
+     "icon": "\ud83d\udce5",
+     "title": "Claim AJ Barner, drop Michael Mayer",
+     "detail": "Real upgrade: about +1.4 pts a week in your lineup the rest of the way.",
+     "tab": "waivers"
     },
     {
      "urgent": false,
@@ -27,14 +34,7 @@
      "urgent": false,
      "icon": "\ud83e\udd1d",
      "title": "Offer KC Concepcion for Caleb Douglas (Faiz's Fantastic Team)",
-     "detail": "Title odds +2.8%. Would you do KC Concepcion for Caleb Douglas? I think you're getting the best player in the deal.",
-     "tab": "trades"
-    },
-    {
-     "urgent": true,
-     "icon": "\u23f3",
-     "title": "Trade deadline in 2 days",
-     "detail": "After that, trades lock for the season. Send any offers you want before then.",
+     "detail": "Title odds +2.4%. Would you do KC Concepcion for Caleb Douglas? I think Concepcion slides right into your FLEX spot.",
      "tab": "trades"
     }
    ]
@@ -44,14 +44,14 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 12,
-   "at": "2026-11-30T23:32:01Z",
-   "champ_pct": 13.4,
+   "at": "2026-12-01T00:01:09Z",
+   "champ_pct": 13.2,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Bo Nix, drop Mac Jones",
-     "detail": "Real upgrade: about +7.3 pts a week in your lineup the rest of the way, title odds +5.7%.",
+     "detail": "Real upgrade: about +7.3 pts a week in your lineup the rest of the way, title odds +5.1%.",
      "tab": "waivers"
     },
     {
@@ -65,7 +65,7 @@
      "urgent": false,
      "icon": "\ud83e\udd1d",
      "title": "Offer Josh Downs for Tyler Shough (Lo Siento Wilson)",
-     "detail": "Title odds +6.8%. Would you do Josh Downs for Tyler Shough? I think Shough is just sitting on your bench.",
+     "detail": "Title odds +6.7%. Would you do Josh Downs for Tyler Shough? I think Shough is just sitting on your bench.",
      "tab": "trades"
     },
     {
@@ -82,21 +82,21 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 12,
-   "at": "2026-11-30T23:32:12Z",
+   "at": "2026-12-01T00:01:22Z",
    "champ_pct": 0.0,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Caleb Douglas, drop DeMario Douglas",
-     "detail": "Breakout radar gives him 84% to become a weekly starter. Cheap lottery ticket for DeMario Douglas.",
+     "detail": "Breakout radar gives him 85% to become a weekly starter. Cheap lottery ticket for DeMario Douglas.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
-     "title": "Toss-up at FLEX: Tony Pollard or Kyren Williams",
-     "detail": "Tony Pollard 14.6 vs Kyren Williams 13.7. Keeping Tony Pollard gives you a 70% chance to win vs 69% with Kyren Williams.",
+     "title": "Toss-up at WR: Carnell Tate or Rashee Rice",
+     "detail": "Carnell Tate 11.5 vs Rashee Rice 10.7. Keeping Carnell Tate gives you a 70% chance to win vs 69% with Rashee Rice.",
      "tab": "home"
     },
     {
@@ -113,8 +113,8 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 12,
-   "at": "2026-11-30T23:31:49Z",
-   "champ_pct": 25.3,
+   "at": "2026-12-01T00:00:54Z",
+   "champ_pct": 25.1,
    "todo": [
     {
      "urgent": true,
@@ -127,14 +127,14 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Seahawks D/ST, drop Commanders D/ST",
-     "detail": "Real upgrade: about +1.7 pts a week in your lineup the rest of the way, title odds +2.3%.",
+     "detail": "Real upgrade: about +1.7 pts a week in your lineup the rest of the way, title odds +2.0%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd1d",
      "title": "Offer Jordyn Tyson + Christian McCaffrey for Dak Prescott + Trey McBride (Tyler's Talented Team)",
-     "detail": "Title odds +9.9%. Would you do Jordyn Tyson and Christian McCaffrey for Dak Prescott and Trey McBride? I think Tyson slides right into your WR spot over Williams, and you're deep at QB so you can cover Prescott's spot.",
+     "detail": "Title odds +8.9%. Would you do Jordyn Tyson and Christian McCaffrey for Dak Prescott and Trey McBride? I think Tyson slides right into your WR spot over Williams, and you're deep at QB so you can cover Prescott's spot.",
      "tab": "trades"
     },
     {
