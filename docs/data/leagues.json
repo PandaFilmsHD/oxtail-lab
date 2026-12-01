@@ -5,8 +5,8 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 13,
-   "at": "2026-12-01T13:54:21Z",
-   "champ_pct": 20.9,
+   "at": "2026-12-01T14:22:35Z",
+   "champ_pct": 21.0,
    "todo": [
     {
      "urgent": false,
@@ -58,14 +58,14 @@
      "urgent": true,
      "icon": "\ud83e\ude79",
      "title": "Mac Jones might not play (0%)",
-     "detail": "Stream Cam Ward this week: add him, drop Mac Jones (+15.8 pts). Grab your guy back after if he's still there.",
+     "detail": "Stream Cam Ward this week: add him, drop Mac Jones (+15.7 pts). Grab your guy back after if he's still there.",
      "tab": "home"
     },
     {
      "urgent": false,
      "icon": "\ud83e\ude79",
      "title": "Bhayshul Tuten might not play (70%)",
-     "detail": "If he's ruled out, start Emmett Johnson (10.1).",
+     "detail": "If he's ruled out, start Emmett Johnson (10.0).",
      "tab": "home"
     },
     {
