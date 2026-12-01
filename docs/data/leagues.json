@@ -5,8 +5,8 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 13,
-   "at": "2026-12-01T16:50:10Z",
-   "champ_pct": 20.0,
+   "at": "2026-12-01T17:19:54Z",
+   "champ_pct": 19.9,
    "todo": [
     {
      "urgent": false,
@@ -27,7 +27,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at WR: Chimere Dike or KC Concepcion",
-     "detail": "Chimere Dike 9.4 vs KC Concepcion 9.0. ",
+     "detail": "Chimere Dike 9.4 vs KC Concepcion 8.9. ",
      "tab": "home"
     },
     {
@@ -44,8 +44,8 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-01T16:50:31Z",
-   "champ_pct": 16.9,
+   "at": "2026-12-01T17:20:16Z",
+   "champ_pct": 17.0,
    "todo": [
     {
      "urgent": false,
@@ -82,16 +82,9 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-01T16:50:42Z",
+   "at": "2026-12-01T17:20:26Z",
    "champ_pct": 0.0,
    "todo": [
-    {
-     "urgent": false,
-     "icon": "\ud83d\udce5",
-     "title": "Claim Ravens D/ST, drop Bills D/ST",
-     "detail": "Real upgrade: about +1.8 pts a week in your lineup the rest of the way.",
-     "tab": "waivers"
-    },
     {
      "urgent": true,
      "icon": "\u23f3",
@@ -106,7 +99,7 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-01T16:50:21Z",
+   "at": "2026-12-01T17:20:05Z",
    "champ_pct": 21.9,
    "todo": [
     {
@@ -120,7 +113,7 @@
      "urgent": false,
      "icon": "\ud83e\ude79",
      "title": "DeVonta Smith might not play (70%)",
-     "detail": "If he's ruled out, start KC Concepcion (9.1).",
+     "detail": "If he's ruled out, start KC Concepcion (9.0).",
      "tab": "home"
     },
     {
