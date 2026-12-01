@@ -77,14 +77,14 @@ for key, x in NOW.items():
     if hrs <= 0:
         continue
     g = kal_game(x["home"], x["away"]); u = best_under(g, x.get("total"))
-    if x["qual"] and not s.get("alerted") and hrs <= 96:
+    if x["qual"] and not s.get("alerted") and hrs <= 48:
         s["alerted"] = now.isoformat(); s["why"] = why(x)
         if u and u[2] and u[2] * 100 <= MAX_PRICE:
             strike, nb, na, tk = u
             lim = max(int(round(100 * na)) - 1, int(round(100 * (nb or 0))))
             text = (f"🌧️ **Weather under is on: {x['away']} @ {x['home']}** ({why(x)} forecast, kickoff <t:{int(kick.timestamp())}:f>)\n"
                     f"Buy **under {strike:g}** (NO) with a **limit at {lim}¢** (ask {round(100 * na)}¢). Total is {x.get('total')}; this rung is ~3 pts above it.\n"
-                    f"Bad weather unders made +16% on Kalshi (rain +26%), best bought 1 to 3 days out. 👉 [Open on Kalshi]({link(tk)})")
+                    f"Bad weather unders made +16% on Kalshi (rain +26%), bought 1 to 2 days out off the forecast (+17%). 👉 [Open on Kalshi]({link(tk)})")
             post(text, f"🌧️ Weather under: {x['away']} @ {x['home']}", f"{why(x)}. Under {strike:g} limit {lim}¢", f"wx{key}", link(tk))
         else:
             text = (f"🌧️ **Weather under watch: {x['away']} @ {x['home']}** ({why(x)} forecast, kickoff <t:{int(kick.timestamp())}:f>). "
@@ -98,8 +98,8 @@ for key, x in NOW.items():
         s["cleared"] = now.isoformat(); s["qual"] = False
         sell = f" The under is bid about **{round(100 * u[1])}¢** right now if you want out." if u and u[1] else ""
         reason = "turned to snow (snow games go OVER)" if x.get("snow") else f"cleared (now wind {x.get('wind')} mph, {x.get('rain') or 0}% rain)"
-        text = (f"☀️ **Forecast {reason}: {x['away']} @ {x['home']}**. The weather under no longer qualifies.{sell} "
-                f"If you bought it, selling locks in what's left; holding is a plain coin flip now.")
+        text = (f"☀️ **Forecast {reason}: {x['away']} @ {x['home']}**. The weather under no longer qualifies, so don't add to it. "
+                f"If you already bought it, just HOLD: once a forecast clears the bet is about a coin flip, and selling costs you the spread (about 7 to 9% in tests).")
         post(text, f"☀️ Forecast cleared: {x['away']} @ {x['home']}", f"Weather under no longer qualifies.{sell.replace('**', '')}", f"wx{key}", link(u[3]) if u else None)
 
 # forget games that finished more than 2 days ago

@@ -558,7 +558,7 @@ def main():
         k_ = kick.get(h)
         started = bool(k_) and datetime.datetime.fromisoformat(k_.replace("Z", "+00:00")) <= now
         spr, tot = L["spread"], L["total"]   # spread = home expected margin
-        wx = weather(h, k_) if k_ and not started else None
+        wx = weather(h, k_) if k_ and not started and not L.get("neutral") else None   # neutral site (London, Mexico City...): home city's forecast would be wrong
         if wx and h not in ROOF:   # the player model reads wind/temp from the lines: give it the forecast
             for t_ in (h, a):
                 if t_ in lines:

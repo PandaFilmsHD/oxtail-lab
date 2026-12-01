@@ -38,8 +38,8 @@ RULES = {
     "max_spread": 3,          # cents between bid and ask; wider = thin market, skip
     "min_lead_min": 20,       # only pregame: kickoff at least this many minutes away
     "max_lead_hours": 36,     # and not more than this far out (lines still move a lot)
-    "angle_lead_hours": 72,   # wind unders: buy as soon as the forecast qualifies, up to 72h out (Kalshi 2025-26: under ~1c pricier per day toward kickoff;
-                              # the +3 rung made +17% at T-72 vs +14% at T-24). Further out, forecasts miss too often.
+    "angle_lead_hours": 48,   # weather unders: buy as soon as the forecast qualifies, up to 48h out (Kalshi 2025-26: under ~1c pricier per day toward kickoff;
+                              # forecast-only retest: +3 rung +17% at T-48/T-24, +12.6% at T-72 (weakest, daily quotes only).
     "cancel_before_kick_min": 5,
     "alert": True,            # @ Alex in #kalshi + phone push for every pick, with the most to pay, so he can place it himself
     "discord_user_id": "",    # Alex's numeric Discord ID (Developer Mode > right-click name > Copy User ID); blank = no @
