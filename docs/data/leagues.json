@@ -5,7 +5,7 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 12,
-   "at": "2026-12-01T04:23:14Z",
+   "at": "2026-12-01T04:32:35Z",
    "champ_pct": 18.7,
    "todo": [
     {
@@ -44,7 +44,7 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 12,
-   "at": "2026-12-01T04:23:30Z",
+   "at": "2026-12-01T04:32:56Z",
    "champ_pct": 13.4,
    "todo": [
     {
@@ -57,8 +57,8 @@
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
-     "title": "Toss-up at FLEX: Travis Etienne Jr. or Rashee Rice",
-     "detail": "Travis Etienne Jr. 11.0 vs Rashee Rice 10.8. Rashee Rice has the higher ceiling (15.8 vs 9.0). Go with him if you need a big week.",
+     "title": "Toss-up at WR: Rashee Rice or KC Concepcion",
+     "detail": "Rashee Rice 10.8 vs KC Concepcion 10.2. Keeping Rashee Rice gives you a 56% chance to win vs 56% with KC Concepcion.",
      "tab": "home"
     },
     {
@@ -82,7 +82,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 12,
-   "at": "2026-12-01T04:23:39Z",
+   "at": "2026-12-01T04:33:07Z",
    "champ_pct": 0.1,
    "todo": [
     {
@@ -113,7 +113,7 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 12,
-   "at": "2026-12-01T04:23:22Z",
+   "at": "2026-12-01T04:32:45Z",
    "champ_pct": 25.0,
    "todo": [
     {
@@ -127,7 +127,7 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Seahawks D/ST, drop Commanders D/ST",
-     "detail": "Real upgrade: about +1.6 pts a week in your lineup the rest of the way, title odds +2.3%.",
+     "detail": "Real upgrade: about +1.6 pts a week in your lineup the rest of the way, title odds +2.2%.",
      "tab": "waivers"
     },
     {
