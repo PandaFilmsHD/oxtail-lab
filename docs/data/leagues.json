@@ -5,8 +5,8 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 12,
-   "at": "2026-12-01T01:29:21Z",
-   "champ_pct": 19.2,
+   "at": "2026-12-01T01:39:10Z",
+   "champ_pct": 19.3,
    "todo": [
     {
      "urgent": false,
@@ -44,8 +44,8 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 12,
-   "at": "2026-12-01T01:29:44Z",
-   "champ_pct": 13.2,
+   "at": "2026-12-01T01:39:32Z",
+   "champ_pct": 13.1,
    "todo": [
     {
      "urgent": false,
@@ -57,15 +57,15 @@
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
-     "title": "Toss-up at WR: Rashee Rice or KC Concepcion",
-     "detail": "Rashee Rice 10.9 vs KC Concepcion 10.2. Keeping Rashee Rice gives you a 56% chance to win vs 55% with KC Concepcion.",
+     "title": "Toss-up at WR: Rashee Rice or Emeka Egbuka",
+     "detail": "Rashee Rice 10.9 vs Emeka Egbuka 10.4. Keeping Rashee Rice gives you a 57% chance to win vs 56% with Emeka Egbuka.",
      "tab": "home"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd1d",
      "title": "Offer Josh Downs for Tyler Shough (Lo Siento Wilson)",
-     "detail": "Title odds +6.7%. Would you do Josh Downs for Tyler Shough? I think Shough is just sitting on your bench.",
+     "detail": "Title odds +6.8%. Would you do Josh Downs for Tyler Shough? I think Shough is just sitting on your bench.",
      "tab": "trades"
     },
     {
@@ -82,7 +82,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 12,
-   "at": "2026-12-01T01:29:55Z",
+   "at": "2026-12-01T01:39:44Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -96,7 +96,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at WR: Carnell Tate or Rashee Rice",
-     "detail": "Carnell Tate 11.5 vs Rashee Rice 10.7. Keeping Carnell Tate gives you a 70% chance to win vs 69% with Rashee Rice.",
+     "detail": "Carnell Tate 11.5 vs Rashee Rice 10.7. Keeping Carnell Tate gives you a 70% chance to win vs 70% with Rashee Rice.",
      "tab": "home"
     },
     {
@@ -113,8 +113,8 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 12,
-   "at": "2026-12-01T01:29:33Z",
-   "champ_pct": 25.5,
+   "at": "2026-12-01T01:39:21Z",
+   "champ_pct": 25.4,
    "todo": [
     {
      "urgent": true,
@@ -127,7 +127,7 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Seahawks D/ST, drop Commanders D/ST",
-     "detail": "Real upgrade: about +1.7 pts a week in your lineup the rest of the way, title odds +2.5%.",
+     "detail": "Real upgrade: about +1.7 pts a week in your lineup the rest of the way, title odds +2.6%.",
      "tab": "waivers"
     },
     {
