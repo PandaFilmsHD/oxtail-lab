@@ -26,6 +26,15 @@ from live_plays import all_plays, abbr, get, SB, SUM   # same ESPN feeds the fan
 from pull_kalshi import teams_of, FIX as KFIX, API as KAPI
 
 HOOK = os.environ.get("DISCORD_LIVE", "").strip()
+try:
+    UID = str((json.loads((Path(__file__).resolve().parent.parent / "config.json").read_text()).get("bot") or {}).get("discord_user_id") or "").strip()
+except Exception:
+    UID = ""
+
+
+def kal_link(t):
+    p_ = (t or "").split("-")
+    return "https://kalshi.com/events/" + "-".join(p_[:2]) if len(p_) >= 2 else "https://kalshi.com"
 RAWP = "https://raw.githubusercontent.com/PandaFilmsHD/oxtail-lab/main/docs/data/props_lab.json"
 SERIES = {"KXNFLPASSYDS": "pass_yds", "KXNFLRSHYDS": "rush_yds", "KXNFLRECYDS": "rec_yds", "KXNFLREC": "rec", "KXNFLPASSTDS": "pass_tds", "KXNFLANYTD": "td"}
 LABEL = {"pass_yds": "pass yds", "rush_yds": "rush yds", "rec_yds": "rec yds", "rec": "catches", "pass_tds": "pass TDs", "td": "anytime TD"}
@@ -333,7 +342,7 @@ def post(x):
         bet = f"👉 **Buy {'YES' if yes else 'NO'} on \"{last} {L_}+ {unit}\"** ({'he goes over' if yes else 'he stays under'}) at **{x['cost']}¢** or less."
     else:
         mid = "🧮 We re-ran the rest of the game 20,000 times from this score and clock.\n" + f"📊 **{x['label']}** happens about **{round(x['p'])}%** of the time.\n"
-        bet = f"👉 Buy **{x['side'].upper()}** at **{x['cost']}¢** or less."
+        bet = f"👉 Buy **{x['side'].upper()}** at **{x['cost']}¢** or less. Live prices move fast: use a limit at {x['cost']}¢. [Open on Kalshi]({kal_link(x.get('ticker'))})"
     desc = (f"**{x['score']}** · Q{x['q']} {x['clock']}\n{x['how']}\n\n{mid}"
             f"💸 Kalshi is pricing our side at **{x['cost']}¢** (like a {x['cost']}% shot) → **+{x['edge']}% edge**, +{x['ev']}% EV.\n\n{bet}")
     e = {"title": f"⚡ Live: {x['label']}", "description": desc, "color": 0xFFD23D,
@@ -341,8 +350,17 @@ def post(x):
     if not HOOK:
         print("would post:", x["label"], x["cost"], x["p"]); print(desc); return
     try:
-        r = requests.post(HOOK + "?wait=true", json={"embeds": [e], "allowed_mentions": {"parse": []}}, timeout=20)
+        body = {"embeds": [e], "allowed_mentions": {"users": [UID]} if UID else {"parse": []}}
+        if UID:
+            body["content"] = f"<@{UID}> ⚡ **{x['label']}** · {x['side'].upper()} at {x['cost']}¢ or less ({round(x['p'])}% by our sims) · {x['score']} Q{x['q']} {x['clock']}"
+        r = requests.post(HOOK + "?wait=true", json=body, timeout=20)
         print("discord live", r.status_code, x["label"])
+        try:
+            import notify
+            notify.send(f"⚡ Live: {x['label']}", f"{x['side'].upper()} at {x['cost']}¢ or less, +{x['edge']}% edge. {x['score']} Q{x['q']} {x['clock']}",
+                        priority=5, tag=f"live{x.get('ticker')}"[:60], click=kal_link(x.get("ticker")))
+        except Exception as ex:
+            print("live push failed", type(ex).__name__)
         return r.json().get("id") if r.ok else None
     except Exception as ex:
         print("discord live failed", type(ex).__name__)

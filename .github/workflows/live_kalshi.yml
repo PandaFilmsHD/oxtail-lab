@@ -34,6 +34,7 @@ jobs:
         env:
           DISCORD_LIVE: ${{ secrets.DISCORD_LIVE }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          PUSH_SUB: ${{ secrets.PUSH_SUB }}
         run: |
           git config user.name "oxtail-bot"; git config user.email "oxtail-bot@users.noreply.github.com"
           if [ "${{ inputs.test }}" = "true" ]; then python -u scripts/live_kalshi.py --test
