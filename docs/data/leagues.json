@@ -5,7 +5,7 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 13,
-   "at": "2026-12-01T20:07:28Z",
+   "at": "2026-12-01T20:35:15Z",
    "champ_pct": 20.0,
    "todo": [
     {
@@ -44,7 +44,7 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-01T20:07:45Z",
+   "at": "2026-12-01T20:35:37Z",
    "champ_pct": 17.3,
    "todo": [
     {
@@ -82,7 +82,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-01T20:07:54Z",
+   "at": "2026-12-01T20:35:48Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -91,6 +91,13 @@
      "title": "Claim Buccaneers D/ST, drop Bills D/ST",
      "detail": "Real upgrade: about +1.5 pts a week in your lineup the rest of the way.",
      "tab": "waivers"
+    },
+    {
+     "urgent": false,
+     "icon": "\ud83e\udd14",
+     "title": "Toss-up at WR: Carnell Tate or Rashee Rice",
+     "detail": "Carnell Tate 12.0 vs Rashee Rice 11.2. Keeping Carnell Tate gives you a 65% chance to win vs 64% with Rashee Rice.",
+     "tab": "home"
     },
     {
      "urgent": true,
@@ -106,7 +113,7 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-01T20:07:37Z",
+   "at": "2026-12-01T20:35:26Z",
    "champ_pct": 21.8,
    "todo": [
     {
@@ -134,7 +141,7 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Seahawks D/ST, drop Commanders D/ST",
-     "detail": "Real upgrade: about +1.9 pts a week in your lineup the rest of the way, title odds +2.0%.",
+     "detail": "Real upgrade: about +1.9 pts a week in your lineup the rest of the way, title odds +2.3%.",
      "tab": "waivers"
     }
    ]
