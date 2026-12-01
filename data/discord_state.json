@@ -696,6 +696,11 @@
    "at": "2026-12-01T21:04:01.786928+00:00",
    "n": 1,
    "sha256": "e09f92011f01a44456d80db4da6c93254f80e50ed81bcdf56b823edcbb492aed"
+  },
+  {
+   "at": "2026-12-01T22:27:05.190521+00:00",
+   "n": 3,
+   "sha256": "77f797c470aee83be430b371f06dac0d9eee40a0f25cf6ca0a14d9cc10224ebf"
   }
  ],
  "kal_best": [
@@ -4024,6 +4029,16 @@
    "at": "2026-12-01T21:04:02.823321+00:00",
    "ch": "RECEIPTS",
    "id": "1577430096783081830"
+  },
+  {
+   "at": "2026-12-01T22:27:05.790513+00:00",
+   "ch": "RECEIPTS",
+   "id": "1577450997742043196"
+  },
+  {
+   "at": "2026-12-01T22:27:06.799642+00:00",
+   "ch": "KALSHI",
+   "id": "1577451002402054287"
   }
  ],
  "parlay_days": {
@@ -4430,6 +4445,12 @@
    "day": "2026-12-01",
    "week": "13",
    "who": "HOU-PIT"
+  },
+  "KA|KXNFLTOTAL-26DEC06JACCHI-50|No": {
+   "at": "2026-12-01T22:27:05.190521+00:00",
+   "day": "2026-12-01",
+   "week": "13",
+   "who": "CHI-JAX"
   },
   "KA|KXNFLTOTAL-26NOV26KCBUF-48|Yes": {
    "at": "2026-11-24T08:04:00.369804+00:00",
@@ -5430,6 +5451,16 @@
    "units": 1,
    "week": "13"
   },
+  "KA|KXNFLTOTAL-26DEC06JACCHI-50|No": {
+   "at": "2026-12-01T22:27:05.190521+00:00",
+   "ch": "kalshi",
+   "cost": 56,
+   "fee": 1.7,
+   "kick": "2026-12-06T18:00:00Z",
+   "text": "JAX @ CHI under 49.5",
+   "units": 1,
+   "week": "13"
+  },
   "KA|KXNFLTOTAL-26NOV22NOCHI-47|Yes": {
    "at": "2026-11-22T21:44:38.878462+00:00",
    "backfill": true,
@@ -5708,7 +5739,7 @@
   "2026-11-29": 14,
   "2026-11-30": 0
  },
- "receipt_at": "2026-12-01T21:04:01.786928+00:00",
+ "receipt_at": "2026-12-01T22:27:05.190521+00:00",
  "receipted": [
   "Anthony Gould|Rec yds",
   "Anthony Richardson|Rush yds",
@@ -6284,6 +6315,7 @@
   "KA|KXNFLRSHYDS-26NOV30CARTB-TBBMAYFIELD6-25|Yes",
   "KA|KXNFLRSHYDS-26NOV30CARTB-TBBMAYFIELD6-30|Yes",
   "KA|KXNFLRSHYDS-26NOV30CARTB-TBKGAINWELL1-40|Yes",
+  "KA|KXNFLSPREAD-26DEC06CINCLE-CIN11|Yes",
   "KA|KXNFLSPREAD-26DEC06LACTB-TB11|Yes",
   "KA|KXNFLSPREAD-26DEC06LACTB-TB14|Yes",
   "KA|KXNFLSPREAD-26NOV23CINWAS-CIN2|Yes",
@@ -6317,9 +6349,11 @@
   "KA|KXNFLTOTAL-26DEC06JACCHI-47|No",
   "KA|KXNFLTOTAL-26DEC06JACCHI-50|No",
   "KA|KXNFLTOTAL-26DEC06JACCHI-51|No",
+  "KA|KXNFLTOTAL-26DEC06WASTEN-40|No",
   "KA|KXNFLTOTAL-26DEC06WASTEN-43|No",
   "KA|KXNFLTOTAL-26DEC06WASTEN-46|No",
   "KA|KXNFLTOTAL-26DEC06WASTEN-47|No",
+  "KA|KXNFLTOTAL-26DEC06WASTEN-49|No",
   "KA|KXNFLTOTAL-26NOV22MINSF-37|Yes",
   "KA|KXNFLTOTAL-26NOV22MINSF-40|Yes",
   "KA|KXNFLTOTAL-26NOV22MINSF-43|Yes",
