@@ -5,7 +5,7 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 12,
-   "at": "2026-12-01T02:28:18Z",
+   "at": "2026-12-01T02:38:00Z",
    "champ_pct": 19.1,
    "todo": [
     {
@@ -44,21 +44,21 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 12,
-   "at": "2026-12-01T02:28:38Z",
-   "champ_pct": 13.0,
+   "at": "2026-12-01T02:38:28Z",
+   "champ_pct": 13.1,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Bo Nix, drop Mac Jones",
-     "detail": "Real upgrade: about +7.3 pts a week in your lineup the rest of the way, title odds +5.2%.",
+     "detail": "Real upgrade: about +7.3 pts a week in your lineup the rest of the way, title odds +5.3%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
-     "title": "Toss-up at WR: Rashee Rice or Emeka Egbuka",
-     "detail": "Rashee Rice 10.8 vs Emeka Egbuka 10.2. Keeping Rashee Rice gives you a 56% chance to win vs 56% with Emeka Egbuka.",
+     "title": "Toss-up at FLEX: Travis Etienne Jr. or Rashee Rice",
+     "detail": "Travis Etienne Jr. 11.0 vs Rashee Rice 10.8. Rashee Rice has the higher ceiling (15.8 vs 9.0). Go with him if you need a big week.",
      "tab": "home"
     },
     {
@@ -82,7 +82,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 12,
-   "at": "2026-12-01T02:28:48Z",
+   "at": "2026-12-01T02:38:42Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -96,7 +96,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at WR: Carnell Tate or Rashee Rice",
-     "detail": "Carnell Tate 11.5 vs Rashee Rice 10.6. Keeping Carnell Tate gives you a 71% chance to win vs 71% with Rashee Rice.",
+     "detail": "Carnell Tate 11.5 vs Rashee Rice 10.6. Keeping Carnell Tate gives you a 71% chance to win vs 70% with Rashee Rice.",
      "tab": "home"
     },
     {
@@ -113,7 +113,7 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 12,
-   "at": "2026-12-01T02:28:28Z",
+   "at": "2026-12-01T02:38:13Z",
    "champ_pct": 25.4,
    "todo": [
     {
