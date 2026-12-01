@@ -1380,6 +1380,36 @@ def main():
             continue
         wk[f"PP|star_fade|{x['ticker']}|No"] = {k: x.get(k) for k in ("label", "side", "p", "p_raw", "cost", "fee", "edge", "kick", "type", "player", "team", "market", "strike")} | {
             "strat": "star_fade", "paper": True, "at": now.isoformat(), "vol": pvol.get((key(x.get("player")), x["market"]))}
+    # wx_props: strong bad weather (outdoor, forecast wind 15+ or rain 40%+, no snow) -> receiving yds, catches and pass yds UNDERS,
+    #   one strike per player/stat (mid nearest 50c), 3 to 30h before kickoff. Kalshi 2025-26: +11.9% [+2.7, +21] on 36 games
+    #   (rec yds +11.6%, catches +9.9%); 2016-24: pass/rec yds drop 8 to 16% in wind 15+ / rain, the line prices only a quarter to a third.
+    #   Wind 10-14 alone did nothing for props. QB pass yds overlaps the total under (corr +0.41). Paper only.
+    WXT = {}
+    for gk_, gv_ in WXNOW.items():
+        if gv_.get("outdoor") and not gv_.get("snow") and ((gv_.get("wind") or 0) >= 15 or (gv_.get("rain") or 0) >= 40):
+            WXT[gv_["home"]] = WXT[gv_["away"]] = gv_
+    if WXT:
+        yq = {(x.get("ticker")): x for x in KBUY if x.get("type") == "prop" and x.get("side") == "Yes"}
+        pick_ = {}
+        for x in KBUY:
+            if x.get("type") != "prop" or x.get("side") != "No" or x.get("market") not in ("Rec yds", "Catches", "Pass yds") or x.get("team") not in WXT:
+                continue
+            y_ = yq.get(x.get("ticker"))
+            if not y_ or not y_.get("bid") or y_["cost"] / 100 - y_["bid"] > 0.08:
+                continue
+            hrs = (datetime.datetime.fromisoformat(x["kick"].replace("Z", "+00:00")) - now).total_seconds() / 3600
+            if not 3 <= hrs <= 30:
+                continue
+            mid = (y_["bid"] + y_["cost"] / 100) / 2
+            k2 = (x["player"], x["market"])
+            if k2 not in pick_ or abs(mid - 0.5) < abs(pick_[k2][0] - 0.5):
+                pick_[k2] = (mid, x)
+        for (pl_, mk_), (mid, x) in pick_.items():
+            if any(k_.startswith("PP|wx_props|") and v_.get("player") == pl_ and v_.get("market") == mk_ for k_, v_ in wk.items()):
+                continue
+            g_ = WXT[x["team"]]
+            wk[f"PP|wx_props|{x['ticker']}|No"] = {k: x.get(k) for k in ("label", "side", "p", "cost", "fee", "edge", "kick", "type", "player", "team", "market", "strike")} | {
+                "strat": "wx_props", "paper": True, "at": now.isoformat(), "wind": g_.get("wind"), "rain": g_.get("rain"), "mid": round(mid, 3)}
     # ml_fade: fade early moneyline moves. If a team's price fell 6c+ from its first real quote to ~24h before kickoff, buy it.
     #   2025: +12.2% (105 games), 2026: +21.9% (82); buying the team that rose lost both seasons. Can hurt on real injury news.
     FQ = load(ROOT / "data" / "kal_first.json", {}) or {}
