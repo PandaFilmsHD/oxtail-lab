@@ -5,7 +5,7 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 13,
-   "at": "2026-12-01T17:49:49Z",
+   "at": "2026-12-01T18:45:12Z",
    "champ_pct": 19.9,
    "todo": [
     {
@@ -44,8 +44,8 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-01T17:50:09Z",
-   "champ_pct": 17.0,
+   "at": "2026-12-01T18:45:32Z",
+   "champ_pct": 17.1,
    "todo": [
     {
      "urgent": false,
@@ -71,8 +71,8 @@
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
-     "title": "Claim Shedeur Sanders, drop DeMario Douglas",
-     "detail": "Fills a hole this week (+11.8 pts). You can drop him again after.",
+     "title": "Claim Mason Rudolph, drop DeMario Douglas",
+     "detail": "Fills a hole this week (+11.7 pts). You can drop him again after.",
      "tab": "waivers"
     }
    ]
@@ -82,9 +82,16 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-01T17:50:20Z",
+   "at": "2026-12-01T18:45:42Z",
    "champ_pct": 0.0,
    "todo": [
+    {
+     "urgent": false,
+     "icon": "\ud83e\udd14",
+     "title": "Toss-up at WR: Luther Burden III or Rashee Rice",
+     "detail": "Luther Burden III 11.8 vs Rashee Rice 11.2. Keeping Luther Burden III gives you a 68% chance to win vs 67% with Rashee Rice.",
+     "tab": "home"
+    },
     {
      "urgent": true,
      "icon": "\u23f3",
@@ -99,7 +106,7 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-01T17:49:59Z",
+   "at": "2026-12-01T18:45:22Z",
    "champ_pct": 21.8,
    "todo": [
     {
@@ -127,7 +134,7 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Seahawks D/ST, drop Commanders D/ST",
-     "detail": "Real upgrade: about +1.9 pts a week in your lineup the rest of the way, title odds +1.3%.",
+     "detail": "Real upgrade: about +1.9 pts a week in your lineup the rest of the way, title odds +1.4%.",
      "tab": "waivers"
     }
    ]
