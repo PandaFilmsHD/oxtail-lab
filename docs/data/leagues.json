@@ -5,8 +5,8 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 13,
-   "at": "2026-12-01T12:35:36Z",
-   "champ_pct": 21.4,
+   "at": "2026-12-01T13:02:45Z",
+   "champ_pct": 20.9,
    "todo": [
     {
      "urgent": false,
@@ -33,8 +33,8 @@
     {
      "urgent": false,
      "icon": "\ud83e\udd1d",
-     "title": "Offer KC Concepcion for Deebo Samuel Sr. (KoopKuppKlan)",
-     "detail": "Title odds +2.6%. Would you do KC Concepcion for Deebo Samuel Sr.? I think Concepcion slides right into your FLEX spot, and you're deep at WR so you can cover Samuel's spot.",
+     "title": "Offer KC Concepcion for Caleb Douglas + Rico Dowdle (Faiz's Fantastic Team)",
+     "detail": "Title odds +1.7%. Would you do KC Concepcion for Caleb Douglas and Rico Dowdle? I think Concepcion slides right into your FLEX spot, and you turn two guys into the best player in the deal and open a roster spot for a waiver pickup.",
      "tab": "trades"
     }
    ]
@@ -44,16 +44,9 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-01T12:35:54Z",
+   "at": "2026-12-01T13:03:08Z",
    "champ_pct": 16.8,
    "todo": [
-    {
-     "urgent": true,
-     "icon": "\ud83d\udce3",
-     "title": "Status change: Bhayshul Tuten",
-     "detail": "OUT \u2192 QUESTIONABLE. Recheck your lineup.",
-     "tab": "home"
-    },
     {
      "urgent": false,
      "icon": "\ud83d\udd12",
@@ -74,6 +67,13 @@
      "title": "Bhayshul Tuten might not play (70%)",
      "detail": "If he's ruled out, start Emmett Johnson (10.1).",
      "tab": "home"
+    },
+    {
+     "urgent": false,
+     "icon": "\ud83d\udce5",
+     "title": "Claim Mason Rudolph, drop DeMario Douglas",
+     "detail": "Fills a hole this week (+12.0 pts). You can drop him again after.",
+     "tab": "waivers"
     }
    ]
   },
@@ -82,7 +82,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-01T12:36:03Z",
+   "at": "2026-12-01T13:03:16Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -106,7 +106,7 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-01T12:35:45Z",
+   "at": "2026-12-01T13:02:53Z",
    "champ_pct": 21.8,
    "todo": [
     {
@@ -134,7 +134,7 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Seahawks D/ST, drop Commanders D/ST",
-     "detail": "Real upgrade: about +1.9 pts a week in your lineup the rest of the way, title odds +1.5%.",
+     "detail": "Real upgrade: about +1.9 pts a week in your lineup the rest of the way, title odds +1.4%.",
      "tab": "waivers"
     }
    ]
