@@ -167,7 +167,9 @@ GL = {
 def total_shift(wx, roof, wd, gt):
     """Points to add to the closing total, plus the angle text. wx = weather() dict or None."""
     shift, angles = 0.0, []
-    if wx and roof != "dome":
+    if wx and roof != "dome" and wx.get("snow"):
+        pass   # snow games went OVER 2009-26 (39% unders, 41% even with wind 10+): no weather under
+    if wx and roof != "dome" and not wx.get("snow"):
         for th, s in GL["wind_tiers"]:
             if wx.get("wind", 0) >= th:
                 h = GL["wind_hit"][str(th)]
@@ -178,7 +180,7 @@ def total_shift(wx, roof, wd, gt):
         if rp >= GL["rain_min_prob"]:
             s = GL["rain_full"] * GL["rain_trust"] * rp / 100
             shift += s
-            angles.append(f"{rp}% rain chance. Unders hit 60% (2016-20) and 75% (2021-25) in games played in rain.")
+            angles.append(f"{rp}% rain chance. Unders hit 60% of games played in rain since 2009 (73% in 2021-24, 68% with wind 10+); on Kalshi 2025-26 rain unders made +26% one rung above the total.")
     snf = wd == "Sunday" and (gt or "") >= "19:00"
     if snf or wd == "Monday":
         shift += GL["prime"]
@@ -373,10 +375,13 @@ def weather(team, kick):
     lat, lon = LOC[team]
     for i in range(3):
         try:
-            r = requests.get("https://api.open-meteo.com/v1/forecast", params={"latitude": lat, "longitude": lon, "hourly": "wind_speed_10m,temperature_2m,precipitation_probability",
+            r = requests.get("https://api.open-meteo.com/v1/forecast", params={"latitude": lat, "longitude": lon, "hourly": "wind_speed_10m,temperature_2m,precipitation_probability,snowfall,rain",
                              "wind_speed_unit": "mph", "temperature_unit": "fahrenheit", "timezone": "UTC", "start_date": t.date().isoformat(), "end_date": t.date().isoformat()}, timeout=20)
             h = r.json()["hourly"]; j = min(range(len(h["time"])), key=lambda j: abs(datetime.datetime.fromisoformat(h["time"][j] + "+00:00") - t))
-            return {"wind": round(h["wind_speed_10m"][j]), "temp": round(h["temperature_2m"][j]), "rain": h["precipitation_probability"][j], "src": "open-meteo"}
+            tp = round(h["temperature_2m"][j]); sn = (h.get("snowfall") or [0] * len(h["time"]))[j] or 0
+            # snow games go OVER (2009-26: 39% unders, +4.6 pts vs close), so precipitation that falls as snow isn't a rain angle
+            snow = sn > 0 or (tp <= 32 and (h["precipitation_probability"][j] or 0) >= 40 and not ((h.get("rain") or [0] * len(h["time"]))[j] or 0))
+            return {"wind": round(h["wind_speed_10m"][j]), "temp": tp, "rain": 0 if snow else h["precipitation_probability"][j], "snow": snow, "src": "open-meteo"}
         except Exception as ex:
             print(f"props_lab: weather {team} try {i + 1} failed ({type(ex).__name__})"); _t.sleep(2 * (i + 1))
     try:   # backup: National Weather Service hourly forecast
@@ -385,7 +390,8 @@ def weather(team, kick):
         per = requests.get(pt_["properties"]["forecastHourly"], headers=hd, timeout=20).json()["properties"]["periods"]
         q = min(per, key=lambda x: abs(datetime.datetime.fromisoformat(x["startTime"]) - t))
         wind = int(re.findall(r"\d+", q.get("windSpeed") or "0")[-1])
-        return {"wind": wind, "temp": q.get("temperature"), "rain": (q.get("probabilityOfPrecipitation") or {}).get("value") or 0, "src": "nws"}
+        snow = bool(re.search(r"snow|flurr|sleet|wintry", q.get("shortForecast") or "", re.I))
+        return {"wind": wind, "temp": q.get("temperature"), "rain": 0 if snow else (q.get("probabilityOfPrecipitation") or {}).get("value") or 0, "snow": snow, "src": "nws"}
     except Exception as ex:
         print(f"props_lab: weather {team} unavailable ({type(ex).__name__})")
         return None
