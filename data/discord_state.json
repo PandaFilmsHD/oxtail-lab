@@ -661,6 +661,11 @@
    "at": "2026-12-01T08:20:27.283309+00:00",
    "n": 6,
    "sha256": "7dd52badc916459400a05e58e55ec4474da293425bc083272cb84ce4541ac6da"
+  },
+  {
+   "at": "2026-12-01T09:43:46.866527+00:00",
+   "n": 1,
+   "sha256": "3ae33432a62e520cd95d6165923ef2d4942f607dd0d3c6808f5535930259f6d7"
   }
  ],
  "kal_best": [
@@ -3944,6 +3949,11 @@
    "at": "2026-12-01T08:20:27.743412+00:00",
    "ch": "RECEIPTS",
    "id": "1577237935122550886"
+  },
+  {
+   "at": "2026-12-01T09:43:47.101112+00:00",
+   "ch": "RECEIPTS",
+   "id": "1577258904709103709"
   }
  ],
  "parlay_days": {
@@ -5611,7 +5621,7 @@
   "2026-11-28": 1,
   "2026-11-29": 14
  },
- "receipt_at": "2026-12-01T08:20:27.283309+00:00",
+ "receipt_at": "2026-12-01T09:43:46.866527+00:00",
  "receipted": [
   "Anthony Gould|Rec yds",
   "Anthony Richardson|Rush yds",
@@ -6187,6 +6197,7 @@
   "KA|KXNFLRSHYDS-26NOV30CARTB-TBBMAYFIELD6-30|Yes",
   "KA|KXNFLRSHYDS-26NOV30CARTB-TBKGAINWELL1-40|Yes",
   "KA|KXNFLSPREAD-26DEC06LACTB-TB11|Yes",
+  "KA|KXNFLSPREAD-26DEC06LACTB-TB14|Yes",
   "KA|KXNFLSPREAD-26NOV23CINWAS-CIN2|Yes",
   "KA|KXNFLSPREAD-26NOV23CINWAS-CIN3|Yes",
   "KA|KXNFLSPREAD-26NOV26CHIDET-CHI5|Yes",
