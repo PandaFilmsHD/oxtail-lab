@@ -277,9 +277,10 @@ def main():
         line = f"{tag} {x['label']} ({x['side']}): {n} @ {price}c = ${risk:.2f}, model {x['p']:.1f}%, edge {edge:.1f} pts"
         max_pay = min(int(100 * p - R["min_edge"]), R["max_price"])   # past this the edge is under our minimum (and never above the price cap)
         link = kal_link(x["ticker"])
-        alert = (f"🔔 BUY **{x['label']}** ({x['side'].upper()}) at **{price}¢**, don't pay over **{max_pay}¢**\n"
+        alert = (f"🔔 BUY **{x['label']}** ({x['side'].upper()}): set a **limit order at {price}¢** (ask is {ask}¢; a limit that rests pays little or no fee). "
+                 f"Not filled in ~15 min? Pay up to **{max_pay}¢**, no more\n"
                  f"${risk:.2f} = {n} contracts · model {x['p']:.0f}% · edge {edge:.1f} pts · kickoff <t:{int(kick.timestamp())}:t>\n"
-                 f"👉 [Open on Kalshi]({link}) → tap **{x['side'].upper()}**, limit **{max_pay}¢**")
+                 f"👉 [Open on Kalshi]({link}) → **{x['side'].upper()}** → Limit order → {price}¢")
         if dry:
             say("WOULD " + line)
         elif demo_missing:

@@ -115,7 +115,7 @@ def run():
     assert a["time_in_force"] == "good_till_canceled" and a["self_trade_prevention_type"] == "maker"
     assert all(o["risk"] <= 200 * 0.02 + 1e-9 for o in state()["orders"]), "2% cap"
     print("ok  limits, skips, pricing, signing")
-    assert len(posted) == len(state()["orders"]) and all("don't pay over" in p_["content"] for p_ in posted), posted
+    assert len(posted) == len(state()["orders"]) and all("Pay up to" in p_["content"] for p_ in posted), posted
     assert len(pushes) == len(posted), pushes
     assert all(p_["allowed_mentions"] == {"parse": []} for p_ in posted), "no ID set: must not ping anyone"
     print("ok  one Discord alert + one phone push per bet, with the most to pay")

@@ -550,6 +550,7 @@ def main():
         q = PL.get(k)
         if q and q.get("pos") in ("QB", "RB", "WR", "TE"):
             NEWS.setdefault(q["team"], []).append(q)
+    WXNOW = {}
     for tm, L in lines.items():
         if not L.get("home") or tm in done:
             continue
@@ -567,6 +568,9 @@ def main():
         # Nov 30 2026 Kalshi check (one bet per game): wind/rain unders +8% at the line, SNF/MNF-only -9% (and 48% unders 2006-15).
         # SNF/MNF still nudges the sims but no longer makes a play or a Kalshi "angle" buy on its own.
         wx_angles = [t for t in angles if not t.startswith("SNF/MNF")]
+        if k_ and not started:   # for wx_alerts.py: does this game qualify for the weather under right now?
+            WXNOW[f"{a}@{h}"] = {"home": h, "away": a, "kick": k_, "total": tot, "qual": bool(wx_angles), "outdoor": h not in ROOF,
+                                 "wind": (wx or {}).get("wind"), "rain": (wx or {}).get("rain"), "snow": bool((wx or {}).get("snow")), "src": (wx or {}).get("src")}
         m_shift, s_angles = spread_shift(cur, spr)                            # weeks 1-4 dogs
         nv2 = lambda x_, y_: imp_p(x_ or -110) / (imp_p(x_ or -110) + imp_p(y_ or -110))
         mar, totl = sample_game(spr, tot, resid, pool, rng, N, t_shift=shift, m_shift=m_shift,
@@ -1395,6 +1399,7 @@ def main():
                 wk[f"PP|ml_fade|{t_}|Yes"] = {"label": f"{tm_} to win", "side": "Yes", "cost": round(100 * a_), "fee": round(100 * kfee(a_), 1), "kick": kt,
                                               "type": "game", "kind": "ml", "home": g_.get("home"), "away": g_.get("away"), "strat": "ml_fade", "paper": True,
                                               "first": FQ[t_]["mid"], "mid_24h": round(mid, 3), "at": now.isoformat()}
+    (ROOT / "data" / "wx_now.json").write_text(json.dumps({"at": now.isoformat(), "week": cur, "games": WXNOW}, separators=(",", ":")))
     (ROOT / "data" / "kal_first.json").write_text(json.dumps(FQ, separators=(",", ":")))
     # ml_book: Kalshi moneyline vs the sportsbooks' no-vig price in the last 3h before kickoff (research Nov 30 2026:
     #   +24% on 112 games but likely luck, true edge at most ~1%). Buy whichever side Kalshi has 1c+ cheaper than the books.

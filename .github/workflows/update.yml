@@ -55,7 +55,11 @@ jobs:
           DISCORD_RESULTS: ${{ secrets.DISCORD_RESULTS }}
           DISCORD_RECEIPTS: ${{ secrets.DISCORD_RECEIPTS }}
           DISCORD_TDS: ${{ secrets.DISCORD_TDS }}
-        run: python -u scripts/post_discord.py || echo "discord failed"
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          PUSH_SUB: ${{ secrets.PUSH_SUB }}
+        run: |
+          python -u scripts/post_discord.py || echo "discord failed"
+          python -u scripts/wx_alerts.py || echo "weather alerts failed"
       - name: Save results
         run: |
           git config user.name "oxtail-bot"
