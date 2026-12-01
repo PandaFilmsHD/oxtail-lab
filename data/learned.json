@@ -1,5 +1,5 @@
 {
- "at": "2026-12-01T05:54:46+00:00",
+ "at": "2026-12-01T06:04:06+00:00",
  "buckets": {
   "GL|tot": {
    "evidence": 0.032,
@@ -795,12 +795,12 @@
   },
   "PR|Catches|Over": {
    "evidence": 0.064,
-   "hit_pct": 48.0,
-   "k": 0.946,
-   "n": 25,
-   "price_pct": 47.2,
-   "said_pct": 52.4,
-   "u": 0.08
+   "hit_pct": 50.0,
+   "k": 0.968,
+   "n": 26,
+   "price_pct": 47.4,
+   "said_pct": 52.5,
+   "u": 0.9
   },
   "PR|Catches|Under": {
    "evidence": 0.013,

@@ -1573,6 +1573,12 @@
    "u": -1,
    "win": false
   },
+  "KXNFLPASSYDS-26NOV30CARTB-CARBYOUNG9-300|Yes": {
+   "actual": 304,
+   "kind": "player",
+   "u": 1.778,
+   "win": true
+  },
   "KXNFLREC-26NOV22MINSF-MINJJEFFERSON18-7|No": {
    "actual": 7,
    "kind": "player",
@@ -1728,6 +1734,12 @@
    "kind": "player",
    "u": 0.923,
    "win": true
+  },
+  "KXNFLREC-26NOV30CARTB-CARJMETCHIE13-2|Yes": {
+   "actual": 1,
+   "kind": "player",
+   "u": -1,
+   "win": false
   },
   "KXNFLRECYDS-26NOV22MINSF-MINJJEFFERSON18-60|No": {
    "actual": 86,
@@ -1943,6 +1955,24 @@
    "actual": 32,
    "kind": "player",
    "u": 3.0,
+   "win": true
+  },
+  "KXNFLRECYDS-26NOV30CARTB-CARJMETCHIE13-15|Yes": {
+   "actual": 5,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLRECYDS-26NOV30CARTB-TBCGODWIN14-10|No": {
+   "actual": 39,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLRECYDS-26NOV30CARTB-TBEEGBUKA2-60|Yes": {
+   "actual": 74,
+   "kind": "player",
+   "u": 2.704,
    "win": true
   },
   "KXNFLRSHYDS-26NOV22MINSF-MINAJONES33-30|No": {
@@ -2209,6 +2239,24 @@
    "u": 2.448,
    "win": true
   },
+  "KXNFLRSHYDS-26NOV30CARTB-CARBYOUNG9-5|Yes": {
+   "actual": 0,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLRSHYDS-26NOV30CARTB-CARCHUBBARD30-60|No": {
+   "actual": 198,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLRSHYDS-26NOV30CARTB-TBBIRVING7-70|No": {
+   "actual": 144,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
   "KXNFLSPREAD-26NOV22MINSF-SF8|Yes": {
    "actual": "10.0-35.0",
    "kind": "game",
@@ -2427,9 +2475,9 @@
   }
  },
  "live_rec": {
-  "l": 119,
-  "u": 12.313,
-  "w": 69
+  "l": 125,
+  "u": 10.795,
+  "w": 71
  },
  "msgs": [
   {
@@ -3881,6 +3929,11 @@
    "at": "2026-12-01T05:09:42.352668+00:00",
    "ch": "RESULTS",
    "id": "1577189930650837085"
+  },
+  {
+   "at": "2026-12-01T06:04:06.532736+00:00",
+   "ch": "RESULTS",
+   "id": "1577203621773443124"
   }
  ],
  "parlay_days": {
