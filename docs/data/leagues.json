@@ -5,8 +5,8 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 12,
-   "at": "2026-12-01T00:00:42Z",
-   "champ_pct": 18.8,
+   "at": "2026-12-01T00:10:33Z",
+   "champ_pct": 19.1,
    "todo": [
     {
      "urgent": false,
@@ -15,13 +15,6 @@
      "detail": "Keep Seahawks D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
      "pos": "D"
-    },
-    {
-     "urgent": false,
-     "icon": "\ud83d\udce5",
-     "title": "Claim AJ Barner, drop Michael Mayer",
-     "detail": "Real upgrade: about +1.4 pts a week in your lineup the rest of the way.",
-     "tab": "waivers"
     },
     {
      "urgent": false,
@@ -34,7 +27,14 @@
      "urgent": false,
      "icon": "\ud83e\udd1d",
      "title": "Offer KC Concepcion for Caleb Douglas (Faiz's Fantastic Team)",
-     "detail": "Title odds +2.4%. Would you do KC Concepcion for Caleb Douglas? I think Concepcion slides right into your FLEX spot.",
+     "detail": "Title odds +1.6%. Would you do KC Concepcion for Caleb Douglas? I think Concepcion slides right into your FLEX spot.",
+     "tab": "trades"
+    },
+    {
+     "urgent": true,
+     "icon": "\u23f3",
+     "title": "Trade deadline in 2 days",
+     "detail": "After that, trades lock for the season. Send any offers you want before then.",
      "tab": "trades"
     }
    ]
