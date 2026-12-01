@@ -22,6 +22,38 @@ def prob(price):
     return 100 / (price + 100) if price > 0 else -price / (-price + 100)
 
 
+def h2h_refresh(now):
+    """Fresh moneylines for games kicking off in the next 3h (the ml_book paper test compares Kalshi to them).
+    The full game-lines pull only runs about once a week, so without this ml_book never had odds under 2h old and logged nothing.
+    Costs 1 credit per pull (h2h only, one region), at most once every 90 min and only in a kickoff window: about 10 to 12 a week."""
+    try:
+        go_ = json.loads(GODDS.read_text()) if GODDS.exists() else {}
+        last = go_.get("h2h_at") or go_.get("at")
+        if last and (now - datetime.datetime.fromisoformat(last.replace("Z", "+00:00"))).total_seconds() < 90 * 60:
+            return
+        ev = requests.get(f"{API}/events", params={"apiKey": KEY}, timeout=30)   # free
+        if not ev.ok:
+            return
+        if not any(0 < (datetime.datetime.fromisoformat(e["commence_time"].replace("Z", "+00:00")) - now).total_seconds() <= 3 * 3600 for e in ev.json()):
+            return
+        if int(ev.headers.get("x-requests-remaining") or 0) < 150:   # leave room for the weekly props pull
+            print("props: moneyline refresh skipped, under 150 credits left"); return
+        r = requests.get(f"{API}/odds", params={"apiKey": KEY, "bookmakers": BOOKS, "markets": "h2h", "oddsFormat": "american"}, timeout=30)
+        if not r.ok:
+            print("props: moneyline refresh failed", r.status_code); return
+        games = go_.get("games") or {}
+        for g in r.json():
+            gd = games.setdefault(g["id"], {"home": g["home_team"], "away": g["away_team"], "at": g["commence_time"], "books": {}})
+            gd["books"]["h2h"] = [{"book": bk["key"], "outcomes": [{k: o.get(k) for k in ("name", "price", "point")} for o in mk.get("outcomes", [])]}
+                                  for bk in g.get("bookmakers", []) for mk in bk.get("markets", []) if mk["key"] == "h2h"]
+        go_.update(games=games, h2h_at=now.isoformat())
+        go_.setdefault("at", now.isoformat())
+        GODDS.write_text(json.dumps(go_, separators=(",", ":")))
+        print(f"props: moneylines refreshed for {len(r.json())} games, credits left {r.headers.get('x-requests-remaining')}")
+    except Exception as ex_:
+        print("props: moneyline refresh failed", ex_)
+
+
 def main():
     if not KEY:
         print("props: no ODDS_API_KEY, skipping"); return
@@ -29,6 +61,7 @@ def main():
     for lp in sorted((ROOT / "data").glob("*/model.json")):
         cur = json.loads(lp.read_text()).get("cur"); break
     now = datetime.datetime.now(datetime.timezone.utc)
+    h2h_refresh(now)
     old = json.loads(OUT.read_text()) if OUT.exists() else {}
     raw_old = json.loads(RAW.read_text()) if RAW.exists() else {}
     have_raw = raw_old.get("week") == cur and raw_old.get("v") == 2   # v2 = has DraftKings + Kalshi/Polymarket/pick'em lines
@@ -64,7 +97,7 @@ def main():
                 for bk in g.get("bookmakers", []):
                     for mk in bk.get("markets", []):
                         gd["books"].setdefault(mk["key"], []).append({"book": bk["key"], "outcomes": [{k: o.get(k) for k in ("name", "price", "point")} for o in mk.get("outcomes", [])]})
-            GODDS.write_text(json.dumps({"at": now.isoformat(), "games": games}, separators=(",", ":")))
+            GODDS.write_text(json.dumps({"at": now.isoformat(), "h2h_at": now.isoformat(), "games": games}, separators=(",", ":")))
             left = go.headers.get("x-requests-remaining")
     except Exception as ex_:
         print("props: game odds failed", ex_)

@@ -198,6 +198,14 @@ def run():
     assert not calls, "disabled bot still called Kalshi"
     print("ok  kill switch")
 
+    # 8b. catches props are off for the bot (other props still go)
+    cp, rp = pick("M 4+ catches", "T-M1", 66, "M", "G1"), pick("N 60+ yds", "T-N1", 66, "N", "G2")
+    cp.update(type="prop", market="Catches"); rp.update(type="prop", market="Rec yds")
+    setup([cp, rp]); bot.main()
+    tk = [o["ticker"] for o in orders()]
+    assert "T-M1" not in tk and "T-N1" in tk, tk
+    print("ok  catches props skipped")
+
     # 9. live is refused without the confirm phrase, even with live keys present
     os.environ.update(KALSHI_ENV="live", KALSHI_LIVE_KEY_ID="kid", KALSHI_LIVE_PRIVATE_KEY=PEM)
     setup([pick("L", "T-L", 66, "L", "G")])

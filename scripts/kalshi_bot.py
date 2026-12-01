@@ -34,6 +34,8 @@ RULES = {
     "max_day_risk": 100.0,    # $ placed per day (Pacific) = 4 units
     "week_stop_pct": 15.0,    # stop for the week if bankroll drops this % from the week's start
     "max_per_player_game": 1,
+    "skip_markets": ["Catches"],   # Dec 1 2026: Kalshi catches props lost in the 2025 backtest (maker, one rung per player: -6.6% at open,
+                                   # -5.9% at kickoff) and again on 2026 real buys (35-67c: 7-12, -19%). Rec yds was ~0 in 2025, kept.
     "max_per_game": 3,
     "max_spread": 3,          # cents between bid and ask; wider = thin market, skip
     "min_lead_min": 20,       # only pregame: kickoff at least this many minutes away
@@ -227,6 +229,7 @@ def main():
         elif any(SKIP_NEWS.search(n or "") for n in x.get("news") or []): why = "injury news"
         elif per_game.get(game, 0) >= R["max_per_game"]: why = "game limit"
         elif player and per_pg.get((player, game), 0) >= R["max_per_player_game"]: why = "player limit"
+        elif x.get("type") == "prop" and x.get("market") in (R.get("skip_markets") or []): why = f"{x.get('market')} props are off for the bot"
         if why:
             print(f"  skip {x['label']}: {why}"); continue
 

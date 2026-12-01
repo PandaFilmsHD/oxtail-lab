@@ -1434,7 +1434,7 @@ def main():
     # ml_book: Kalshi moneyline vs the sportsbooks' no-vig price in the last 3h before kickoff (research Nov 30 2026:
     #   +24% on 112 games but likely luck, true edge at most ~1%). Buy whichever side Kalshi has 1c+ cheaper than the books.
     try:
-        go_age = (now - datetime.datetime.fromisoformat(str(GO.get("at")).replace("Z", "+00:00"))).total_seconds() / 3600
+        go_age = (now - datetime.datetime.fromisoformat(str(GO.get("h2h_at") or GO.get("at")).replace("Z", "+00:00"))).total_seconds() / 3600   # h2h_at: pull_props' pre-kickoff moneyline refresh
     except Exception:
         go_age = 99
     if go_age <= 2:
