@@ -726,6 +726,11 @@
    "at": "2026-12-02T15:12:01.514073+00:00",
    "n": 1,
    "sha256": "bb741105fd6656a6a803558c0f16957b46e553ef50b8aee00ef793e857f1f753"
+  },
+  {
+   "at": "2026-12-02T17:57:02.233810+00:00",
+   "n": 1,
+   "sha256": "323cb71d506c41afc44e53273c29bdf02fbc486889bdedfddda884c57cc5c35b"
   }
  ],
  "kal_best": [
@@ -4094,6 +4099,11 @@
    "at": "2026-12-02T15:12:02.456222+00:00",
    "ch": "RECEIPTS",
    "id": "1577703899538784494"
+  },
+  {
+   "at": "2026-12-02T17:57:05.623457+00:00",
+   "ch": "RECEIPTS",
+   "id": "1577745437270741205"
   }
  ],
  "parlay_days": {
@@ -5811,7 +5821,7 @@
   "2026-11-30": 0,
   "2026-12-01": 0
  },
- "receipt_at": "2026-12-02T15:12:01.514073+00:00",
+ "receipt_at": "2026-12-02T17:57:02.233810+00:00",
  "receipted": [
   "Anthony Gould|Rec yds",
   "Anthony Richardson|Rush yds",
@@ -5849,6 +5859,7 @@
   "G|CIN|tot|Under",
   "G|CLE|tot|Under",
   "G|MIA|tot|Under",
+  "G|NYG|tot|Under",
   "G|PIT|tot|Under",
   "G|SF|tot|Under",
   "G|TB|tot|Under",
