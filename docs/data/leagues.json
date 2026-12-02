@@ -5,36 +5,36 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 13,
-   "at": "2026-12-02T08:43:06Z",
-   "champ_pct": 20.0,
+   "at": "2026-12-02T09:10:23Z",
+   "champ_pct": 20.6,
    "todo": [
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
-     "title": "Two healthy D/STs: drop 49ers D/ST",
-     "detail": "Keep Seahawks D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "title": "Two healthy D/STs: drop Steelers D/ST",
+     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
      "pos": "D"
     },
     {
-     "urgent": true,
-     "icon": "\ud83d\udea8",
-     "title": "Michael Mayer is on bye",
-     "detail": "Add AJ Barner and drop Jack Bech (+8.6 pts).",
-     "tab": "home"
-    },
-    {
      "urgent": false,
      "icon": "\ud83e\udd14",
-     "title": "Toss-up at WR: Chimere Dike or KC Concepcion",
-     "detail": "Chimere Dike 9.9 vs KC Concepcion 8.9. Keeping Chimere Dike gives you a 83% chance to win vs 82% with KC Concepcion.",
+     "title": "Toss-up at WR: Chimere Dike or Konata Mumpfield",
+     "detail": "Chimere Dike 9.9 vs Konata Mumpfield 8.9. Keeping Chimere Dike gives you a 88% chance to win vs 87% with Konata Mumpfield.",
      "tab": "home"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd1d",
      "title": "Offer KC Concepcion for Caleb Douglas (Faiz's Fantastic Team)",
-     "detail": "Title odds +2.5%. Would you do KC Concepcion for Caleb Douglas? I think Concepcion slides right into your FLEX spot.",
+     "detail": "Title odds +2.6%. Would you do KC Concepcion for Caleb Douglas? I think Concepcion slides right into your FLEX spot.",
+     "tab": "trades"
+    },
+    {
+     "urgent": true,
+     "icon": "\u23f3",
+     "title": "Trade deadline in 1 days",
+     "detail": "After that, trades lock for the season. Send any offers you want before then.",
      "tab": "trades"
     }
    ]
@@ -44,21 +44,14 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-02T08:43:24Z",
-   "champ_pct": 15.8,
+   "at": "2026-12-02T09:10:48Z",
+   "champ_pct": 19.7,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udd12",
      "title": "Set your lineup by Thu 5:15 PM PT",
      "detail": "Rashee Rice plays first. Players lock when their game starts.",
-     "tab": "home"
-    },
-    {
-     "urgent": true,
-     "icon": "\ud83e\ude79",
-     "title": "Mac Jones might not play (0%)",
-     "detail": "Stream Baker Mayfield this week: add him, drop Mac Jones (+15.3 pts). Grab your guy back after if he's still there.",
      "tab": "home"
     },
     {
@@ -71,9 +64,16 @@
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
-     "title": "Claim Shedeur Sanders, drop DeMario Douglas",
-     "detail": "Fills a hole this week (+12.3 pts). You can drop him again after.",
+     "title": "Claim Caleb Douglas, drop DeMario Douglas",
+     "detail": "Breakout radar gives him 66% to become a weekly starter. Cheap lottery ticket for DeMario Douglas.",
      "tab": "waivers"
+    },
+    {
+     "urgent": false,
+     "icon": "\ud83e\udd14",
+     "title": "Toss-up at RB: Bhayshul Tuten or Emmett Johnson",
+     "detail": "Bhayshul Tuten 10.9 vs Emmett Johnson 10.2. Keeping Bhayshul Tuten gives you a 69% chance to win vs 67% with Emmett Johnson.",
+     "tab": "home"
     }
    ]
   },
@@ -113,7 +113,7 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-02T08:43:15Z",
+   "at": "2026-12-02T09:10:36Z",
    "champ_pct": 21.2,
    "todo": [
     {
@@ -134,7 +134,7 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Seahawks D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +2.4 pts a week in your lineup the rest of the way, title odds +2.8%.",
+     "detail": "Real upgrade: about +2.4 pts a week in your lineup the rest of the way, title odds +2.7%.",
      "tab": "waivers"
     },
     {
