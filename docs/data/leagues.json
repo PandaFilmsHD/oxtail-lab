@@ -5,7 +5,7 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 13,
-   "at": "2026-12-02T23:00:08Z",
+   "at": "2026-12-02T23:27:54Z",
    "champ_pct": 22.2,
    "todo": [
     {
@@ -30,7 +30,7 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-02T23:00:34Z",
+   "at": "2026-12-02T23:28:18Z",
    "champ_pct": 19.5,
    "todo": [
     {
@@ -50,8 +50,8 @@
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
-     "title": "Toss-up at FLEX: Emeka Egbuka or Emmett Johnson",
-     "detail": "Emeka Egbuka 10.6 vs Emmett Johnson 10.4. Keeping Emeka Egbuka gives you a 63% chance to win vs 62% with Emmett Johnson.",
+     "title": "Toss-up at FLEX: Rashee Rice or Emmett Johnson",
+     "detail": "Rashee Rice 11.2 vs Emmett Johnson 11.1. Keeping Rashee Rice gives you a 64% chance to win vs 63% with Emmett Johnson.",
      "tab": "home"
     }
    ]
@@ -61,14 +61,21 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-02T23:00:46Z",
+   "at": "2026-12-02T23:28:28Z",
    "champ_pct": 0.1,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udd12",
-     "title": "Set your lineup by Thu 5:15 PM PT",
-     "detail": "Rashee Rice plays first. Players lock when their game starts.",
+     "title": "Set your lineup by Sun 10:00 AM PT",
+     "detail": "Bijan Robinson, Carnell Tate, Luther Burden III, Tony Pollard, Trevor Lawrence play first. Players lock when their game starts.",
+     "tab": "home"
+    },
+    {
+     "urgent": false,
+     "icon": "\ud83e\ude79",
+     "title": "Carnell Tate might not play (70%)",
+     "detail": "If he's ruled out, start Rashee Rice (11.1).",
      "tab": "home"
     },
     {
@@ -92,8 +99,8 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-02T23:00:20Z",
-   "champ_pct": 23.3,
+   "at": "2026-12-02T23:28:06Z",
+   "champ_pct": 23.5,
    "todo": [
     {
      "urgent": false,
@@ -104,16 +111,9 @@
     },
     {
      "urgent": false,
-     "icon": "\ud83e\ude79",
-     "title": "DeVonta Smith might not play (70%)",
-     "detail": "If he's ruled out, start Luther Burden III (12.6).",
-     "tab": "home"
-    },
-    {
-     "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Bills D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +1.7 pts a week in your lineup the rest of the way, title odds +2.7%.",
+     "detail": "Real upgrade: about +1.7 pts a week in your lineup the rest of the way, title odds +2.6%.",
      "tab": "waivers"
     },
     {
@@ -122,6 +122,13 @@
      "title": "Playoff stash: add Emmett Johnson, drop DK Metcalf",
      "detail": "+8.3 lineup pts over weeks 15, 16, 17 (NE, SF, @LAC). Grab him before someone else does.",
      "tab": "waivers"
+    },
+    {
+     "urgent": false,
+     "icon": "\ud83e\udd1d",
+     "title": "Offer Luther Burden III + Jaylen Warren for Javonte Williams (Big Deal Neil)",
+     "detail": "Title odds +5.4%. Would you do Luther Burden III and Jaylen Warren for Javonte Williams? I think it bumps your lineup about 5.0 pts a week, and Burden slides right into your WR spot over Bernard.",
+     "tab": "trades"
     }
    ]
   }
