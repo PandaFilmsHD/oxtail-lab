@@ -5,8 +5,8 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 13,
-   "at": "2026-12-02T20:41:52Z",
-   "champ_pct": 20.5,
+   "at": "2026-12-02T21:09:21Z",
+   "champ_pct": 22.0,
    "todo": [
     {
      "urgent": false,
@@ -37,8 +37,8 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-02T20:42:15Z",
-   "champ_pct": 19.5,
+   "at": "2026-12-02T21:09:41Z",
+   "champ_pct": 20.3,
    "todo": [
     {
      "urgent": false,
@@ -51,7 +51,7 @@
      "urgent": false,
      "icon": "\ud83e\ude79",
      "title": "Bhayshul Tuten might not play (70%)",
-     "detail": "If he's ruled out, start Emmett Johnson (10.2).",
+     "detail": "If he's ruled out, start Emmett Johnson (10.4).",
      "tab": "home"
     },
     {
@@ -65,7 +65,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at RB: Bhayshul Tuten or Emmett Johnson",
-     "detail": "Bhayshul Tuten 10.9 vs Emmett Johnson 10.2. Keeping Bhayshul Tuten gives you a 68% chance to win vs 67% with Emmett Johnson.",
+     "detail": "Bhayshul Tuten 10.8 vs Emmett Johnson 10.4. Keeping Bhayshul Tuten gives you a 67% chance to win vs 66% with Emmett Johnson.",
      "tab": "home"
     }
    ]
@@ -75,16 +75,9 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-02T20:42:26Z",
+   "at": "2026-12-02T21:09:50Z",
    "champ_pct": 0.1,
    "todo": [
-    {
-     "urgent": true,
-     "icon": "\ud83d\udce3",
-     "title": "Status change: Darren Waller",
-     "detail": "ACTIVE \u2192 QUESTIONABLE. Recheck your lineup.",
-     "tab": "home"
-    },
     {
      "urgent": false,
      "icon": "\ud83d\udd12",
@@ -103,7 +96,7 @@
      "urgent": false,
      "icon": "\ud83c\udfc6",
      "title": "Playoff stash: add Malik Nabers, drop DeMario Douglas",
-     "detail": "+5.7 lineup pts over weeks 15, 16 (CLE, @DET). Grab him before someone else does.",
+     "detail": "+5.5 lineup pts over weeks 15, 16 (CLE, @DET). Grab him before someone else does.",
      "tab": "waivers"
     }
    ]
@@ -113,8 +106,8 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-02T20:42:03Z",
-   "champ_pct": 20.5,
+   "at": "2026-12-02T21:09:31Z",
+   "champ_pct": 18.2,
    "todo": [
     {
      "urgent": false,
@@ -127,21 +120,21 @@
      "urgent": false,
      "icon": "\ud83e\ude79",
      "title": "DeVonta Smith might not play (70%)",
-     "detail": "If he's ruled out, start KC Concepcion (9.0).",
+     "detail": "If he's ruled out, start KC Concepcion (8.9).",
      "tab": "home"
     },
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Bills D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +1.6 pts a week in your lineup the rest of the way, title odds +2.3%.",
+     "detail": "Real upgrade: about +1.6 pts a week in your lineup the rest of the way, title odds +2.4%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83c\udfc6",
      "title": "Playoff stash: add Emmett Johnson, drop KC Concepcion",
-     "detail": "+5.5 lineup pts over weeks 15, 16, 17 (NE, SF, @LAC). Grab him before someone else does.",
+     "detail": "+8.3 lineup pts over weeks 15, 16, 17 (NE, SF, @LAC). Grab him before someone else does.",
      "tab": "waivers"
     }
    ]
