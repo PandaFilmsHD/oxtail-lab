@@ -44,7 +44,7 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-02T01:39:45Z",
+   "at": "2026-12-02T02:09:28Z",
    "champ_pct": 17.4,
    "todo": [
     {
@@ -64,8 +64,8 @@
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
-     "title": "Claim Shedeur Sanders, drop DeMario Douglas",
-     "detail": "Fills a hole this week (+11.8 pts). You can drop him again after.",
+     "title": "Claim Mason Rudolph, drop DeMario Douglas",
+     "detail": "Fills a hole this week (+11.7 pts). You can drop him again after.",
      "tab": "waivers"
     },
     {
@@ -85,13 +85,6 @@
    "at": "2026-12-02T01:39:56Z",
    "champ_pct": 0.0,
    "todo": [
-    {
-     "urgent": false,
-     "icon": "\ud83e\udd14",
-     "title": "Toss-up at WR: Luther Burden III or Rashee Rice",
-     "detail": "Luther Burden III 12.2 vs Rashee Rice 11.1. Keeping Luther Burden III gives you a 66% chance to win vs 65% with Rashee Rice.",
-     "tab": "home"
-    },
     {
      "urgent": true,
      "icon": "\u23f3",
