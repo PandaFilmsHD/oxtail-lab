@@ -5,7 +5,7 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 13,
-   "at": "2026-12-02T16:33:15Z",
+   "at": "2026-12-02T17:00:31Z",
    "champ_pct": 20.8,
    "todo": [
     {
@@ -44,7 +44,7 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-02T16:33:40Z",
+   "at": "2026-12-02T17:00:53Z",
    "champ_pct": 19.4,
    "todo": [
     {
@@ -82,7 +82,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-02T16:33:51Z",
+   "at": "2026-12-02T17:01:05Z",
    "champ_pct": 0.1,
    "todo": [
     {
@@ -100,11 +100,11 @@
      "tab": "waivers"
     },
     {
-     "urgent": true,
-     "icon": "\u23f3",
-     "title": "Trade deadline in 1 days",
-     "detail": "After that, trades lock for the season. Send any offers you want before then.",
-     "tab": "trades"
+     "urgent": false,
+     "icon": "\ud83e\udd14",
+     "title": "Toss-up at WR: Luther Burden III or Rashee Rice",
+     "detail": "Luther Burden III 12.2 vs Rashee Rice 11.2. Keeping Luther Burden III gives you a 66% chance to win vs 65% with Rashee Rice.",
+     "tab": "home"
     }
    ]
   },
@@ -113,7 +113,7 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-02T16:33:27Z",
+   "at": "2026-12-02T17:00:42Z",
    "champ_pct": 21.0,
    "todo": [
     {
