@@ -1,0 +1,73 @@
+{
+ "note": "Usage correction (snap % last game as the in-season stand-in for routes run, season target share, RB carry share last 3). Fit on 2019-2025 nflverse (research/stats_agent/prod_check.py) with the same guards analyze.py uses: if he left his last game hurt, his median snaps stand in (HURT_LAST handles that game), target share capped at 30%, carry share at 75%. Held-out next-game MAE gain by season (7 folds, all positive): WR 1.35%, TE 2.0%, RB 1.3%, QB 0.9%.",
+ "pos": {
+  "WR": {
+   "coef": {
+    "snap_l1": {
+     "mult": 0.134,
+     "add": 0.77
+    },
+    "tsh_avg": {
+     "mult": -0.69,
+     "add": 4.19
+    }
+   },
+   "means": {
+    "snap_l1": 0.608,
+    "tsh_avg": 0.139
+   },
+   "loso_mean": 1.35
+  },
+  "TE": {
+   "coef": {
+    "snap_l1": {
+     "mult": 0.097,
+     "add": 2.14
+    },
+    "tsh_avg": {
+     "mult": -0.985,
+     "add": 4.4
+    }
+   },
+   "means": {
+    "snap_l1": 0.565,
+    "tsh_avg": 0.101
+   },
+   "loso_mean": 2.01
+  },
+  "RB": {
+   "coef": {
+    "snap_l1": {
+     "mult": 0.024,
+     "add": 4.41
+    },
+    "tsh_avg": {
+     "mult": 0.479,
+     "add": -15.37
+    },
+    "csh_l3": {
+     "mult": -0.225,
+     "add": 0.55
+    }
+   },
+   "means": {
+    "snap_l1": 0.411,
+    "tsh_avg": 0.069,
+    "csh_l3": 0.309
+   },
+   "loso_mean": 1.33
+  },
+  "QB": {
+   "coef": {
+    "snap_l1": {
+     "mult": -0.165,
+     "add": 5.58
+    }
+   },
+   "means": {
+    "snap_l1": 0.921
+   },
+   "loso_mean": 0.92
+  }
+ }
+}

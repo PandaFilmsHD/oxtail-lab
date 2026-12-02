@@ -1,0 +1,45 @@
+1) next-game residual vs baseline (pts), WR weeks 4+, 2019-2025
+tier
+          n  mean_resid  mean_proj  mean_actual
+tier                                           
+False  8317       -0.16       5.81         5.65
+True   3575        0.38      13.32        13.70
+tier_proxy
+               n  mean_resid  mean_proj  mean_actual
+tier_proxy                                          
+False       8111       -0.16       5.66         5.50
+True        3781        0.35      13.22        13.57
+routes_only
+                 n  mean_resid  mean_proj  mean_actual
+routes_only                                           
+False        10330       -0.03        8.0         7.98
+True          1562        0.16        8.5         8.66
+projection < 12 only:
+       size  mean
+tier             
+False  8099 -0.16
+True   1275  1.15
+
+2) breakout check at week 6 checkpoint (season-to-date through week 5 or 6)
+       players  ppg_before  proj  ros_ppg  pct_14plus  ros_minus_proj
+tier                                                                 
+False      520        5.03  5.58     5.55        0.03           -0.03
+True        76        9.57  9.95    10.34        0.14            0.39
+       players  ppg_before  proj  ros_ppg  pct_14plus  ros_minus_proj
+proxy                                                                
+False      514        4.97  5.53      5.5        0.03           -0.03
+True        82        9.63  9.95     10.3        0.15            0.34
+
+3) projection < 12, in-season proxy tier (snap 60+, tsh 18+) and pieces
+proxy tier                       n= 1399 resid=+1.04  (others -0.16)
+tsh 18+ only                     n= 1475 resid=+0.98  (others -0.16)
+snap 60+ only                    n= 3868 resid=+0.44  (others -0.28)
+snap 60+ & tsh 15-18             n=  966 resid=+0.15  (others +0.01)
+routes 75+ & tsh 18+, snap<60    n=    0 resid=+nan  (others +0.02)
+2019 tier resid 1.46 n 167
+2020 tier resid 0.85 n 127
+2021 tier resid 0.76 n 160
+2022 tier resid 0.75 n 187
+2023 tier resid 1.54 n 206
+2024 tier resid 2.01 n 216
+2025 tier resid 0.44 n 212

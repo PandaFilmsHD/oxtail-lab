@@ -881,6 +881,35 @@ if _fpp.exists():
                 FPC[n] = hit[0]
 print(f"fantasypros consensus matched: {len(FPC)}")
 
+# ---------------- usage correction: snap % last game (stand-in for routes run), season target share, RB carry share ----------------
+# research/stats_agent (Dec 2026): on 2019-2025 nflverse, held out by season, this cut next-game MAE WR 1.35%, TE 2.0%, RB 1.3%, QB 0.9%
+# (better in all 7 seasons each). True route % only adds ~0.2% more and isn't free in-season; TPRR/YPRR/WOPR add nothing once these are in.
+_uap = ROOT / "data" / "usage_adj.json"
+UADJ = json.loads(_uap.read_text())["pos"] if _uap.exists() else {}
+USAGE_ADJ = {}
+_REC = SC.get("53", 1.0)   # fitted on full PPR; scale the add-on part in leagues that pay less per catch
+
+
+def usage_adj(n, p, pr, blend):
+    cf = UADJ.get(p["pos"])
+    u = [x for x in (USAGE.get(norm(n)) or {}).get("weeks", []) if x["w"] < CUR and x.get("snap") is not None]
+    if not cf or len(u) < 3 or blend <= 0:
+        return None
+    s1 = u[-1]["snap"]
+    med = sorted(x["snap"] for x in u[:-1])[len(u[:-1]) // 2]
+    if s1 < 0.5 * med:   # left his last game hurt: HURT_LAST already handles the next game, and it says nothing about his role after
+        s1 = med
+    # keep inputs inside the range the fit saw (a 40% target share is off the chart and would pull a WR1 down too hard)
+    f = {"snap_l1": s1 / 100, "tsh_avg": min(0.30, (pr.get("tsh") or 0) / 100), "csh_l3": min(0.75, (pr.get("csh3") or 0) / 100)}
+    mult, add = 1.0, 0.0
+    for k, c in cf["coef"].items():
+        d = f[k] - cf["means"][k]
+        mult += c["mult"] * d; add += c["add"] * d
+    if p["pos"] != "QB":
+        add *= 0.6 + 0.4 * min(1.0, _REC)
+    return max(0.0, blend * max(0.75, min(1.30, mult)) + add)
+
+
 V = {}
 for n, p in P.items():
     r = recent(p)
@@ -911,6 +940,10 @@ for n, p in P.items():
     blend = sum(w_ * x for w_, x in parts) / sum(w_ for w_, _ in parts)
     if pr.get("trend") and n not in ROLE:  # usage going up or down lately moves value up to 10% (a role change already covers it)
         blend *= max(0.9, min(1.1, 1 + 0.4 * (pr["trend"] - 1)))
+    ua = usage_adj(n, p, pr, blend)
+    if ua is not None:
+        USAGE_ADJ[n] = (round(blend, 1), round(ua, 1))
+        blend = ua
     fi = FILLIN.get(n)
     if fi:   # his points came with the starter out; the starter's back, so value him as the backup he is now
         blend = min(blend, fi["with_pg"]) if fi["with_pg"] is not None else blend * 0.4
@@ -2436,6 +2469,11 @@ def verdict(n, p, pr):
     tr, lk = pr.get("trend"), pr.get("fpoe")
     if tr and tr >= 1.12: R.append(("📈", f"Usage is up {round((tr - 1) * 100)}% over his last 3 games ({pr.get('opp_g3')} touches+targets a game)."))
     if tr and tr <= 0.88: R.append(("📉", f"Usage is down {round((1 - tr) * 100)}% over his last 3 games."))
+    _ul = [x for x in (USAGE.get(norm(n)) or {}).get("weeks", []) if x["w"] < CUR and x.get("snap") is not None]
+    if p["pos"] in ("WR", "TE") and _ul and (_ul[-1]["snap"] or 0) >= 60 and (pr.get("tsh") or 0) >= 18:
+        R.append(("🎯", f"Usage tier: on the field for {round(_ul[-1]['snap'])}% of snaps last game with {round(pr['tsh'])}% of the targets this year. Guys like that tend to outscore their projection."))
+    if n in USAGE_ADJ and abs(USAGE_ADJ[n][1] - USAGE_ADJ[n][0]) >= 0.8:
+        b_, a_ = USAGE_ADJ[n]; R.append(("📊", f"Snap share and target share {'bump him up' if a_ > b_ else 'pull him down'}: {b_} → {a_} a game before matchups."))
     if lk is not None and lk >= 2.5: R.append(("🍀", f"Running hot: scoring {lk} more a game than his usage says he should. Expect a little cool-down."))
     if lk is not None and lk <= -2.5: R.append(("🔄", f"Unlucky so far: scoring {abs(lk)} less a game than his usage says. Due to bounce back."))
     po = [(s_["opp"], s_["rank"]) for s_ in pr.get("schedule", []) if s_["w"] in (SEMI, FINAL)]
