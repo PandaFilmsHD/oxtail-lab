@@ -5,7 +5,7 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 13,
-   "at": "2026-12-02T16:05:34Z",
+   "at": "2026-12-02T16:33:15Z",
    "champ_pct": 20.8,
    "todo": [
     {
@@ -20,14 +20,14 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at WR: Chimere Dike or Konata Mumpfield",
-     "detail": "Chimere Dike 9.9 vs Konata Mumpfield 8.9. Keeping Chimere Dike gives you a 87% chance to win vs 87% with Konata Mumpfield.",
+     "detail": "Chimere Dike 9.9 vs Konata Mumpfield 8.9. Keeping Chimere Dike gives you a 88% chance to win vs 87% with Konata Mumpfield.",
      "tab": "home"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd1d",
      "title": "Offer KC Concepcion for Caleb Douglas (Faiz's Fantastic Team)",
-     "detail": "Title odds +2.6%. Would you do KC Concepcion for Caleb Douglas? I think Concepcion slides right into your FLEX spot.",
+     "detail": "Title odds +2.8%. Would you do KC Concepcion for Caleb Douglas? I think Concepcion slides right into your FLEX spot.",
      "tab": "trades"
     },
     {
@@ -44,8 +44,8 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-02T15:38:24Z",
-   "champ_pct": 19.7,
+   "at": "2026-12-02T16:33:40Z",
+   "champ_pct": 19.4,
    "todo": [
     {
      "urgent": false,
@@ -82,7 +82,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-02T15:38:34Z",
+   "at": "2026-12-02T16:33:51Z",
    "champ_pct": 0.1,
    "todo": [
     {
@@ -100,13 +100,6 @@
      "tab": "waivers"
     },
     {
-     "urgent": false,
-     "icon": "\ud83e\udd14",
-     "title": "Toss-up at WR: Luther Burden III or Rashee Rice",
-     "detail": "Luther Burden III 12.2 vs Rashee Rice 11.2. Keeping Luther Burden III gives you a 66% chance to win vs 65% with Rashee Rice.",
-     "tab": "home"
-    },
-    {
      "urgent": true,
      "icon": "\u23f3",
      "title": "Trade deadline in 1 days",
@@ -120,8 +113,8 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-02T15:38:15Z",
-   "champ_pct": 21.1,
+   "at": "2026-12-02T16:33:27Z",
+   "champ_pct": 21.0,
    "todo": [
     {
      "urgent": false,
@@ -141,13 +134,13 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Seahawks D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +2.4 pts a week in your lineup the rest of the way, title odds +2.8%.",
+     "detail": "Real upgrade: about +2.4 pts a week in your lineup the rest of the way, title odds +2.6%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83c\udfc6",
-     "title": "Playoff stash: add Emmett Johnson, drop Jordyn Tyson",
+     "title": "Playoff stash: add Emmett Johnson, drop KC Concepcion",
      "detail": "+5.5 lineup pts over weeks 15, 16, 17 (NE, SF, @LAC). Grab him before someone else does.",
      "tab": "waivers"
     }
