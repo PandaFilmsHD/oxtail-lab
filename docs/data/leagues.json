@@ -113,8 +113,8 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-02T07:48:50Z",
-   "champ_pct": 23.9,
+   "at": "2026-12-02T08:16:09Z",
+   "champ_pct": 21.2,
    "todo": [
     {
      "urgent": false,
@@ -131,17 +131,17 @@
      "tab": "home"
     },
     {
-     "urgent": true,
-     "icon": "\ud83e\ude79",
-     "title": "Colston Loveland might not play (0%)",
-     "detail": "Check his status before kickoff.",
-     "tab": "home"
+     "urgent": false,
+     "icon": "\ud83d\udce5",
+     "title": "Claim Seahawks D/ST, drop Eagles D/ST",
+     "detail": "Real upgrade: about +2.4 pts a week in your lineup the rest of the way, title odds +2.8%.",
+     "tab": "waivers"
     },
     {
      "urgent": false,
-     "icon": "\ud83d\udce5",
-     "title": "Claim Seahawks D/ST, drop Commanders D/ST",
-     "detail": "Real upgrade: about +2.1 pts a week in your lineup the rest of the way, title odds +1.6%.",
+     "icon": "\ud83c\udfc6",
+     "title": "Playoff stash: add Emmett Johnson, drop Jordyn Tyson",
+     "detail": "+5.5 lineup pts over weeks 15, 16, 17 (NE, SF, @LAC). Grab him before someone else does.",
      "tab": "waivers"
     }
    ]
