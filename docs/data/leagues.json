@@ -5,9 +5,16 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 13,
-   "at": "2026-12-02T17:00:31Z",
+   "at": "2026-12-02T17:27:59Z",
    "champ_pct": 20.8,
    "todo": [
+    {
+     "urgent": false,
+     "icon": "\ud83d\udd12",
+     "title": "Set your lineup by Thu 5:15 PM PT",
+     "detail": "Konata Mumpfield plays first. Players lock when their game starts.",
+     "tab": "home"
+    },
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
@@ -19,8 +26,8 @@
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
-     "title": "Toss-up at WR: Chimere Dike or Konata Mumpfield",
-     "detail": "Chimere Dike 9.9 vs Konata Mumpfield 8.9. Keeping Chimere Dike gives you a 88% chance to win vs 87% with Konata Mumpfield.",
+     "title": "Toss-up at WR: Konata Mumpfield or KC Concepcion",
+     "detail": "Konata Mumpfield 8.9 vs KC Concepcion 8.9. Matchups: Konata Mumpfield vs #13, KC Concepcion vs #23 (32 = easiest).",
      "tab": "home"
     },
     {
@@ -28,13 +35,6 @@
      "icon": "\ud83e\udd1d",
      "title": "Offer KC Concepcion for Caleb Douglas (Faiz's Fantastic Team)",
      "detail": "Title odds +2.8%. Would you do KC Concepcion for Caleb Douglas? I think Concepcion slides right into your FLEX spot.",
-     "tab": "trades"
-    },
-    {
-     "urgent": true,
-     "icon": "\u23f3",
-     "title": "Trade deadline in 1 days",
-     "detail": "After that, trades lock for the season. Send any offers you want before then.",
      "tab": "trades"
     }
    ]
@@ -44,7 +44,7 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-02T17:00:53Z",
+   "at": "2026-12-02T17:28:19Z",
    "champ_pct": 19.4,
    "todo": [
     {
@@ -82,7 +82,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-02T17:01:05Z",
+   "at": "2026-12-02T17:28:28Z",
    "champ_pct": 0.1,
    "todo": [
     {
@@ -113,8 +113,8 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-02T17:00:42Z",
-   "champ_pct": 21.0,
+   "at": "2026-12-02T17:28:09Z",
+   "champ_pct": 20.6,
    "todo": [
     {
      "urgent": false,
@@ -133,8 +133,8 @@
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
-     "title": "Claim Seahawks D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +2.4 pts a week in your lineup the rest of the way, title odds +2.6%.",
+     "title": "Claim Bills D/ST, drop Eagles D/ST",
+     "detail": "Real upgrade: about +1.6 pts a week in your lineup the rest of the way, title odds +2.6%.",
      "tab": "waivers"
     },
     {
