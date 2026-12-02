@@ -5,8 +5,8 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 13,
-   "at": "2026-12-02T18:50:59Z",
-   "champ_pct": 20.9,
+   "at": "2026-12-02T19:18:32Z",
+   "champ_pct": 20.5,
    "todo": [
     {
      "urgent": false,
@@ -34,7 +34,7 @@
      "urgent": false,
      "icon": "\ud83e\udd1d",
      "title": "Offer KC Concepcion for Caleb Douglas (Faiz's Fantastic Team)",
-     "detail": "Title odds +2.1%. Would you do KC Concepcion for Caleb Douglas? I think Concepcion slides right into your FLEX spot.",
+     "detail": "Title odds +2.9%. Would you do KC Concepcion for Caleb Douglas? I think Concepcion slides right into your FLEX spot.",
      "tab": "trades"
     }
    ]
@@ -44,7 +44,7 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-02T18:51:20Z",
+   "at": "2026-12-02T19:18:54Z",
    "champ_pct": 19.4,
    "todo": [
     {
@@ -82,7 +82,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-02T18:51:31Z",
+   "at": "2026-12-02T19:19:06Z",
    "champ_pct": 0.1,
    "todo": [
     {
@@ -105,6 +105,13 @@
      "title": "Claim Malik Nabers, drop DeMario Douglas",
      "detail": "Real upgrade: about +2.6 pts a week in your lineup the rest of the way.",
      "tab": "waivers"
+    },
+    {
+     "urgent": false,
+     "icon": "\ud83e\udd14",
+     "title": "Toss-up at WR: Luther Burden III or Rashee Rice",
+     "detail": "Luther Burden III 12.2 vs Rashee Rice 11.2. Keeping Luther Burden III gives you a 67% chance to win vs 66% with Rashee Rice.",
+     "tab": "home"
     }
    ]
   },
@@ -113,7 +120,7 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-02T18:51:09Z",
+   "at": "2026-12-02T19:18:43Z",
    "champ_pct": 20.7,
    "todo": [
     {
