@@ -5,14 +5,14 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 13,
-   "at": "2026-12-02T20:13:56Z",
+   "at": "2026-12-02T20:41:52Z",
    "champ_pct": 20.5,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udd12",
-     "title": "Set your lineup by Thu 5:15 PM PT",
-     "detail": "Konata Mumpfield plays first. Players lock when their game starts.",
+     "title": "Set your lineup by Sun 10:00 AM PT",
+     "detail": "49ers D/ST, Cade Otton, D'Andre Swift, Jahmyr Gibbs, KC Concepcion, Rome Odunze play first. Players lock when their game starts.",
      "tab": "home"
     },
     {
@@ -26,8 +26,8 @@
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
-     "title": "Toss-up at WR: Konata Mumpfield or KC Concepcion",
-     "detail": "Konata Mumpfield 8.9 vs KC Concepcion 8.9. Matchups: Konata Mumpfield vs #13, KC Concepcion vs #23 (32 = easiest).",
+     "title": "Toss-up at WR: KC Concepcion or Konata Mumpfield",
+     "detail": "KC Concepcion 8.9 vs Konata Mumpfield 8.8. KC Concepcion is safer (floor 7.8 vs 2.5).",
      "tab": "home"
     }
    ]
@@ -37,7 +37,7 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-02T20:14:23Z",
+   "at": "2026-12-02T20:42:15Z",
    "champ_pct": 19.5,
    "todo": [
     {
@@ -75,9 +75,16 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-02T20:14:36Z",
+   "at": "2026-12-02T20:42:26Z",
    "champ_pct": 0.1,
    "todo": [
+    {
+     "urgent": true,
+     "icon": "\ud83d\udce3",
+     "title": "Status change: Darren Waller",
+     "detail": "ACTIVE \u2192 QUESTIONABLE. Recheck your lineup.",
+     "tab": "home"
+    },
     {
      "urgent": false,
      "icon": "\ud83d\udd12",
@@ -87,24 +94,17 @@
     },
     {
      "urgent": false,
-     "icon": "\ud83d\udce5",
-     "title": "Claim Isaiah Likely, drop Darren Waller",
-     "detail": "Real upgrade: about +5.0 pts a week in your lineup the rest of the way.",
-     "tab": "waivers"
-    },
-    {
-     "urgent": false,
-     "icon": "\ud83d\udce5",
-     "title": "Claim Malik Nabers, drop DeMario Douglas",
-     "detail": "Real upgrade: about +2.6 pts a week in your lineup the rest of the way.",
-     "tab": "waivers"
-    },
-    {
-     "urgent": false,
-     "icon": "\ud83e\udd14",
-     "title": "Toss-up at WR: Luther Burden III or Rashee Rice",
-     "detail": "Luther Burden III 12.2 vs Rashee Rice 11.2. Keeping Luther Burden III gives you a 70% chance to win vs 69% with Rashee Rice.",
+     "icon": "\ud83e\ude79",
+     "title": "Darren Waller might not play (70%)",
+     "detail": "If he's ruled out, Isaiah Likely is the best pickup.",
      "tab": "home"
+    },
+    {
+     "urgent": false,
+     "icon": "\ud83c\udfc6",
+     "title": "Playoff stash: add Malik Nabers, drop DeMario Douglas",
+     "detail": "+5.7 lineup pts over weeks 15, 16 (CLE, @DET). Grab him before someone else does.",
+     "tab": "waivers"
     }
    ]
   },
@@ -113,7 +113,7 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-02T20:14:09Z",
+   "at": "2026-12-02T20:42:03Z",
    "champ_pct": 20.5,
    "todo": [
     {
