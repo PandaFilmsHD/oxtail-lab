@@ -34,7 +34,7 @@
      "urgent": false,
      "icon": "\ud83e\udd1d",
      "title": "Offer KC Concepcion for Caleb Douglas (Faiz's Fantastic Team)",
-     "detail": "Title odds +2.5%. Would you do KC Concepcion for Caleb Douglas? I think Concepcion slides right into your FLEX spot.",
+     "detail": "Title odds +2.3%. Would you do KC Concepcion for Caleb Douglas? I think Concepcion slides right into your FLEX spot.",
      "tab": "trades"
     }
    ]
@@ -48,17 +48,24 @@
    "champ_pct": 17.4,
    "todo": [
     {
+     "urgent": false,
+     "icon": "\ud83d\udd12",
+     "title": "Set your lineup by Thu 5:15 PM PT",
+     "detail": "Rashee Rice plays first. Players lock when their game starts.",
+     "tab": "home"
+    },
+    {
      "urgent": true,
      "icon": "\ud83e\ude79",
      "title": "Mac Jones might not play (0%)",
-     "detail": "Stream Baker Mayfield this week: add him, drop Mac Jones (+15.3 pts). Grab your guy back after if he's still there.",
+     "detail": "Stream Michael Penix Jr. this week: add him, drop Mac Jones (+15.7 pts). Grab your guy back after if he's still there.",
      "tab": "home"
     },
     {
      "urgent": false,
      "icon": "\ud83e\ude79",
      "title": "Bhayshul Tuten might not play (70%)",
-     "detail": "If he's ruled out, start Emmett Johnson (10.2).",
+     "detail": "If he's ruled out, start Travis Etienne Jr. (11.0).",
      "tab": "home"
     },
     {
@@ -66,13 +73,6 @@
      "icon": "\ud83d\udce5",
      "title": "Claim Shedeur Sanders, drop DeMario Douglas",
      "detail": "Fills a hole this week (+11.8 pts). You can drop him again after.",
-     "tab": "waivers"
-    },
-    {
-     "urgent": false,
-     "icon": "\ud83c\udfc6",
-     "title": "Playoff stash: add Cam Ward, drop DeMario Douglas",
-     "detail": "+19.9 lineup pts over weeks 15, 16, 17 (IND, @LV, PIT). Grab him before someone else does.",
      "tab": "waivers"
     }
    ]
