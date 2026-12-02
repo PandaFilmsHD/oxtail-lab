@@ -52,16 +52,16 @@
    },
    {
     "season": 2026,
-    "n": 580,
-    "mae_model": 4.094,
-    "mae_simple": 4.151,
-    "mae_season_avg": 4.241
+    "n": 625,
+    "mae_model": 4.067,
+    "mae_simple": 4.115,
+    "mae_season_avg": 4.178
    }
   ],
   "all_years": {
-   "mae_model": 4.08,
-   "mae_simple": 4.131,
-   "mae_season_avg": 4.182
+   "mae_model": 4.078,
+   "mae_simple": 4.128,
+   "mae_season_avg": 4.177
   }
  },
  "QB": {
@@ -117,16 +117,16 @@
    },
    {
     "season": 2026,
-    "n": 316,
-    "mae_model": 1.714,
-    "mae_simple": 1.794,
-    "mae_season_avg": 1.926
+    "n": 339,
+    "mae_model": 1.742,
+    "mae_simple": 1.816,
+    "mae_season_avg": 1.944
    }
   ],
   "all_years": {
-   "mae_model": 1.767,
-   "mae_simple": 1.814,
-   "mae_season_avg": 1.876
+   "mae_model": 1.769,
+   "mae_simple": 1.815,
+   "mae_season_avg": 1.878
   }
  }
 }
