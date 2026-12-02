@@ -5,7 +5,7 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 13,
-   "at": "2026-12-02T17:55:34Z",
+   "at": "2026-12-02T18:23:14Z",
    "champ_pct": 20.8,
    "todo": [
     {
@@ -44,8 +44,8 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-02T17:55:56Z",
-   "champ_pct": 19.5,
+   "at": "2026-12-02T18:23:35Z",
+   "champ_pct": 19.4,
    "todo": [
     {
      "urgent": false,
@@ -82,9 +82,16 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-02T17:56:07Z",
+   "at": "2026-12-02T18:23:46Z",
    "champ_pct": 0.1,
    "todo": [
+    {
+     "urgent": false,
+     "icon": "\ud83d\udd12",
+     "title": "Set your lineup by Sun 10:00 AM PT",
+     "detail": "Bijan Robinson, Carnell Tate, Luther Burden III, Tony Pollard, Trevor Lawrence play first. Players lock when their game starts.",
+     "tab": "home"
+    },
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
@@ -98,6 +105,13 @@
      "title": "Claim Malik Nabers, drop DeMario Douglas",
      "detail": "Real upgrade: about +2.6 pts a week in your lineup the rest of the way.",
      "tab": "waivers"
+    },
+    {
+     "urgent": false,
+     "icon": "\ud83e\udd14",
+     "title": "Toss-up at WR: Luther Burden III or Rashee Rice",
+     "detail": "Luther Burden III 12.2 vs Rashee Rice 11.2. Keeping Luther Burden III gives you a 67% chance to win vs 66% with Rashee Rice.",
+     "tab": "home"
     }
    ]
   },
@@ -106,7 +120,7 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-02T17:55:45Z",
+   "at": "2026-12-02T18:23:24Z",
    "champ_pct": 20.6,
    "todo": [
     {
@@ -127,7 +141,7 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Bills D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +1.6 pts a week in your lineup the rest of the way, title odds +2.7%.",
+     "detail": "Real upgrade: about +1.6 pts a week in your lineup the rest of the way, title odds +2.6%.",
      "tab": "waivers"
     },
     {
