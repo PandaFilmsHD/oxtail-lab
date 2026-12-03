@@ -128,6 +128,16 @@ for key, x in NOW.items():
 #   B) pass yds UNDER on the rung nearest 50c, rain forecast 70%+ ONLY: 72% won, +47% (n=18); weaker forecasts or earlier: no edge
 # Small samples, and it's the same storm as the game-total under, so size each game about one unit in total.
 PROPS = KAL.get("props") or {}
+# Alex doesn't bet unders against his own fantasy guys: skip anyone on his roster in a league where he can still win
+MINE = set()
+for _lp in (ROOT / "docs" / "data").glob("*/latest.json"):
+    try:
+        _ld = json.loads(_lp.read_text())
+        _me = next((t for t in _ld.get("league") or [] if t.get("me")), {})
+        if (_me.get("champ_pct") or 0) > 0:
+            MINE |= {p["player"] for p in _ld.get("my_players") or []}
+    except Exception:
+        pass
 
 
 def game_props(x):
@@ -139,6 +149,8 @@ def prop_picks(x):
     rain = x.get("rain") or 0
     picks = []
     for v in game_props(x):
+        if v.get("name") in MINE:
+            continue
         td = [q for q in v.get("Pass TDs") or [] if q.get("no_ask") and 0.50 <= q["no_ask"] <= 0.70]
         if td and rain >= 60:
             q = min(td, key=lambda q: abs(q["no_ask"] - 0.60))
