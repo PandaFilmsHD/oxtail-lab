@@ -5,7 +5,7 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 13,
-   "at": "2026-12-03T06:48:23Z",
+   "at": "2026-12-03T07:45:56Z",
    "champ_pct": 22.2,
    "todo": [
     {
@@ -30,7 +30,7 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-03T07:17:48Z",
+   "at": "2026-12-03T07:46:22Z",
    "champ_pct": 18.5,
    "todo": [
     {
@@ -61,21 +61,21 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-03T06:48:57Z",
-   "champ_pct": 0.1,
+   "at": "2026-12-03T07:46:33Z",
+   "champ_pct": 0.0,
    "todo": [
     {
-     "urgent": false,
+     "urgent": true,
      "icon": "\ud83d\udd12",
-     "title": "Set your lineup by Sun 10:00 AM PT",
-     "detail": "Bijan Robinson, Carnell Tate, Luther Burden III, Tony Pollard, Trevor Lawrence play first. Players lock when their game starts.",
+     "title": "Set your lineup by Thu 5:15 PM PT",
+     "detail": "Kyren Williams, Rashee Rice play first. Players lock when their game starts.",
      "tab": "home"
     },
     {
      "urgent": false,
      "icon": "\ud83e\ude79",
      "title": "Carnell Tate might not play (69%)",
-     "detail": "If he's ruled out, start Rashee Rice (11.1).",
+     "detail": "If he's ruled out, start Ladd McConkey (9.9).",
      "tab": "home"
     },
     {
@@ -89,7 +89,7 @@
      "urgent": false,
      "icon": "\ud83c\udfc6",
      "title": "Playoff stash: add Malik Nabers, drop DeMario Douglas",
-     "detail": "+5.3 lineup pts over weeks 15, 16 (CLE, @DET). Grab him before someone else does.",
+     "detail": "+6.3 lineup pts over weeks 15, 16 (CLE, @DET). Grab him before someone else does.",
      "tab": "waivers"
     }
    ]
@@ -99,7 +99,7 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-03T06:48:35Z",
+   "at": "2026-12-03T07:46:09Z",
    "champ_pct": 23.8,
    "todo": [
     {
