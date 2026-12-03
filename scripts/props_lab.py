@@ -378,20 +378,25 @@ def weather(team, kick):
             r = requests.get("https://api.open-meteo.com/v1/forecast", params={"latitude": lat, "longitude": lon, "hourly": "wind_speed_10m,temperature_2m,precipitation_probability,snowfall,rain",
                              "wind_speed_unit": "mph", "temperature_unit": "fahrenheit", "timezone": "UTC", "start_date": t.date().isoformat(), "end_date": t.date().isoformat()}, timeout=20)
             h = r.json()["hourly"]; j = min(range(len(h["time"])), key=lambda j: abs(datetime.datetime.fromisoformat(h["time"][j] + "+00:00") - t))
-            tp = round(h["temperature_2m"][j]); sn = (h.get("snowfall") or [0] * len(h["time"]))[j] or 0
+            tp = round(h["temperature_2m"][j])
+            W = range(j, min(j + 4, len(h["time"])))   # the game window (kickoff hour + 3), not just kickoff: rain that starts an hour in still counts
+            pp = max((h["precipitation_probability"][i] or 0) for i in W)
+            sn = max(((h.get("snowfall") or [0] * len(h["time"]))[i] or 0) for i in W)
+            rn = max(((h.get("rain") or [0] * len(h["time"]))[i] or 0) for i in W)
             # snow games go OVER (2009-26: 39% unders, +4.6 pts vs close), so precipitation that falls as snow isn't a rain angle
-            snow = sn > 0 or (tp <= 32 and (h["precipitation_probability"][j] or 0) >= 40 and not ((h.get("rain") or [0] * len(h["time"]))[j] or 0))
-            return {"wind": round(h["wind_speed_10m"][j]), "temp": tp, "rain": 0 if snow else h["precipitation_probability"][j], "snow": snow, "src": "open-meteo"}
+            snow = sn > 0 or (tp <= 32 and pp >= 40 and not rn)
+            return {"wind": round(h["wind_speed_10m"][j]), "temp": tp, "rain": 0 if snow else pp, "snow": snow, "src": "open-meteo"}
         except Exception as ex:
             print(f"props_lab: weather {team} try {i + 1} failed ({type(ex).__name__})"); _t.sleep(2 * (i + 1))
     try:   # backup: National Weather Service hourly forecast
         hd = {"User-Agent": "oxtail-lab (github.com/PandaFilmsHD/oxtail-lab)"}
         pt_ = requests.get(f"https://api.weather.gov/points/{lat:.4f},{lon:.4f}", headers=hd, timeout=20).json()
         per = requests.get(pt_["properties"]["forecastHourly"], headers=hd, timeout=20).json()["properties"]["periods"]
-        q = min(per, key=lambda x: abs(datetime.datetime.fromisoformat(x["startTime"]) - t))
+        i0 = min(range(len(per)), key=lambda i: abs(datetime.datetime.fromisoformat(per[i]["startTime"]) - t)); q = per[i0]; win = per[i0:i0 + 4]
         wind = int(re.findall(r"\d+", q.get("windSpeed") or "0")[-1])
-        snow = bool(re.search(r"snow|flurr|sleet|wintry", q.get("shortForecast") or "", re.I))
-        return {"wind": wind, "temp": q.get("temperature"), "rain": 0 if snow else (q.get("probabilityOfPrecipitation") or {}).get("value") or 0, "snow": snow, "src": "nws"}
+        snow = any(re.search(r"snow|flurr|sleet|wintry", x.get("shortForecast") or "", re.I) for x in win)
+        pp = max(((x.get("probabilityOfPrecipitation") or {}).get("value") or 0) for x in win)
+        return {"wind": wind, "temp": q.get("temperature"), "rain": 0 if snow else pp, "snow": snow, "src": "nws"}
     except Exception as ex:
         print(f"props_lab: weather {team} unavailable ({type(ex).__name__})")
         return None
