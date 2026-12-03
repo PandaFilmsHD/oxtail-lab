@@ -771,6 +771,11 @@
    "at": "2026-12-03T20:36:42.279355+00:00",
    "n": 1,
    "sha256": "7051fc8730a0ac316d3dcffc518cc498c9d7e081c5a5cd0d054a03fb903dbcb7"
+  },
+  {
+   "at": "2026-12-03T22:02:57.999435+00:00",
+   "n": 4,
+   "sha256": "c8534886efaaaf8f95b3b5788f193c4cea8041f2fc226aa57658572d9862e1ab"
   }
  ],
  "kal_best": [
@@ -4189,6 +4194,11 @@
    "at": "2026-12-03T20:36:42.624142+00:00",
    "ch": "RECEIPTS",
    "id": "1578147994593665186"
+  },
+  {
+   "at": "2026-12-03T22:02:58.734171+00:00",
+   "ch": "RECEIPTS",
+   "id": "1578169703871029269"
   }
  ],
  "parlay_days": {
@@ -5923,7 +5933,7 @@
   "2026-12-01": 0,
   "2026-12-02": 0
  },
- "receipt_at": "2026-12-03T20:36:42.279355+00:00",
+ "receipt_at": "2026-12-03T22:02:57.999435+00:00",
  "receipted": [
   "Anthony Gould|Rec yds",
   "Anthony Richardson|Rush yds",
@@ -5980,6 +5990,7 @@
   "Jack Bech|Rec yds",
   "Jacory Croskey-Merritt|Carries",
   "Jacory Croskey-Merritt|Catches",
+  "Jacory Croskey-Merritt|Rush yds",
   "Jadarian Price|Anytime TD",
   "Jadarian Price|Rush yds",
   "Jakobi Meyers|Anytime TD",
@@ -6155,6 +6166,7 @@
   "KA|KXNFLREC-26NOV30CARTB-TBCOTTON88-3|Yes",
   "KA|KXNFLREC-26NOV30CARTB-TBCOTTON88-4|Yes",
   "KA|KXNFLREC-26NOV30CARTB-TBCOTTON88-5|Yes",
+  "KA|KXNFLRECYDS-26DEC06SFNYG-NYGDMOONEY17-15|No",
   "KA|KXNFLRECYDS-26NOV22MINSF-MINJJEFFERSON18-70|No",
   "KA|KXNFLRECYDS-26NOV22MINSF-MINJJEFFERSON18-80|No",
   "KA|KXNFLRECYDS-26NOV22MINSF-MINJJENNINGS14-25|No",
@@ -6554,7 +6566,9 @@
   "KA|KXNFLTOTAL-26DEC06JACCHI-50|No",
   "KA|KXNFLTOTAL-26DEC06JACCHI-51|No",
   "KA|KXNFLTOTAL-26DEC06JACCHI-59|No",
+  "KA|KXNFLTOTAL-26DEC06LACTB-40|No",
   "KA|KXNFLTOTAL-26DEC06MIADEN-31|No",
+  "KA|KXNFLTOTAL-26DEC06MIADEN-34|No",
   "KA|KXNFLTOTAL-26DEC06WASTEN-37|No",
   "KA|KXNFLTOTAL-26DEC06WASTEN-40|No",
   "KA|KXNFLTOTAL-26DEC06WASTEN-43|No",
