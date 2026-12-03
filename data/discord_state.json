@@ -776,6 +776,11 @@
    "at": "2026-12-03T22:02:57.999435+00:00",
    "n": 4,
    "sha256": "c8534886efaaaf8f95b3b5788f193c4cea8041f2fc226aa57658572d9862e1ab"
+  },
+  {
+   "at": "2026-12-03T23:31:41.387864+00:00",
+   "n": 3,
+   "sha256": "e372954d6677310211663cce2c51a3fe8fa02d6b7e24360ae20fa363595f8c25"
   }
  ],
  "kal_best": [
@@ -4199,6 +4204,11 @@
    "at": "2026-12-03T22:02:58.734171+00:00",
    "ch": "RECEIPTS",
    "id": "1578169703871029269"
+  },
+  {
+   "at": "2026-12-03T23:31:41.951665+00:00",
+   "ch": "RECEIPTS",
+   "id": "1578192031577284790"
   }
  ],
  "parlay_days": {
@@ -5933,7 +5943,7 @@
   "2026-12-01": 0,
   "2026-12-02": 0
  },
- "receipt_at": "2026-12-03T22:02:57.999435+00:00",
+ "receipt_at": "2026-12-03T23:31:41.387864+00:00",
  "receipted": [
   "Anthony Gould|Rec yds",
   "Anthony Richardson|Rush yds",
@@ -6024,6 +6034,8 @@
   "KA|KXNFLPASSTDS-26NOV25GBLAR-LARMSTAFFORD9-1|Yes",
   "KA|KXNFLPASSTDS-26NOV26KCBUF-BUFJALLEN17-2|No",
   "KA|KXNFLPASSTDS-26NOV29LVCLE-LVFMENDOZA15-2|No",
+  "KA|KXNFLPASSYDS-26DEC06JACCHI-JACTLAWRENCE16-275|Yes",
+  "KA|KXNFLPASSYDS-26DEC06WASTEN-WASJDANIELS5-250|Yes",
   "KA|KXNFLPASSYDS-26NOV22MINSF-SFBPURDY13-175|Yes",
   "KA|KXNFLPASSYDS-26NOV22MINSF-SFBPURDY13-225|Yes",
   "KA|KXNFLPASSYDS-26NOV22MINSF-SFBPURDY13-250|Yes",
@@ -6679,6 +6691,7 @@
   "Rome Odunze|Catches",
   "Rome Odunze|Rec yds",
   "Shedeur Sanders|Carries",
+  "Stephen Carlson|Catches",
   "Tai Felton|Catches",
   "Tai Felton|Rec yds",
   "Ted Hurst III|Catches",
