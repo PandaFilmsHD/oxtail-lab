@@ -5,7 +5,7 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 13,
-   "at": "2026-12-03T20:05:45Z",
+   "at": "2026-12-03T20:34:29Z",
    "champ_pct": 22.2,
    "todo": [
     {
@@ -37,7 +37,7 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-03T20:06:09Z",
+   "at": "2026-12-03T20:34:53Z",
    "champ_pct": 18.8,
    "todo": [
     {
@@ -68,7 +68,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-03T20:06:17Z",
+   "at": "2026-12-03T20:35:03Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -99,7 +99,7 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-03T20:05:57Z",
+   "at": "2026-12-03T20:34:42Z",
    "champ_pct": 23.9,
    "todo": [
     {
@@ -111,24 +111,24 @@
     },
     {
      "urgent": false,
+     "icon": "\ud83e\ude79",
+     "title": "DeVonta Smith might not play (56%)",
+     "detail": "If he's ruled out, start Luther Burden III (13.5).",
+     "tab": "home"
+    },
+    {
+     "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Bills D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +1.7 pts a week in your lineup the rest of the way, title odds +2.7%.",
+     "detail": "Real upgrade: about +1.7 pts a week in your lineup the rest of the way, title odds +2.6%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83c\udfc6",
-     "title": "Playoff stash: add Emmett Johnson, drop DK Metcalf",
+     "title": "Playoff stash: add Emmett Johnson, drop Jordyn Tyson",
      "detail": "+8.1 lineup pts over weeks 15, 16, 17 (NE, SF, @LAC). Grab him before someone else does.",
      "tab": "waivers"
-    },
-    {
-     "urgent": false,
-     "icon": "\ud83e\udd1d",
-     "title": "Offer Luther Burden III + Jaylen Warren for Javonte Williams (Big Deal Neil)",
-     "detail": "Title odds +5.3%. Would you do Luther Burden III and Jaylen Warren for Javonte Williams? I think it bumps your lineup about 5.0 pts a week, and Burden slides right into your WR spot over Bernard.",
-     "tab": "trades"
     }
    ]
   }
