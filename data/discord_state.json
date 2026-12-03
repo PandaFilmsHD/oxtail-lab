@@ -756,6 +756,11 @@
    "at": "2026-12-03T16:20:06.472609+00:00",
    "n": 2,
    "sha256": "89ef8724076bc46a786448c21a279b14756c7928e3e44c1087950a6732a36aea"
+  },
+  {
+   "at": "2026-12-03T17:45:57.343684+00:00",
+   "n": 1,
+   "sha256": "419c2ab1c0f6831a218a8ebadfcf17f7567380ec1b8b9d39d99d6a5b8f32cb0d"
   }
  ],
  "kal_best": [
@@ -4154,6 +4159,16 @@
    "at": "2026-12-03T16:20:07.658552+00:00",
    "ch": "RECEIPTS",
    "id": "1578083423002824916"
+  },
+  {
+   "at": "2026-12-03T17:45:57.812042+00:00",
+   "ch": "RECEIPTS",
+   "id": "1578105024226263181"
+  },
+  {
+   "at": "2026-12-03T17:45:58.645738+00:00",
+   "ch": "KALSHI",
+   "id": "1578105028370235393"
   }
  ],
  "parlay_days": {
@@ -4554,6 +4569,12 @@
    "day": "2026-11-26",
    "week": "12",
    "who": "Sam Darnold"
+  },
+  "KA|KXNFLTOTAL-26DEC06CINCLE-37|No": {
+   "at": "2026-12-03T17:45:57.343684+00:00",
+   "day": "2026-12-03",
+   "week": "13",
+   "who": "CIN-CLE"
   },
   "KA|KXNFLTOTAL-26DEC06HOUPIT-39|No": {
    "at": "2026-12-01T13:27:56.940270+00:00",
@@ -5562,6 +5583,16 @@
    "units": 1,
    "week": "11"
   },
+  "KA|KXNFLTOTAL-26DEC06CINCLE-37|No": {
+   "at": "2026-12-03T17:45:57.343684+00:00",
+   "ch": "kalshi",
+   "cost": 33,
+   "fee": 1.5,
+   "kick": "2026-12-06T18:00:00Z",
+   "text": "CIN @ CLE under 36.5",
+   "units": 1,
+   "week": "13"
+  },
   "KA|KXNFLTOTAL-26DEC06HOUPIT-39|No": {
    "at": "2026-12-01T13:27:56.940270+00:00",
    "ch": "kalshi",
@@ -5872,7 +5903,7 @@
   "2026-12-01": 0,
   "2026-12-02": 0
  },
- "receipt_at": "2026-12-03T16:20:06.472609+00:00",
+ "receipt_at": "2026-12-03T17:45:57.343684+00:00",
  "receipted": [
   "Anthony Gould|Rec yds",
   "Anthony Richardson|Rush yds",
@@ -5903,6 +5934,7 @@
   "Deshaun Watson|Pass TDs",
   "Deshaun Watson|Pass yds",
   "Dylan Sampson|Anytime TD",
+  "Dylan Sampson|Catches",
   "Emmett Johnson|Catches",
   "Fernando Mendoza|Pass yds",
   "Garrett Wilson|Rec yds",
