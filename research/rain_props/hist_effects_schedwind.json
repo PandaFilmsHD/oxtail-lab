@@ -1,0 +1,5345 @@
+{
+"QB|completions|light_rain": {
+"eff": -4.2,
+"lo": -7.5,
+"hi": 0.0,
+"games": 212,
+"rows": 384,
+"under_w": 57.8,
+"under_n": 51.6,
+"eff_lineadj": -3.6,
+"eff_lineadj_ci": [
+-6.7,
+-0.1
+]
+},
+"QB|completions|rain": {
+"eff": -10.5,
+"lo": -14.3,
+"hi": -6.7,
+"games": 155,
+"rows": 282,
+"under_w": 65.2,
+"under_n": 51.6,
+"eff_lineadj": -8.3,
+"eff_lineadj_ci": [
+-12.2,
+-4.3
+],
+"era": {
+"09-15": -9.3,
+"16-20": -12.4,
+"21-25": -9.9
+}
+},
+"QB|completions|heavy_rain": {
+"eff": -14.9,
+"lo": -20.6,
+"hi": -10.4,
+"games": 69,
+"rows": 133,
+"under_w": 70.7,
+"under_n": 51.6,
+"eff_lineadj": -12.5,
+"eff_lineadj_ci": [
+-17.4,
+-6.4
+]
+},
+"QB|completions|rain_calm": {
+"eff": -9.2,
+"lo": -13.8,
+"hi": -3.9,
+"games": 85,
+"rows": 156,
+"under_w": 62.2,
+"under_n": 51.6,
+"eff_lineadj": -7.8,
+"eff_lineadj_ci": [
+-12.7,
+-2.8
+]
+},
+"QB|completions|rain_wind10": {
+"eff": -12.1,
+"lo": -17.1,
+"hi": -6.6,
+"games": 70,
+"rows": 126,
+"under_w": 69.0,
+"under_n": 51.6,
+"eff_lineadj": -8.8,
+"eff_lineadj_ci": [
+-14.1,
+-3.2
+],
+"era": {
+"09-15": -14.3,
+"16-20": -8.9,
+"21-25": -12.9
+}
+},
+"QB|completions|wind10_15": {
+"eff": -1.0,
+"lo": -3.4,
+"hi": 1.3,
+"games": 486,
+"rows": 875,
+"under_w": 51.0,
+"under_n": 51.6,
+"eff_lineadj": 0.0,
+"eff_lineadj_ci": [
+-2.3,
+2.4
+]
+},
+"QB|completions|wind15_20": {
+"eff": -5.4,
+"lo": -8.7,
+"hi": -1.9,
+"games": 205,
+"rows": 371,
+"under_w": 60.6,
+"under_n": 51.6,
+"eff_lineadj": -4.7,
+"eff_lineadj_ci": [
+-8.4,
+-1.3
+]
+},
+"QB|completions|wind20": {
+"eff": -7.4,
+"lo": -13.1,
+"hi": -2.0,
+"games": 65,
+"rows": 128,
+"under_w": 60.2,
+"under_n": 51.6,
+"eff_lineadj": -3.9,
+"eff_lineadj_ci": [
+-9.2,
+2.5
+]
+},
+"QB|completions|wind15any": {
+"eff": -6.9,
+"lo": -9.8,
+"hi": -4.1,
+"games": 330,
+"rows": 608,
+"under_w": 62.2,
+"under_n": 51.6,
+"eff_lineadj": -5.1,
+"eff_lineadj_ci": [
+-7.8,
+-2.2
+],
+"era": {
+"09-15": -2.8,
+"16-20": -8.0,
+"21-25": -12.2
+}
+},
+"QB|completions|snow": {
+"eff": -8.5,
+"lo": -15.6,
+"hi": -1.9,
+"games": 40,
+"rows": 74,
+"under_w": 58.1,
+"under_n": 51.6,
+"eff_lineadj": -3.0,
+"eff_lineadj_ci": [
+-14.3,
+5.7
+],
+"era": {
+"09-15": -14.2,
+"16-20": -10.1,
+"21-25": -2.4
+}
+},
+"QB|completions|bad_any": {
+"eff": -7.3,
+"lo": -9.5,
+"hi": -4.9,
+"games": 454,
+"rows": 833,
+"under_w": 61.9,
+"under_n": 51.6,
+"eff_lineadj": -5.6,
+"eff_lineadj_ci": [
+-8.2,
+-3.3
+],
+"era": {
+"09-15": -3.5,
+"16-20": -9.0,
+"21-25": -11.2
+}
+},
+"QB|attempts|light_rain": {
+"eff": -0.0,
+"lo": -3.4,
+"hi": 3.4,
+"games": 212,
+"rows": 384,
+"under_w": 52.3,
+"under_n": 51.8,
+"eff_lineadj": 0.7,
+"eff_lineadj_ci": [
+-3.4,
+4.2
+]
+},
+"QB|attempts|rain": {
+"eff": -5.9,
+"lo": -9.9,
+"hi": -2.5,
+"games": 155,
+"rows": 282,
+"under_w": 61.0,
+"under_n": 51.8,
+"eff_lineadj": -3.6,
+"eff_lineadj_ci": [
+-8.0,
+-0.1
+],
+"era": {
+"09-15": -3.4,
+"16-20": -8.8,
+"21-25": -5.9
+}
+},
+"QB|attempts|heavy_rain": {
+"eff": -9.0,
+"lo": -14.3,
+"hi": -3.5,
+"games": 69,
+"rows": 133,
+"under_w": 64.7,
+"under_n": 51.8,
+"eff_lineadj": -6.3,
+"eff_lineadj_ci": [
+-11.7,
+-0.7
+]
+},
+"QB|attempts|rain_calm": {
+"eff": -4.9,
+"lo": -10.0,
+"hi": -0.1,
+"games": 85,
+"rows": 156,
+"under_w": 58.3,
+"under_n": 51.8,
+"eff_lineadj": -3.4,
+"eff_lineadj_ci": [
+-8.3,
+2.3
+]
+},
+"QB|attempts|rain_wind10": {
+"eff": -7.1,
+"lo": -11.6,
+"hi": -2.3,
+"games": 70,
+"rows": 126,
+"under_w": 64.3,
+"under_n": 51.8,
+"eff_lineadj": -3.9,
+"eff_lineadj_ci": [
+-8.3,
+1.3
+],
+"era": {
+"09-15": -4.9,
+"16-20": -7.2,
+"21-25": -10.4
+}
+},
+"QB|attempts|wind10_15": {
+"eff": 0.7,
+"lo": -1.3,
+"hi": 2.6,
+"games": 486,
+"rows": 875,
+"under_w": 49.5,
+"under_n": 51.8,
+"eff_lineadj": 1.7,
+"eff_lineadj_ci": [
+-0.8,
+3.8
+]
+},
+"QB|attempts|wind15_20": {
+"eff": -2.5,
+"lo": -5.8,
+"hi": 0.5,
+"games": 205,
+"rows": 371,
+"under_w": 55.0,
+"under_n": 51.8,
+"eff_lineadj": -1.8,
+"eff_lineadj_ci": [
+-5.3,
+1.2
+]
+},
+"QB|attempts|wind20": {
+"eff": -3.6,
+"lo": -8.7,
+"hi": 2.5,
+"games": 65,
+"rows": 128,
+"under_w": 59.4,
+"under_n": 51.8,
+"eff_lineadj": -0.3,
+"eff_lineadj_ci": [
+-5.1,
+4.6
+]
+},
+"QB|attempts|wind15any": {
+"eff": -3.0,
+"lo": -5.5,
+"hi": -0.3,
+"games": 330,
+"rows": 608,
+"under_w": 56.7,
+"under_n": 51.8,
+"eff_lineadj": -1.3,
+"eff_lineadj_ci": [
+-3.7,
+1.9
+],
+"era": {
+"09-15": 0.9,
+"16-20": -4.9,
+"21-25": -7.7
+}
+},
+"QB|attempts|snow": {
+"eff": -4.3,
+"lo": -12.5,
+"hi": 3.4,
+"games": 40,
+"rows": 74,
+"under_w": 56.8,
+"under_n": 51.8,
+"eff_lineadj": 1.3,
+"eff_lineadj_ci": [
+-7.2,
+9.7
+],
+"era": {
+"09-15": -9.7,
+"16-20": -8.1,
+"21-25": 4.2
+}
+},
+"QB|attempts|bad_any": {
+"eff": -3.5,
+"lo": -5.7,
+"hi": -1.3,
+"games": 454,
+"rows": 833,
+"under_w": 57.1,
+"under_n": 51.8,
+"eff_lineadj": -1.8,
+"eff_lineadj_ci": [
+-4.2,
+0.8
+],
+"era": {
+"09-15": 0.2,
+"16-20": -5.8,
+"21-25": -7.0
+}
+},
+"QB|passing_yards|light_rain": {
+"eff": -4.3,
+"lo": -7.9,
+"hi": -0.2,
+"games": 212,
+"rows": 384,
+"under_w": 56.5,
+"under_n": 51.7,
+"eff_lineadj": -3.6,
+"eff_lineadj_ci": [
+-7.6,
+0.4
+]
+},
+"QB|passing_yards|rain": {
+"eff": -11.8,
+"lo": -16.0,
+"hi": -8.2,
+"games": 155,
+"rows": 282,
+"under_w": 66.3,
+"under_n": 51.7,
+"eff_lineadj": -9.6,
+"eff_lineadj_ci": [
+-13.4,
+-5.3
+],
+"era": {
+"09-15": -10.0,
+"16-20": -12.9,
+"21-25": -13.4
+}
+},
+"QB|passing_yards|heavy_rain": {
+"eff": -14.9,
+"lo": -21.3,
+"hi": -8.5,
+"games": 69,
+"rows": 133,
+"under_w": 69.2,
+"under_n": 51.7,
+"eff_lineadj": -12.4,
+"eff_lineadj_ci": [
+-17.9,
+-6.6
+]
+},
+"QB|passing_yards|rain_calm": {
+"eff": -9.0,
+"lo": -13.8,
+"hi": -3.9,
+"games": 85,
+"rows": 156,
+"under_w": 60.9,
+"under_n": 51.7,
+"eff_lineadj": -7.7,
+"eff_lineadj_ci": [
+-13.2,
+-2.3
+]
+},
+"QB|passing_yards|rain_wind10": {
+"eff": -15.3,
+"lo": -20.8,
+"hi": -10.0,
+"games": 70,
+"rows": 126,
+"under_w": 73.0,
+"under_n": 51.7,
+"eff_lineadj": -11.9,
+"eff_lineadj_ci": [
+-17.4,
+-6.2
+],
+"era": {
+"09-15": -13.9,
+"16-20": -12.8,
+"21-25": -20.6
+}
+},
+"QB|passing_yards|wind10_15": {
+"eff": -1.4,
+"lo": -3.9,
+"hi": 1.6,
+"games": 486,
+"rows": 875,
+"under_w": 52.8,
+"under_n": 51.7,
+"eff_lineadj": -0.4,
+"eff_lineadj_ci": [
+-3.1,
+2.4
+]
+},
+"QB|passing_yards|wind15_20": {
+"eff": -6.8,
+"lo": -10.5,
+"hi": -2.8,
+"games": 205,
+"rows": 371,
+"under_w": 60.6,
+"under_n": 51.7,
+"eff_lineadj": -6.0,
+"eff_lineadj_ci": [
+-9.5,
+-2.2
+]
+},
+"QB|passing_yards|wind20": {
+"eff": -8.8,
+"lo": -14.6,
+"hi": -3.1,
+"games": 65,
+"rows": 128,
+"under_w": 66.4,
+"under_n": 51.7,
+"eff_lineadj": -5.5,
+"eff_lineadj_ci": [
+-12.4,
+1.3
+]
+},
+"QB|passing_yards|wind15any": {
+"eff": -8.7,
+"lo": -12.2,
+"hi": -5.4,
+"games": 330,
+"rows": 608,
+"under_w": 64.5,
+"under_n": 51.7,
+"eff_lineadj": -6.9,
+"eff_lineadj_ci": [
+-9.7,
+-3.9
+],
+"era": {
+"09-15": -4.2,
+"16-20": -9.2,
+"21-25": -15.8
+}
+},
+"QB|passing_yards|snow": {
+"eff": -11.1,
+"lo": -19.0,
+"hi": -3.4,
+"games": 40,
+"rows": 74,
+"under_w": 66.2,
+"under_n": 51.7,
+"eff_lineadj": -5.8,
+"eff_lineadj_ci": [
+-14.5,
+3.5
+],
+"era": {
+"09-15": -12.7,
+"16-20": -16.4,
+"21-25": -5.0
+}
+},
+"QB|passing_yards|bad_any": {
+"eff": -8.8,
+"lo": -11.6,
+"hi": -6.3,
+"games": 454,
+"rows": 833,
+"under_w": 63.7,
+"under_n": 51.7,
+"eff_lineadj": -7.0,
+"eff_lineadj_ci": [
+-9.3,
+-4.8
+],
+"era": {
+"09-15": -4.8,
+"16-20": -9.6,
+"21-25": -14.3
+}
+},
+"QB|passing_tds|light_rain": {
+"eff": -8.8,
+"lo": -17.6,
+"hi": -0.7,
+"games": 212,
+"rows": 384,
+"under_w": 52.9,
+"under_n": 50.9,
+"eff_lineadj": -8.4,
+"eff_lineadj_ci": [
+-17.2,
+1.2
+]
+},
+"QB|passing_tds|rain": {
+"eff": -20.0,
+"lo": -29.5,
+"hi": -11.4,
+"games": 155,
+"rows": 282,
+"under_w": 59.2,
+"under_n": 50.9,
+"eff_lineadj": -17.9,
+"eff_lineadj_ci": [
+-26.8,
+-9.1
+],
+"era": {
+"09-15": -6.7,
+"16-20": -29.0,
+"21-25": -26.9
+}
+},
+"QB|passing_tds|heavy_rain": {
+"eff": -25.2,
+"lo": -38.3,
+"hi": -11.1,
+"games": 69,
+"rows": 133,
+"under_w": 63.9,
+"under_n": 50.9,
+"eff_lineadj": -23.2,
+"eff_lineadj_ci": [
+-35.2,
+-8.6
+]
+},
+"QB|passing_tds|rain_calm": {
+"eff": -15.0,
+"lo": -27.9,
+"hi": -0.7,
+"games": 85,
+"rows": 156,
+"under_w": 57.1,
+"under_n": 50.9,
+"eff_lineadj": -13.7,
+"eff_lineadj_ci": [
+-27.3,
+-1.5
+]
+},
+"QB|passing_tds|rain_wind10": {
+"eff": -25.7,
+"lo": -37.6,
+"hi": -13.5,
+"games": 70,
+"rows": 126,
+"under_w": 61.9,
+"under_n": 50.9,
+"eff_lineadj": -22.9,
+"eff_lineadj_ci": [
+-34.6,
+-9.3
+],
+"era": {
+"09-15": -17.5,
+"16-20": -22.2,
+"21-25": -41.3
+}
+},
+"QB|passing_tds|wind10_15": {
+"eff": -6.3,
+"lo": -12.1,
+"hi": 0.0,
+"games": 486,
+"rows": 875,
+"under_w": 54.3,
+"under_n": 50.9,
+"eff_lineadj": -5.4,
+"eff_lineadj_ci": [
+-11.3,
+0.1
+]
+},
+"QB|passing_tds|wind15_20": {
+"eff": -10.5,
+"lo": -18.3,
+"hi": -2.0,
+"games": 205,
+"rows": 371,
+"under_w": 55.0,
+"under_n": 50.9,
+"eff_lineadj": -9.7,
+"eff_lineadj_ci": [
+-18.0,
+-2.3
+]
+},
+"QB|passing_tds|wind20": {
+"eff": -9.2,
+"lo": -21.6,
+"hi": 5.7,
+"games": 65,
+"rows": 128,
+"under_w": 57.0,
+"under_n": 50.9,
+"eff_lineadj": -5.1,
+"eff_lineadj_ci": [
+-17.6,
+8.7
+]
+},
+"QB|passing_tds|wind15any": {
+"eff": -13.3,
+"lo": -19.4,
+"hi": -5.9,
+"games": 330,
+"rows": 608,
+"under_w": 56.7,
+"under_n": 50.9,
+"eff_lineadj": -11.3,
+"eff_lineadj_ci": [
+-17.7,
+-4.8
+],
+"era": {
+"09-15": -5.8,
+"16-20": -11.2,
+"21-25": -27.1
+}
+},
+"QB|passing_tds|snow": {
+"eff": -1.7,
+"lo": -22.0,
+"hi": 25.0,
+"games": 40,
+"rows": 74,
+"under_w": 55.4,
+"under_n": 50.9,
+"eff_lineadj": 4.1,
+"eff_lineadj_ci": [
+-17.8,
+36.7
+],
+"era": {
+"09-15": 18.6,
+"16-20": -25.9,
+"21-25": 3.2
+}
+},
+"QB|passing_tds|bad_any": {
+"eff": -13.4,
+"lo": -18.4,
+"hi": -6.9,
+"games": 454,
+"rows": 833,
+"under_w": 56.5,
+"under_n": 50.9,
+"eff_lineadj": -11.5,
+"eff_lineadj_ci": [
+-17.4,
+-5.9
+],
+"era": {
+"09-15": -3.6,
+"16-20": -16.2,
+"21-25": -24.7
+}
+},
+"QB|passing_interceptions|light_rain": {
+"eff": 12.9,
+"lo": -0.0,
+"hi": 28.9,
+"games": 212,
+"rows": 384,
+"under_w": 47.9,
+"under_n": 54.6,
+"eff_lineadj": 13.8,
+"eff_lineadj_ci": [
+0.6,
+27.3
+]
+},
+"QB|passing_interceptions|rain": {
+"eff": 9.9,
+"lo": -5.8,
+"hi": 27.4,
+"games": 155,
+"rows": 282,
+"under_w": 51.4,
+"under_n": 54.6,
+"eff_lineadj": 13.2,
+"eff_lineadj_ci": [
+-3.4,
+30.0
+],
+"era": {
+"09-15": 19.1,
+"16-20": -7.7,
+"21-25": 19.2
+}
+},
+"QB|passing_interceptions|heavy_rain": {
+"eff": -0.5,
+"lo": -19.8,
+"hi": 22.7,
+"games": 69,
+"rows": 133,
+"under_w": 52.6,
+"under_n": 54.6,
+"eff_lineadj": 3.5,
+"eff_lineadj_ci": [
+-17.6,
+33.5
+]
+},
+"QB|passing_interceptions|rain_calm": {
+"eff": 11.1,
+"lo": -9.1,
+"hi": 36.4,
+"games": 85,
+"rows": 156,
+"under_w": 53.2,
+"under_n": 54.6,
+"eff_lineadj": 13.7,
+"eff_lineadj_ci": [
+-10.5,
+37.3
+]
+},
+"QB|passing_interceptions|rain_wind10": {
+"eff": 8.5,
+"lo": -13.8,
+"hi": 34.2,
+"games": 70,
+"rows": 126,
+"under_w": 49.2,
+"under_n": 54.6,
+"eff_lineadj": 12.7,
+"eff_lineadj_ci": [
+-11.0,
+40.7
+],
+"era": {
+"09-15": 18.2,
+"16-20": -19.7,
+"21-25": 38.2
+}
+},
+"QB|passing_interceptions|wind10_15": {
+"eff": 5.5,
+"lo": -3.7,
+"hi": 16.7,
+"games": 486,
+"rows": 875,
+"under_w": 53.6,
+"under_n": 54.6,
+"eff_lineadj": 6.9,
+"eff_lineadj_ci": [
+-1.9,
+18.5
+]
+},
+"QB|passing_interceptions|wind15_20": {
+"eff": 13.7,
+"lo": 0.5,
+"hi": 30.0,
+"games": 205,
+"rows": 371,
+"under_w": 50.4,
+"under_n": 54.6,
+"eff_lineadj": 14.7,
+"eff_lineadj_ci": [
+-1.1,
+30.8
+]
+},
+"QB|passing_interceptions|wind20": {
+"eff": 11.8,
+"lo": -9.7,
+"hi": 38.3,
+"games": 65,
+"rows": 128,
+"under_w": 52.3,
+"under_n": 54.6,
+"eff_lineadj": 15.3,
+"eff_lineadj_ci": [
+-9.2,
+40.8
+]
+},
+"QB|passing_interceptions|wind15any": {
+"eff": 13.0,
+"lo": 1.6,
+"hi": 26.6,
+"games": 330,
+"rows": 608,
+"under_w": 51.0,
+"under_n": 54.6,
+"eff_lineadj": 15.0,
+"eff_lineadj_ci": [
+2.9,
+26.0
+],
+"era": {
+"09-15": 20.7,
+"16-20": -4.5,
+"21-25": 17.2
+}
+},
+"QB|passing_interceptions|snow": {
+"eff": 1.4,
+"lo": -25.6,
+"hi": 35.6,
+"games": 40,
+"rows": 74,
+"under_w": 59.5,
+"under_n": 54.6,
+"eff_lineadj": 8.4,
+"eff_lineadj_ci": [
+-24.2,
+42.8
+],
+"era": {
+"09-15": -13.7,
+"16-20": -7.1,
+"21-25": 32.0
+}
+},
+"QB|passing_interceptions|bad_any": {
+"eff": 11.3,
+"lo": 1.0,
+"hi": 22.5,
+"games": 454,
+"rows": 833,
+"under_w": 51.3,
+"under_n": 54.6,
+"eff_lineadj": 13.4,
+"eff_lineadj_ci": [
+4.5,
+24.5
+],
+"era": {
+"09-15": 20.2,
+"16-20": -7.0,
+"21-25": 17.0
+}
+},
+"QB|sacks_suffered|light_rain": {
+"eff": 4.0,
+"lo": -5.3,
+"hi": 13.8,
+"games": 212,
+"rows": 384,
+"under_w": 52.9,
+"under_n": 53.9,
+"eff_lineadj": 4.2,
+"eff_lineadj_ci": [
+-4.4,
+14.7
+]
+},
+"QB|sacks_suffered|rain": {
+"eff": -1.3,
+"lo": -10.0,
+"hi": 8.1,
+"games": 155,
+"rows": 282,
+"under_w": 55.3,
+"under_n": 53.9,
+"eff_lineadj": 0.7,
+"eff_lineadj_ci": [
+-8.9,
+10.6
+],
+"era": {
+"09-15": -0.3,
+"16-20": 7.4,
+"21-25": -11.1
+}
+},
+"QB|sacks_suffered|heavy_rain": {
+"eff": -1.7,
+"lo": -13.5,
+"hi": 11.0,
+"games": 69,
+"rows": 133,
+"under_w": 54.1,
+"under_n": 53.9,
+"eff_lineadj": 0.9,
+"eff_lineadj_ci": [
+-11.9,
+12.8
+]
+},
+"QB|sacks_suffered|rain_calm": {
+"eff": -3.2,
+"lo": -16.5,
+"hi": 9.8,
+"games": 85,
+"rows": 156,
+"under_w": 57.7,
+"under_n": 53.9,
+"eff_lineadj": -1.8,
+"eff_lineadj_ci": [
+-14.3,
+9.4
+]
+},
+"QB|sacks_suffered|rain_wind10": {
+"eff": 1.3,
+"lo": -11.9,
+"hi": 14.6,
+"games": 70,
+"rows": 126,
+"under_w": 52.4,
+"under_n": 53.9,
+"eff_lineadj": 4.0,
+"eff_lineadj_ci": [
+-8.7,
+15.5
+],
+"era": {
+"09-15": 1.1,
+"16-20": 4.1,
+"21-25": -1.1
+}
+},
+"QB|sacks_suffered|wind10_15": {
+"eff": 3.3,
+"lo": -2.5,
+"hi": 9.4,
+"games": 486,
+"rows": 875,
+"under_w": 52.0,
+"under_n": 53.9,
+"eff_lineadj": 4.2,
+"eff_lineadj_ci": [
+-2.0,
+10.6
+]
+},
+"QB|sacks_suffered|wind15_20": {
+"eff": 4.8,
+"lo": -4.4,
+"hi": 13.0,
+"games": 205,
+"rows": 371,
+"under_w": 51.5,
+"under_n": 53.9,
+"eff_lineadj": 5.2,
+"eff_lineadj_ci": [
+-3.8,
+14.7
+]
+},
+"QB|sacks_suffered|wind20": {
+"eff": -9.0,
+"lo": -21.7,
+"hi": 6.2,
+"games": 65,
+"rows": 128,
+"under_w": 57.0,
+"under_n": 53.9,
+"eff_lineadj": -6.5,
+"eff_lineadj_ci": [
+-21.3,
+9.8
+]
+},
+"QB|sacks_suffered|wind15any": {
+"eff": 1.9,
+"lo": -5.3,
+"hi": 8.6,
+"games": 330,
+"rows": 608,
+"under_w": 52.5,
+"under_n": 53.9,
+"eff_lineadj": 3.3,
+"eff_lineadj_ci": [
+-4.0,
+10.5
+],
+"era": {
+"09-15": -5.1,
+"16-20": 9.0,
+"21-25": 6.5
+}
+},
+"QB|sacks_suffered|snow": {
+"eff": 0.5,
+"lo": -19.3,
+"hi": 25.4,
+"games": 40,
+"rows": 74,
+"under_w": 51.4,
+"under_n": 53.9,
+"eff_lineadj": 5.0,
+"eff_lineadj_ci": [
+-12.8,
+29.0
+],
+"era": {
+"09-15": -30.2,
+"16-20": 18.8,
+"21-25": 12.9
+}
+},
+"QB|sacks_suffered|bad_any": {
+"eff": 0.7,
+"lo": -5.1,
+"hi": 6.9,
+"games": 454,
+"rows": 833,
+"under_w": 53.5,
+"under_n": 53.9,
+"eff_lineadj": 2.1,
+"eff_lineadj_ci": [
+-3.7,
+8.2
+],
+"era": {
+"09-15": -4.0,
+"16-20": 9.0,
+"21-25": -0.8
+}
+},
+"QB|carries|light_rain": {
+"eff": 4.2,
+"lo": -3.4,
+"hi": 12.2,
+"games": 212,
+"rows": 384,
+"under_w": 49.7,
+"under_n": 54.0,
+"eff_lineadj": 5.2,
+"eff_lineadj_ci": [
+-2.2,
+13.1
+]
+},
+"QB|carries|rain": {
+"eff": 3.1,
+"lo": -6.0,
+"hi": 12.3,
+"games": 155,
+"rows": 282,
+"under_w": 50.4,
+"under_n": 54.0,
+"eff_lineadj": 5.9,
+"eff_lineadj_ci": [
+-1.6,
+15.0
+],
+"era": {
+"09-15": 3.2,
+"16-20": -5.3,
+"21-25": 11.0
+}
+},
+"QB|carries|heavy_rain": {
+"eff": 5.3,
+"lo": -7.0,
+"hi": 16.0,
+"games": 69,
+"rows": 133,
+"under_w": 49.6,
+"under_n": 54.0,
+"eff_lineadj": 9.3,
+"eff_lineadj_ci": [
+-2.7,
+21.1
+]
+},
+"QB|carries|rain_calm": {
+"eff": 0.4,
+"lo": -12.5,
+"hi": 14.0,
+"games": 85,
+"rows": 156,
+"under_w": 51.9,
+"under_n": 54.0,
+"eff_lineadj": 2.1,
+"eff_lineadj_ci": [
+-9.5,
+17.9
+]
+},
+"QB|carries|rain_wind10": {
+"eff": 6.3,
+"lo": -3.7,
+"hi": 17.5,
+"games": 70,
+"rows": 126,
+"under_w": 48.4,
+"under_n": 54.0,
+"eff_lineadj": 10.5,
+"eff_lineadj_ci": [
+-0.8,
+22.4
+],
+"era": {
+"09-15": 0.7,
+"16-20": 3.9,
+"21-25": 13.8
+}
+},
+"QB|carries|wind10_15": {
+"eff": 4.1,
+"lo": -1.1,
+"hi": 9.8,
+"games": 486,
+"rows": 875,
+"under_w": 53.3,
+"under_n": 54.0,
+"eff_lineadj": 5.2,
+"eff_lineadj_ci": [
+0.0,
+10.6
+]
+},
+"QB|carries|wind15_20": {
+"eff": 5.0,
+"lo": -2.0,
+"hi": 12.1,
+"games": 205,
+"rows": 371,
+"under_w": 50.4,
+"under_n": 54.0,
+"eff_lineadj": 5.9,
+"eff_lineadj_ci": [
+-0.8,
+13.2
+]
+},
+"QB|carries|wind20": {
+"eff": 6.2,
+"lo": -6.9,
+"hi": 19.0,
+"games": 65,
+"rows": 128,
+"under_w": 53.1,
+"under_n": 54.0,
+"eff_lineadj": 10.5,
+"eff_lineadj_ci": [
+-3.8,
+24.4
+]
+},
+"QB|carries|wind15any": {
+"eff": 5.3,
+"lo": -0.6,
+"hi": 10.9,
+"games": 330,
+"rows": 608,
+"under_w": 50.7,
+"under_n": 54.0,
+"eff_lineadj": 7.5,
+"eff_lineadj_ci": [
+1.5,
+12.7
+],
+"era": {
+"09-15": 7.2,
+"16-20": 2.6,
+"21-25": 5.6
+}
+},
+"QB|carries|snow": {
+"eff": -6.8,
+"lo": -18.7,
+"hi": 4.8,
+"games": 40,
+"rows": 74,
+"under_w": 54.1,
+"under_n": 54.0,
+"eff_lineadj": -3.0,
+"eff_lineadj_ci": [
+-18.5,
+8.4
+],
+"era": {
+"09-15": -15.2,
+"16-20": -11.9,
+"21-25": 3.3
+}
+},
+"QB|carries|bad_any": {
+"eff": 4.6,
+"lo": -0.6,
+"hi": 9.8,
+"games": 454,
+"rows": 833,
+"under_w": 50.7,
+"under_n": 54.0,
+"eff_lineadj": 6.8,
+"eff_lineadj_ci": [
+1.4,
+12.2
+],
+"era": {
+"09-15": 7.2,
+"16-20": -0.2,
+"21-25": 6.2
+}
+},
+"QB|rushing_yards|light_rain": {
+"eff": -1.9,
+"lo": -12.6,
+"hi": 11.2,
+"games": 212,
+"rows": 384,
+"under_w": 58.6,
+"under_n": 58.4,
+"eff_lineadj": -1.5,
+"eff_lineadj_ci": [
+-12.3,
+10.6
+]
+},
+"QB|rushing_yards|rain": {
+"eff": -7.6,
+"lo": -20.1,
+"hi": 4.8,
+"games": 155,
+"rows": 282,
+"under_w": 61.3,
+"under_n": 58.4,
+"eff_lineadj": -5.1,
+"eff_lineadj_ci": [
+-18.1,
+7.3
+],
+"era": {
+"09-15": -2.3,
+"16-20": -29.6,
+"21-25": 8.2
+}
+},
+"QB|rushing_yards|heavy_rain": {
+"eff": -3.5,
+"lo": -20.2,
+"hi": 14.8,
+"games": 69,
+"rows": 133,
+"under_w": 63.2,
+"under_n": 58.4,
+"eff_lineadj": 0.5,
+"eff_lineadj_ci": [
+-15.9,
+19.3
+]
+},
+"QB|rushing_yards|rain_calm": {
+"eff": -8.9,
+"lo": -27.6,
+"hi": 8.8,
+"games": 85,
+"rows": 156,
+"under_w": 62.8,
+"under_n": 58.4,
+"eff_lineadj": -7.5,
+"eff_lineadj_ci": [
+-24.8,
+7.9
+]
+},
+"QB|rushing_yards|rain_wind10": {
+"eff": -6.0,
+"lo": -19.6,
+"hi": 12.5,
+"games": 70,
+"rows": 126,
+"under_w": 59.5,
+"under_n": 58.4,
+"eff_lineadj": -2.2,
+"eff_lineadj_ci": [
+-15.9,
+12.8
+],
+"era": {
+"09-15": -14.3,
+"16-20": -23.7,
+"21-25": 17.8
+}
+},
+"QB|rushing_yards|wind10_15": {
+"eff": 1.3,
+"lo": -7.5,
+"hi": 10.3,
+"games": 486,
+"rows": 875,
+"under_w": 56.7,
+"under_n": 58.4,
+"eff_lineadj": 2.2,
+"eff_lineadj_ci": [
+-6.4,
+10.6
+]
+},
+"QB|rushing_yards|wind15_20": {
+"eff": 0.0,
+"lo": -10.4,
+"hi": 12.3,
+"games": 205,
+"rows": 371,
+"under_w": 55.5,
+"under_n": 58.4,
+"eff_lineadj": 0.9,
+"eff_lineadj_ci": [
+-7.8,
+12.3
+]
+},
+"QB|rushing_yards|wind20": {
+"eff": 8.1,
+"lo": -11.2,
+"hi": 31.7,
+"games": 65,
+"rows": 128,
+"under_w": 54.7,
+"under_n": 58.4,
+"eff_lineadj": 12.5,
+"eff_lineadj_ci": [
+-11.6,
+37.5
+]
+},
+"QB|rushing_yards|wind15any": {
+"eff": 3.5,
+"lo": -5.7,
+"hi": 13.9,
+"games": 330,
+"rows": 608,
+"under_w": 55.3,
+"under_n": 58.4,
+"eff_lineadj": 5.5,
+"eff_lineadj_ci": [
+-4.4,
+17.1
+],
+"era": {
+"09-15": 7.4,
+"16-20": 1.6,
+"21-25": 1.0
+}
+},
+"QB|rushing_yards|snow": {
+"eff": 8.5,
+"lo": -17.3,
+"hi": 34.4,
+"games": 40,
+"rows": 74,
+"under_w": 44.6,
+"under_n": 58.4,
+"eff_lineadj": 11.9,
+"eff_lineadj_ci": [
+-6.9,
+41.6
+],
+"era": {
+"09-15": 20.9,
+"16-20": -17.6,
+"21-25": 32.8
+}
+},
+"QB|rushing_yards|bad_any": {
+"eff": 0.1,
+"lo": -7.4,
+"hi": 8.9,
+"games": 454,
+"rows": 833,
+"under_w": 56.8,
+"under_n": 58.4,
+"eff_lineadj": 2.2,
+"eff_lineadj_ci": [
+-5.6,
+11.2
+],
+"era": {
+"09-15": 7.5,
+"16-20": -8.5,
+"21-25": 1.0
+}
+},
+"RB|carries|light_rain": {
+"eff": 2.4,
+"lo": -1.5,
+"hi": 6.6,
+"games": 208,
+"rows": 415,
+"under_w": 53.3,
+"under_n": 54.8,
+"eff_lineadj": 3.6,
+"eff_lineadj_ci": [
+-0.9,
+7.6
+]
+},
+"RB|carries|rain": {
+"eff": 7.3,
+"lo": 2.7,
+"hi": 12.4,
+"games": 154,
+"rows": 298,
+"under_w": 48.0,
+"under_n": 54.8,
+"eff_lineadj": 10.4,
+"eff_lineadj_ci": [
+5.1,
+15.3
+],
+"era": {
+"09-15": 8.3,
+"16-20": 5.8,
+"21-25": 7.5
+}
+},
+"RB|carries|heavy_rain": {
+"eff": 7.5,
+"lo": 1.0,
+"hi": 14.6,
+"games": 69,
+"rows": 134,
+"under_w": 46.3,
+"under_n": 54.8,
+"eff_lineadj": 12.3,
+"eff_lineadj_ci": [
+5.1,
+20.7
+]
+},
+"RB|carries|rain_calm": {
+"eff": 2.5,
+"lo": -3.9,
+"hi": 8.5,
+"games": 84,
+"rows": 158,
+"under_w": 51.9,
+"under_n": 54.8,
+"eff_lineadj": 4.7,
+"eff_lineadj_ci": [
+-1.8,
+11.2
+]
+},
+"RB|carries|rain_wind10": {
+"eff": 13.0,
+"lo": 6.9,
+"hi": 20.9,
+"games": 70,
+"rows": 140,
+"under_w": 43.6,
+"under_n": 54.8,
+"eff_lineadj": 17.3,
+"eff_lineadj_ci": [
+7.5,
+25.6
+],
+"era": {
+"09-15": 17.0,
+"16-20": 4.7,
+"21-25": 16.8
+}
+},
+"RB|carries|wind10_15": {
+"eff": 0.2,
+"lo": -2.6,
+"hi": 3.2,
+"games": 485,
+"rows": 918,
+"under_w": 53.1,
+"under_n": 54.8,
+"eff_lineadj": 1.1,
+"eff_lineadj_ci": [
+-1.9,
+3.6
+]
+},
+"RB|carries|wind15_20": {
+"eff": -0.2,
+"lo": -4.2,
+"hi": 4.5,
+"games": 200,
+"rows": 395,
+"under_w": 54.9,
+"under_n": 54.8,
+"eff_lineadj": 1.1,
+"eff_lineadj_ci": [
+-2.6,
+5.4
+]
+},
+"RB|carries|wind20": {
+"eff": 6.0,
+"lo": 0.3,
+"hi": 12.2,
+"games": 65,
+"rows": 130,
+"under_w": 53.1,
+"under_n": 54.8,
+"eff_lineadj": 8.9,
+"eff_lineadj_ci": [
+2.4,
+16.5
+]
+},
+"RB|carries|wind15any": {
+"eff": 2.6,
+"lo": -0.7,
+"hi": 6.0,
+"games": 326,
+"rows": 651,
+"under_w": 53.5,
+"under_n": 54.8,
+"eff_lineadj": 4.7,
+"eff_lineadj_ci": [
+1.6,
+8.3
+],
+"era": {
+"09-15": 1.9,
+"16-20": 4.8,
+"21-25": 1.3
+}
+},
+"RB|carries|snow": {
+"eff": 14.6,
+"lo": 2.4,
+"hi": 30.1,
+"games": 38,
+"rows": 70,
+"under_w": 45.7,
+"under_n": 54.8,
+"eff_lineadj": 20.3,
+"eff_lineadj_ci": [
+5.9,
+36.5
+],
+"era": {
+"09-15": 6.0,
+"16-20": 16.8,
+"21-25": 20.5
+}
+},
+"RB|carries|bad_any": {
+"eff": 3.4,
+"lo": 0.2,
+"hi": 6.9,
+"games": 448,
+"rows": 880,
+"under_w": 52.0,
+"under_n": 54.8,
+"eff_lineadj": 5.6,
+"eff_lineadj_ci": [
+1.8,
+9.2
+],
+"era": {
+"09-15": 2.5,
+"16-20": 6.2,
+"21-25": 2.0
+}
+},
+"RB|rushing_yards|light_rain": {
+"eff": 0.9,
+"lo": -4.6,
+"hi": 7.4,
+"games": 208,
+"rows": 415,
+"under_w": 58.8,
+"under_n": 56.8,
+"eff_lineadj": 2.1,
+"eff_lineadj_ci": [
+-4.6,
+9.3
+]
+},
+"RB|rushing_yards|rain": {
+"eff": 4.9,
+"lo": -2.4,
+"hi": 12.4,
+"games": 154,
+"rows": 298,
+"under_w": 53.4,
+"under_n": 56.8,
+"eff_lineadj": 7.9,
+"eff_lineadj_ci": [
+0.5,
+16.1
+],
+"era": {
+"09-15": 14.9,
+"16-20": -5.3,
+"21-25": 1.7
+}
+},
+"RB|rushing_yards|heavy_rain": {
+"eff": 3.3,
+"lo": -8.8,
+"hi": 16.8,
+"games": 69,
+"rows": 134,
+"under_w": 53.0,
+"under_n": 56.8,
+"eff_lineadj": 7.9,
+"eff_lineadj_ci": [
+-3.2,
+19.5
+]
+},
+"RB|rushing_yards|rain_calm": {
+"eff": -0.5,
+"lo": -11.0,
+"hi": 8.7,
+"games": 84,
+"rows": 158,
+"under_w": 58.9,
+"under_n": 56.8,
+"eff_lineadj": 1.6,
+"eff_lineadj_ci": [
+-7.5,
+11.4
+]
+},
+"RB|rushing_yards|rain_wind10": {
+"eff": 11.4,
+"lo": -1.4,
+"hi": 24.8,
+"games": 70,
+"rows": 140,
+"under_w": 47.1,
+"under_n": 56.8,
+"eff_lineadj": 15.7,
+"eff_lineadj_ci": [
+3.7,
+29.4
+],
+"era": {
+"09-15": 31.9,
+"16-20": -8.6,
+"21-25": 7.9
+}
+},
+"RB|rushing_yards|wind10_15": {
+"eff": -0.6,
+"lo": -4.6,
+"hi": 4.4,
+"games": 485,
+"rows": 918,
+"under_w": 58.7,
+"under_n": 56.8,
+"eff_lineadj": 0.3,
+"eff_lineadj_ci": [
+-3.5,
+4.7
+]
+},
+"RB|rushing_yards|wind15_20": {
+"eff": -1.1,
+"lo": -6.9,
+"hi": 4.7,
+"games": 200,
+"rows": 395,
+"under_w": 58.5,
+"under_n": 56.8,
+"eff_lineadj": 0.1,
+"eff_lineadj_ci": [
+-5.8,
+8.0
+]
+},
+"RB|rushing_yards|wind20": {
+"eff": 1.3,
+"lo": -6.8,
+"hi": 9.6,
+"games": 65,
+"rows": 130,
+"under_w": 53.8,
+"under_n": 56.8,
+"eff_lineadj": 4.1,
+"eff_lineadj_ci": [
+-6.4,
+15.6
+]
+},
+"RB|rushing_yards|wind15any": {
+"eff": 0.8,
+"lo": -4.3,
+"hi": 6.1,
+"games": 326,
+"rows": 651,
+"under_w": 56.8,
+"under_n": 56.8,
+"eff_lineadj": 2.8,
+"eff_lineadj_ci": [
+-2.3,
+9.4
+],
+"era": {
+"09-15": 4.1,
+"16-20": -1.6,
+"21-25": -2.5
+}
+},
+"RB|rushing_yards|snow": {
+"eff": 20.3,
+"lo": 1.9,
+"hi": 41.6,
+"games": 38,
+"rows": 70,
+"under_w": 48.6,
+"under_n": 56.8,
+"eff_lineadj": 26.3,
+"eff_lineadj_ci": [
+5.3,
+45.6
+],
+"era": {
+"09-15": 27.6,
+"16-20": 4.0,
+"21-25": 30.4
+}
+},
+"RB|rushing_yards|bad_any": {
+"eff": 1.3,
+"lo": -3.2,
+"hi": 6.3,
+"games": 448,
+"rows": 880,
+"under_w": 56.1,
+"under_n": 56.8,
+"eff_lineadj": 3.4,
+"eff_lineadj_ci": [
+-1.0,
+8.1
+],
+"era": {
+"09-15": 4.9,
+"16-20": -1.4,
+"21-25": -1.7
+}
+},
+"RB|rushing_tds|light_rain": {
+"eff": -2.7,
+"lo": -18.1,
+"hi": 13.2,
+"games": 208,
+"rows": 415,
+"under_w": 61.2,
+"under_n": 59.7,
+"eff_lineadj": -2.0,
+"eff_lineadj_ci": [
+-16.7,
+12.8
+]
+},
+"RB|rushing_tds|rain": {
+"eff": -17.2,
+"lo": -33.4,
+"hi": 2.7,
+"games": 154,
+"rows": 298,
+"under_w": 67.4,
+"under_n": 59.7,
+"eff_lineadj": -14.6,
+"eff_lineadj_ci": [
+-30.3,
+7.4
+],
+"era": {
+"09-15": -3.2,
+"16-20": -22.1,
+"21-25": -29.1
+}
+},
+"RB|rushing_tds|heavy_rain": {
+"eff": -21.3,
+"lo": -41.0,
+"hi": 3.1,
+"games": 69,
+"rows": 134,
+"under_w": 66.4,
+"under_n": 59.7,
+"eff_lineadj": -17.1,
+"eff_lineadj_ci": [
+-37.7,
+6.3
+]
+},
+"RB|rushing_tds|rain_calm": {
+"eff": -19.4,
+"lo": -41.8,
+"hi": 3.8,
+"games": 84,
+"rows": 158,
+"under_w": 68.4,
+"under_n": 59.7,
+"eff_lineadj": -18.1,
+"eff_lineadj_ci": [
+-39.9,
+1.9
+]
+},
+"RB|rushing_tds|rain_wind10": {
+"eff": -14.3,
+"lo": -36.1,
+"hi": 12.4,
+"games": 70,
+"rows": 140,
+"under_w": 66.4,
+"under_n": 59.7,
+"eff_lineadj": -9.9,
+"eff_lineadj_ci": [
+-39.2,
+16.4
+],
+"era": {
+"09-15": 5.5,
+"16-20": -44.3,
+"21-25": 0.1
+}
+},
+"RB|rushing_tds|wind10_15": {
+"eff": -5.6,
+"lo": -15.5,
+"hi": 6.1,
+"games": 485,
+"rows": 918,
+"under_w": 61.1,
+"under_n": 59.7,
+"eff_lineadj": -4.8,
+"eff_lineadj_ci": [
+-15.0,
+5.7
+]
+},
+"RB|rushing_tds|wind15_20": {
+"eff": -1.7,
+"lo": -17.2,
+"hi": 15.7,
+"games": 200,
+"rows": 395,
+"under_w": 62.0,
+"under_n": 59.7,
+"eff_lineadj": -0.1,
+"eff_lineadj_ci": [
+-15.6,
+16.6
+]
+},
+"RB|rushing_tds|wind20": {
+"eff": -11.6,
+"lo": -33.3,
+"hi": 13.6,
+"games": 65,
+"rows": 130,
+"under_w": 66.2,
+"under_n": 59.7,
+"eff_lineadj": -8.3,
+"eff_lineadj_ci": [
+-29.6,
+18.4
+]
+},
+"RB|rushing_tds|wind15any": {
+"eff": -6.7,
+"lo": -19.1,
+"hi": 6.0,
+"games": 326,
+"rows": 651,
+"under_w": 62.7,
+"under_n": 59.7,
+"eff_lineadj": -4.4,
+"eff_lineadj_ci": [
+-19.7,
+7.2
+],
+"era": {
+"09-15": 8.2,
+"16-20": -10.8,
+"21-25": -24.0
+}
+},
+"RB|rushing_tds|snow": {
+"eff": 8.5,
+"lo": -28.3,
+"hi": 44.6,
+"games": 38,
+"rows": 70,
+"under_w": 62.9,
+"under_n": 59.7,
+"eff_lineadj": 13.8,
+"eff_lineadj_ci": [
+-24.0,
+50.7
+],
+"era": {
+"09-15": -8.8,
+"16-20": -16.0,
+"21-25": 51.8
+}
+},
+"RB|rushing_tds|bad_any": {
+"eff": -9.9,
+"lo": -21.5,
+"hi": 0.6,
+"games": 448,
+"rows": 880,
+"under_w": 64.1,
+"under_n": 59.7,
+"eff_lineadj": -7.7,
+"eff_lineadj_ci": [
+-19.0,
+3.9
+],
+"era": {
+"09-15": 3.5,
+"16-20": -11.3,
+"21-25": -27.5
+}
+},
+"RB|receptions|light_rain": {
+"eff": -13.3,
+"lo": -20.2,
+"hi": -6.7,
+"games": 208,
+"rows": 415,
+"under_w": 62.4,
+"under_n": 53.4,
+"eff_lineadj": -12.2,
+"eff_lineadj_ci": [
+-19.0,
+-4.1
+]
+},
+"RB|receptions|rain": {
+"eff": -7.8,
+"lo": -17.1,
+"hi": 2.2,
+"games": 154,
+"rows": 298,
+"under_w": 61.4,
+"under_n": 53.4,
+"eff_lineadj": -5.3,
+"eff_lineadj_ci": [
+-14.8,
+3.8
+],
+"era": {
+"09-15": -12.5,
+"16-20": -3.7,
+"21-25": -6.3
+}
+},
+"RB|receptions|heavy_rain": {
+"eff": -16.0,
+"lo": -28.0,
+"hi": -3.6,
+"games": 69,
+"rows": 134,
+"under_w": 64.2,
+"under_n": 53.4,
+"eff_lineadj": -13.2,
+"eff_lineadj_ci": [
+-25.8,
+-1.3
+]
+},
+"RB|receptions|rain_calm": {
+"eff": -4.0,
+"lo": -15.8,
+"hi": 7.6,
+"games": 84,
+"rows": 158,
+"under_w": 61.4,
+"under_n": 53.4,
+"eff_lineadj": -2.0,
+"eff_lineadj_ci": [
+-14.9,
+14.0
+]
+},
+"RB|receptions|rain_wind10": {
+"eff": -12.1,
+"lo": -23.9,
+"hi": 3.1,
+"games": 70,
+"rows": 140,
+"under_w": 61.4,
+"under_n": 53.4,
+"eff_lineadj": -9.1,
+"eff_lineadj_ci": [
+-21.2,
+5.2
+],
+"era": {
+"09-15": -24.8,
+"16-20": 7.1,
+"21-25": -17.1
+}
+},
+"RB|receptions|wind10_15": {
+"eff": -0.8,
+"lo": -7.4,
+"hi": 5.8,
+"games": 485,
+"rows": 918,
+"under_w": 53.8,
+"under_n": 53.4,
+"eff_lineadj": 0.6,
+"eff_lineadj_ci": [
+-5.8,
+6.9
+]
+},
+"RB|receptions|wind15_20": {
+"eff": -1.2,
+"lo": -8.8,
+"hi": 7.2,
+"games": 200,
+"rows": 395,
+"under_w": 57.0,
+"under_n": 53.4,
+"eff_lineadj": -0.1,
+"eff_lineadj_ci": [
+-8.2,
+8.3
+]
+},
+"RB|receptions|wind20": {
+"eff": -4.7,
+"lo": -16.3,
+"hi": 6.0,
+"games": 65,
+"rows": 130,
+"under_w": 59.2,
+"under_n": 53.4,
+"eff_lineadj": -1.4,
+"eff_lineadj_ci": [
+-12.5,
+11.4
+]
+},
+"RB|receptions|wind15any": {
+"eff": -4.9,
+"lo": -11.8,
+"hi": 1.9,
+"games": 326,
+"rows": 651,
+"under_w": 59.1,
+"under_n": 53.4,
+"eff_lineadj": -2.8,
+"eff_lineadj_ci": [
+-9.6,
+3.9
+],
+"era": {
+"09-15": -8.9,
+"16-20": -1.9,
+"21-25": -1.7
+}
+},
+"RB|receptions|snow": {
+"eff": -26.2,
+"lo": -38.4,
+"hi": -12.9,
+"games": 38,
+"rows": 70,
+"under_w": 70.0,
+"under_n": 53.4,
+"eff_lineadj": -22.3,
+"eff_lineadj_ci": [
+-36.5,
+-7.7
+],
+"era": {
+"09-15": -34.4,
+"16-20": -49.8,
+"21-25": -0.5
+}
+},
+"RB|receptions|bad_any": {
+"eff": -5.0,
+"lo": -10.9,
+"hi": 0.5,
+"games": 448,
+"rows": 880,
+"under_w": 59.4,
+"under_n": 53.4,
+"eff_lineadj": -3.0,
+"eff_lineadj_ci": [
+-8.5,
+2.1
+],
+"era": {
+"09-15": -8.3,
+"16-20": -2.5,
+"21-25": -2.9
+}
+},
+"RB|receiving_yards|light_rain": {
+"eff": -15.4,
+"lo": -25.1,
+"hi": -4.6,
+"games": 208,
+"rows": 415,
+"under_w": 67.0,
+"under_n": 59.5,
+"eff_lineadj": -14.3,
+"eff_lineadj_ci": [
+-24.6,
+-2.5
+]
+},
+"RB|receiving_yards|rain": {
+"eff": -12.4,
+"lo": -24.2,
+"hi": 0.7,
+"games": 154,
+"rows": 298,
+"under_w": 64.8,
+"under_n": 59.5,
+"eff_lineadj": -9.7,
+"eff_lineadj_ci": [
+-21.1,
+4.9
+],
+"era": {
+"09-15": -12.8,
+"16-20": -28.8,
+"21-25": 10.6
+}
+},
+"RB|receiving_yards|heavy_rain": {
+"eff": -17.7,
+"lo": -32.6,
+"hi": -0.3,
+"games": 69,
+"rows": 134,
+"under_w": 67.2,
+"under_n": 59.5,
+"eff_lineadj": -14.5,
+"eff_lineadj_ci": [
+-31.1,
+2.9
+]
+},
+"RB|receiving_yards|rain_calm": {
+"eff": -6.6,
+"lo": -23.3,
+"hi": 14.7,
+"games": 84,
+"rows": 158,
+"under_w": 61.4,
+"under_n": 59.5,
+"eff_lineadj": -4.4,
+"eff_lineadj_ci": [
+-21.7,
+17.7
+]
+},
+"RB|receiving_yards|rain_wind10": {
+"eff": -19.3,
+"lo": -35.1,
+"hi": -3.1,
+"games": 70,
+"rows": 140,
+"under_w": 68.6,
+"under_n": 59.5,
+"eff_lineadj": -16.1,
+"eff_lineadj_ci": [
+-32.0,
+0.2
+],
+"era": {
+"09-15": -17.6,
+"16-20": -25.1,
+"21-25": -15.3
+}
+},
+"RB|receiving_yards|wind10_15": {
+"eff": -3.5,
+"lo": -11.4,
+"hi": 4.4,
+"games": 485,
+"rows": 918,
+"under_w": 60.6,
+"under_n": 59.5,
+"eff_lineadj": -2.3,
+"eff_lineadj_ci": [
+-10.8,
+5.4
+]
+},
+"RB|receiving_yards|wind15_20": {
+"eff": -0.2,
+"lo": -12.2,
+"hi": 12.9,
+"games": 200,
+"rows": 395,
+"under_w": 59.5,
+"under_n": 59.5,
+"eff_lineadj": 0.8,
+"eff_lineadj_ci": [
+-9.6,
+16.6
+]
+},
+"RB|receiving_yards|wind20": {
+"eff": -3.6,
+"lo": -18.6,
+"hi": 13.0,
+"games": 65,
+"rows": 130,
+"under_w": 60.0,
+"under_n": 59.5,
+"eff_lineadj": -0.1,
+"eff_lineadj_ci": [
+-14.9,
+16.7
+]
+},
+"RB|receiving_yards|wind15any": {
+"eff": -4.1,
+"lo": -14.2,
+"hi": 5.2,
+"games": 326,
+"rows": 651,
+"under_w": 61.3,
+"under_n": 59.5,
+"eff_lineadj": -2.0,
+"eff_lineadj_ci": [
+-11.7,
+9.0
+],
+"era": {
+"09-15": -8.0,
+"16-20": -5.1,
+"21-25": 3.6
+}
+},
+"RB|receiving_yards|snow": {
+"eff": -30.8,
+"lo": -46.0,
+"hi": -10.0,
+"games": 38,
+"rows": 70,
+"under_w": 71.4,
+"under_n": 59.5,
+"eff_lineadj": -27.3,
+"eff_lineadj_ci": [
+-40.8,
+-10.1
+],
+"era": {
+"09-15": -41.6,
+"16-20": -61.7,
+"21-25": 7.0
+}
+},
+"RB|receiving_yards|bad_any": {
+"eff": -6.0,
+"lo": -14.7,
+"hi": 1.4,
+"games": 448,
+"rows": 880,
+"under_w": 61.7,
+"under_n": 59.5,
+"eff_lineadj": -4.0,
+"eff_lineadj_ci": [
+-11.3,
+6.2
+],
+"era": {
+"09-15": -8.5,
+"16-20": -12.7,
+"21-25": 6.1
+}
+},
+"RB|any_td|light_rain": {
+"eff": -6.9,
+"lo": -21.0,
+"hi": 8.4,
+"games": 208,
+"rows": 415,
+"under_w": 62.2,
+"under_n": 57.7,
+"eff_lineadj": -6.2,
+"eff_lineadj_ci": [
+-18.0,
+9.0
+]
+},
+"RB|any_td|rain": {
+"eff": -12.3,
+"lo": -26.9,
+"hi": 4.6,
+"games": 154,
+"rows": 298,
+"under_w": 62.4,
+"under_n": 57.7,
+"eff_lineadj": -9.5,
+"eff_lineadj_ci": [
+-24.7,
+7.4
+],
+"era": {
+"09-15": 2.5,
+"16-20": -28.1,
+"21-25": -12.4
+}
+},
+"RB|any_td|heavy_rain": {
+"eff": -25.0,
+"lo": -44.6,
+"hi": -8.1,
+"games": 69,
+"rows": 134,
+"under_w": 67.2,
+"under_n": 57.7,
+"eff_lineadj": -21.3,
+"eff_lineadj_ci": [
+-36.4,
+-1.0
+]
+},
+"RB|any_td|rain_calm": {
+"eff": -10.9,
+"lo": -30.3,
+"hi": 11.0,
+"games": 84,
+"rows": 158,
+"under_w": 61.4,
+"under_n": 57.7,
+"eff_lineadj": -9.4,
+"eff_lineadj_ci": [
+-28.8,
+15.6
+]
+},
+"RB|any_td|rain_wind10": {
+"eff": -14.1,
+"lo": -35.5,
+"hi": 11.5,
+"games": 70,
+"rows": 140,
+"under_w": 63.6,
+"under_n": 57.7,
+"eff_lineadj": -9.6,
+"eff_lineadj_ci": [
+-29.2,
+16.1
+],
+"era": {
+"09-15": 7.6,
+"16-20": -45.3,
+"21-25": -1.2
+}
+},
+"RB|any_td|wind10_15": {
+"eff": -5.3,
+"lo": -16.0,
+"hi": 6.4,
+"games": 485,
+"rows": 918,
+"under_w": 59.8,
+"under_n": 57.7,
+"eff_lineadj": -4.4,
+"eff_lineadj_ci": [
+-15.4,
+8.5
+]
+},
+"RB|any_td|wind15_20": {
+"eff": -3.0,
+"lo": -17.1,
+"hi": 11.8,
+"games": 200,
+"rows": 395,
+"under_w": 59.2,
+"under_n": 57.7,
+"eff_lineadj": -1.4,
+"eff_lineadj_ci": [
+-14.2,
+12.0
+]
+},
+"RB|any_td|wind20": {
+"eff": -7.7,
+"lo": -28.1,
+"hi": 14.3,
+"games": 65,
+"rows": 130,
+"under_w": 60.8,
+"under_n": 57.7,
+"eff_lineadj": -4.1,
+"eff_lineadj_ci": [
+-25.3,
+21.0
+]
+},
+"RB|any_td|wind15any": {
+"eff": -6.8,
+"lo": -18.2,
+"hi": 5.3,
+"games": 326,
+"rows": 651,
+"under_w": 60.4,
+"under_n": 57.7,
+"eff_lineadj": -4.4,
+"eff_lineadj_ci": [
+-15.5,
+6.6
+],
+"era": {
+"09-15": 8.2,
+"16-20": -8.7,
+"21-25": -24.7
+}
+},
+"RB|any_td|snow": {
+"eff": 3.3,
+"lo": -30.7,
+"hi": 46.4,
+"games": 38,
+"rows": 70,
+"under_w": 61.4,
+"under_n": 57.7,
+"eff_lineadj": 8.7,
+"eff_lineadj_ci": [
+-25.3,
+46.8
+],
+"era": {
+"09-15": 0.4,
+"16-20": -26.7,
+"21-25": 37.6
+}
+},
+"RB|any_td|bad_any": {
+"eff": -8.1,
+"lo": -17.0,
+"hi": 2.4,
+"games": 448,
+"rows": 880,
+"under_w": 61.0,
+"under_n": 57.7,
+"eff_lineadj": -5.8,
+"eff_lineadj_ci": [
+-15.3,
+4.4
+],
+"era": {
+"09-15": 5.5,
+"16-20": -12.1,
+"21-25": -21.8
+}
+},
+"RB|fumbles|light_rain": {
+"eff": -28.8,
+"lo": -53.7,
+"hi": 4.1,
+"games": 208,
+"rows": 415,
+"under_w": 49.9,
+"under_n": 43.7,
+"eff_lineadj": -27.9,
+"eff_lineadj_ci": [
+-51.6,
+3.4
+]
+},
+"RB|fumbles|rain": {
+"eff": 55.5,
+"lo": 3.3,
+"hi": 120.0,
+"games": 154,
+"rows": 298,
+"under_w": 41.9,
+"under_n": 43.7,
+"eff_lineadj": 57.9,
+"eff_lineadj_ci": [
+4.8,
+112.7
+],
+"era": {
+"09-15": 76.6,
+"16-20": 27.5,
+"21-25": 36.0
+}
+},
+"RB|fumbles|heavy_rain": {
+"eff": 84.9,
+"lo": 10.5,
+"hi": 192.5,
+"games": 69,
+"rows": 134,
+"under_w": 38.1,
+"under_n": 43.7,
+"eff_lineadj": 89.5,
+"eff_lineadj_ci": [
+14.0,
+193.3
+]
+},
+"RB|fumbles|rain_calm": {
+"eff": 33.7,
+"lo": -17.2,
+"hi": 96.8,
+"games": 84,
+"rows": 158,
+"under_w": 44.3,
+"under_n": 43.7,
+"eff_lineadj": 35.8,
+"eff_lineadj_ci": [
+-16.9,
+114.6
+]
+},
+"RB|fumbles|rain_wind10": {
+"eff": 87.5,
+"lo": 2.3,
+"hi": 197.8,
+"games": 70,
+"rows": 140,
+"under_w": 39.3,
+"under_n": 43.7,
+"eff_lineadj": 90.2,
+"eff_lineadj_ci": [
+0.1,
+243.0
+],
+"era": {
+"09-15": 49.4,
+"16-20": 102.2,
+"21-25": 284.3
+}
+},
+"RB|fumbles|wind10_15": {
+"eff": -23.3,
+"lo": -45.7,
+"hi": 5.4,
+"games": 485,
+"rows": 918,
+"under_w": 50.5,
+"under_n": 43.7,
+"eff_lineadj": -22.7,
+"eff_lineadj_ci": [
+-45.0,
+3.8
+]
+},
+"RB|fumbles|wind15_20": {
+"eff": -0.3,
+"lo": -31.7,
+"hi": 42.3,
+"games": 200,
+"rows": 395,
+"under_w": 50.6,
+"under_n": 43.7,
+"eff_lineadj": 0.2,
+"eff_lineadj_ci": [
+-26.7,
+38.6
+]
+},
+"RB|fumbles|wind20": {
+"eff": -5.2,
+"lo": -65.4,
+"hi": 66.9,
+"games": 65,
+"rows": 130,
+"under_w": 52.3,
+"under_n": 43.7,
+"eff_lineadj": -2.1,
+"eff_lineadj_ci": [
+-54.8,
+68.6
+]
+},
+"RB|fumbles|wind15any": {
+"eff": 3.4,
+"lo": -25.7,
+"hi": 39.4,
+"games": 326,
+"rows": 651,
+"under_w": 50.5,
+"under_n": 43.7,
+"eff_lineadj": 5.0,
+"eff_lineadj_ci": [
+-26.8,
+42.5
+],
+"era": {
+"09-15": 17.2,
+"16-20": -0.9,
+"21-25": -24.8
+}
+},
+"RB|fumbles|snow": {
+"eff": -16.7,
+"lo": -85.2,
+"hi": 72.0,
+"games": 38,
+"rows": 70,
+"under_w": 57.1,
+"under_n": 43.7,
+"eff_lineadj": -11.9,
+"eff_lineadj_ci": [
+-82.2,
+100.6
+],
+"era": {
+"09-15": -100.0,
+"16-20": 15.2,
+"21-25": 18.9
+}
+},
+"RB|fumbles|bad_any": {
+"eff": 14.9,
+"lo": -13.2,
+"hi": 52.5,
+"games": 448,
+"rows": 880,
+"under_w": 47.8,
+"under_n": 43.7,
+"eff_lineadj": 16.5,
+"eff_lineadj_ci": [
+-9.3,
+47.1
+],
+"era": {
+"09-15": 32.9,
+"16-20": 7.9,
+"21-25": -18.8
+}
+},
+"WR|receptions|light_rain": {
+"eff": -7.0,
+"lo": -11.5,
+"hi": -3.2,
+"games": 213,
+"rows": 749,
+"under_w": 58.7,
+"under_n": 56.1,
+"eff_lineadj": -6.2,
+"eff_lineadj_ci": [
+-9.7,
+-1.8
+]
+},
+"WR|receptions|rain": {
+"eff": -12.3,
+"lo": -17.4,
+"hi": -7.6,
+"games": 158,
+"rows": 558,
+"under_w": 63.3,
+"under_n": 56.1,
+"eff_lineadj": -9.6,
+"eff_lineadj_ci": [
+-14.2,
+-4.4
+],
+"era": {
+"09-15": -9.2,
+"16-20": -16.9,
+"21-25": -11.0
+}
+},
+"WR|receptions|heavy_rain": {
+"eff": -18.4,
+"lo": -24.6,
+"hi": -11.7,
+"games": 72,
+"rows": 246,
+"under_w": 66.7,
+"under_n": 56.1,
+"eff_lineadj": -15.8,
+"eff_lineadj_ci": [
+-22.2,
+-9.0
+]
+},
+"WR|receptions|rain_calm": {
+"eff": -10.5,
+"lo": -15.9,
+"hi": -4.4,
+"games": 87,
+"rows": 313,
+"under_w": 63.6,
+"under_n": 56.1,
+"eff_lineadj": -8.4,
+"eff_lineadj_ci": [
+-15.6,
+-1.9
+]
+},
+"WR|receptions|rain_wind10": {
+"eff": -14.6,
+"lo": -21.4,
+"hi": -7.2,
+"games": 71,
+"rows": 245,
+"under_w": 62.9,
+"under_n": 56.1,
+"eff_lineadj": -11.2,
+"eff_lineadj_ci": [
+-18.9,
+-3.0
+],
+"era": {
+"09-15": -9.0,
+"16-20": -23.1,
+"21-25": -11.7
+}
+},
+"WR|receptions|wind10_15": {
+"eff": -3.0,
+"lo": -5.9,
+"hi": 0.4,
+"games": 497,
+"rows": 1755,
+"under_w": 57.0,
+"under_n": 56.1,
+"eff_lineadj": -1.7,
+"eff_lineadj_ci": [
+-4.8,
+1.3
+]
+},
+"WR|receptions|wind15_20": {
+"eff": -5.4,
+"lo": -9.6,
+"hi": -1.5,
+"games": 206,
+"rows": 737,
+"under_w": 59.4,
+"under_n": 56.1,
+"eff_lineadj": -4.5,
+"eff_lineadj_ci": [
+-8.5,
+-0.4
+]
+},
+"WR|receptions|wind20": {
+"eff": -2.8,
+"lo": -10.5,
+"hi": 4.9,
+"games": 66,
+"rows": 234,
+"under_w": 57.3,
+"under_n": 56.1,
+"eff_lineadj": 0.1,
+"eff_lineadj_ci": [
+-8.3,
+10.9
+]
+},
+"WR|receptions|wind15any": {
+"eff": -5.6,
+"lo": -9.1,
+"hi": -1.7,
+"games": 333,
+"rows": 1173,
+"under_w": 59.1,
+"under_n": 56.1,
+"eff_lineadj": -3.8,
+"eff_lineadj_ci": [
+-7.3,
+0.5
+],
+"era": {
+"09-15": -3.6,
+"16-20": -5.7,
+"21-25": -9.1
+}
+},
+"WR|receptions|snow": {
+"eff": -7.0,
+"lo": -14.1,
+"hi": -0.2,
+"games": 40,
+"rows": 142,
+"under_w": 59.2,
+"under_n": 56.1,
+"eff_lineadj": -2.2,
+"eff_lineadj_ci": [
+-11.4,
+7.5
+],
+"era": {
+"09-15": -2.8,
+"16-20": -10.5,
+"21-25": -8.0
+}
+},
+"WR|receptions|bad_any": {
+"eff": -7.2,
+"lo": -10.1,
+"hi": -4.0,
+"games": 459,
+"rows": 1622,
+"under_w": 60.0,
+"under_n": 56.1,
+"eff_lineadj": -5.3,
+"eff_lineadj_ci": [
+-8.2,
+-2.5
+],
+"era": {
+"09-15": -4.5,
+"16-20": -8.7,
+"21-25": -9.8
+}
+},
+"WR|targets|light_rain": {
+"eff": -1.2,
+"lo": -4.9,
+"hi": 2.6,
+"games": 213,
+"rows": 749,
+"under_w": 57.7,
+"under_n": 56.0,
+"eff_lineadj": -0.3,
+"eff_lineadj_ci": [
+-4.6,
+3.6
+]
+},
+"WR|targets|rain": {
+"eff": -5.7,
+"lo": -10.0,
+"hi": -2.1,
+"games": 158,
+"rows": 558,
+"under_w": 61.5,
+"under_n": 56.0,
+"eff_lineadj": -3.0,
+"eff_lineadj_ci": [
+-7.3,
+2.2
+],
+"era": {
+"09-15": -1.6,
+"16-20": -10.4,
+"21-25": -5.9
+}
+},
+"WR|targets|heavy_rain": {
+"eff": -10.6,
+"lo": -15.6,
+"hi": -5.5,
+"games": 72,
+"rows": 246,
+"under_w": 63.4,
+"under_n": 56.0,
+"eff_lineadj": -7.7,
+"eff_lineadj_ci": [
+-13.7,
+-1.5
+]
+},
+"WR|targets|rain_calm": {
+"eff": -4.1,
+"lo": -9.3,
+"hi": 1.1,
+"games": 87,
+"rows": 313,
+"under_w": 60.1,
+"under_n": 56.0,
+"eff_lineadj": -1.7,
+"eff_lineadj_ci": [
+-8.0,
+4.4
+]
+},
+"WR|targets|rain_wind10": {
+"eff": -7.9,
+"lo": -14.2,
+"hi": -2.1,
+"games": 71,
+"rows": 245,
+"under_w": 63.3,
+"under_n": 56.0,
+"eff_lineadj": -4.6,
+"eff_lineadj_ci": [
+-11.2,
+4.3
+],
+"era": {
+"09-15": 1.5,
+"16-20": -15.9,
+"21-25": -11.7
+}
+},
+"WR|targets|wind10_15": {
+"eff": -0.1,
+"lo": -2.8,
+"hi": 2.8,
+"games": 497,
+"rows": 1755,
+"under_w": 55.2,
+"under_n": 56.0,
+"eff_lineadj": 1.1,
+"eff_lineadj_ci": [
+-1.8,
+4.1
+]
+},
+"WR|targets|wind15_20": {
+"eff": -1.6,
+"lo": -5.1,
+"hi": 1.8,
+"games": 206,
+"rows": 737,
+"under_w": 57.8,
+"under_n": 56.0,
+"eff_lineadj": -0.9,
+"eff_lineadj_ci": [
+-4.3,
+3.0
+]
+},
+"WR|targets|wind20": {
+"eff": -2.3,
+"lo": -9.2,
+"hi": 6.0,
+"games": 66,
+"rows": 234,
+"under_w": 61.1,
+"under_n": 56.0,
+"eff_lineadj": 0.4,
+"eff_lineadj_ci": [
+-7.5,
+8.2
+]
+},
+"WR|targets|wind15any": {
+"eff": -1.4,
+"lo": -4.6,
+"hi": 1.8,
+"games": 333,
+"rows": 1173,
+"under_w": 58.5,
+"under_n": 56.0,
+"eff_lineadj": 0.3,
+"eff_lineadj_ci": [
+-3.0,
+4.1
+],
+"era": {
+"09-15": 0.9,
+"16-20": -2.8,
+"21-25": -4.6
+}
+},
+"WR|targets|snow": {
+"eff": -1.1,
+"lo": -7.5,
+"hi": 6.4,
+"games": 40,
+"rows": 142,
+"under_w": 57.0,
+"under_n": 56.0,
+"eff_lineadj": 4.1,
+"eff_lineadj_ci": [
+-2.9,
+13.9
+],
+"era": {
+"09-15": -0.1,
+"16-20": -3.8,
+"21-25": 0.7
+}
+},
+"WR|targets|bad_any": {
+"eff": -2.7,
+"lo": -5.2,
+"hi": -0.1,
+"games": 459,
+"rows": 1622,
+"under_w": 59.1,
+"under_n": 56.0,
+"eff_lineadj": -0.9,
+"eff_lineadj_ci": [
+-3.9,
+2.3
+],
+"era": {
+"09-15": 0.1,
+"16-20": -4.9,
+"21-25": -5.1
+}
+},
+"WR|receiving_yards|light_rain": {
+"eff": -5.8,
+"lo": -11.0,
+"hi": 0.0,
+"games": 213,
+"rows": 749,
+"under_w": 64.1,
+"under_n": 58.1,
+"eff_lineadj": -4.9,
+"eff_lineadj_ci": [
+-10.9,
+0.3
+]
+},
+"WR|receiving_yards|rain": {
+"eff": -13.0,
+"lo": -17.9,
+"hi": -8.1,
+"games": 158,
+"rows": 558,
+"under_w": 64.7,
+"under_n": 58.1,
+"eff_lineadj": -10.3,
+"eff_lineadj_ci": [
+-16.0,
+-3.6
+],
+"era": {
+"09-15": -9.4,
+"16-20": -15.1,
+"21-25": -15.5
+}
+},
+"WR|receiving_yards|heavy_rain": {
+"eff": -16.8,
+"lo": -23.6,
+"hi": -8.3,
+"games": 72,
+"rows": 246,
+"under_w": 66.7,
+"under_n": 58.1,
+"eff_lineadj": -14.1,
+"eff_lineadj_ci": [
+-20.7,
+-6.6
+]
+},
+"WR|receiving_yards|rain_calm": {
+"eff": -10.8,
+"lo": -18.5,
+"hi": -4.1,
+"games": 87,
+"rows": 313,
+"under_w": 63.3,
+"under_n": 58.1,
+"eff_lineadj": -8.8,
+"eff_lineadj_ci": [
+-15.6,
+0.2
+]
+},
+"WR|receiving_yards|rain_wind10": {
+"eff": -15.7,
+"lo": -23.4,
+"hi": -8.1,
+"games": 71,
+"rows": 245,
+"under_w": 66.5,
+"under_n": 58.1,
+"eff_lineadj": -12.2,
+"eff_lineadj_ci": [
+-20.5,
+-3.3
+],
+"era": {
+"09-15": -8.1,
+"16-20": -21.9,
+"21-25": -18.7
+}
+},
+"WR|receiving_yards|wind10_15": {
+"eff": -4.0,
+"lo": -7.5,
+"hi": -0.6,
+"games": 497,
+"rows": 1755,
+"under_w": 60.7,
+"under_n": 58.1,
+"eff_lineadj": -2.8,
+"eff_lineadj_ci": [
+-6.1,
+0.7
+]
+},
+"WR|receiving_yards|wind15_20": {
+"eff": -7.9,
+"lo": -12.5,
+"hi": -2.9,
+"games": 206,
+"rows": 737,
+"under_w": 61.7,
+"under_n": 58.1,
+"eff_lineadj": -7.0,
+"eff_lineadj_ci": [
+-12.2,
+-2.9
+]
+},
+"WR|receiving_yards|wind20": {
+"eff": -4.8,
+"lo": -15.1,
+"hi": 5.8,
+"games": 66,
+"rows": 234,
+"under_w": 65.4,
+"under_n": 58.1,
+"eff_lineadj": -1.8,
+"eff_lineadj_ci": [
+-12.1,
+8.1
+]
+},
+"WR|receiving_yards|wind15any": {
+"eff": -8.1,
+"lo": -12.1,
+"hi": -3.7,
+"games": 333,
+"rows": 1173,
+"under_w": 63.4,
+"under_n": 58.1,
+"eff_lineadj": -6.2,
+"eff_lineadj_ci": [
+-10.3,
+-2.2
+],
+"era": {
+"09-15": -5.6,
+"16-20": -7.4,
+"21-25": -13.6
+}
+},
+"WR|receiving_yards|snow": {
+"eff": -9.8,
+"lo": -19.1,
+"hi": 0.1,
+"games": 40,
+"rows": 142,
+"under_w": 62.7,
+"under_n": 58.1,
+"eff_lineadj": -5.0,
+"eff_lineadj_ci": [
+-14.7,
+4.5
+],
+"era": {
+"09-15": 2.6,
+"16-20": -22.0,
+"21-25": -10.4
+}
+},
+"WR|receiving_yards|bad_any": {
+"eff": -8.9,
+"lo": -12.6,
+"hi": -5.3,
+"games": 459,
+"rows": 1622,
+"under_w": 63.4,
+"under_n": 58.1,
+"eff_lineadj": -7.0,
+"eff_lineadj_ci": [
+-10.0,
+-3.7
+],
+"era": {
+"09-15": -5.9,
+"16-20": -8.9,
+"21-25": -13.9
+}
+},
+"WR|receiving_tds|light_rain": {
+"eff": -14.7,
+"lo": -26.8,
+"hi": -2.2,
+"games": 213,
+"rows": 749,
+"under_w": 65.0,
+"under_n": 61.9,
+"eff_lineadj": -14.0,
+"eff_lineadj_ci": [
+-24.8,
+-1.8
+]
+},
+"WR|receiving_tds|rain": {
+"eff": -20.5,
+"lo": -34.5,
+"hi": -5.0,
+"games": 158,
+"rows": 558,
+"under_w": 67.9,
+"under_n": 61.9,
+"eff_lineadj": -17.7,
+"eff_lineadj_ci": [
+-31.8,
+-2.8
+],
+"era": {
+"09-15": -13.7,
+"16-20": -35.0,
+"21-25": -14.0
+}
+},
+"WR|receiving_tds|heavy_rain": {
+"eff": -22.2,
+"lo": -42.6,
+"hi": 4.6,
+"games": 72,
+"rows": 246,
+"under_w": 65.9,
+"under_n": 61.9,
+"eff_lineadj": -19.5,
+"eff_lineadj_ci": [
+-40.0,
+5.6
+]
+},
+"WR|receiving_tds|rain_calm": {
+"eff": -15.1,
+"lo": -32.7,
+"hi": 8.8,
+"games": 87,
+"rows": 313,
+"under_w": 65.2,
+"under_n": 61.9,
+"eff_lineadj": -12.8,
+"eff_lineadj_ci": [
+-35.4,
+11.5
+]
+},
+"WR|receiving_tds|rain_wind10": {
+"eff": -26.9,
+"lo": -45.9,
+"hi": -3.8,
+"games": 71,
+"rows": 245,
+"under_w": 71.4,
+"under_n": 61.9,
+"eff_lineadj": -23.6,
+"eff_lineadj_ci": [
+-41.6,
+0.7
+],
+"era": {
+"09-15": -18.8,
+"16-20": -29.8,
+"21-25": -34.9
+}
+},
+"WR|receiving_tds|wind10_15": {
+"eff": -6.8,
+"lo": -14.6,
+"hi": 3.4,
+"games": 497,
+"rows": 1755,
+"under_w": 63.7,
+"under_n": 61.9,
+"eff_lineadj": -5.7,
+"eff_lineadj_ci": [
+-14.8,
+2.5
+]
+},
+"WR|receiving_tds|wind15_20": {
+"eff": -8.0,
+"lo": -21.0,
+"hi": 4.8,
+"games": 206,
+"rows": 737,
+"under_w": 62.8,
+"under_n": 61.9,
+"eff_lineadj": -7.3,
+"eff_lineadj_ci": [
+-18.7,
+5.3
+]
+},
+"WR|receiving_tds|wind20": {
+"eff": -2.5,
+"lo": -21.1,
+"hi": 16.6,
+"games": 66,
+"rows": 234,
+"under_w": 64.1,
+"under_n": 61.9,
+"eff_lineadj": 1.9,
+"eff_lineadj_ci": [
+-19.0,
+26.5
+]
+},
+"WR|receiving_tds|wind15any": {
+"eff": -10.1,
+"lo": -19.5,
+"hi": 0.2,
+"games": 333,
+"rows": 1173,
+"under_w": 64.4,
+"under_n": 61.9,
+"eff_lineadj": -8.0,
+"eff_lineadj_ci": [
+-17.8,
+4.0
+],
+"era": {
+"09-15": -3.5,
+"16-20": -8.0,
+"21-25": -25.7
+}
+},
+"WR|receiving_tds|snow": {
+"eff": 12.8,
+"lo": -16.0,
+"hi": 46.7,
+"games": 40,
+"rows": 142,
+"under_w": 61.3,
+"under_n": 61.9,
+"eff_lineadj": 18.1,
+"eff_lineadj_ci": [
+-13.9,
+58.9
+],
+"era": {
+"09-15": 28.5,
+"16-20": -2.6,
+"21-25": 12.1
+}
+},
+"WR|receiving_tds|bad_any": {
+"eff": -10.9,
+"lo": -19.7,
+"hi": -1.0,
+"games": 459,
+"rows": 1622,
+"under_w": 64.7,
+"under_n": 61.9,
+"eff_lineadj": -8.8,
+"eff_lineadj_ci": [
+-18.4,
+1.7
+],
+"era": {
+"09-15": -4.1,
+"16-20": -13.8,
+"21-25": -19.5
+}
+},
+"TE|receptions|light_rain": {
+"eff": -3.4,
+"lo": -10.3,
+"hi": 3.9,
+"games": 181,
+"rows": 279,
+"under_w": 60.9,
+"under_n": 53.5,
+"eff_lineadj": -1.4,
+"eff_lineadj_ci": [
+-8.4,
+5.8
+]
+},
+"TE|receptions|rain": {
+"eff": -8.8,
+"lo": -16.2,
+"hi": -1.9,
+"games": 142,
+"rows": 212,
+"under_w": 61.3,
+"under_n": 53.5,
+"eff_lineadj": -6.6,
+"eff_lineadj_ci": [
+-14.5,
+1.1
+],
+"era": {
+"09-15": -2.8,
+"16-20": -17.7,
+"21-25": -9.4
+}
+},
+"TE|receptions|heavy_rain": {
+"eff": -9.4,
+"lo": -20.6,
+"hi": 3.5,
+"games": 63,
+"rows": 89,
+"under_w": 64.0,
+"under_n": 53.5,
+"eff_lineadj": -8.3,
+"eff_lineadj_ci": [
+-17.1,
+5.0
+]
+},
+"TE|receptions|rain_calm": {
+"eff": -6.4,
+"lo": -16.4,
+"hi": 3.0,
+"games": 80,
+"rows": 117,
+"under_w": 59.0,
+"under_n": 53.5,
+"eff_lineadj": -4.3,
+"eff_lineadj_ci": [
+-14.0,
+6.4
+]
+},
+"TE|receptions|rain_wind10": {
+"eff": -12.1,
+"lo": -22.9,
+"hi": 0.3,
+"games": 62,
+"rows": 95,
+"under_w": 64.2,
+"under_n": 53.5,
+"eff_lineadj": -9.7,
+"eff_lineadj_ci": [
+-21.5,
+0.4
+],
+"era": {
+"09-15": -0.6,
+"16-20": -29.3,
+"21-25": -13.1
+}
+},
+"TE|receptions|wind10_15": {
+"eff": 0.8,
+"lo": -3.4,
+"hi": 5.3,
+"games": 435,
+"rows": 713,
+"under_w": 53.6,
+"under_n": 53.5,
+"eff_lineadj": 1.6,
+"eff_lineadj_ci": [
+-3.8,
+7.3
+]
+},
+"TE|receptions|wind15_20": {
+"eff": -3.8,
+"lo": -10.1,
+"hi": 2.1,
+"games": 180,
+"rows": 286,
+"under_w": 57.7,
+"under_n": 53.5,
+"eff_lineadj": -3.3,
+"eff_lineadj_ci": [
+-9.5,
+3.7
+]
+},
+"TE|receptions|wind20": {
+"eff": -12.3,
+"lo": -22.8,
+"hi": 0.8,
+"games": 61,
+"rows": 106,
+"under_w": 65.1,
+"under_n": 53.5,
+"eff_lineadj": -8.4,
+"eff_lineadj_ci": [
+-19.8,
+3.0
+]
+},
+"TE|receptions|wind15any": {
+"eff": -7.3,
+"lo": -13.4,
+"hi": -1.6,
+"games": 289,
+"rows": 462,
+"under_w": 60.8,
+"under_n": 53.5,
+"eff_lineadj": -5.6,
+"eff_lineadj_ci": [
+-10.9,
+0.2
+],
+"era": {
+"09-15": -1.6,
+"16-20": -7.1,
+"21-25": -17.2
+}
+},
+"TE|receptions|snow": {
+"eff": 1.3,
+"lo": -16.6,
+"hi": 17.5,
+"games": 36,
+"rows": 61,
+"under_w": 54.1,
+"under_n": 53.5,
+"eff_lineadj": 8.5,
+"eff_lineadj_ci": [
+-10.9,
+25.4
+],
+"era": {
+"09-15": 2.1,
+"16-20": -2.9,
+"21-25": -0.1
+}
+},
+"TE|receptions|bad_any": {
+"eff": -7.0,
+"lo": -11.6,
+"hi": -1.3,
+"games": 406,
+"rows": 635,
+"under_w": 60.5,
+"under_n": 53.5,
+"eff_lineadj": -5.3,
+"eff_lineadj_ci": [
+-10.6,
+-0.8
+],
+"era": {
+"09-15": -1.1,
+"16-20": -9.7,
+"21-25": -13.8
+}
+},
+"TE|targets|light_rain": {
+"eff": 3.8,
+"lo": -2.5,
+"hi": 10.2,
+"games": 181,
+"rows": 279,
+"under_w": 49.5,
+"under_n": 54.1,
+"eff_lineadj": 5.9,
+"eff_lineadj_ci": [
+-1.5,
+12.5
+]
+},
+"TE|targets|rain": {
+"eff": -3.2,
+"lo": -10.2,
+"hi": 3.9,
+"games": 142,
+"rows": 212,
+"under_w": 57.1,
+"under_n": 54.1,
+"eff_lineadj": -1.0,
+"eff_lineadj_ci": [
+-9.0,
+6.0
+],
+"era": {
+"09-15": 1.1,
+"16-20": -8.6,
+"21-25": -5.3
+}
+},
+"TE|targets|heavy_rain": {
+"eff": -6.2,
+"lo": -14.9,
+"hi": 4.9,
+"games": 63,
+"rows": 89,
+"under_w": 59.6,
+"under_n": 54.1,
+"eff_lineadj": -5.2,
+"eff_lineadj_ci": [
+-15.5,
+5.1
+]
+},
+"TE|targets|rain_calm": {
+"eff": -1.9,
+"lo": -11.2,
+"hi": 7.7,
+"games": 80,
+"rows": 117,
+"under_w": 55.6,
+"under_n": 54.1,
+"eff_lineadj": 0.1,
+"eff_lineadj_ci": [
+-9.6,
+10.3
+]
+},
+"TE|targets|rain_wind10": {
+"eff": -4.8,
+"lo": -15.7,
+"hi": 4.2,
+"games": 62,
+"rows": 95,
+"under_w": 58.9,
+"under_n": 54.1,
+"eff_lineadj": -2.3,
+"eff_lineadj_ci": [
+-11.4,
+7.7
+],
+"era": {
+"09-15": 2.8,
+"16-20": -11.8,
+"21-25": -11.4
+}
+},
+"TE|targets|wind10_15": {
+"eff": 0.7,
+"lo": -3.5,
+"hi": 4.9,
+"games": 435,
+"rows": 713,
+"under_w": 55.3,
+"under_n": 54.1,
+"eff_lineadj": 1.3,
+"eff_lineadj_ci": [
+-3.6,
+6.2
+]
+},
+"TE|targets|wind15_20": {
+"eff": -1.4,
+"lo": -6.6,
+"hi": 5.3,
+"games": 180,
+"rows": 286,
+"under_w": 55.6,
+"under_n": 54.1,
+"eff_lineadj": -1.0,
+"eff_lineadj_ci": [
+-6.7,
+5.1
+]
+},
+"TE|targets|wind20": {
+"eff": -0.3,
+"lo": -9.7,
+"hi": 10.1,
+"games": 61,
+"rows": 106,
+"under_w": 56.6,
+"under_n": 54.1,
+"eff_lineadj": 3.9,
+"eff_lineadj_ci": [
+-6.5,
+16.0
+]
+},
+"TE|targets|wind15any": {
+"eff": -1.7,
+"lo": -7.1,
+"hi": 3.6,
+"games": 289,
+"rows": 462,
+"under_w": 56.3,
+"under_n": 54.1,
+"eff_lineadj": -0.0,
+"eff_lineadj_ci": [
+-4.8,
+4.7
+],
+"era": {
+"09-15": 5.0,
+"16-20": -0.5,
+"21-25": -15.6
+}
+},
+"TE|targets|snow": {
+"eff": 3.3,
+"lo": -8.6,
+"hi": 15.2,
+"games": 36,
+"rows": 61,
+"under_w": 55.7,
+"under_n": 54.1,
+"eff_lineadj": 10.8,
+"eff_lineadj_ci": [
+-1.8,
+24.3
+],
+"era": {
+"09-15": 2.8,
+"16-20": 1.5,
+"21-25": 0.6
+}
+},
+"TE|targets|bad_any": {
+"eff": -1.5,
+"lo": -5.8,
+"hi": 2.9,
+"games": 406,
+"rows": 635,
+"under_w": 55.9,
+"under_n": 54.1,
+"eff_lineadj": 0.1,
+"eff_lineadj_ci": [
+-4.1,
+4.8
+],
+"era": {
+"09-15": 4.6,
+"16-20": -2.8,
+"21-25": -10.9
+}
+},
+"TE|receiving_yards|light_rain": {
+"eff": -7.6,
+"lo": -15.9,
+"hi": 0.6,
+"games": 181,
+"rows": 279,
+"under_w": 62.7,
+"under_n": 56.8,
+"eff_lineadj": -5.8,
+"eff_lineadj_ci": [
+-13.7,
+1.8
+]
+},
+"TE|receiving_yards|rain": {
+"eff": -7.2,
+"lo": -15.8,
+"hi": 3.3,
+"games": 142,
+"rows": 212,
+"under_w": 60.4,
+"under_n": 56.8,
+"eff_lineadj": -4.9,
+"eff_lineadj_ci": [
+-14.9,
+4.5
+],
+"era": {
+"09-15": 0.7,
+"16-20": -12.7,
+"21-25": -14.5
+}
+},
+"TE|receiving_yards|heavy_rain": {
+"eff": -3.5,
+"lo": -15.8,
+"hi": 11.6,
+"games": 63,
+"rows": 89,
+"under_w": 59.6,
+"under_n": 56.8,
+"eff_lineadj": -2.3,
+"eff_lineadj_ci": [
+-13.7,
+12.1
+]
+},
+"TE|receiving_yards|rain_calm": {
+"eff": -5.5,
+"lo": -16.4,
+"hi": 6.5,
+"games": 80,
+"rows": 117,
+"under_w": 56.4,
+"under_n": 56.8,
+"eff_lineadj": -3.6,
+"eff_lineadj_ci": [
+-14.5,
+7.2
+]
+},
+"TE|receiving_yards|rain_wind10": {
+"eff": -9.2,
+"lo": -20.8,
+"hi": 4.4,
+"games": 62,
+"rows": 95,
+"under_w": 65.3,
+"under_n": 56.8,
+"eff_lineadj": -6.5,
+"eff_lineadj_ci": [
+-19.6,
+9.1
+],
+"era": {
+"09-15": 3.1,
+"16-20": -27.7,
+"21-25": -11.9
+}
+},
+"TE|receiving_yards|wind10_15": {
+"eff": 2.9,
+"lo": -3.1,
+"hi": 8.0,
+"games": 435,
+"rows": 713,
+"under_w": 53.4,
+"under_n": 56.8,
+"eff_lineadj": 3.3,
+"eff_lineadj_ci": [
+-2.2,
+9.1
+]
+},
+"TE|receiving_yards|wind15_20": {
+"eff": -4.2,
+"lo": -11.9,
+"hi": 3.9,
+"games": 180,
+"rows": 286,
+"under_w": 59.1,
+"under_n": 56.8,
+"eff_lineadj": -3.6,
+"eff_lineadj_ci": [
+-12.4,
+3.1
+]
+},
+"TE|receiving_yards|wind20": {
+"eff": -15.4,
+"lo": -28.2,
+"hi": -0.1,
+"games": 61,
+"rows": 106,
+"under_w": 67.0,
+"under_n": 56.8,
+"eff_lineadj": -11.9,
+"eff_lineadj_ci": [
+-21.2,
+2.0
+]
+},
+"TE|receiving_yards|wind15any": {
+"eff": -9.0,
+"lo": -15.7,
+"hi": -2.4,
+"games": 289,
+"rows": 462,
+"under_w": 62.8,
+"under_n": 56.8,
+"eff_lineadj": -7.3,
+"eff_lineadj_ci": [
+-13.3,
+0.1
+],
+"era": {
+"09-15": -2.7,
+"16-20": -6.5,
+"21-25": -22.3
+}
+},
+"TE|receiving_yards|snow": {
+"eff": -7.9,
+"lo": -25.6,
+"hi": 9.1,
+"games": 36,
+"rows": 61,
+"under_w": 57.4,
+"under_n": 56.8,
+"eff_lineadj": -1.3,
+"eff_lineadj_ci": [
+-22.0,
+17.7
+],
+"era": {
+"09-15": -4.6,
+"16-20": -18.2,
+"21-25": -7.0
+}
+},
+"TE|receiving_yards|bad_any": {
+"eff": -7.9,
+"lo": -13.8,
+"hi": -1.4,
+"games": 406,
+"rows": 635,
+"under_w": 61.6,
+"under_n": 56.8,
+"eff_lineadj": -6.2,
+"eff_lineadj_ci": [
+-12.3,
+0.9
+],
+"era": {
+"09-15": -1.3,
+"16-20": -7.5,
+"21-25": -19.4
+}
+},
+"TE|receiving_tds|light_rain": {
+"eff": -4.0,
+"lo": -26.0,
+"hi": 23.0,
+"games": 181,
+"rows": 279,
+"under_w": 61.3,
+"under_n": 60.9,
+"eff_lineadj": -3.6,
+"eff_lineadj_ci": [
+-24.7,
+15.3
+]
+},
+"TE|receiving_tds|rain": {
+"eff": -30.8,
+"lo": -49.0,
+"hi": -10.2,
+"games": 142,
+"rows": 212,
+"under_w": 68.4,
+"under_n": 60.9,
+"eff_lineadj": -29.2,
+"eff_lineadj_ci": [
+-47.7,
+-9.6
+],
+"era": {
+"09-15": -26.4,
+"16-20": -42.9,
+"21-25": -26.9
+}
+},
+"TE|receiving_tds|heavy_rain": {
+"eff": -41.2,
+"lo": -66.2,
+"hi": -10.4,
+"games": 63,
+"rows": 89,
+"under_w": 70.8,
+"under_n": 60.9,
+"eff_lineadj": -39.9,
+"eff_lineadj_ci": [
+-65.6,
+-8.7
+]
+},
+"TE|receiving_tds|rain_calm": {
+"eff": -32.0,
+"lo": -57.0,
+"hi": -7.1,
+"games": 80,
+"rows": 117,
+"under_w": 65.0,
+"under_n": 60.9,
+"eff_lineadj": -31.0,
+"eff_lineadj_ci": [
+-52.9,
+-8.2
+]
+},
+"TE|receiving_tds|rain_wind10": {
+"eff": -29.5,
+"lo": -51.6,
+"hi": 0.5,
+"games": 62,
+"rows": 95,
+"under_w": 72.6,
+"under_n": 60.9,
+"eff_lineadj": -27.4,
+"eff_lineadj_ci": [
+-51.9,
+2.3
+],
+"era": {
+"09-15": -17.2,
+"16-20": -47.8,
+"21-25": -32.6
+}
+},
+"TE|receiving_tds|wind10_15": {
+"eff": 0.1,
+"lo": -15.1,
+"hi": 16.9,
+"games": 435,
+"rows": 713,
+"under_w": 61.9,
+"under_n": 60.9,
+"eff_lineadj": 0.8,
+"eff_lineadj_ci": [
+-14.2,
+19.2
+]
+},
+"TE|receiving_tds|wind15_20": {
+"eff": -15.2,
+"lo": -35.8,
+"hi": 8.0,
+"games": 180,
+"rows": 286,
+"under_w": 67.5,
+"under_n": 60.9,
+"eff_lineadj": -14.9,
+"eff_lineadj_ci": [
+-32.3,
+7.6
+]
+},
+"TE|receiving_tds|wind20": {
+"eff": -42.8,
+"lo": -64.6,
+"hi": -19.5,
+"games": 61,
+"rows": 106,
+"under_w": 76.4,
+"under_n": 60.9,
+"eff_lineadj": -39.8,
+"eff_lineadj_ci": [
+-64.8,
+-18.1
+]
+},
+"TE|receiving_tds|wind15any": {
+"eff": -23.7,
+"lo": -39.6,
+"hi": -7.4,
+"games": 289,
+"rows": 462,
+"under_w": 69.5,
+"under_n": 60.9,
+"eff_lineadj": -22.1,
+"eff_lineadj_ci": [
+-35.5,
+-7.1
+],
+"era": {
+"09-15": -8.7,
+"16-20": -37.6,
+"21-25": -34.6
+}
+},
+"TE|receiving_tds|snow": {
+"eff": -6.7,
+"lo": -50.2,
+"hi": 42.1,
+"games": 36,
+"rows": 61,
+"under_w": 65.6,
+"under_n": 60.9,
+"eff_lineadj": -1.0,
+"eff_lineadj_ci": [
+-37.8,
+54.1
+],
+"era": {
+"09-15": 13.1,
+"16-20": -43.6,
+"21-25": 4.5
+}
+},
+"TE|receiving_tds|bad_any": {
+"eff": -23.8,
+"lo": -35.4,
+"hi": -9.6,
+"games": 406,
+"rows": 635,
+"under_w": 68.5,
+"under_n": 60.9,
+"eff_lineadj": -22.5,
+"eff_lineadj_ci": [
+-34.2,
+-8.1
+],
+"era": {
+"09-15": -12.9,
+"16-20": -37.5,
+"21-25": -28.4
+}
+},
+"K|fg_made|light_rain": {
+"eff": -4.5,
+"lo": -11.4,
+"hi": 3.4,
+"games": 211,
+"rows": 401,
+"under_w": 53.4,
+"under_n": 51.6,
+"eff_lineadj": -3.0,
+"eff_lineadj_ci": [
+-10.2,
+6.1
+]
+},
+"K|fg_made|rain": {
+"eff": -2.5,
+"lo": -9.4,
+"hi": 6.1,
+"games": 157,
+"rows": 301,
+"under_w": 52.2,
+"under_n": 51.6,
+"eff_lineadj": -0.0,
+"eff_lineadj_ci": [
+-9.6,
+8.2
+],
+"era": {
+"09-15": -7.0,
+"16-20": -8.5,
+"21-25": 10.5
+}
+},
+"K|fg_made|heavy_rain": {
+"eff": -0.6,
+"lo": -12.8,
+"hi": 11.4,
+"games": 72,
+"rows": 138,
+"under_w": 50.0,
+"under_n": 51.6,
+"eff_lineadj": 3.1,
+"eff_lineadj_ci": [
+-8.7,
+16.9
+]
+},
+"K|fg_made|rain_calm": {
+"eff": -0.5,
+"lo": -11.2,
+"hi": 9.6,
+"games": 86,
+"rows": 167,
+"under_w": 49.7,
+"under_n": 51.6,
+"eff_lineadj": 1.3,
+"eff_lineadj_ci": [
+-9.7,
+12.4
+]
+},
+"K|fg_made|rain_wind10": {
+"eff": -5.0,
+"lo": -16.5,
+"hi": 7.3,
+"games": 71,
+"rows": 134,
+"under_w": 55.2,
+"under_n": 51.6,
+"eff_lineadj": -1.7,
+"eff_lineadj_ci": [
+-13.5,
+10.2
+],
+"era": {
+"09-15": -14.3,
+"16-20": 2.7,
+"21-25": 1.0
+}
+},
+"K|fg_made|wind10_15": {
+"eff": -3.9,
+"lo": -9.8,
+"hi": 1.2,
+"games": 495,
+"rows": 940,
+"under_w": 54.8,
+"under_n": 51.6,
+"eff_lineadj": -2.6,
+"eff_lineadj_ci": [
+-7.5,
+2.8
+]
+},
+"K|fg_made|wind15_20": {
+"eff": -7.3,
+"lo": -15.2,
+"hi": 1.0,
+"games": 205,
+"rows": 398,
+"under_w": 56.0,
+"under_n": 51.6,
+"eff_lineadj": -6.5,
+"eff_lineadj_ci": [
+-15.2,
+0.6
+]
+},
+"K|fg_made|wind20": {
+"eff": -2.9,
+"lo": -16.0,
+"hi": 10.1,
+"games": 66,
+"rows": 125,
+"under_w": 56.0,
+"under_n": 51.6,
+"eff_lineadj": 0.8,
+"eff_lineadj_ci": [
+-13.2,
+14.3
+]
+},
+"K|fg_made|wind15any": {
+"eff": -7.2,
+"lo": -12.8,
+"hi": -1.0,
+"games": 330,
+"rows": 633,
+"under_w": 56.9,
+"under_n": 51.6,
+"eff_lineadj": -5.4,
+"eff_lineadj_ci": [
+-11.2,
+1.3
+],
+"era": {
+"09-15": -7.4,
+"16-20": -12.1,
+"21-25": -1.6
+}
+},
+"K|fg_made|snow": {
+"eff": -23.5,
+"lo": -38.0,
+"hi": -6.7,
+"games": 40,
+"rows": 79,
+"under_w": 64.6,
+"under_n": 51.6,
+"eff_lineadj": -20.2,
+"eff_lineadj_ci": [
+-36.2,
+-2.8
+],
+"era": {
+"09-15": -23.1,
+"16-20": -47.3,
+"21-25": -0.2
+}
+},
+"K|fg_made|bad_any": {
+"eff": -5.0,
+"lo": -10.5,
+"hi": 0.4,
+"games": 455,
+"rows": 877,
+"under_w": 54.8,
+"under_n": 51.6,
+"eff_lineadj": -3.1,
+"eff_lineadj_ci": [
+-8.5,
+2.5
+],
+"era": {
+"09-15": -6.1,
+"16-20": -11.0,
+"21-25": 3.9
+}
+},
+"K|fg_att|light_rain": {
+"eff": -2.0,
+"lo": -9.0,
+"hi": 4.9,
+"games": 211,
+"rows": 401,
+"under_w": 51.6,
+"under_n": 51.5,
+"eff_lineadj": -0.7,
+"eff_lineadj_ci": [
+-9.2,
+6.4
+]
+},
+"K|fg_att|rain": {
+"eff": 0.2,
+"lo": -7.7,
+"hi": 8.1,
+"games": 157,
+"rows": 301,
+"under_w": 48.8,
+"under_n": 51.5,
+"eff_lineadj": 2.8,
+"eff_lineadj_ci": [
+-6.1,
+10.2
+],
+"era": {
+"09-15": -7.1,
+"16-20": 0.2,
+"21-25": 10.6
+}
+},
+"K|fg_att|heavy_rain": {
+"eff": 1.9,
+"lo": -10.2,
+"hi": 13.6,
+"games": 72,
+"rows": 138,
+"under_w": 47.8,
+"under_n": 51.5,
+"eff_lineadj": 5.7,
+"eff_lineadj_ci": [
+-6.7,
+18.3
+]
+},
+"K|fg_att|rain_calm": {
+"eff": -1.0,
+"lo": -10.9,
+"hi": 9.4,
+"games": 86,
+"rows": 167,
+"under_w": 45.5,
+"under_n": 51.5,
+"eff_lineadj": 0.8,
+"eff_lineadj_ci": [
+-8.6,
+10.2
+]
+},
+"K|fg_att|rain_wind10": {
+"eff": 1.7,
+"lo": -8.9,
+"hi": 14.6,
+"games": 71,
+"rows": 134,
+"under_w": 53.0,
+"under_n": 51.5,
+"eff_lineadj": 5.4,
+"eff_lineadj_ci": [
+-5.6,
+16.5
+],
+"era": {
+"09-15": -10.9,
+"16-20": 16.2,
+"21-25": 5.4
+}
+},
+"K|fg_att|wind10_15": {
+"eff": -0.9,
+"lo": -6.0,
+"hi": 4.1,
+"games": 495,
+"rows": 940,
+"under_w": 52.0,
+"under_n": 51.5,
+"eff_lineadj": 0.3,
+"eff_lineadj_ci": [
+-4.6,
+5.8
+]
+},
+"K|fg_att|wind15_20": {
+"eff": -4.8,
+"lo": -10.8,
+"hi": 3.2,
+"games": 205,
+"rows": 398,
+"under_w": 54.8,
+"under_n": 51.5,
+"eff_lineadj": -4.0,
+"eff_lineadj_ci": [
+-9.6,
+2.7
+]
+},
+"K|fg_att|wind20": {
+"eff": -3.3,
+"lo": -14.7,
+"hi": 7.6,
+"games": 66,
+"rows": 125,
+"under_w": 52.8,
+"under_n": 51.5,
+"eff_lineadj": 0.1,
+"eff_lineadj_ci": [
+-13.7,
+13.0
+]
+},
+"K|fg_att|wind15any": {
+"eff": -4.1,
+"lo": -10.0,
+"hi": 0.9,
+"games": 330,
+"rows": 633,
+"under_w": 54.2,
+"under_n": 51.5,
+"eff_lineadj": -2.3,
+"eff_lineadj_ci": [
+-7.7,
+3.6
+],
+"era": {
+"09-15": -0.4,
+"16-20": -11.8,
+"21-25": -2.4
+}
+},
+"K|fg_att|snow": {
+"eff": -20.7,
+"lo": -33.4,
+"hi": -5.9,
+"games": 40,
+"rows": 79,
+"under_w": 62.0,
+"under_n": 51.5,
+"eff_lineadj": -17.3,
+"eff_lineadj_ci": [
+-30.5,
+-4.1
+],
+"era": {
+"09-15": -20.8,
+"16-20": -35.7,
+"21-25": -5.6
+}
+},
+"K|fg_att|bad_any": {
+"eff": -2.1,
+"lo": -6.9,
+"hi": 3.3,
+"games": 455,
+"rows": 877,
+"under_w": 51.9,
+"under_n": 51.5,
+"eff_lineadj": -0.2,
+"eff_lineadj_ci": [
+-5.5,
+4.0
+],
+"era": {
+"09-15": -1.1,
+"16-20": -8.1,
+"21-25": 3.1
+}
+},
+"K|pat_made|light_rain": {
+"eff": -4.0,
+"lo": -10.5,
+"hi": 2.5,
+"games": 211,
+"rows": 401,
+"under_w": 50.9,
+"under_n": 50.6,
+"eff_lineadj": -2.9,
+"eff_lineadj_ci": [
+-8.2,
+5.0
+]
+},
+"K|pat_made|rain": {
+"eff": -13.7,
+"lo": -19.4,
+"hi": -6.9,
+"games": 157,
+"rows": 301,
+"under_w": 58.1,
+"under_n": 50.6,
+"eff_lineadj": -10.9,
+"eff_lineadj_ci": [
+-16.5,
+-3.4
+],
+"era": {
+"09-15": -3.8,
+"16-20": -20.2,
+"21-25": -20.3
+}
+},
+"K|pat_made|heavy_rain": {
+"eff": -17.7,
+"lo": -27.8,
+"hi": -7.4,
+"games": 72,
+"rows": 138,
+"under_w": 59.4,
+"under_n": 50.6,
+"eff_lineadj": -14.3,
+"eff_lineadj_ci": [
+-24.6,
+-3.7
+]
+},
+"K|pat_made|rain_calm": {
+"eff": -7.9,
+"lo": -19.1,
+"hi": 2.2,
+"games": 86,
+"rows": 167,
+"under_w": 53.3,
+"under_n": 50.6,
+"eff_lineadj": -5.5,
+"eff_lineadj_ci": [
+-14.2,
+3.1
+]
+},
+"K|pat_made|rain_wind10": {
+"eff": -20.7,
+"lo": -29.6,
+"hi": -10.9,
+"games": 71,
+"rows": 134,
+"under_w": 64.2,
+"under_n": 50.6,
+"eff_lineadj": -17.5,
+"eff_lineadj_ci": [
+-25.3,
+-7.2
+],
+"era": {
+"09-15": -6.7,
+"16-20": -33.0,
+"21-25": -25.7
+}
+},
+"K|pat_made|wind10_15": {
+"eff": -6.2,
+"lo": -10.7,
+"hi": -1.8,
+"games": 495,
+"rows": 940,
+"under_w": 53.8,
+"under_n": 50.6,
+"eff_lineadj": -4.9,
+"eff_lineadj_ci": [
+-8.6,
+-0.4
+]
+},
+"K|pat_made|wind15_20": {
+"eff": -10.0,
+"lo": -15.8,
+"hi": -2.9,
+"games": 205,
+"rows": 398,
+"under_w": 56.5,
+"under_n": 50.6,
+"eff_lineadj": -9.1,
+"eff_lineadj_ci": [
+-15.6,
+-3.0
+]
+},
+"K|pat_made|wind20": {
+"eff": -8.1,
+"lo": -16.3,
+"hi": 1.7,
+"games": 66,
+"rows": 125,
+"under_w": 53.6,
+"under_n": 50.6,
+"eff_lineadj": -4.0,
+"eff_lineadj_ci": [
+-13.9,
+5.3
+]
+},
+"K|pat_made|wind15any": {
+"eff": -11.3,
+"lo": -16.3,
+"hi": -6.3,
+"games": 330,
+"rows": 633,
+"under_w": 57.0,
+"under_n": 50.6,
+"eff_lineadj": -9.2,
+"eff_lineadj_ci": [
+-14.0,
+-4.5
+],
+"era": {
+"09-15": -2.8,
+"16-20": -16.5,
+"21-25": -20.3
+}
+},
+"K|pat_made|snow": {
+"eff": -0.4,
+"lo": -16.5,
+"hi": 19.6,
+"games": 40,
+"rows": 79,
+"under_w": 50.6,
+"under_n": 50.6,
+"eff_lineadj": 4.9,
+"eff_lineadj_ci": [
+-14.3,
+25.6
+],
+"era": {
+"09-15": 11.9,
+"16-20": -24.4,
+"21-25": 11.4
+}
+},
+"K|pat_made|bad_any": {
+"eff": -11.5,
+"lo": -15.9,
+"hi": -6.8,
+"games": 455,
+"rows": 877,
+"under_w": 56.9,
+"under_n": 50.6,
+"eff_lineadj": -9.3,
+"eff_lineadj_ci": [
+-13.5,
+-4.5
+],
+"era": {
+"09-15": -2.6,
+"16-20": -16.8,
+"21-25": -19.7
+}
+},
+"K|fg_missed|light_rain": {
+"eff": 7.6,
+"lo": -15.1,
+"hi": 33.2,
+"games": 211,
+"rows": 401,
+"under_w": 64.1,
+"under_n": 65.7,
+"eff_lineadj": 7.6,
+"eff_lineadj_ci": [
+-13.5,
+32.7
+]
+},
+"K|fg_missed|rain": {
+"eff": 20.3,
+"lo": -2.0,
+"hi": 47.0,
+"games": 157,
+"rows": 301,
+"under_w": 62.1,
+"under_n": 65.7,
+"eff_lineadj": 23.7,
+"eff_lineadj_ci": [
+-2.0,
+49.8
+],
+"era": {
+"09-15": 0.0,
+"16-20": 44.4,
+"21-25": 24.0
+}
+},
+"K|fg_missed|heavy_rain": {
+"eff": 8.9,
+"lo": -25.6,
+"hi": 42.4,
+"games": 72,
+"rows": 138,
+"under_w": 62.3,
+"under_n": 65.7,
+"eff_lineadj": 13.4,
+"eff_lineadj_ci": [
+-25.9,
+49.0
+]
+},
+"K|fg_missed|rain_calm": {
+"eff": 3.5,
+"lo": -24.0,
+"hi": 38.7,
+"games": 86,
+"rows": 167,
+"under_w": 64.1,
+"under_n": 65.7,
+"eff_lineadj": 5.3,
+"eff_lineadj_ci": [
+-23.1,
+37.7
+]
+},
+"K|fg_missed|rain_wind10": {
+"eff": 43.5,
+"lo": 5.1,
+"hi": 84.5,
+"games": 71,
+"rows": 134,
+"under_w": 59.7,
+"under_n": 65.7,
+"eff_lineadj": 50.0,
+"eff_lineadj_ci": [
+14.6,
+98.2
+],
+"era": {
+"09-15": 18.3,
+"16-20": 60.8,
+"21-25": 64.7
+}
+},
+"K|fg_missed|wind10_15": {
+"eff": 13.7,
+"lo": -3.7,
+"hi": 33.3,
+"games": 495,
+"rows": 940,
+"under_w": 62.8,
+"under_n": 65.7,
+"eff_lineadj": 14.4,
+"eff_lineadj_ci": [
+-3.3,
+33.2
+]
+},
+"K|fg_missed|wind15_20": {
+"eff": 6.8,
+"lo": -12.3,
+"hi": 29.3,
+"games": 205,
+"rows": 398,
+"under_w": 64.8,
+"under_n": 65.7,
+"eff_lineadj": 7.4,
+"eff_lineadj_ci": [
+-13.3,
+25.6
+]
+},
+"K|fg_missed|wind20": {
+"eff": -16.4,
+"lo": -43.4,
+"hi": 21.3,
+"games": 66,
+"rows": 125,
+"under_w": 66.4,
+"under_n": 65.7,
+"eff_lineadj": -14.2,
+"eff_lineadj_ci": [
+-45.8,
+22.0
+]
+},
+"K|fg_missed|wind15any": {
+"eff": 10.6,
+"lo": -8.3,
+"hi": 29.3,
+"games": 330,
+"rows": 633,
+"under_w": 64.5,
+"under_n": 65.7,
+"eff_lineadj": 12.3,
+"eff_lineadj_ci": [
+-4.3,
+35.1
+],
+"era": {
+"09-15": 28.8,
+"16-20": -10.2,
+"21-25": -4.2
+}
+},
+"K|fg_missed|snow": {
+"eff": 5.2,
+"lo": -34.4,
+"hi": 54.7,
+"games": 40,
+"rows": 79,
+"under_w": 72.2,
+"under_n": 65.7,
+"eff_lineadj": 9.2,
+"eff_lineadj_ci": [
+-31.8,
+61.8
+],
+"era": {
+"09-15": 0.2,
+"16-20": 39.4,
+"21-25": -23.4
+}
+},
+"K|fg_missed|bad_any": {
+"eff": 12.3,
+"lo": -3.4,
+"hi": 32.8,
+"games": 455,
+"rows": 877,
+"under_w": 63.5,
+"under_n": 65.7,
+"eff_lineadj": 14.1,
+"eff_lineadj_ci": [
+-4.1,
+33.3
+],
+"era": {
+"09-15": 20.9,
+"16-20": 6.7,
+"21-25": 2.3
+}
+},
+"QB_weak|passing_tds|rain": {
+"eff": -17.0,
+"lo": -33.0,
+"hi": -1.0,
+"games": 79,
+"rows": 98,
+"under_w": 52.0,
+"under_n": 46.8
+},
+"QB_weak|passing_tds|bad_any": {
+"eff": -13.7,
+"lo": -24.4,
+"hi": -0.5,
+"games": 234,
+"rows": 290,
+"under_w": 51.7,
+"under_n": 46.8
+},
+"QB_weak|passing_tds|wind15any": {
+"eff": -15.6,
+"lo": -30.1,
+"hi": -1.1,
+"games": 168,
+"rows": 206,
+"under_w": 53.9,
+"under_n": 46.8
+},
+"QB_weak|passing_yards|rain": {
+"eff": -10.3,
+"lo": -17.7,
+"hi": -2.5,
+"games": 79,
+"rows": 98,
+"under_w": 63.3,
+"under_n": 49.9
+},
+"QB_weak|passing_yards|bad_any": {
+"eff": -7.2,
+"lo": -12.1,
+"hi": -1.6,
+"games": 234,
+"rows": 290,
+"under_w": 59.0,
+"under_n": 49.9
+},
+"QB_weak|passing_yards|wind15any": {
+"eff": -6.8,
+"lo": -12.7,
+"hi": -1.2,
+"games": 168,
+"rows": 206,
+"under_w": 58.3,
+"under_n": 49.9
+},
+"QB_weak|passing_interceptions|rain": {
+"eff": 1.5,
+"lo": -23.1,
+"hi": 29.7,
+"games": 79,
+"rows": 98,
+"under_w": 59.2,
+"under_n": 60.1
+},
+"QB_weak|passing_interceptions|bad_any": {
+"eff": 7.1,
+"lo": -7.6,
+"hi": 24.3,
+"games": 234,
+"rows": 290,
+"under_w": 56.2,
+"under_n": 60.1
+},
+"QB_weak|passing_interceptions|wind15any": {
+"eff": 9.5,
+"lo": -6.9,
+"hi": 29.9,
+"games": 168,
+"rows": 206,
+"under_w": 54.9,
+"under_n": 60.1
+},
+"QB_weak|completions|rain": {
+"eff": -10.0,
+"lo": -16.6,
+"hi": -2.7,
+"games": 79,
+"rows": 98,
+"under_w": 61.2,
+"under_n": 51.1
+},
+"QB_weak|completions|bad_any": {
+"eff": -6.1,
+"lo": -11.2,
+"hi": -1.9,
+"games": 234,
+"rows": 290,
+"under_w": 57.2,
+"under_n": 51.1
+},
+"QB_weak|completions|wind15any": {
+"eff": -5.1,
+"lo": -10.4,
+"hi": -0.2,
+"games": 168,
+"rows": 206,
+"under_w": 56.3,
+"under_n": 51.1
+},
+"QB_mid|passing_tds|rain": {
+"eff": -19.1,
+"lo": -34.5,
+"hi": -3.5,
+"games": 87,
+"rows": 106,
+"under_w": 58.5,
+"under_n": 49.7
+},
+"QB_mid|passing_tds|bad_any": {
+"eff": -13.5,
+"lo": -22.8,
+"hi": -4.9,
+"games": 243,
+"rows": 289,
+"under_w": 56.4,
+"under_n": 49.7
+},
+"QB_mid|passing_tds|wind15any": {
+"eff": -12.6,
+"lo": -24.4,
+"hi": -1.3,
+"games": 175,
+"rows": 204,
+"under_w": 55.9,
+"under_n": 49.7
+},
+"QB_mid|passing_yards|rain": {
+"eff": -11.8,
+"lo": -17.9,
+"hi": -6.5,
+"games": 87,
+"rows": 106,
+"under_w": 63.2,
+"under_n": 48.1
+},
+"QB_mid|passing_yards|bad_any": {
+"eff": -10.7,
+"lo": -15.0,
+"hi": -7.0,
+"games": 243,
+"rows": 289,
+"under_w": 64.4,
+"under_n": 48.1
+},
+"QB_mid|passing_yards|wind15any": {
+"eff": -11.5,
+"lo": -16.3,
+"hi": -6.7,
+"games": 175,
+"rows": 204,
+"under_w": 67.2,
+"under_n": 48.1
+},
+"QB_mid|passing_interceptions|rain": {
+"eff": 11.0,
+"lo": -14.3,
+"hi": 41.6,
+"games": 87,
+"rows": 106,
+"under_w": 51.9,
+"under_n": 55.9
+},
+"QB_mid|passing_interceptions|bad_any": {
+"eff": 13.6,
+"lo": -4.6,
+"hi": 36.3,
+"games": 243,
+"rows": 289,
+"under_w": 54.0,
+"under_n": 55.9
+},
+"QB_mid|passing_interceptions|wind15any": {
+"eff": 15.0,
+"lo": -4.1,
+"hi": 36.1,
+"games": 175,
+"rows": 204,
+"under_w": 55.4,
+"under_n": 55.9
+},
+"QB_mid|completions|rain": {
+"eff": -10.3,
+"lo": -15.9,
+"hi": -4.8,
+"games": 87,
+"rows": 106,
+"under_w": 67.0,
+"under_n": 51.7
+},
+"QB_mid|completions|bad_any": {
+"eff": -6.9,
+"lo": -10.9,
+"hi": -3.0,
+"games": 243,
+"rows": 289,
+"under_w": 61.9,
+"under_n": 51.7
+},
+"QB_mid|completions|wind15any": {
+"eff": -6.9,
+"lo": -11.6,
+"hi": -2.0,
+"games": 175,
+"rows": 204,
+"under_w": 62.7,
+"under_n": 51.7
+},
+"QB_good|passing_tds|rain": {
+"eff": -25.7,
+"lo": -39.8,
+"hi": -13.2,
+"games": 68,
+"rows": 78,
+"under_w": 69.2,
+"under_n": 56.0
+},
+"QB_good|passing_tds|bad_any": {
+"eff": -14.4,
+"lo": -22.3,
+"hi": -5.2,
+"games": 216,
+"rows": 254,
+"under_w": 62.2,
+"under_n": 56.0
+},
+"QB_good|passing_tds|wind15any": {
+"eff": -12.7,
+"lo": -22.6,
+"hi": -2.1,
+"games": 166,
+"rows": 198,
+"under_w": 60.6,
+"under_n": 56.0
+},
+"QB_good|passing_yards|rain": {
+"eff": -14.4,
+"lo": -22.2,
+"hi": -7.5,
+"games": 68,
+"rows": 78,
+"under_w": 74.4,
+"under_n": 56.9
+},
+"QB_good|passing_yards|bad_any": {
+"eff": -8.7,
+"lo": -12.5,
+"hi": -4.2,
+"games": 216,
+"rows": 254,
+"under_w": 68.5,
+"under_n": 56.9
+},
+"QB_good|passing_yards|wind15any": {
+"eff": -7.7,
+"lo": -12.6,
+"hi": -2.9,
+"games": 166,
+"rows": 198,
+"under_w": 68.2,
+"under_n": 56.9
+},
+"QB_good|passing_interceptions|rain": {
+"eff": 30.1,
+"lo": -0.8,
+"hi": 70.1,
+"games": 68,
+"rows": 78,
+"under_w": 41.0,
+"under_n": 48.0
+},
+"QB_good|passing_interceptions|bad_any": {
+"eff": 18.9,
+"lo": 0.2,
+"hi": 39.9,
+"games": 216,
+"rows": 254,
+"under_w": 42.5,
+"under_n": 48.0
+},
+"QB_good|passing_interceptions|wind15any": {
+"eff": 16.7,
+"lo": -3.6,
+"hi": 38.2,
+"games": 166,
+"rows": 198,
+"under_w": 42.4,
+"under_n": 48.0
+},
+"QB_good|completions|rain": {
+"eff": -11.3,
+"lo": -17.0,
+"hi": -4.4,
+"games": 68,
+"rows": 78,
+"under_w": 67.9,
+"under_n": 51.9
+},
+"QB_good|completions|bad_any": {
+"eff": -8.9,
+"lo": -12.6,
+"hi": -5.4,
+"games": 216,
+"rows": 254,
+"under_w": 67.3,
+"under_n": 51.9
+},
+"QB_good|completions|wind15any": {
+"eff": -8.3,
+"lo": -12.2,
+"hi": -4.0,
+"games": 166,
+"rows": 198,
+"under_w": 67.7,
+"under_n": 51.9
+},
+"QB_tdcount|all|normal": {
+"n": 2251,
+"p0": 20.6,
+"ple1": 53.4,
+"exp_td": 1.52,
+"act_td": 1.54
+},
+"QB_tdcount|weak|normal": {
+"n": 742,
+"p0": 28.7,
+"ple1": 65.1,
+"exp_td": 1.07,
+"act_td": 1.21
+},
+"QB_tdcount|good|normal": {
+"n": 757,
+"p0": 14.7,
+"ple1": 44.3,
+"exp_td": 1.99,
+"act_td": 1.82
+},
+"QB_tdcount|all|rain": {
+"n": 282,
+"p0": 29.8,
+"ple1": 63.8,
+"exp_td": 1.51,
+"act_td": 1.23
+},
+"QB_tdcount|weak|rain": {
+"n": 98,
+"p0": 35.7,
+"ple1": 69.4,
+"exp_td": 1.09,
+"act_td": 1.02
+},
+"QB_tdcount|good|rain": {
+"n": 78,
+"p0": 23.1,
+"ple1": 61.5,
+"exp_td": 2.08,
+"act_td": 1.41
+},
+"QB_tdcount|all|heavy_rain": {
+"n": 133,
+"p0": 36.1,
+"ple1": 66.2,
+"exp_td": 1.51,
+"act_td": 1.14
+},
+"QB_tdcount|weak|heavy_rain": {
+"n": 42,
+"p0": 47.6,
+"ple1": 81.0,
+"exp_td": 1.08,
+"act_td": 0.79
+},
+"QB_tdcount|good|heavy_rain": {
+"n": 37,
+"p0": 18.9,
+"ple1": 56.8,
+"exp_td": 2.08,
+"act_td": 1.49
+},
+"QB_tdcount|all|bad_any": {
+"n": 833,
+"p0": 27.1,
+"ple1": 60.0,
+"exp_td": 1.5,
+"act_td": 1.31
+},
+"QB_tdcount|weak|bad_any": {
+"n": 290,
+"p0": 36.6,
+"ple1": 71.4,
+"exp_td": 1.04,
+"act_td": 1.01
+},
+"QB_tdcount|good|bad_any": {
+"n": 254,
+"p0": 20.5,
+"ple1": 50.0,
+"exp_td": 2.01,
+"act_td": 1.57
+},
+"QB_tdcount|all|wind15any": {
+"n": 608,
+"p0": 27.0,
+"ple1": 59.7,
+"exp_td": 1.5,
+"act_td": 1.32
+},
+"QB_tdcount|weak|wind15any": {
+"n": 206,
+"p0": 38.8,
+"ple1": 74.3,
+"exp_td": 1.01,
+"act_td": 0.97
+},
+"QB_tdcount|good|wind15any": {
+"n": 198,
+"p0": 20.2,
+"ple1": 48.0,
+"exp_td": 1.99,
+"act_td": 1.59
+},
+"QB_tdcount|all|snow": {
+"n": 74,
+"p0": 28.4,
+"ple1": 56.8,
+"exp_td": 1.49,
+"act_td": 1.49
+},
+"QB_tdcount|weak|snow": {
+"n": 21,
+"p0": 42.9,
+"ple1": 76.2,
+"exp_td": 0.82,
+"act_td": 0.95
+},
+"QB_tdcount|good|snow": {
+"n": 26,
+"p0": 23.1,
+"ple1": 46.2,
+"exp_td": 2.18,
+"act_td": 1.62
+},
+"RB_ypc|normal": {
+"ypc": 4.29,
+"exp_ypc": 4.28,
+"n": 2268
+},
+"RB_ypc|light_rain": {
+"ypc": 4.23,
+"exp_ypc": 4.28,
+"n": 415
+},
+"RB_ypc|rain": {
+"ypc": 4.21,
+"exp_ypc": 4.29,
+"n": 298
+},
+"RB_ypc|heavy_rain": {
+"ypc": 4.17,
+"exp_ypc": 4.32,
+"n": 134
+},
+"RB_ypc|rain_calm": {
+"ypc": 4.17,
+"exp_ypc": 4.28,
+"n": 158
+},
+"RB_ypc|rain_wind10": {
+"ypc": 4.25,
+"exp_ypc": 4.3,
+"n": 140
+},
+"RB_ypc|wind10_15": {
+"ypc": 4.31,
+"exp_ypc": 4.33,
+"n": 918
+},
+"RB_ypc|wind15_20": {
+"ypc": 4.31,
+"exp_ypc": 4.34,
+"n": 395
+},
+"RB_ypc|wind20": {
+"ypc": 4.14,
+"exp_ypc": 4.32,
+"n": 130
+},
+"RB_ypc|wind15any": {
+"ypc": 4.27,
+"exp_ypc": 4.33,
+"n": 651
+},
+"RB_ypc|snow": {
+"ypc": 4.54,
+"exp_ypc": 4.32,
+"n": 70
+},
+"RB_ypc|bad_any": {
+"ypc": 4.24,
+"exp_ypc": 4.31,
+"n": 880
+}
+}

@@ -1,0 +1,137 @@
+{
+"halves|normal": {
+"n": 757,
+"pts_vs_line": 1.026,
+"h1_vs_halfline": 1.029,
+"h2_vs_halfline": 1.023,
+"share_h1": 0.501,
+"under_full": 47.0,
+"under_h1_halfline": 47.3
+},
+"halves|light_rain": {
+"n": 135,
+"pts_vs_line": 0.995,
+"h1_vs_halfline": 0.967,
+"h2_vs_halfline": 1.022,
+"share_h1": 0.486,
+"under_full": 57.0,
+"under_h1_halfline": 50.4
+},
+"halves|rain": {
+"n": 110,
+"pts_vs_line": 0.895,
+"h1_vs_halfline": 0.945,
+"h2_vs_halfline": 0.844,
+"share_h1": 0.531,
+"under_full": 65.5,
+"under_h1_halfline": 56.4
+},
+"halves|heavy_rain": {
+"n": 53,
+"pts_vs_line": 0.89,
+"h1_vs_halfline": 0.942,
+"h2_vs_halfline": 0.838,
+"share_h1": 0.532,
+"under_full": 60.4,
+"under_h1_halfline": 49.1
+},
+"halves|rain_wind10": {
+"n": 47,
+"pts_vs_line": 0.843,
+"h1_vs_halfline": 0.872,
+"h2_vs_halfline": 0.815,
+"share_h1": 0.521,
+"under_full": 74.5,
+"under_h1_halfline": 66.0
+},
+"halves|wind15any": {
+"n": 112,
+"pts_vs_line": 0.964,
+"h1_vs_halfline": 0.972,
+"h2_vs_halfline": 0.956,
+"share_h1": 0.503,
+"under_full": 54.5,
+"under_h1_halfline": 56.2
+},
+"halves|snow": {
+"n": 22,
+"pts_vs_line": 1.086,
+"h1_vs_halfline": 1.116,
+"h2_vs_halfline": 1.056,
+"share_h1": 0.517,
+"under_full": 36.4,
+"under_h1_halfline": 31.8
+},
+"long_rec|normal": {
+"n": 2896,
+"ratio": 0.967,
+"under_rate": 58.9,
+"p_20plus": 50.8
+},
+"long_rec|rain": {
+"n": 379,
+"ratio": 0.906,
+"under_rate": 62.5,
+"p_20plus": 44.9
+},
+"long_rec|heavy_rain": {
+"n": 166,
+"ratio": 0.883,
+"under_rate": 63.3,
+"p_20plus": 43.4
+},
+"long_rec|rain_wind10": {
+"n": 194,
+"ratio": 0.859,
+"under_rate": 65.5,
+"p_20plus": 38.7
+},
+"long_rec|wind15any": {
+"n": 466,
+"ratio": 0.904,
+"under_rate": 65.0,
+"p_20plus": 45.3
+},
+"long_rec|snow": {
+"n": 102,
+"ratio": 0.875,
+"under_rate": 63.7,
+"p_20plus": 49.0
+},
+"team_to|normal": {
+"n": 1514,
+"sacks": 2.39,
+"fumbles_lost": 0.51,
+"ints": 0.75
+},
+"team_to|rain": {
+"n": 220,
+"sacks": 2.54,
+"fumbles_lost": 0.61,
+"ints": 0.85
+},
+"team_to|heavy_rain": {
+"n": 106,
+"sacks": 2.71,
+"fumbles_lost": 0.67,
+"ints": 0.82
+},
+"team_to|rain_wind10": {
+"n": 94,
+"sacks": 2.48,
+"fumbles_lost": 0.65,
+"ints": 0.73
+},
+"team_to|wind15any": {
+"n": 224,
+"sacks": 2.46,
+"fumbles_lost": 0.63,
+"ints": 0.71
+},
+"team_to|snow": {
+"n": 44,
+"sacks": 2.43,
+"fumbles_lost": 0.5,
+"ints": 0.82
+}
+}
