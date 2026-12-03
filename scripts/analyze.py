@@ -684,7 +684,8 @@ def dk_feats(team, w):
     venue = team if home else o
     dome = 1 if venue in DOMES else 0
     wx = (LINES.get(w) or {}).get(team) or {}
-    wind = 0.0 if dome else float(wx.get("wind") or 8.0)
+    _g = None if dome or wx.get("wind") is not None else _wx_game(team, w)   # schedule wind is blank before the game: use this week's forecast
+    wind = 0.0 if dome else float(wx.get("wind") or (_g or {}).get("wind") or 8.0)
     cold = 1 if (not dome and wx.get("temp") is not None and float(wx["temp"]) <= 32) else 0
     f = {"it": it_t, "opp_it": it_o, "spread": it_t - it_o, "home": home, "dome": dome, "wind": wind, "cold": cold, "opp_backup": _backup_starting(o, w)}
     me_, op_ = _dk_team(team), _dk_team(o)
@@ -704,12 +705,34 @@ def dk_level(pos):
         act = [v for p_ in P.values() if p_["pos"] == pos for v in (p_.get("wk") or {}).values() if v is not None]
         _DK_LVL[pos] = max(0.8, min(1.25, (sum(act) / len(act)) / (sum(mod) / len(mod)))) if mod and len(act) > 40 else 1.0
     return _DK_LVL[pos]
+# this week's game-window forecast (props_lab weather(): rain chance over kickoff hour + 3, snow flag)
+_WXN = json.loads((ROOT / "data" / "wx_now.json").read_text()) if (ROOT / "data" / "wx_now.json").exists() else {}
+_WXFIX = {"LAR": "LA", "WSH": "WAS", "JAC": "JAX", "LVR": "LV"}
+def _wx_game(team, w):
+    if str(w) != str(_WXN.get("week")):
+        return None
+    t = _WXFIX.get(team, team)
+    return next((g for g in (_WXN.get("games") or {}).values() if t in (g.get("home"), g.get("away")) and g.get("outdoor")), None)
+def _rain_mult(team, w, pos):
+    """research/wx_score (2012-26, on top of fit_dk's wind/cold terms): rain 2mm+ D/ST +8%, kicker -6.5% (-10% with wind 10+),
+    snow kicker -16%. Scaled by the forecast rain chance; under 40% ignored."""
+    g = _wx_game(team, w)
+    if not g:
+        return 1.0
+    if g.get("snow"):
+        return 0.84 if pos == "K" else 1.0
+    pr_ = (g.get("rain") or 0) / 100
+    if pr_ < 0.4:
+        return 1.0
+    if pos == "D":
+        return 1 + 0.08 * pr_
+    return 1 - (0.10 if (g.get("wind") or 0) >= 10 else 0.065) * pr_
 def dk_dst(team, w):
     r_ = _dk_dst_raw(team, w)
-    return None if r_ is None else r_ * dk_level("D")
+    return None if r_ is None else r_ * dk_level("D") * _rain_mult(team, w, "D")
 def dk_k(team, w):
     r_ = _dk_k_raw(team, w)
-    return None if r_ is None else r_ * dk_level("K")
+    return None if r_ is None else r_ * dk_level("K") * _rain_mult(team, w, "K")
 def _dk_dst_raw(team, w):
     f = dk_feats(team, w)
     if not f or not DK:

@@ -462,7 +462,17 @@ def main():
              "opp": math.log(max((C.get("allow") or {}).get(L_.get("opp"), lg), 1) / lg), "home": 1 if (g_ or {}).get("home") == p["team"] else 0,
              "log_last3": math.log(max(pl.get("last3", pl["c"]), 0) + 0.5)}
         z = sum(c * (x[f] - m) / sd for f, c, m, sd in zip(C["feats"], M_["coef"], M_["mean"], M_["scale"]))
-        return float(math.exp(M_["icpt"] + z))
+        mu = float(math.exp(M_["icpt"] + z))
+        # rain/snow (research/wx_rb, 2009-25, line-adjusted, same in all 3 eras): RBs with 8+ carries +5% in rain
+        # (bell cows 60%+ share +6%), RB3s -19%, snow +12%. Scaled by the forecast rain chance; light chances ignored.
+        wx_ = (g_ or {}).get("weather") or {}
+        if p["pos"] == "RB" and (g_ or {}).get("roof") not in ("dome", "closed") and wx_:
+            if wx_.get("snow"):
+                mu *= 1.12
+            elif (wx_.get("rain") or 0) >= 40:
+                pr_ = wx_["rain"] / 100
+                mu *= 1 + (0.06 if pl["sh"] >= 0.6 else 0.05 if pl["sh"] >= 0.2 else -0.19) * pr_
+        return mu
 
     def our_mean(p, st):
         """Season average + last 3, regressed the way 10 seasons of games say (prop_dists.json)."""
