@@ -1,0 +1,16 @@
+game,player,team,role,tgt_pg,aDOT,market,strike,NO_now,hist_eff%,fair_half,max_NO,fc_rain%,fc_wind
+CIN@CLE,Ja'Marr Chase,CIN,WR1,9.2,10.6,Rec yds,89.5,0.56,-4.8,0.56,0.53,78,8
+HOU@PIT,Dalton Schultz,HOU,TE1,5.0,6.6,Rec yds,24.5,0.58,-11.2,0.59,0.55,97,15
+HOU@PIT,Pat Freiermuth,PIT,TE1,4.0,7.9,Rec yds,19.5,0.56,-11.2,0.57,0.53,97,15
+HOU@PIT,DK Metcalf,PIT,WR1,7.1,13.6,Rec yds,39.5,0.6,-7.1,0.59,0.55,97,15
+HOU@PIT,Nico Collins,HOU,WR1,7.6,13.0,Rec yds,69.5,0.62,-7.1,0.62,0.58,97,15
+HOU@PIT,Germie Bernard,PIT,WR2,5.7,6.7,Rec yds,29.5,0.58,-27.0,0.63,0.59,97,15
+HOU@PIT,Xavier Hutchinson,HOU,WR2,5.5,10.9,Rec yds,29.5,0.63,-27.0,0.67,0.63,97,15
+HOU@PIT,Marvin Harrison Jr.,HOU,WR3,3.5,15.3,Rec yds,29.5,0.57,-20.1,0.59,0.56,97,15
+HOU@PIT,Michael Pittman Jr.,PIT,WR3,3.5,10.4,Rec yds,19.5,0.63,-20.1,0.64,0.6,97,15
+HOU@PIT,Tank Dell,HOU,WR3,4.8,11.4,Rec yds,39.5,0.63,-20.1,0.65,0.62,97,15
+JAX@CHI,Luther Burden III,CHI,WR1,6.9,8.1,Rec yds,69.5,0.6,-7.1,0.59,0.55,96,15
+JAX@CHI,Rome Odunze,CHI,WR2,5.8,15.0,Rec yds,59.5,0.6,-27.0,0.66,0.62,96,15
+JAX@CHI,Kalif Raymond,CHI,WR3,4.5,7.4,Rec yds,24.5,0.58,-20.1,0.6,0.56,96,15
+WAS@TEN,Gunnar Helm,TEN,TE1,3.7,5.7,Rec yds,24.5,0.61,-11.2,0.61,0.58,98,12
+WAS@TEN,Carnell Tate,TEN,WR1,7.2,12.0,Rec yds,59.5,0.59,-7.1,0.59,0.56,98,12

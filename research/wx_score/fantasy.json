@@ -1,0 +1,197 @@
+{
+ "dst_pts|rain": {
+  "n_team_games": 390,
+  "incremental_pts": 0.59,
+  "ci": [
+   0.04,
+   1.09
+  ],
+  "pct_of_normal_avg": 8.4,
+  "raw_avg": 8.05,
+  "normal_avg": 7.04,
+  "coef_sched_wind_per_mph": 0.022,
+  "coef_cold": -0.04
+ },
+ "dst_pts|heavy_rain": {
+  "n_team_games": 194,
+  "incremental_pts": 1.06,
+  "ci": [
+   0.35,
+   1.76
+  ],
+  "pct_of_normal_avg": 15.1,
+  "raw_avg": 8.58,
+  "normal_avg": 7.04,
+  "coef_sched_wind_per_mph": 0.021,
+  "coef_cold": -0.04
+ },
+ "dst_pts|rain_wind10": {
+  "n_team_games": 160,
+  "incremental_pts": 0.28,
+  "ci": [
+   -0.52,
+   1.03
+  ],
+  "pct_of_normal_avg": 4.0,
+  "raw_avg": 8.01,
+  "normal_avg": 7.04,
+  "coef_sched_wind_per_mph": 0.021,
+  "coef_cold": -0.08
+ },
+ "dst_pts|wind15any_era5": {
+  "n_team_games": 304,
+  "incremental_pts": 0.22,
+  "ci": [
+   -0.53,
+   0.94
+  ],
+  "pct_of_normal_avg": 3.1,
+  "raw_avg": 7.9,
+  "normal_avg": 7.04,
+  "coef_sched_wind_per_mph": 0.018,
+  "coef_cold": -0.08
+ },
+ "dst_pts|snow": {
+  "n_team_games": 60,
+  "incremental_pts": -0.35,
+  "ci": [
+   -1.85,
+   1.19
+  ],
+  "pct_of_normal_avg": -5.0,
+  "raw_avg": 7.27,
+  "normal_avg": 7.04,
+  "coef_sched_wind_per_mph": 0.022,
+  "coef_cold": -0.05
+ },
+ "k_pts|rain": {
+  "n_team_games": 390,
+  "incremental_pts": -0.51,
+  "ci": [
+   -0.94,
+   -0.1
+  ],
+  "pct_of_normal_avg": -6.5,
+  "raw_avg": 7.03,
+  "normal_avg": 7.8,
+  "coef_sched_wind_per_mph": -0.04,
+  "coef_cold": -0.8
+ },
+ "k_pts|heavy_rain": {
+  "n_team_games": 194,
+  "incremental_pts": -0.56,
+  "ci": [
+   -1.12,
+   0.05
+  ],
+  "pct_of_normal_avg": -7.2,
+  "raw_avg": 6.93,
+  "normal_avg": 7.8,
+  "coef_sched_wind_per_mph": -0.04,
+  "coef_cold": -0.78
+ },
+ "k_pts|rain_wind10": {
+  "n_team_games": 160,
+  "incremental_pts": -0.77,
+  "ci": [
+   -1.34,
+   -0.2
+  ],
+  "pct_of_normal_avg": -9.9,
+  "raw_avg": 6.62,
+  "normal_avg": 7.8,
+  "coef_sched_wind_per_mph": -0.038,
+  "coef_cold": -0.79
+ },
+ "k_pts|wind15any_era5": {
+  "n_team_games": 304,
+  "incremental_pts": -0.5,
+  "ci": [
+   -1.01,
+   0.05
+  ],
+  "pct_of_normal_avg": -6.4,
+  "raw_avg": 6.74,
+  "normal_avg": 7.8,
+  "coef_sched_wind_per_mph": -0.032,
+  "coef_cold": -0.78
+ },
+ "k_pts|snow": {
+  "n_team_games": 60,
+  "incremental_pts": -1.23,
+  "ci": [
+   -2.43,
+   -0.4
+  ],
+  "pct_of_normal_avg": -15.8,
+  "raw_avg": 5.88,
+  "normal_avg": 7.8,
+  "coef_sched_wind_per_mph": -0.041,
+  "coef_cold": -0.63
+ },
+ "dst_pa_pts|rain": {
+  "n_team_games": 390,
+  "incremental_pts": 0.57,
+  "ci": [
+   0.31,
+   0.77
+  ],
+  "pct_of_normal_avg": 79.3,
+  "raw_avg": 1.58,
+  "normal_avg": 0.71,
+  "coef_sched_wind_per_mph": 0.018,
+  "coef_cold": 0.08
+ },
+ "dst_pa_pts|heavy_rain": {
+  "n_team_games": 194,
+  "incremental_pts": 0.8,
+  "ci": [
+   0.38,
+   1.17
+  ],
+  "pct_of_normal_avg": 112.1,
+  "raw_avg": 1.87,
+  "normal_avg": 0.71,
+  "coef_sched_wind_per_mph": 0.018,
+  "coef_cold": 0.07
+ },
+ "dst_pa_pts|rain_wind10": {
+  "n_team_games": 160,
+  "incremental_pts": 0.8,
+  "ci": [
+   0.33,
+   1.27
+  ],
+  "pct_of_normal_avg": 112.8,
+  "raw_avg": 2.01,
+  "normal_avg": 0.71,
+  "coef_sched_wind_per_mph": 0.016,
+  "coef_cold": 0.07
+ },
+ "dst_pa_pts|wind15any_era5": {
+  "n_team_games": 304,
+  "incremental_pts": 0.16,
+  "ci": [
+   -0.18,
+   0.48
+  ],
+  "pct_of_normal_avg": 23.0,
+  "raw_avg": 1.38,
+  "normal_avg": 0.71,
+  "coef_sched_wind_per_mph": 0.016,
+  "coef_cold": 0.04
+ },
+ "dst_pa_pts|snow": {
+  "n_team_games": 60,
+  "incremental_pts": -0.34,
+  "ci": [
+   -1.0,
+   0.26
+  ],
+  "pct_of_normal_avg": -48.2,
+  "raw_avg": 0.87,
+  "normal_avg": 0.71,
+  "coef_sched_wind_per_mph": 0.019,
+  "coef_cold": 0.07
+ }
+}

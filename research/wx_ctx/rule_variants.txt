@@ -1,0 +1,9 @@
+BEFORE base                         n=128 units=128 ROI=+19.3 2025=+21.7 2026=+16.8
+skip if line fell 2+ (hypothesis)   n=96 units=96 ROI=+11.8 2025=+18.2 2026=+5.2
+size 2u if fell 2+                  n=128 units=160 ROI=+23.8 2025=+23.9 2026=+23.7
+tier 1.5 rain+wind/1 rain/0.75 wind n=128 units=120 ROI=+21.5 2025=+22.5 2026=+20.6
+require wind 12+ for wind-only      n=91 units=91 ROI=+18.1 2025=+20.3 2026=+16.0
+skip away_dome (no)                 n=77 units=77 ROI=+21.2 2025=+25.3 2026=+16.7
+skip line<=41.5                     n=80 units=80 ROI=+22.9 2025=+30.1 2026=+13.3
+rung fallback 3>1.5>4.5>0           n=131 units=131 ROI=+19.2 2025=+23.3 2026=+15.0
+live add-on kick+2h under (separate) n=95 units=95 ROI=+17.3 2025=+14.3 2026=+21.0

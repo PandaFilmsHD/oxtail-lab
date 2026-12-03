@@ -1,0 +1,37 @@
+{
+ "f_bad": {
+  "n": 108,
+  "avg_move": 0.0,
+  "share_down>=1.5": 0.05
+ },
+ "f_bad|dropped>=1.5": {
+  "n": 5,
+  "roi_early(d1_2)": 55.2,
+  "roi_late(h3_24)": 63.7
+ },
+ "f_bad|flat(-1..+1)": {
+  "n": 100,
+  "roi_early(d1_2)": 11.8,
+  "roi_late(h3_24)": 11.4
+ },
+ "f_normal": {
+  "n": 149,
+  "avg_move": 0.01,
+  "share_down>=1.5": 0.02
+ },
+ "f_normal|flat(-1..+1)": {
+  "n": 143,
+  "roi_early(d1_2)": -18.5,
+  "roi_late(h3_24)": -18.5
+ },
+ "f_rain": {
+  "n": 35,
+  "avg_move": -0.2,
+  "share_down>=1.5": 0.06
+ },
+ "f_rain|flat(-1..+1)": {
+  "n": 33,
+  "roi_early(d1_2)": -6.8,
+  "roi_late(h3_24)": -7.4
+ }
+}

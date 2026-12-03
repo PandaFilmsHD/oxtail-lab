@@ -1,0 +1,377 @@
+* pts|rain                   -9.4 [-13.1,-5.6] g=229 act=20.155 exp=22.246 {'09-15': np.float64(-2.4), '16-20': np.float64(-13.6), '21-26': np.float64(-13.0)}
+* pts|heavy_rain            -12.1 [-17.7,-6.8] g=109 act=19.532 exp=22.225 
+* pts|rain_wind10           -15.2 [-20.8,-9.0] g=96 act=18.547 exp=21.863 {'09-15': np.float64(-9.2), '16-20': np.float64(-14.6), '21-26': np.float64(-21.8)}
+* pts|wind15any              -5.2 [-9.7,-0.8] g=177 act=20.828 exp=21.967 {'09-15': np.float64(-0.2), '16-20': np.float64(-6.1), '21-26': np.float64(-8.0)}
+  pts|snow                   +4.7 [-5.1,+13.2] g=40 act=23.038 exp=22.006 {'09-15': np.float64(22.5), '16-20': np.float64(-22.0), '21-26': np.float64(17.2)}
+  pts|cold                   -1.0 [-5.2,+3.0] g=238 act=22.303 exp=22.535 {'09-15': np.float64(2.3), '16-20': np.float64(-5.8), '21-26': np.float64(-1.7)}
+* pts|bad                    -6.5 [-9.3,-3.7] g=376 act=20.731 exp=22.17 {'09-15': np.float64(-1.0), '16-20': np.float64(-9.0), '21-26': np.float64(-9.3)}
+* h1|rain                    -6.9 [-12.8,-1.4] g=229 act=10.371 exp=11.142 {'09-15': np.float64(-1.6), '16-20': np.float64(-9.1), '21-26': np.float64(-10.5)}
+* h1|heavy_rain              -8.4 [-15.7,-0.4] g=109 act=10.197 exp=11.138 
+* h1|rain_wind10            -13.2 [-22.3,-5.2] g=96 act=9.526 exp=10.974 {'09-15': np.float64(-8.1), '16-20': np.float64(-9.0), '21-26': np.float64(-22.4)}
+  h1|wind15any               -2.2 [-7.9,+3.2] g=177 act=10.774 exp=11.019 {'09-15': np.float64(6.6), '16-20': np.float64(-4.1), '21-26': np.float64(-7.2)}
+  h1|snow                    +3.9 [-9.3,+17.9] g=40 act=11.488 exp=11.061 {'09-15': np.float64(18.3), '16-20': np.float64(-23.2), '21-26': np.float64(19.4)}
+  h1|cold                    -0.6 [-5.9,+4.4] g=238 act=11.229 exp=11.301 {'09-15': np.float64(-0.6), '16-20': np.float64(-1.6), '21-26': np.float64(0.3)}
+* h1|bad                     -4.1 [-7.8,-0.1] g=376 act=10.652 exp=11.109 {'09-15': np.float64(1.1), '16-20': np.float64(-5.1), '21-26': np.float64(-8.2)}
+* h2|rain                   -12.1 [-17.5,-6.3] g=229 act=9.659 exp=10.985 {'09-15': np.float64(-3.4), '16-20': np.float64(-17.7), '21-26': np.float64(-16.2)}
+* h2|heavy_rain             -16.0 [-23.4,-8.2] g=109 act=9.211 exp=10.968 
+* h2|rain_wind10            -17.8 [-26.2,-10.2] g=96 act=8.849 exp=10.77 {'09-15': np.float64(-11.2), '16-20': np.float64(-20.5), '21-26': np.float64(-22.0)}
+* h2|wind15any               -8.5 [-14.3,-2.4] g=177 act=9.91 exp=10.828 {'09-15': np.float64(-7.2), '16-20': np.float64(-8.4), '21-26': np.float64(-9.4)}
+  h2|snow                    +4.9 [-9.7,+20.8] g=40 act=11.362 exp=10.829 {'09-15': np.float64(25.4), '16-20': np.float64(-21.8), '21-26': np.float64(15.6)}
+  h2|cold                    -1.1 [-6.4,+4.8] g=238 act=10.998 exp=11.122 {'09-15': np.float64(5.3), '16-20': np.float64(-10.3), '21-26': np.float64(-2.6)}
+* h2|bad                     -9.0 [-13.1,-4.7] g=376 act=9.956 exp=10.942 {'09-15': np.float64(-3.2), '16-20': np.float64(-12.8), '21-26': np.float64(-10.8)}
+  q1|rain                    -2.0 [-10.6,+7.6] g=229 act=4.264 exp=4.352 {'09-15': np.float64(0.6), '16-20': np.float64(2.1), '21-26': np.float64(-7.7)}
+  q1|heavy_rain              -6.6 [-18.4,+7.9] g=109 act=4.064 exp=4.352 
+  q1|rain_wind10            -12.8 [-27.3,+1.3] g=96 act=3.745 exp=4.293 {'09-15': np.float64(-13.6), '16-20': np.float64(1.3), '21-26': np.float64(-25.2)}
+  q1|wind15any               -5.6 [-13.7,+3.0] g=177 act=4.065 exp=4.308 {'09-15': np.float64(1.0), '16-20': np.float64(0.2), '21-26': np.float64(-18.0)}
+  q1|snow                    +7.4 [-14.2,+27.0] g=40 act=4.65 exp=4.328 {'09-15': np.float64(14.8), '16-20': np.float64(-20.8), '21-26': np.float64(30.3)}
+  q1|cold                    +3.3 [-4.5,+11.3] g=238 act=4.565 exp=4.418 {'09-15': np.float64(6.1), '16-20': np.float64(5.4), '21-26': np.float64(-1.3)}
+  q1|bad                     -2.6 [-8.9,+4.2] g=376 act=4.227 exp=4.341 {'09-15': np.float64(1.1), '16-20': np.float64(3.3), '21-26': np.float64(-11.7)}
+* q2|rain                   -10.1 [-15.8,-3.7] g=229 act=6.107 exp=6.789 {'09-15': np.float64(-3.0), '16-20': np.float64(-16.2), '21-26': np.float64(-12.2)}
+  q2|heavy_rain              -9.6 [-19.2,+0.1] g=109 act=6.133 exp=6.787 
+* q2|rain_wind10            -13.5 [-22.7,-3.1] g=96 act=5.781 exp=6.681 {'09-15': np.float64(-4.5), '16-20': np.float64(-15.6), '21-26': np.float64(-20.7)}
+  q2|wind15any               -0.0 [-7.0,+7.9] g=177 act=6.709 exp=6.711 {'09-15': np.float64(10.3), '16-20': np.float64(-6.9), '21-26': np.float64(-0.3)}
+  q2|snow                    +1.6 [-15.1,+19.1] g=40 act=6.838 exp=6.733 {'09-15': np.float64(20.6), '16-20': np.float64(-24.8), '21-26': np.float64(12.5)}
+  q2|cold                    -3.2 [-8.9,+3.2] g=238 act=6.664 exp=6.883 {'09-15': np.float64(-5.0), '16-20': np.float64(-6.1), '21-26': np.float64(1.3)}
+* q2|bad                     -5.1 [-9.7,-0.3] g=376 act=6.424 exp=6.768 {'09-15': np.float64(1.0), '16-20': np.float64(-10.5), '21-26': np.float64(-5.9)}
+* q3|rain                   -10.0 [-18.0,-2.5] g=229 act=4.177 exp=4.64 {'09-15': np.float64(0.1), '16-20': np.float64(-12.8), '21-26': np.float64(-17.7)}
+  q3|heavy_rain              -7.5 [-18.0,+4.7] g=109 act=4.289 exp=4.638 
+  q3|rain_wind10            -11.1 [-25.3,+2.5] g=96 act=4.031 exp=4.533 {'09-15': np.float64(-7.5), '16-20': np.float64(-2.6), '21-26': np.float64(-22.7)}
+  q3|wind15any               -6.7 [-15.9,+3.8] g=177 act=4.254 exp=4.561 {'09-15': np.float64(-1.6), '16-20': np.float64(-3.9), '21-26': np.float64(-13.3)}
+  q3|snow                    +4.8 [-17.4,+28.8] g=40 act=4.812 exp=4.591 {'09-15': np.float64(32.9), '16-20': np.float64(-10.0), '21-26': np.float64(-2.5)}
+  q3|cold                    +1.3 [-6.9,+9.8] g=238 act=4.807 exp=4.746 {'09-15': np.float64(13.0), '16-20': np.float64(-15.2), '21-26': np.float64(-2.1)}
+* q3|bad                     -7.6 [-13.6,-0.7] g=376 act=4.269 exp=4.619 {'09-15': np.float64(1.9), '16-20': np.float64(-10.7), '21-26': np.float64(-13.2)}
+* q4|rain                   -13.6 [-21.4,-6.0] g=229 act=5.483 exp=6.346 {'09-15': np.float64(-6.0), '16-20': np.float64(-21.3), '21-26': np.float64(-15.1)}
+* q4|heavy_rain             -22.2 [-30.7,-13.2] g=109 act=4.922 exp=6.33 
+* q4|rain_wind10            -22.8 [-34.3,-11.8] g=96 act=4.818 exp=6.237 {'09-15': np.float64(-13.9), '16-20': np.float64(-33.7), '21-26': np.float64(-21.6)}
+* q4|wind15any               -9.8 [-18.5,-1.2] g=177 act=5.655 exp=6.267 {'09-15': np.float64(-11.1), '16-20': np.float64(-11.7), '21-26': np.float64(-6.6)}
+  q4|snow                    +5.0 [-18.3,+27.1] g=40 act=6.55 exp=6.238 {'09-15': np.float64(20.0), '16-20': np.float64(-30.4), '21-26': np.float64(29.0)}
+  q4|cold                    -2.9 [-10.2,+5.2] g=238 act=6.191 exp=6.376 {'09-15': np.float64(-0.6), '16-20': np.float64(-6.6), '21-26': np.float64(-3.0)}
+* q4|bad                    -10.0 [-16.0,-4.3] g=376 act=5.688 exp=6.323 {'09-15': np.float64(-6.9), '16-20': np.float64(-14.3), '21-26': np.float64(-9.1)}
+* off_td|rain               -10.0 [-15.5,-4.6] g=229 act=2.066 exp=2.294 {'09-15': np.float64(2.1), '16-20': np.float64(-14.5), '21-26': np.float64(-17.9)}
+* off_td|heavy_rain         -15.2 [-23.9,-8.1] g=109 act=1.945 exp=2.293 
+* off_td|rain_wind10        -15.3 [-23.1,-8.0] g=96 act=1.896 exp=2.238 {'09-15': np.float64(-6.9), '16-20': np.float64(-13.6), '21-26': np.float64(-25.3)}
+  off_td|wind15any           -5.4 [-11.2,+1.7] g=177 act=2.133 exp=2.255 {'09-15': np.float64(-2.9), '16-20': np.float64(-4.6), '21-26': np.float64(-8.7)}
+  off_td|snow               +12.7 [-2.5,+27.2] g=40 act=2.55 exp=2.263 {'09-15': np.float64(31.7), '16-20': np.float64(-15.1), '21-26': np.float64(25.8)}
+  off_td|cold                +2.2 [-3.2,+8.4] g=238 act=2.387 exp=2.334 {'09-15': np.float64(7.1), '16-20': np.float64(-4.4), '21-26': np.float64(1.3)}
+* off_td|bad                 -6.8 [-10.7,-2.2] g=376 act=2.128 exp=2.283 {'09-15': np.float64(1.7), '16-20': np.float64(-9.1), '21-26': np.float64(-12.4)}
+  fga|rain                   -4.1 [-10.1,+1.1] g=229 act=1.904 exp=1.984 {'09-15': np.float64(-10.1), '16-20': np.float64(-2.3), '21-26': np.float64(0.8)}
+  fga|heavy_rain             -3.5 [-11.7,+4.4] g=109 act=1.913 exp=1.981 
+  fga|rain_wind10            -3.6 [-10.8,+5.6] g=96 act=1.917 exp=1.988 {'09-15': np.float64(-6.2), '16-20': np.float64(0.2), '21-26': np.float64(-4.2)}
+  fga|wind15any              -6.0 [-12.6,+0.4] g=177 act=1.87 exp=1.988 {'09-15': np.float64(-4.4), '16-20': np.float64(-9.2), '21-26': np.float64(-3.6)}
+* fga|snow                  -23.3 [-36.9,-10.4] g=40 act=1.512 exp=1.972 {'09-15': np.float64(-21.9), '16-20': np.float64(-37.0), '21-26': np.float64(-10.6)}
+* fga|cold                   -9.7 [-15.1,-3.8] g=238 act=1.769 exp=1.959 {'09-15': np.float64(-7.9), '16-20': np.float64(-7.8), '21-26': np.float64(-13.0)}
+* fga|bad                    -4.8 [-9.0,-0.7] g=376 act=1.89 exp=1.985 {'09-15': np.float64(-8.5), '16-20': np.float64(-5.5), '21-26': np.float64(-0.5)}
+* fgm|rain                   -6.4 [-12.7,-0.4] g=229 act=1.57 exp=1.678 {'09-15': np.float64(-11.3), '16-20': np.float64(-9.0), '21-26': np.float64(0.6)}
+  fgm|heavy_rain             -5.3 [-13.4,+2.8] g=109 act=1.587 exp=1.676 
+  fgm|rain_wind10            -7.4 [-15.9,+1.8] g=96 act=1.557 exp=1.682 {'09-15': np.float64(-6.8), '16-20': np.float64(-10.7), '21-26': np.float64(-4.8)}
+* fgm|wind15any              -8.8 [-15.6,-2.4] g=177 act=1.534 exp=1.682 {'09-15': np.float64(-8.1), '16-20': np.float64(-11.5), '21-26': np.float64(-6.0)}
+* fgm|snow                  -26.0 [-41.0,-13.0] g=40 act=1.238 exp=1.671 {'09-15': np.float64(-25.5), '16-20': np.float64(-46.4), '21-26': np.float64(-5.6)}
+* fgm|cold                  -10.2 [-15.2,-4.5] g=238 act=1.492 exp=1.66 {'09-15': np.float64(-9.9), '16-20': np.float64(-3.1), '21-26': np.float64(-15.3)}
+* fgm|bad                    -6.9 [-11.5,-2.0] g=376 act=1.562 exp=1.678 {'09-15': np.float64(-10.5), '16-20': np.float64(-9.1), '21-26': np.float64(-1.2)}
+  fg_miss|rain               +9.0 [-8.9,+25.5] g=229 act=0.334 exp=0.307 {'09-15': np.float64(-3.0), '16-20': np.float64(32.4), '21-26': np.float64(2.0)}
+  fg_miss|heavy_rain         +6.7 [-16.3,+31.1] g=109 act=0.326 exp=0.305 
+  fg_miss|rain_wind10       +17.1 [-6.9,+41.5] g=96 act=0.359 exp=0.307 {'09-15': np.float64(-2.9), '16-20': np.float64(57.1), '21-26': np.float64(-0.4)}
+  fg_miss|wind15any          +9.5 [-9.2,+29.5] g=177 act=0.336 exp=0.307 {'09-15': np.float64(15.8), '16-20': np.float64(2.8), '21-26': np.float64(9.2)}
+  fg_miss|snow               -8.6 [-45.3,+36.4] g=40 act=0.275 exp=0.301 {'09-15': np.float64(-1.1), '16-20': np.float64(11.6), '21-26': np.float64(-39.3)}
+  fg_miss|cold               -7.1 [-23.1,+8.3] g=238 act=0.277 exp=0.299 {'09-15': np.float64(3.4), '16-20': np.float64(-32.7), '21-26': np.float64(-0.3)}
+  fg_miss|bad                +6.8 [-5.3,+17.9] g=376 act=0.327 exp=0.306 {'09-15': np.float64(2.8), '16-20': np.float64(13.0), '21-26': np.float64(3.3)}
+* fga40|rain                -11.2 [-20.1,-1.2] g=229 act=0.834 exp=0.939 {'09-15': np.float64(-26.1), '16-20': np.float64(-9.0), '21-26': np.float64(1.5)}
+* fga40|heavy_rain          -16.0 [-29.0,-3.2] g=109 act=0.789 exp=0.939 
+  fga40|rain_wind10         -14.5 [-27.5,+1.8] g=96 act=0.807 exp=0.944 {'09-15': np.float64(-21.4), '16-20': np.float64(-13.4), '21-26': np.float64(-8.7)}
+* fga40|wind15any           -16.1 [-26.0,-5.2] g=177 act=0.794 exp=0.946 {'09-15': np.float64(-8.6), '16-20': np.float64(-16.6), '21-26': np.float64(-19.9)}
+* fga40|snow                -31.9 [-51.7,-7.9] g=40 act=0.638 exp=0.936 {'09-15': np.float64(-25.0), '16-20': np.float64(-35.3), '21-26': np.float64(-33.3)}
+* fga40|cold                -22.4 [-32.0,-12.7] g=238 act=0.71 exp=0.915 {'09-15': np.float64(-27.5), '16-20': np.float64(-15.2), '21-26': np.float64(-21.0)}
+* fga40|bad                 -14.4 [-21.8,-6.9] g=376 act=0.805 exp=0.94 {'09-15': np.float64(-21.4), '16-20': np.float64(-13.6), '21-26': np.float64(-8.4)}
+* fgm40|rain                -14.3 [-23.0,-4.6] g=229 act=0.59 exp=0.688 {'09-15': np.float64(-29.3), '16-20': np.float64(-19.1), '21-26': np.float64(3.6)}
+* fgm40|heavy_rain          -18.2 [-32.2,-3.7] g=109 act=0.564 exp=0.69 
+* fgm40|rain_wind10         -21.0 [-36.8,-4.5] g=96 act=0.547 exp=0.692 {'09-15': np.float64(-23.8), '16-20': np.float64(-31.3), '21-26': np.float64(-9.2)}
+* fgm40|wind15any           -21.8 [-32.1,-11.1] g=177 act=0.542 exp=0.694 {'09-15': np.float64(-14.5), '16-20': np.float64(-24.3), '21-26': np.float64(-22.7)}
+* fgm40|snow                -36.5 [-60.0,-12.1] g=40 act=0.438 exp=0.689 {'09-15': np.float64(-30.5), '16-20': np.float64(-47.4), '21-26': np.float64(-29.7)}
+* fgm40|cold                -23.9 [-32.8,-13.7] g=238 act=0.513 exp=0.674 {'09-15': np.float64(-32.8), '16-20': np.float64(-6.8), '21-26': np.float64(-24.7)}
+* fgm40|bad                 -17.8 [-24.8,-9.9] g=376 act=0.566 exp=0.689 {'09-15': np.float64(-25.1), '16-20': np.float64(-20.1), '21-26': np.float64(-8.4)}
+* fga50|rain                -17.5 [-30.4,-2.2] g=229 act=0.288 exp=0.35 {'09-15': np.float64(-35.8), '16-20': np.float64(-21.1), '21-26': np.float64(-2.8)}
+  fga50|heavy_rain          -19.1 [-36.0,+0.5] g=109 act=0.284 exp=0.352 
+* fga50|rain_wind10         -26.5 [-44.9,-5.3] g=96 act=0.26 exp=0.354 {'09-15': np.float64(-37.5), '16-20': np.float64(-31.4), '21-26': np.float64(-15.7)}
+* fga50|wind15any           -38.3 [-50.8,-22.5] g=177 act=0.22 exp=0.357 {'09-15': np.float64(-56.6), '16-20': np.float64(-34.4), '21-26': np.float64(-30.4)}
+* fga50|snow                -53.7 [-79.1,-21.1] g=40 act=0.162 exp=0.351 {'09-15': np.float64(-15.0), '16-20': np.float64(-100.0), '21-26': np.float64(-39.7)}
+* fga50|cold                -36.0 [-48.5,-25.0] g=238 act=0.212 exp=0.332 {'09-15': np.float64(-45.4), '16-20': np.float64(-41.0), '21-26': np.float64(-25.9)}
+* fga50|bad                 -27.6 [-37.7,-17.1] g=376 act=0.254 exp=0.351 {'09-15': np.float64(-45.1), '16-20': np.float64(-25.8), '21-26': np.float64(-16.6)}
+* fgm50|rain                -18.1 [-35.1,-2.4] g=229 act=0.186 exp=0.227 {'09-15': np.float64(-38.5), '16-20': np.float64(-32.9), '21-26': np.float64(3.7)}
+  fgm50|heavy_rain          -15.8 [-40.9,+10.2] g=109 act=0.193 exp=0.229 
+  fgm50|rain_wind10         -23.5 [-45.5,+1.4] g=96 act=0.177 exp=0.231 {'09-15': np.float64(-35.2), '16-20': np.float64(-33.0), '21-26': np.float64(-9.3)}
+* fgm50|wind15any           -39.3 [-57.0,-20.8] g=177 act=0.141 exp=0.233 {'09-15': np.float64(-66.1), '16-20': np.float64(-46.0), '21-26': np.float64(-18.4)}
+* fgm50|snow                -62.1 [-84.4,-29.0] g=40 act=0.088 exp=0.231 {'09-15': np.float64(-56.8), '16-20': np.float64(-100.0), '21-26': np.float64(-35.9)}
+* fgm50|cold                -40.5 [-55.2,-25.1] g=238 act=0.128 exp=0.215 {'09-15': np.float64(-57.6), '16-20': np.float64(-41.8), '21-26': np.float64(-26.8)}
+* fgm50|bad                 -28.7 [-42.3,-14.5] g=376 act=0.162 exp=0.228 {'09-15': np.float64(-50.7), '16-20': np.float64(-37.6), '21-26': np.float64(-8.1)}
+  fg_long|rain               -4.2 [-8.5,+0.4] g=229 act=32.956 exp=34.395 {'09-15': np.float64(-11.3), '16-20': np.float64(-3.2), '21-26': np.float64(2.2)}
+  fg_long|heavy_rain         -3.8 [-11.5,+2.9] g=109 act=33.087 exp=34.407 
+  fg_long|rain_wind10        -4.6 [-12.9,+3.3] g=96 act=32.896 exp=34.49 {'09-15': np.float64(-10.2), '16-20': np.float64(-3.2), '21-26': np.float64(-0.2)}
+  fg_long|wind15any          -4.6 [-9.8,+0.7] g=177 act=32.938 exp=34.512 {'09-15': np.float64(-4.2), '16-20': np.float64(-3.0), '21-26': np.float64(-5.9)}
+* fg_long|snow              -20.4 [-33.6,-8.2] g=40 act=27.375 exp=34.375 {'09-15': np.float64(-25.1), '16-20': np.float64(-30.4), '21-26': np.float64(-6.1)}
+* fg_long|cold               -8.6 [-13.4,-3.9] g=238 act=31.151 exp=34.067 {'09-15': np.float64(-11.3), '16-20': np.float64(-3.3), '21-26': np.float64(-8.7)}
+* fg_long|bad                -4.5 [-8.7,-0.7] g=376 act=32.882 exp=34.413 {'09-15': np.float64(-9.2), '16-20': np.float64(-2.5), '21-26': np.float64(-1.4)}
+* fg_long40|rain             -8.5 [-18.5,-0.3] g=229 act=0.456 exp=0.499 {'09-15': np.float64(-16.8), '16-20': np.float64(-15.9), '21-26': np.float64(5.5)}
+  fg_long40|heavy_rain      -11.8 [-26.3,+3.1] g=109 act=0.44 exp=0.499 
+  fg_long40|rain_wind10     -14.6 [-27.9,+1.2] g=96 act=0.427 exp=0.5 {'09-15': np.float64(-17.5), '16-20': np.float64(-20.3), '21-26': np.float64(-6.3)}
+* fg_long40|wind15any       -13.8 [-24.4,-2.8] g=177 act=0.432 exp=0.501 {'09-15': np.float64(-6.7), '16-20': np.float64(-11.9), '21-26': np.float64(-19.3)}
+* fg_long40|snow            -29.6 [-52.1,-7.7] g=40 act=0.35 exp=0.497 {'09-15': np.float64(-30.0), '16-20': np.float64(-35.5), '21-26': np.float64(-22.7)}
+* fg_long40|cold            -16.8 [-26.0,-7.9] g=238 act=0.408 exp=0.49 {'09-15': np.float64(-21.8), '16-20': np.float64(-7.8), '21-26': np.float64(-16.6)}
+* fg_long40|bad             -11.3 [-18.5,-3.9] g=376 act=0.443 exp=0.499 {'09-15': np.float64(-15.5), '16-20': np.float64(-11.8), '21-26': np.float64(-6.0)}
+  fg_long45|rain             -8.5 [-20.0,+4.0] g=229 act=0.328 exp=0.358 {'09-15': np.float64(-26.2), '16-20': np.float64(-13.5), '21-26': np.float64(10.9)}
+  fg_long45|heavy_rain       -9.2 [-26.5,+8.8] g=109 act=0.326 exp=0.359 
+  fg_long45|rain_wind10     -15.9 [-33.8,+1.6] g=96 act=0.302 exp=0.359 {'09-15': np.float64(-32.0), '16-20': np.float64(-7.4), '21-26': np.float64(-8.2)}
+* fg_long45|wind15any       -26.3 [-39.7,-12.8] g=177 act=0.266 exp=0.361 {'09-15': np.float64(-20.4), '16-20': np.float64(-26.6), '21-26': np.float64(-28.8)}
+* fg_long45|snow            -40.6 [-68.2,-12.8] g=40 act=0.212 exp=0.358 {'09-15': np.float64(-37.5), '16-20': np.float64(-59.6), '21-26': np.float64(-24.3)}
+* fg_long45|cold            -16.1 [-27.4,-4.5] g=238 act=0.294 exp=0.351 {'09-15': np.float64(-27.4), '16-20': np.float64(-3.0), '21-26': np.float64(-12.1)}
+* fg_long45|bad             -16.9 [-25.9,-7.3] g=376 act=0.298 exp=0.358 {'09-15': np.float64(-25.8), '16-20': np.float64(-19.3), '21-26': np.float64(-6.7)}
+  fg_long50|rain            -13.4 [-29.9,+7.0] g=229 act=0.17 exp=0.197 {'09-15': np.float64(-31.4), '16-20': np.float64(-30.2), '21-26': np.float64(9.9)}
+  fg_long50|heavy_rain       -9.7 [-32.7,+17.3] g=109 act=0.179 exp=0.198 
+  fg_long50|rain_wind10     -16.5 [-39.5,+8.7] g=96 act=0.167 exp=0.2 {'09-15': np.float64(-27.5), '16-20': np.float64(-25.7), '21-26': np.float64(-1.9)}
+* fg_long50|wind15any       -36.7 [-54.4,-19.2] g=177 act=0.127 exp=0.201 {'09-15': np.float64(-62.0), '16-20': np.float64(-40.1), '21-26': np.float64(-18.2)}
+* fg_long50|snow            -62.3 [-87.6,-35.1] g=40 act=0.075 exp=0.199 {'09-15': np.float64(-51.1), '16-20': np.float64(-100.0), '21-26': np.float64(-38.0)}
+* fg_long50|cold            -35.3 [-51.0,-18.8] g=238 act=0.122 exp=0.188 {'09-15': np.float64(-56.3), '16-20': np.float64(-40.7), '21-26': np.float64(-14.4)}
+* fg_long50|bad             -25.2 [-39.5,-12.8] g=376 act=0.148 exp=0.197 {'09-15': np.float64(-44.9), '16-20': np.float64(-33.2), '21-26': np.float64(-5.1)}
+* xpa|rain                   -8.7 [-13.6,-3.4] g=229 act=2.076 exp=2.274 {'09-15': np.float64(-0.6), '16-20': np.float64(-12.0), '21-26': np.float64(-14.4)}
+* xpa|heavy_rain            -13.2 [-20.7,-6.4] g=109 act=1.972 exp=2.272 
+* xpa|rain_wind10           -16.6 [-25.3,-7.7] g=96 act=1.854 exp=2.224 {'09-15': np.float64(-11.0), '16-20': np.float64(-17.0), '21-26': np.float64(-22.3)}
+* xpa|wind15any              -6.1 [-12.0,-0.3] g=177 act=2.099 exp=2.234 {'09-15': np.float64(2.3), '16-20': np.float64(-6.3), '21-26': np.float64(-12.3)}
+  xpa|snow                   +8.9 [-6.0,+25.0] g=40 act=2.45 exp=2.25 {'09-15': np.float64(26.4), '16-20': np.float64(-13.5), '21-26': np.float64(17.3)}
+  xpa|cold                   +1.1 [-4.9,+6.3] g=238 act=2.357 exp=2.332 {'09-15': np.float64(6.0), '16-20': np.float64(-7.8), '21-26': np.float64(1.1)}
+* xpa|bad                    -6.3 [-10.2,-2.5] g=376 act=2.121 exp=2.264 {'09-15': np.float64(1.3), '16-20': np.float64(-8.3), '21-26': np.float64(-11.9)}
+* xpm|rain                   -9.3 [-14.5,-3.8] g=229 act=1.978 exp=2.182 {'09-15': np.float64(-1.0), '16-20': np.float64(-12.5), '21-26': np.float64(-15.8)}
+* xpm|heavy_rain            -14.1 [-22.0,-5.9] g=109 act=1.872 exp=2.178 
+* xpm|rain_wind10           -18.0 [-27.4,-7.9] g=96 act=1.75 exp=2.134 {'09-15': np.float64(-11.0), '16-20': np.float64(-19.0), '21-26': np.float64(-24.7)}
+* xpm|wind15any              -7.9 [-13.8,-1.9] g=177 act=1.972 exp=2.141 {'09-15': np.float64(2.1), '16-20': np.float64(-8.8), '21-26': np.float64(-14.3)}
+  xpm|snow                   +5.3 [-10.1,+24.2] g=40 act=2.275 exp=2.16 {'09-15': np.float64(22.2), '16-20': np.float64(-19.8), '21-26': np.float64(17.0)}
+  xpm|cold                   +0.4 [-5.4,+6.8] g=238 act=2.254 exp=2.246 {'09-15': np.float64(5.5), '16-20': np.float64(-7.7), '21-26': np.float64(-1.1)}
+* xpm|bad                    -7.7 [-12.0,-3.5] g=376 act=2.004 exp=2.172 {'09-15': np.float64(0.9), '16-20': np.float64(-10.3), '21-26': np.float64(-13.8)}
+  xp_miss|rain               +6.1 [-25.7,+39.1] g=229 act=0.098 exp=0.093 {'09-15': np.float64(24.0), '16-20': np.float64(-3.9), '21-26': np.float64(10.2)}
+  xp_miss|heavy_rain         +7.9 [-31.4,+60.0] g=109 act=0.101 exp=0.094 
+  xp_miss|rain_wind10       +15.7 [-31.8,+69.2] g=96 act=0.104 exp=0.09 {'09-15': np.float64(-9.0), '16-20': np.float64(16.1), '21-26': np.float64(17.9)}
+  xp_miss|wind15any         +36.7 [-6.5,+80.2] g=177 act=0.127 exp=0.093 {'09-15': np.float64(12.8), '16-20': np.float64(32.0), '21-26': np.float64(23.9)}
+  xp_miss|snow              +93.9 [-1.3,+202.6] g=40 act=0.175 exp=0.09 {'09-15': np.float64(359.4), '16-20': np.float64(92.4), '21-26': np.float64(22.7)}
+  xp_miss|cold              +19.4 [-15.7,+56.2] g=238 act=0.103 exp=0.086 {'09-15': np.float64(42.4), '16-20': np.float64(-8.9), '21-26': np.float64(38.8)}
+  xp_miss|bad               +27.0 [-0.2,+56.2] g=376 act=0.117 exp=0.092 {'09-15': np.float64(25.1), '16-20': np.float64(24.7), '21-26': np.float64(22.7)}
+* tpa|rain                  -30.3 [-47.2,-12.4] g=229 act=0.127 exp=0.182 {'09-15': np.float64(13.6), '16-20': np.float64(-45.8), '21-26': np.float64(-42.5)}
+  tpa|heavy_rain            -26.9 [-51.5,+1.8] g=109 act=0.133 exp=0.182 
+* tpa|rain_wind10           -31.9 [-61.2,-1.8] g=96 act=0.12 exp=0.176 {'09-15': np.float64(-7.1), '16-20': np.float64(1.0), '21-26': np.float64(-72.6)}
+  tpa|wind15any             +20.6 [-5.5,+47.0] g=177 act=0.218 exp=0.18 {'09-15': np.float64(1.0), '16-20': np.float64(14.6), '21-26': np.float64(28.6)}
+  tpa|snow                  +79.3 [-34.0,+201.1] g=40 act=0.312 exp=0.174 {'09-15': np.float64(280.0), '16-20': np.float64(-28.6), '21-26': np.float64(94.1)}
+  tpa|cold                  +12.2 [-13.6,+38.7] g=238 act=0.193 exp=0.172 {'09-15': np.float64(7.8), '16-20': np.float64(11.9), '21-26': np.float64(16.1)}
+  tpa|bad                    -5.7 [-20.7,+10.6] g=376 act=0.17 exp=0.181 {'09-15': np.float64(10.1), '16-20': np.float64(-14.8), '21-26': np.float64(-7.6)}
+* tpm|rain                  -34.9 [-60.4,-8.4] g=229 act=0.057 exp=0.087 {'09-15': np.float64(34.1), '16-20': np.float64(-53.1), '21-26': np.float64(-56.1)}
+* tpm|heavy_rain            -47.4 [-78.4,-6.7] g=109 act=0.046 exp=0.087 
+  tpm|rain_wind10           -25.5 [-62.3,+16.8] g=96 act=0.062 exp=0.084 {'09-15': np.float64(44.8), '16-20': np.float64(-14.4), '21-26': np.float64(-71.1)}
+  tpm|wind15any             +21.2 [-16.6,+63.3] g=177 act=0.105 exp=0.086 {'09-15': np.float64(53.9), '16-20': np.float64(-1.8), '21-26': np.float64(28.0)}
+  tpm|snow                  +67.0 [-35.6,+193.5] g=40 act=0.138 exp=0.082 {'09-15': np.float64(281.3), '16-20': np.float64(-63.6), '21-26': np.float64(106.5)}
+  tpm|cold                   +8.3 [-24.1,+41.2] g=238 act=0.088 exp=0.081 {'09-15': np.float64(0.1), '16-20': np.float64(-27.1), '21-26': np.float64(36.7)}
+  tpm|bad                    -7.8 [-29.3,+16.3] g=376 act=0.08 exp=0.087 {'09-15': np.float64(38.8), '16-20': np.float64(-26.4), '21-26': np.float64(-15.1)}
+* k_pts|rain                 -9.1 [-14.2,-4.4] g=229 act=7.031 exp=7.73 {'09-15': np.float64(-10.9), '16-20': np.float64(-13.4), '21-26': np.float64(-3.7)}
+* k_pts|heavy_rain           -9.9 [-16.3,-2.5] g=109 act=6.963 exp=7.726 
+* k_pts|rain_wind10         -13.3 [-19.9,-6.7] g=96 act=6.682 exp=7.705 {'09-15': np.float64(-10.3), '16-20': np.float64(-18.8), '21-26': np.float64(-11.0)}
+* k_pts|wind15any           -11.9 [-17.0,-6.8] g=177 act=6.794 exp=7.713 {'09-15': np.float64(-8.2), '16-20': np.float64(-14.2), '21-26': np.float64(-11.2)}
+* k_pts|snow                -21.3 [-32.5,-10.6] g=40 act=6.062 exp=7.703 {'09-15': np.float64(-15.6), '16-20': np.float64(-45.1), '21-26': np.float64(-1.9)}
+* k_pts|cold                 -9.6 [-14.1,-5.4] g=238 act=6.989 exp=7.732 {'09-15': np.float64(-8.9), '16-20': np.float64(-4.4), '21-26': np.float64(-14.1)}
+* k_pts|bad                  -9.7 [-13.3,-6.1] g=376 act=6.976 exp=7.725 {'09-15': np.float64(-10.1), '16-20': np.float64(-12.8), '21-26': np.float64(-6.1)}
+* punts|rain                +11.4 [+7.0,+16.0] g=229 act=4.9 exp=4.4 {'09-15': np.float64(7.7), '16-20': np.float64(13.7), '21-26': np.float64(14.5)}
+* punts|heavy_rain           +9.6 [+3.5,+15.9] g=109 act=4.817 exp=4.395 
+* punts|rain_wind10         +18.1 [+10.6,+25.3] g=96 act=5.276 exp=4.469 {'09-15': np.float64(15.8), '16-20': np.float64(11.7), '21-26': np.float64(26.8)}
+* punts|wind15any            +6.5 [+1.3,+11.6] g=177 act=4.72 exp=4.434 {'09-15': np.float64(5.6), '16-20': np.float64(4.8), '21-26': np.float64(9.6)}
+  punts|snow                 +8.9 [-5.0,+21.8] g=40 act=4.838 exp=4.442 {'09-15': np.float64(2.8), '16-20': np.float64(16.3), '21-26': np.float64(7.8)}
+  punts|cold                 -1.0 [-5.2,+3.5] g=238 act=4.357 exp=4.399 {'09-15': np.float64(-1.5), '16-20': np.float64(9.5), '21-26': np.float64(-7.5)}
+* punts|bad                  +8.0 [+4.3,+12.3] g=376 act=4.765 exp=4.413 {'09-15': np.float64(6.0), '16-20': np.float64(8.1), '21-26': np.float64(10.6)}
+* to|rain                   +10.5 [+2.4,+18.5] g=229 act=1.526 exp=1.382 {'09-15': np.float64(11.3), '16-20': np.float64(3.2), '21-26': np.float64(15.0)}
+* to|heavy_rain             +12.7 [+1.7,+24.0] g=109 act=1.55 exp=1.376 
+  to|rain_wind10             +7.3 [-5.2,+18.7] g=96 act=1.479 exp=1.379 {'09-15': np.float64(8.7), '16-20': np.float64(4.2), '21-26': np.float64(8.1)}
+  to|wind15any               -0.1 [-8.7,+8.3] g=177 act=1.37 exp=1.371 {'09-15': np.float64(-3.2), '16-20': np.float64(1.0), '21-26': np.float64(1.2)}
+  to|snow                    +3.4 [-15.0,+25.1] g=40 act=1.425 exp=1.378 {'09-15': np.float64(9.8), '16-20': np.float64(-14.4), '21-26': np.float64(15.8)}
+  to|cold                    -1.4 [-8.4,+6.4] g=238 act=1.391 exp=1.411 {'09-15': np.float64(-8.5), '16-20': np.float64(8.3), '21-26': np.float64(2.2)}
+  to|bad                     +5.7 [-0.4,+11.6] g=376 act=1.46 exp=1.381 {'09-15': np.float64(6.9), '16-20': np.float64(1.1), '21-26': np.float64(8.5)}
+  ints|rain                  +6.4 [-2.4,+16.1] g=229 act=0.878 exp=0.825 {'09-15': np.float64(4.5), '16-20': np.float64(6.5), '21-26': np.float64(7.9)}
+  ints|heavy_rain            +7.1 [-5.3,+19.0] g=109 act=0.881 exp=0.823 
+  ints|rain_wind10           +2.3 [-14.4,+18.6] g=96 act=0.844 exp=0.825 {'09-15': np.float64(12.5), '16-20': np.float64(-6.5), '21-26': np.float64(-2.3)}
+  ints|wind15any             -1.7 [-13.3,+10.3] g=177 act=0.805 exp=0.819 {'09-15': np.float64(12.7), '16-20': np.float64(1.4), '21-26': np.float64(-18.9)}
+  ints|snow                  -3.3 [-26.8,+19.0] g=40 act=0.8 exp=0.827 {'09-15': np.float64(-2.2), '16-20': np.float64(-16.6), '21-26': np.float64(9.7)}
+  ints|cold                  +0.3 [-9.1,+11.2] g=238 act=0.849 exp=0.846 {'09-15': np.float64(-7.9), '16-20': np.float64(16.0), '21-26': np.float64(0.7)}
+  ints|bad                   +3.5 [-4.2,+11.6] g=376 act=0.854 exp=0.825 {'09-15': np.float64(7.5), '16-20': np.float64(3.8), '21-26': np.float64(-1.9)}
+* fl|rain                   +16.5 [+3.5,+29.1] g=229 act=0.648 exp=0.557 {'09-15': np.float64(21.4), '16-20': np.float64(-1.6), '21-26': np.float64(25.8)}
+* fl|heavy_rain             +21.0 [+1.6,+42.3] g=109 act=0.67 exp=0.553 
+  fl|rain_wind10            +14.6 [-5.1,+33.1] g=96 act=0.635 exp=0.554 {'09-15': np.float64(2.8), '16-20': np.float64(19.7), '21-26': np.float64(23.8)}
+  fl|wind15any               +2.4 [-10.8,+16.3] g=177 act=0.565 exp=0.551 {'09-15': np.float64(-26.9), '16-20': np.float64(0.4), '21-26': np.float64(31.8)}
+  fl|snow                   +13.4 [-13.2,+44.3] g=40 act=0.625 exp=0.551 {'09-15': np.float64(28.0), '16-20': np.float64(-11.2), '21-26': np.float64(25.2)}
+  fl|cold                    -3.9 [-15.5,+8.5] g=238 act=0.542 exp=0.564 {'09-15': np.float64(-9.5), '16-20': np.float64(-2.9), '21-26': np.float64(4.4)}
+  fl|bad                     +9.1 [-0.6,+19.7] g=376 act=0.606 exp=0.556 {'09-15': np.float64(6.1), '16-20': np.float64(-2.7), '21-26': np.float64(24.1)}
+  d_sack|rain                -0.2 [-6.6,+5.8] g=229 act=2.397 exp=2.401 {'09-15': np.float64(-7.5), '16-20': np.float64(11.4), '21-26': np.float64(-1.0)}
+  d_sack|heavy_rain          +5.1 [-5.6,+13.8] g=109 act=2.528 exp=2.404 
+  d_sack|rain_wind10         -5.5 [-14.8,+4.7] g=96 act=2.297 exp=2.43 {'09-15': np.float64(-7.7), '16-20': np.float64(-2.0), '21-26': np.float64(-5.7)}
+  d_sack|wind15any           -1.7 [-9.1,+5.6] g=177 act=2.384 exp=2.426 {'09-15': np.float64(-7.8), '16-20': np.float64(6.5), '21-26': np.float64(-4.3)}
+  d_sack|snow                -5.8 [-19.6,+11.4] g=40 act=2.275 exp=2.414 {'09-15': np.float64(-24.4), '16-20': np.float64(3.8), '21-26': np.float64(1.9)}
+  d_sack|cold                -0.8 [-6.2,+5.7] g=238 act=2.34 exp=2.36 {'09-15': np.float64(3.2), '16-20': np.float64(-3.7), '21-26': np.float64(-3.9)}
+  d_sack|bad                 -1.3 [-6.2,+4.0] g=376 act=2.376 exp=2.407 {'09-15': np.float64(-7.7), '16-20': np.float64(8.4), '21-26': np.float64(-2.8)}
+  nonoff_td|rain            -13.8 [-34.1,+7.1] g=229 act=0.148 exp=0.172 {'09-15': np.float64(-19.9), '16-20': np.float64(-20.0), '21-26': np.float64(4.1)}
+  nonoff_td|heavy_rain       +2.0 [-26.5,+34.3] g=109 act=0.174 exp=0.171 
+* nonoff_td|rain_wind10     -45.4 [-69.4,-18.2] g=96 act=0.094 exp=0.172 {'09-15': np.float64(-44.5), '16-20': np.float64(-39.5), '21-26': np.float64(-53.1)}
+  nonoff_td|wind15any       +16.6 [-9.0,+47.1] g=177 act=0.198 exp=0.17 {'09-15': np.float64(49.1), '16-20': np.float64(2.4), '21-26': np.float64(-2.9)}
+  nonoff_td|snow            +38.3 [-11.4,+90.4] g=40 act=0.238 exp=0.172 {'09-15': np.float64(107.9), '16-20': np.float64(4.0), '21-26': np.float64(-16.3)}
+  nonoff_td|cold             -3.0 [-24.1,+22.4] g=238 act=0.174 exp=0.18 {'09-15': np.float64(-2.8), '16-20': np.float64(-29.0), '21-26': np.float64(22.3)}
+  nonoff_td|bad              +1.3 [-15.0,+18.6] g=376 act=0.174 exp=0.172 {'09-15': np.float64(2.1), '16-20': np.float64(-4.4), '21-26': np.float64(7.9)}
+  d_saf|rain                +18.9 [-37.1,+81.8] g=229 act=0.033 exp=0.028 {'09-15': np.float64(6.2), '16-20': np.float64(32.9), '21-26': np.float64(32.2)}
+  d_saf|heavy_rain          +67.0 [-48.4,+173.7] g=109 act=0.046 exp=0.027 
+  d_saf|rain_wind10          -7.1 [-81.6,+89.9] g=96 act=0.026 exp=0.028 {'09-15': np.float64(32.7), '16-20': np.float64(-43.7), '21-26': np.float64(-22.6)}
+  d_saf|wind15any            +2.4 [-49.6,+69.4] g=177 act=0.028 exp=0.028 {'09-15': np.float64(-39.6), '16-20': np.float64(26.3), '21-26': np.float64(22.2)}
+  d_saf|snow                -11.2 [-100.0,+125.4] g=40 act=0.025 exp=0.028 {'09-15': np.float64(-100.0), '16-20': np.float64(14.9), '21-26': np.float64(92.6)}
+  d_saf|cold                -33.9 [-71.1,+7.3] g=238 act=0.019 exp=0.029 {'09-15': np.float64(-43.1), '16-20': np.float64(-14.4), '21-26': np.float64(-31.1)}
+  d_saf|bad                 +15.5 [-27.6,+68.8] g=376 act=0.032 exp=0.028 {'09-15': np.float64(-7.1), '16-20': np.float64(42.3), '21-26': np.float64(21.1)}
+  d_blk|rain                 +5.2 [-26.9,+42.9] g=229 act=0.07 exp=0.066 {'09-15': np.float64(3.4), '16-20': np.float64(86.4), '21-26': np.float64(-58.5)}
+  d_blk|heavy_rain          +11.0 [-36.4,+62.2] g=109 act=0.073 exp=0.066 
+  d_blk|rain_wind10          -6.2 [-53.3,+49.5] g=96 act=0.062 exp=0.067 {'09-15': np.float64(-20.0), '16-20': np.float64(113.2), '21-26': np.float64(-100.0)}
+  d_blk|wind15any           +23.8 [-18.0,+63.5] g=177 act=0.082 exp=0.066 {'09-15': np.float64(24.4), '16-20': np.float64(16.6), '21-26': np.float64(34.8)}
+  d_blk|snow                -24.6 [-81.2,+51.8] g=40 act=0.05 exp=0.066 {'09-15': np.float64(8.7), '16-20': np.float64(-45.1), '21-26': np.float64(-37.8)}
+  d_blk|cold                -18.7 [-50.7,+19.6] g=238 act=0.055 exp=0.067 {'09-15': np.float64(-28.4), '16-20': np.float64(-31.8), '21-26': np.float64(8.2)}
+  d_blk|bad                 +12.1 [-16.0,+42.1] g=376 act=0.074 exp=0.066 {'09-15': np.float64(10.3), '16-20': np.float64(39.1), '21-26': np.float64(-9.8)}
+* dst_pts|rain               +9.8 [+3.4,+16.2] g=229 act=8.031 exp=7.313 {'09-15': np.float64(-0.3), '16-20': np.float64(14.9), '21-26': np.float64(17.9)}
+* dst_pts|heavy_rain        +19.2 [+10.3,+30.4] g=109 act=8.702 exp=7.3 
+  dst_pts|rain_wind10        +5.5 [-2.3,+14.6] g=96 act=7.849 exp=7.438 {'09-15': np.float64(-1.3), '16-20': np.float64(9.2), '21-26': np.float64(10.2)}
+  dst_pts|wind15any          +7.3 [-0.5,+15.8] g=177 act=7.912 exp=7.372 {'09-15': np.float64(6.1), '16-20': np.float64(10.3), '21-26': np.float64(5.9)}
+  dst_pts|snow               +5.3 [-8.5,+22.1] g=40 act=7.775 exp=7.384 {'09-15': np.float64(8.5), '16-20': np.float64(16.5), '21-26': np.float64(-9.4)}
+  dst_pts|cold               -1.0 [-7.3,+6.8] g=238 act=7.242 exp=7.316 {'09-15': np.float64(-4.8), '16-20': np.float64(-0.2), '21-26': np.float64(4.0)}
+* dst_pts|bad                +8.0 [+2.9,+13.1] g=376 act=7.923 exp=7.337 {'09-15': np.float64(1.2), '16-20': np.float64(12.0), '21-26': np.float64(12.2)}
+* dst_pa_pts|rain           +60.1 [+36.1,+87.3] g=229 act=1.485 exp=0.927 {'09-15': np.float64(4.8), '16-20': np.float64(105.4), '21-26': np.float64(94.5)}
+* dst_pa_pts|heavy_rain     +92.2 [+49.8,+135.0] g=109 act=1.789 exp=0.931 
+* dst_pa_pts|rain_wind10    +80.0 [+38.8,+124.3] g=96 act=1.854 exp=1.03 {'09-15': np.float64(37.0), '16-20': np.float64(116.2), '21-26': np.float64(96.3)}
+* dst_pa_pts|wind15any      +38.4 [+12.1,+62.7] g=177 act=1.381 exp=0.998 {'09-15': np.float64(10.7), '16-20': np.float64(70.6), '21-26': np.float64(40.1)}
+  dst_pa_pts|snow            +8.3 [-45.5,+76.5] g=40 act=1.075 exp=0.993 {'09-15': np.float64(-28.8), '16-20': np.float64(184.4), '21-26': np.float64(-103.9)}
+  dst_pa_pts|cold            +7.4 [-19.9,+38.7] g=238 act=0.926 exp=0.863 {'09-15': np.float64(-8.4), '16-20': np.float64(28.0), '21-26': np.float64(16.1)}
+* dst_pa_pts|bad            +44.4 [+25.0,+64.4] g=376 act=1.368 exp=0.947 {'09-15': np.float64(2.7), '16-20': np.float64(82.2), '21-26': np.float64(64.4)}
+  fg_first|rain             -12.4 [-27.1,+2.0] g=229 act=0.349 exp=0.399 {'09-15': np.float64(-28.4), '16-20': np.float64(-22.6), '21-26': np.float64(12.3)}
+  fg_first|heavy_rain        -0.9 [-22.5,+21.3] g=109 act=0.394 exp=0.398 
+  fg_first|rain_wind10       +0.8 [-20.2,+23.5] g=96 act=0.406 exp=0.403 {'09-15': np.float64(0.9), '16-20': np.float64(-16.9), '21-26': np.float64(15.8)}
+  fg_first|wind15any         -4.3 [-21.5,+13.0] g=177 act=0.384 exp=0.402 {'09-15': np.float64(-1.2), '16-20': np.float64(-15.5), '21-26': np.float64(6.7)}
+* fg_first|snow             -49.9 [-81.0,-19.8] g=40 act=0.2 exp=0.399 {'09-15': np.float64(-41.7), '16-20': np.float64(-62.1), '21-26': np.float64(-44.7)}
+  fg_first|cold             -12.5 [-27.9,+1.9] g=238 act=0.345 exp=0.394 {'09-15': np.float64(-1.3), '16-20': np.float64(-13.9), '21-26': np.float64(-26.5)}
+  fg_first|bad               -8.1 [-19.0,+5.1] g=376 act=0.367 exp=0.4 {'09-15': np.float64(-20.7), '16-20': np.float64(-15.2), '21-26': np.float64(11.7)}
+
+== team_split
+pts|rain|fav {'eff': np.float64(-6.0), 'ci': [np.float64(-10.3), np.float64(-1.0)], 'games': 229, 'act': np.float64(23.314), 'exp': np.float64(24.803)}
+pts|rain|dog {'eff': np.float64(-13.7), 'ci': [np.float64(-19.1), np.float64(-8.2)], 'games': 229, 'act': np.float64(16.996), 'exp': np.float64(19.696)}
+pts|rain|bigfav7 {'eff': np.float64(0.4), 'ci': [np.float64(-7.3), np.float64(9.2)], 'games': 65, 'act': np.float64(28.0), 'exp': np.float64(27.889)}
+pts|rain|bigdog7 {'eff': np.float64(-11.3), 'ci': [np.float64(-21.2), np.float64(0.6)], 'games': 65, 'act': np.float64(15.785), 'exp': np.float64(17.786)}
+pts|rain|hi_it24 {'eff': np.float64(-2.8), 'ci': [np.float64(-9.1), np.float64(4.3)], 'games': 121, 'act': np.float64(26.208), 'exp': np.float64(26.971)}
+pts|rain|lo_it20 {'eff': np.float64(-13.9), 'ci': [np.float64(-20.2), np.float64(-6.9)], 'games': 144, 'act': np.float64(15.596), 'exp': np.float64(18.12)}
+pts|rain|home {'eff': np.float64(-6.8), 'ci': [np.float64(-12.8), np.float64(-0.8)], 'games': 229, 'act': np.float64(21.424), 'exp': np.float64(22.981)}
+pts|rain|away {'eff': np.float64(-12.2), 'ci': [np.float64(-17.6), np.float64(-6.7)], 'games': 229, 'act': np.float64(18.886), 'exp': np.float64(21.513)}
+pts|rain_wind10|fav {'eff': np.float64(-12.0), 'ci': [np.float64(-21.0), np.float64(-3.0)], 'games': 96, 'act': np.float64(21.521), 'exp': np.float64(24.457)}
+pts|rain_wind10|dog {'eff': np.float64(-19.2), 'ci': [np.float64(-27.8), np.float64(-10.4)], 'games': 96, 'act': np.float64(15.573), 'exp': np.float64(19.275)}
+pts|rain_wind10|bigfav7 {'eff': np.float64(-1.6), 'ci': [np.float64(-17.7), np.float64(14.5)], 'games': 28, 'act': np.float64(27.286), 'exp': np.float64(27.731)}
+pts|rain_wind10|bigdog7 {'eff': np.float64(-11.3), 'ci': [np.float64(-28.7), np.float64(7.4)], 'games': 28, 'act': np.float64(15.536), 'exp': np.float64(17.517)}
+pts|rain_wind10|hi_it24 {'eff': np.float64(-9.8), 'ci': [np.float64(-19.8), np.float64(1.0)], 'games': 48, 'act': np.float64(24.22), 'exp': np.float64(26.851)}
+pts|rain_wind10|lo_it20 {'eff': np.float64(-22.5), 'ci': [np.float64(-30.8), np.float64(-13.9)], 'games': 67, 'act': np.float64(13.909), 'exp': np.float64(17.938)}
+pts|rain_wind10|home {'eff': np.float64(-10.3), 'ci': [np.float64(-18.8), np.float64(-1.0)], 'games': 96, 'act': np.float64(20.354), 'exp': np.float64(22.701)}
+pts|rain_wind10|away {'eff': np.float64(-20.4), 'ci': [np.float64(-28.9), np.float64(-11.5)], 'games': 96, 'act': np.float64(16.74), 'exp': np.float64(21.027)}
+pts|wind15any|fav {'eff': np.float64(-4.5), 'ci': [np.float64(-10.7), np.float64(1.2)], 'games': 177, 'act': np.float64(23.373), 'exp': np.float64(24.464)}
+pts|wind15any|dog {'eff': np.float64(-6.1), 'ci': [np.float64(-12.6), np.float64(-0.8)], 'games': 177, 'act': np.float64(18.282), 'exp': np.float64(19.478)}
+pts|wind15any|bigfav7 {'eff': np.float64(-4.8), 'ci': [np.float64(-14.3), np.float64(3.4)], 'games': 48, 'act': np.float64(26.062), 'exp': np.float64(27.366)}
+pts|wind15any|bigdog7 {'eff': np.float64(-11.5), 'ci': [np.float64(-24.9), np.float64(1.3)], 'games': 48, 'act': np.float64(15.333), 'exp': np.float64(17.331)}
+pts|wind15any|hi_it24 {'eff': np.float64(-2.8), 'ci': [np.float64(-10.9), np.float64(4.4)], 'games': 85, 'act': np.float64(26.185), 'exp': np.float64(26.948)}
+pts|wind15any|lo_it20 {'eff': np.float64(-10.9), 'ci': [np.float64(-18.4), np.float64(-3.5)], 'games': 118, 'act': np.float64(16.023), 'exp': np.float64(17.975)}
+pts|wind15any|home {'eff': np.float64(-2.6), 'ci': [np.float64(-9.2), np.float64(3.7)], 'games': 177, 'act': np.float64(22.164), 'exp': np.float64(22.759)}
+pts|wind15any|away {'eff': np.float64(-8.0), 'ci': [np.float64(-14.3), np.float64(-2.4)], 'games': 177, 'act': np.float64(19.492), 'exp': np.float64(21.177)}
+pts|bad|fav {'eff': np.float64(-4.1), 'ci': [np.float64(-8.0), np.float64(-0.0)], 'games': 376, 'act': np.float64(23.702), 'exp': np.float64(24.718)}
+pts|bad|dog {'eff': np.float64(-9.5), 'ci': [np.float64(-14.6), np.float64(-4.8)], 'games': 376, 'act': np.float64(17.761), 'exp': np.float64(19.629)}
+pts|bad|bigfav7 {'eff': np.float64(-1.9), 'ci': [np.float64(-8.0), np.float64(4.3)], 'games': 107, 'act': np.float64(27.168), 'exp': np.float64(27.691)}
+pts|bad|bigdog7 {'eff': np.float64(-11.2), 'ci': [np.float64(-20.9), np.float64(-2.4)], 'games': 107, 'act': np.float64(15.617), 'exp': np.float64(17.586)}
+pts|bad|hi_it24 {'eff': np.float64(-1.4), 'ci': [np.float64(-6.5), np.float64(3.4)], 'games': 193, 'act': np.float64(26.606), 'exp': np.float64(26.985)}
+pts|bad|lo_it20 {'eff': np.float64(-10.7), 'ci': [np.float64(-15.9), np.float64(-5.7)], 'games': 238, 'act': np.float64(16.093), 'exp': np.float64(18.023)}
+pts|bad|home {'eff': np.float64(-4.0), 'ci': [np.float64(-8.9), np.float64(0.9)], 'games': 376, 'act': np.float64(22.045), 'exp': np.float64(22.956)}
+pts|bad|away {'eff': np.float64(-9.2), 'ci': [np.float64(-13.5), np.float64(-5.0)], 'games': 376, 'act': np.float64(19.418), 'exp': np.float64(21.386)}
+pts|snow|fav {'eff': np.float64(14.1), 'ci': [np.float64(0.6), np.float64(26.7)], 'games': 39, 'act': np.float64(28.282), 'exp': np.float64(24.79)}
+pts|snow|dog {'eff': np.float64(-5.4), 'ci': [np.float64(-19.5), np.float64(9.6)], 'games': 39, 'act': np.float64(18.154), 'exp': np.float64(19.195)}
+pts|snow|bigfav7 {'eff': np.float64(10.0), 'ci': [np.float64(-14.3), np.float64(38.4)], 'games': 14, 'act': np.float64(29.071), 'exp': np.float64(26.418)}
+pts|snow|bigdog7 {'eff': np.float64(-4.9), 'ci': [np.float64(-32.7), np.float64(18.0)], 'games': 14, 'act': np.float64(16.429), 'exp': np.float64(17.272)}
+pts|snow|hi_it24 {'eff': np.float64(-0.6), 'ci': [np.float64(-13.2), np.float64(15.4)], 'games': 21, 'act': np.float64(26.96), 'exp': np.float64(27.134)}
+pts|snow|lo_it20 {'eff': np.float64(0.9), 'ci': [np.float64(-17.2), np.float64(18.5)], 'games': 27, 'act': np.float64(17.5), 'exp': np.float64(17.343)}
+pts|snow|home {'eff': np.float64(3.6), 'ci': [np.float64(-9.7), np.float64(17.0)], 'games': 40, 'act': np.float64(24.4), 'exp': np.float64(23.545)}
+pts|snow|away {'eff': np.float64(5.9), 'ci': [np.float64(-10.7), np.float64(21.7)], 'games': 40, 'act': np.float64(21.675), 'exp': np.float64(20.458)}
+pts|cold|fav {'eff': np.float64(1.0), 'ci': [np.float64(-3.9), np.float64(5.7)], 'games': 238, 'act': np.float64(25.803), 'exp': np.float64(25.542)}
+pts|cold|dog {'eff': np.float64(-3.7), 'ci': [np.float64(-9.1), np.float64(3.2)], 'games': 238, 'act': np.float64(18.803), 'exp': np.float64(19.53)}
+pts|cold|bigfav7 {'eff': np.float64(3.1), 'ci': [np.float64(-4.7), np.float64(9.6)], 'games': 97, 'act': np.float64(28.969), 'exp': np.float64(28.11)}
+pts|cold|bigdog7 {'eff': np.float64(-5.9), 'ci': [np.float64(-16.9), np.float64(5.9)], 'games': 97, 'act': np.float64(16.577), 'exp': np.float64(17.625)}
+pts|cold|hi_it24 {'eff': np.float64(2.1), 'ci': [np.float64(-3.5), np.float64(7.9)], 'games': 148, 'act': np.float64(28.0), 'exp': np.float64(27.423)}
+pts|cold|lo_it20 {'eff': np.float64(-4.1), 'ci': [np.float64(-12.4), np.float64(3.2)], 'games': 152, 'act': np.float64(16.944), 'exp': np.float64(17.678)}
+pts|cold|home {'eff': np.float64(1.7), 'ci': [np.float64(-3.5), np.float64(7.3)], 'games': 238, 'act': np.float64(24.727), 'exp': np.float64(24.306)}
+pts|cold|away {'eff': np.float64(-4.2), 'ci': [np.float64(-10.3), np.float64(0.7)], 'games': 238, 'act': np.float64(19.878), 'exp': np.float64(20.752)}
+pts|rain|dome_team_away {'eff': np.float64(-13.7), 'ci': [np.float64(-23.7), np.float64(-4.8)], 'games': 83, 'act': np.float64(18.964), 'exp': np.float64(21.963)}
+pts|rain|outdoor_team_away {'eff': np.float64(-11.4), 'ci': [np.float64(-16.8), np.float64(-5.4)], 'games': 146, 'act': np.float64(18.842), 'exp': np.float64(21.267)}
+pts|bad|dome_team_away {'eff': np.float64(-8.9), 'ci': [np.float64(-17.5), np.float64(-0.5)], 'games': 124, 'act': np.float64(20.137), 'exp': np.float64(22.112)}
+pts|bad|outdoor_team_away {'eff': np.float64(-9.3), 'ci': [np.float64(-13.7), np.float64(-4.7)], 'games': 252, 'act': np.float64(19.063), 'exp': np.float64(21.011)}
+pts|wind15any|dome_team_away {'eff': np.float64(-6.4), 'ci': [np.float64(-18.6), np.float64(6.5)], 'games': 51, 'act': np.float64(20.902), 'exp': np.float64(22.32)}
+pts|wind15any|outdoor_team_away {'eff': np.float64(-8.4), 'ci': [np.float64(-15.4), np.float64(-1.9)], 'games': 126, 'act': np.float64(18.921), 'exp': np.float64(20.664)}
+pts|cold|dome_team_away {'eff': np.float64(-10.5), 'ci': [np.float64(-19.6), np.float64(0.2)], 'games': 63, 'act': np.float64(19.476), 'exp': np.float64(21.752)}
+pts|cold|outdoor_team_away {'eff': np.float64(-1.5), 'ci': [np.float64(-8.8), np.float64(6.5)], 'games': 175, 'act': np.float64(20.023), 'exp': np.float64(20.322)}
+pts|snow|dome_team_away {'eff': np.float64(0.3), 'ci': [np.float64(-17.1), np.float64(20.6)], 'games': 15, 'act': np.float64(19.467), 'exp': np.float64(19.404)}
+pts|snow|outdoor_team_away {'eff': np.float64(9.1), 'ci': [np.float64(-8.5), np.float64(31.1)], 'games': 25, 'act': np.float64(23.0), 'exp': np.float64(21.086)}
+pts|rain_or_wind10|dome_team_away {'eff': np.float64(-12.4), 'ci': [np.float64(-16.7), np.float64(-8.3)], 'games': 334, 'act': np.float64(19.617), 'exp': np.float64(22.39)}
+pts|rain_or_wind10|outdoor_team_away {'eff': np.float64(-6.9), 'ci': [np.float64(-9.9), np.float64(-3.6)], 'games': 622, 'act': np.float64(19.796), 'exp': np.float64(21.26)}
+
+== team_total_under
+normal|all {'n': 3730, 'under%': 48.6, 'ci': (np.float64(47.0), np.float64(50.2))}
+normal|fav {'n': 1863, 'under%': 49.2, 'ci': (np.float64(46.9), np.float64(51.4))}
+normal|dog {'n': 1863, 'under%': 48.0, 'ci': (np.float64(45.8), np.float64(50.3))}
+rain|all {'n': 458, 'under%': 58.3, 'ci': (np.float64(53.7), np.float64(62.7))}
+rain|fav {'n': 229, 'under%': 56.8, 'ci': (np.float64(50.3), np.float64(63.0))}
+rain|dog {'n': 229, 'under%': 59.8, 'ci': (np.float64(53.4), np.float64(66.0))}
+rain_wind10|all {'n': 192, 'under%': 63.0, 'ci': (np.float64(56.0), np.float64(69.5))}
+rain_wind10|fav {'n': 96, 'under%': 61.5, 'ci': (np.float64(51.5), np.float64(70.6))}
+rain_wind10|dog {'n': 96, 'under%': 64.6, 'ci': (np.float64(54.6), np.float64(73.4))}
+wind15any|all {'n': 354, 'under%': 52.8, 'ci': (np.float64(47.6), np.float64(58.0))}
+wind15any|fav {'n': 177, 'under%': 53.1, 'ci': (np.float64(45.8), np.float64(60.3))}
+wind15any|dog {'n': 177, 'under%': 52.5, 'ci': (np.float64(45.2), np.float64(59.8))}
+bad|all {'n': 752, 'under%': 54.9, 'ci': (np.float64(51.3), np.float64(58.4))}
+bad|fav {'n': 376, 'under%': 53.7, 'ci': (np.float64(48.7), np.float64(58.7))}
+bad|dog {'n': 376, 'under%': 56.1, 'ci': (np.float64(51.1), np.float64(61.0))}
+snow|all {'n': 80, 'under%': 46.2, 'ci': (np.float64(35.7), np.float64(57.1))}
+snow|fav {'n': 39, 'under%': 35.9, 'ci': (np.float64(22.7), np.float64(51.6))}
+snow|dog {'n': 39, 'under%': 56.4, 'ci': (np.float64(41.0), np.float64(70.7))}
+cold|all {'n': 476, 'under%': 51.1, 'ci': (np.float64(46.6), np.float64(55.5))}
+cold|fav {'n': 238, 'under%': 47.1, 'ci': (np.float64(40.8), np.float64(53.4))}
+cold|dog {'n': 238, 'under%': 55.0, 'ci': (np.float64(48.7), np.float64(61.2))}
+
+== ats
+normal|all {'n': 1809, 'dog_cover%': 52.5, 'ci': (np.float64(50.2), np.float64(54.8)), 'home_cover%': np.float64(46.9), 'dog_ml_win%': np.float64(34.3), 'dog_ml_implied%': np.float64(33.4), 'n_ml': 1851, 'abs_margin/abs_spread': np.float64(2.188), 'ot%': np.float64(5.2), 'era_dog_cover': {'09-15': np.float64(50.7), '16-20': np.float64(56.0), '21-26': np.float64(51.7)}}
+normal|spread>=7 {'n': 537, 'dog_cover%': 54.0, 'ci': (np.float64(49.8), np.float64(58.2)), 'home_cover%': np.float64(47.5), 'dog_ml_win%': np.float64(18.3), 'dog_ml_implied%': np.float64(20.7), 'n_ml': 546, 'abs_margin/abs_spread': np.float64(1.343), 'ot%': np.float64(3.7), 'era_dog_cover': {'09-15': np.float64(53.3), '16-20': np.float64(56.5), '21-26': np.float64(52.7)}}
+normal|spread<=3 {'n': 658, 'dog_cover%': 52.0, 'ci': (np.float64(48.2), np.float64(55.8)), 'home_cover%': np.float64(46.0), 'dog_ml_win%': np.float64(46.6), 'dog_ml_implied%': np.float64(43.7), 'n_ml': 687, 'abs_margin/abs_spread': np.float64(5.155), 'ot%': np.float64(5.0), 'era_dog_cover': {'09-15': np.float64(51.0), '16-20': np.float64(53.9), '21-26': np.float64(51.6)}}
+light_rain|all {'n': 269, 'dog_cover%': 54.3, 'ci': (np.float64(48.3), np.float64(60.1)), 'home_cover%': np.float64(49.1), 'dog_ml_win%': np.float64(30.9), 'dog_ml_implied%': np.float64(33.2), 'n_ml': 278, 'abs_margin/abs_spread': np.float64(2.095), 'ot%': np.float64(5.6), 'era_dog_cover': {'09-15': np.float64(56.6), '16-20': np.float64(50.0), '21-26': np.float64(55.1)}}
+light_rain|spread>=7 {'n': 72, 'dog_cover%': 50.0, 'ci': (np.float64(38.7), np.float64(61.3)), 'home_cover%': np.float64(47.2), 'dog_ml_win%': np.float64(18.2), 'dog_ml_implied%': np.float64(20.8), 'n_ml': 77, 'abs_margin/abs_spread': np.float64(1.399), 'ot%': np.float64(6.9), 'era_dog_cover': {'09-15': np.float64(56.2), '16-20': np.float64(23.5), '21-26': np.float64(60.9)}}
+light_rain|spread<=3 {'n': 88, 'dog_cover%': 56.8, 'ci': (np.float64(46.4), np.float64(66.7)), 'home_cover%': np.float64(53.4), 'dog_ml_win%': np.float64(42.9), 'dog_ml_implied%': np.float64(43.7), 'n_ml': 91, 'abs_margin/abs_spread': np.float64(4.653), 'ot%': np.float64(4.5), 'era_dog_cover': {'09-15': np.float64(53.1), '16-20': np.float64(55.2), '21-26': np.float64(63.0)}}
+rain|all {'n': 224, 'dog_cover%': 46.4, 'ci': (np.float64(40.0), np.float64(53.0)), 'home_cover%': np.float64(50.9), 'dog_ml_win%': np.float64(29.8), 'dog_ml_implied%': np.float64(33.7), 'n_ml': 228, 'abs_margin/abs_spread': np.float64(2.355), 'ot%': np.float64(6.7), 'era_dog_cover': {'09-15': np.float64(40.7), '16-20': np.float64(43.5), '21-26': np.float64(54.3)}}
+rain|spread>=7 {'n': 65, 'dog_cover%': 46.2, 'ci': (np.float64(34.6), np.float64(58.1)), 'home_cover%': np.float64(53.8), 'dog_ml_win%': np.float64(18.8), 'dog_ml_implied%': np.float64(21.0), 'n_ml': 64, 'abs_margin/abs_spread': np.float64(1.545), 'ot%': np.float64(7.7), 'era_dog_cover': {'09-15': np.float64(39.1), '16-20': np.float64(38.1), '21-26': np.float64(61.9)}}
+rain|spread<=3 {'n': 85, 'dog_cover%': 47.1, 'ci': (np.float64(36.8), np.float64(57.6)), 'home_cover%': np.float64(51.8), 'dog_ml_win%': np.float64(43.3), 'dog_ml_implied%': np.float64(43.1), 'n_ml': 90, 'abs_margin/abs_spread': np.float64(4.683), 'ot%': np.float64(5.9), 'era_dog_cover': {'09-15': np.float64(53.3), '16-20': np.float64(34.8), '21-26': np.float64(50.0)}}
+heavy_rain|all {'n': 107, 'dog_cover%': 43.0, 'ci': (np.float64(34.0), np.float64(52.5)), 'home_cover%': np.float64(50.5), 'dog_ml_win%': np.float64(29.6), 'dog_ml_implied%': np.float64(33.7), 'n_ml': 108, 'abs_margin/abs_spread': np.float64(2.312), 'ot%': np.float64(5.6), 'era_dog_cover': {'09-15': np.float64(38.9), '16-20': np.float64(45.5), '21-26': np.float64(44.7)}}
+heavy_rain|spread>=7 {'n': 31, 'dog_cover%': 45.2, 'ci': (np.float64(29.2), np.float64(62.2)), 'home_cover%': np.float64(61.3), 'dog_ml_win%': np.float64(16.7), 'dog_ml_implied%': np.float64(19.9), 'n_ml': 30, 'abs_margin/abs_spread': np.float64(1.544), 'ot%': np.float64(9.7), 'era_dog_cover': {'09-15': np.float64(44.4), '16-20': np.float64(38.5), '21-26': np.float64(55.6)}}
+heavy_rain|spread<=3 {'n': 42, 'dog_cover%': 42.9, 'ci': (np.float64(29.1), np.float64(57.8)), 'home_cover%': np.float64(54.8), 'dog_ml_win%': np.float64(40.9), 'dog_ml_implied%': np.float64(43.1), 'n_ml': 44, 'abs_margin/abs_spread': np.float64(4.343), 'ot%': np.float64(4.8), 'era_dog_cover': {'09-15': np.float64(46.7), '16-20': np.float64(30.0), '21-26': np.float64(47.1)}}
+rain_wind10|all {'n': 93, 'dog_cover%': 50.5, 'ci': (np.float64(40.6), np.float64(60.5)), 'home_cover%': np.float64(53.8), 'dog_ml_win%': np.float64(29.2), 'dog_ml_implied%': np.float64(33.6), 'n_ml': 96, 'abs_margin/abs_spread': np.float64(2.232), 'ot%': np.float64(8.6), 'era_dog_cover': {'09-15': np.float64(48.5), '16-20': np.float64(58.6), '21-26': np.float64(45.2)}}
+rain_wind10|spread>=7 {'n': 28, 'dog_cover%': 53.6, 'ci': (np.float64(35.8), np.float64(70.5)), 'home_cover%': np.float64(53.6), 'dog_ml_win%': np.float64(17.9), 'dog_ml_implied%': np.float64(21.1), 'n_ml': 28, 'abs_margin/abs_spread': np.float64(1.579), 'ot%': np.float64(7.1), 'era_dog_cover': {'09-15': np.float64(40.0), '16-20': np.float64(57.1), '21-26': np.float64(75.0)}}
+rain_wind10|spread<=3 {'n': 36, 'dog_cover%': 50.0, 'ci': (np.float64(34.5), np.float64(65.5)), 'home_cover%': np.float64(47.2), 'dog_ml_win%': np.float64(46.2), 'dog_ml_implied%': np.float64(42.8), 'n_ml': 39, 'abs_margin/abs_spread': np.float64(4.112), 'ot%': np.float64(8.3), 'era_dog_cover': {'09-15': np.float64(83.3), '16-20': np.float64(50.0), '21-26': np.float64(27.8)}}
+wind15any|all {'n': 171, 'dog_cover%': 53.2, 'ci': (np.float64(45.7), np.float64(60.5)), 'home_cover%': np.float64(52.6), 'dog_ml_win%': np.float64(34.5), 'dog_ml_implied%': np.float64(33.9), 'n_ml': 177, 'abs_margin/abs_spread': np.float64(2.31), 'ot%': np.float64(6.4), 'era_dog_cover': {'09-15': np.float64(63.0), '16-20': np.float64(53.8), '21-26': np.float64(45.0)}}
+wind15any|spread>=7 {'n': 47, 'dog_cover%': 48.9, 'ci': (np.float64(35.3), np.float64(62.8)), 'home_cover%': np.float64(68.1), 'dog_ml_win%': np.float64(20.8), 'dog_ml_implied%': np.float64(21.5), 'n_ml': 48, 'abs_margin/abs_spread': np.float64(1.399), 'ot%': np.float64(6.4), 'era_dog_cover': {'09-15': np.float64(69.2), '16-20': np.float64(54.5), '21-26': np.float64(16.7)}}
+wind15any|spread<=3 {'n': 64, 'dog_cover%': 54.7, 'ci': (np.float64(42.6), np.float64(66.3)), 'home_cover%': np.float64(43.8), 'dog_ml_win%': np.float64(47.8), 'dog_ml_implied%': np.float64(43.5), 'n_ml': 69, 'abs_margin/abs_spread': np.float64(5.554), 'ot%': np.float64(6.2), 'era_dog_cover': {'09-15': np.float64(71.4), '16-20': np.float64(44.4), '21-26': np.float64(48.0)}}
+wind20|all {'n': 20, 'dog_cover%': 65.0, 'ci': (np.float64(43.3), np.float64(81.9)), 'home_cover%': np.float64(25.0), 'dog_ml_win%': np.float64(50.0), 'dog_ml_implied%': np.float64(32.7), 'n_ml': 20, 'abs_margin/abs_spread': np.float64(2.341), 'ot%': np.float64(0.0), 'era_dog_cover': {'09-15': np.float64(60.0), '16-20': np.float64(71.4), '21-26': np.float64(62.5)}}
+bad|all {'n': 366, 'dog_cover%': 48.6, 'ci': (np.float64(43.6), np.float64(53.7)), 'home_cover%': np.float64(51.6), 'dog_ml_win%': np.float64(32.0), 'dog_ml_implied%': np.float64(33.7), 'n_ml': 375, 'abs_margin/abs_spread': np.float64(2.337), 'ot%': np.float64(6.0), 'era_dog_cover': {'09-15': np.float64(47.5), '16-20': np.float64(47.0), '21-26': np.float64(51.2)}}
+bad|spread>=7 {'n': 106, 'dog_cover%': 46.2, 'ci': (np.float64(37.0), np.float64(55.7)), 'home_cover%': np.float64(60.4), 'dog_ml_win%': np.float64(19.8), 'dog_ml_implied%': np.float64(21.2), 'n_ml': 106, 'abs_margin/abs_spread': np.float64(1.481), 'ot%': np.float64(6.6), 'era_dog_cover': {'09-15': np.float64(48.6), '16-20': np.float64(44.7), '21-26': np.float64(45.5)}}
+bad|spread<=3 {'n': 136, 'dog_cover%': 50.7, 'ci': (np.float64(42.4), np.float64(59.0)), 'home_cover%': np.float64(48.5), 'dog_ml_win%': np.float64(45.5), 'dog_ml_implied%': np.float64(43.5), 'n_ml': 145, 'abs_margin/abs_spread': np.float64(5.16), 'ot%': np.float64(5.9), 'era_dog_cover': {'09-15': np.float64(59.2), '16-20': np.float64(39.5), '21-26': np.float64(51.0)}}
+snow|all {'n': 39, 'dog_cover%': 41.0, 'ci': (np.float64(27.1), np.float64(56.6)), 'home_cover%': np.float64(43.6), 'dog_ml_win%': np.float64(25.6), 'dog_ml_implied%': np.float64(31.8), 'n_ml': 39, 'abs_margin/abs_spread': np.float64(2.321), 'ot%': np.float64(10.3), 'era_dog_cover': {'09-15': np.float64(33.3), '16-20': np.float64(7.7), '21-26': np.float64(78.6)}}
+cold|all {'n': 234, 'dog_cover%': 48.7, 'ci': (np.float64(42.4), np.float64(55.1)), 'home_cover%': np.float64(54.7), 'dog_ml_win%': np.float64(32.4), 'dog_ml_implied%': np.float64(30.9), 'n_ml': 238, 'abs_margin/abs_spread': np.float64(1.952), 'ot%': np.float64(3.4), 'era_dog_cover': {'09-15': np.float64(50.0), '16-20': np.float64(54.5), '21-26': np.float64(43.2)}}
+cold|spread>=7 {'n': 95, 'dog_cover%': 41.1, 'ci': (np.float64(31.7), np.float64(51.1)), 'home_cover%': np.float64(61.1), 'dog_ml_win%': np.float64(17.5), 'dog_ml_implied%': np.float64(20.0), 'n_ml': 97, 'abs_margin/abs_spread': np.float64(1.588), 'ot%': np.float64(2.1), 'era_dog_cover': {'09-15': np.float64(50.0), '16-20': np.float64(44.4), '21-26': np.float64(28.6)}}
+cold|spread<=3 {'n': 74, 'dog_cover%': 58.1, 'ci': (np.float64(46.7), np.float64(68.7)), 'home_cover%': np.float64(47.3), 'dog_ml_win%': np.float64(52.0), 'dog_ml_implied%': np.float64(43.2), 'n_ml': 75, 'abs_margin/abs_spread': np.float64(3.765), 'ot%': np.float64(5.4), 'era_dog_cover': {'09-15': np.float64(54.8), '16-20': np.float64(64.7), '21-26': np.float64(57.7)}}
+frigid|all {'n': 57, 'dog_cover%': 45.6, 'ci': (np.float64(33.4), np.float64(58.4)), 'home_cover%': np.float64(54.4), 'dog_ml_win%': np.float64(24.1), 'dog_ml_implied%': np.float64(31.0), 'n_ml': 58, 'abs_margin/abs_spread': np.float64(1.621), 'ot%': np.float64(7.0), 'era_dog_cover': {'09-15': np.float64(55.6), '16-20': np.float64(56.2), '21-26': np.float64(30.4)}}
+frigid|spread>=7 {'n': 22, 'dog_cover%': 45.5, 'ci': (np.float64(26.9), np.float64(65.3)), 'home_cover%': np.float64(50.0), 'dog_ml_win%': np.float64(22.7), 'dog_ml_implied%': np.float64(20.4), 'n_ml': 22, 'abs_margin/abs_spread': np.float64(1.306), 'ot%': np.float64(4.5), 'era_dog_cover': {'09-15': np.float64(75.0), '16-20': np.float64(33.3), '21-26': np.float64(25.0)}}
+frigid|spread<=3 {'n': 16, 'dog_cover%': 37.5, 'ci': (np.float64(18.5), np.float64(61.4)), 'home_cover%': np.float64(50.0), 'dog_ml_win%': np.float64(29.4), 'dog_ml_implied%': np.float64(42.1), 'n_ml': 17, 'abs_margin/abs_spread': np.float64(3.299), 'ot%': np.float64(6.2), 'era_dog_cover': {'09-15': np.float64(20.0), '16-20': np.float64(100.0), '21-26': np.float64(33.3)}}
+
+== first_score
+normal {'n': 1865, 'first_FG%': 39.1, 'ci': (np.float64(36.9), np.float64(41.3)), 'first_TD%': np.float64(60.0), 'ot%': np.float64(5.4), 'tie%': np.float64(0.21), 'total_line': np.float64(44.7)}
+rain {'n': 229, 'first_FG%': 34.9, 'ci': (np.float64(29.1), np.float64(41.3)), 'first_TD%': np.float64(64.6), 'ot%': np.float64(7.0), 'tie%': np.float64(0.87), 'total_line': np.float64(43.3)}
+rain_wind10 {'n': 96, 'first_FG%': 40.6, 'ci': (np.float64(31.3), np.float64(50.6)), 'first_TD%': np.float64(59.4), 'ot%': np.float64(9.4), 'tie%': np.float64(1.04), 'total_line': np.float64(42.5)}
+wind15any {'n': 177, 'first_FG%': 38.4, 'ci': (np.float64(31.6), np.float64(45.8)), 'first_TD%': np.float64(61.0), 'ot%': np.float64(6.2), 'tie%': np.float64(0.56), 'total_line': np.float64(42.7)}
+bad {'n': 376, 'first_FG%': 36.7, 'ci': (np.float64(32.0), np.float64(41.7)), 'first_TD%': np.float64(62.8), 'ot%': np.float64(6.1), 'tie%': np.float64(0.53), 'total_line': np.float64(43.1)}
+snow {'n': 40, 'first_FG%': 20.0, 'ci': (np.float64(10.5), np.float64(34.8)), 'first_TD%': np.float64(80.0), 'ot%': np.float64(10.0), 'tie%': np.float64(2.5), 'total_line': np.float64(42.8)}
+cold {'n': 238, 'first_FG%': 34.5, 'ci': (np.float64(28.7), np.float64(40.7)), 'first_TD%': np.float64(65.1), 'ot%': np.float64(3.4), 'tie%': np.float64(0.84), 'total_line': np.float64(43.9)}
