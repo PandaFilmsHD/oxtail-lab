@@ -1407,7 +1407,7 @@ def main():
         yq = {(x.get("ticker")): x for x in KBUY if x.get("type") == "prop" and x.get("side") == "Yes"}
         pick_ = {}
         for x in KBUY:
-            if x.get("type") != "prop" or x.get("side") != "No" or x.get("market") not in ("Rec yds", "Catches", "Pass yds") or x.get("team") not in WXT:
+            if x.get("type") != "prop" or x.get("side") != "No" or x.get("market") not in ("Rec yds", "Catches", "Pass yds", "Pass TDs", "Rush yds") or x.get("team") not in WXT:
                 continue
             y_ = yq.get(x.get("ticker"))
             if not y_ or not y_.get("bid") or y_["cost"] / 100 - y_["bid"] > 0.08:
