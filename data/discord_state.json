@@ -802,6 +802,11 @@
    "at": "2026-12-04T06:34:41.803543+00:00",
    "n": 1,
    "sha256": "86bfa7d9df46c86969b99aab3f544354a3431a583c73bf56c1ee44bb989b472b"
+  },
+  {
+   "at": "2026-12-04T09:11:19.921502+00:00",
+   "n": 1,
+   "sha256": "ea5efd5271103637b5c280276dc5dfbd82cf5b4c3cb20012f61eebd66defbbc2"
   }
  ],
  "kal_best": [
@@ -4342,6 +4347,11 @@
    "at": "2026-12-04T06:34:42.110318+00:00",
    "ch": "RECEIPTS",
    "id": "1578298483797008528"
+  },
+  {
+   "at": "2026-12-04T09:11:21.136132+00:00",
+   "ch": "RECEIPTS",
+   "id": "1578337905653583976"
   }
  ],
  "parlay_days": {
@@ -6090,7 +6100,7 @@
   "2026-12-01": 0,
   "2026-12-02": 0
  },
- "receipt_at": "2026-12-04T06:34:41.803543+00:00",
+ "receipt_at": "2026-12-04T09:11:19.921502+00:00",
  "receipted": [
   "Anthony Gould|Rec yds",
   "Anthony Richardson|Rush yds",
@@ -6841,6 +6851,7 @@
   "Rhamondre Stevenson|Carries",
   "Rome Odunze|Catches",
   "Rome Odunze|Rec yds",
+  "Samaje Perine|Carries",
   "Shedeur Sanders|Carries",
   "Stephen Carlson|Catches",
   "Tai Felton|Catches",
