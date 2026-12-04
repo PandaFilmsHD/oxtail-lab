@@ -782,6 +782,11 @@
    "at": "2026-12-03T23:31:41.387864+00:00",
    "n": 3,
    "sha256": "e372954d6677310211663cce2c51a3fe8fa02d6b7e24360ae20fa363595f8c25"
+  },
+  {
+   "at": "2026-12-04T01:11:03.572911+00:00",
+   "n": 1,
+   "sha256": "8a3bc26587b0033bee5cf88f8f75882780cdb3a778293166ea82c7bf43f98df4"
   }
  ],
  "kal_best": [
@@ -4216,6 +4221,11 @@
    "at": "2026-12-04T00:00:14.115925+00:00",
    "ch": "BEST",
    "id": "1578199213580353568"
+  },
+  {
+   "at": "2026-12-04T01:11:03.956320+00:00",
+   "ch": "RECEIPTS",
+   "id": "1578217038034378824"
   }
  ],
  "parlay_days": {
@@ -5960,7 +5970,7 @@
   "2026-12-01": 0,
   "2026-12-02": 0
  },
- "receipt_at": "2026-12-03T23:31:41.387864+00:00",
+ "receipt_at": "2026-12-04T01:11:03.572911+00:00",
  "receipted": [
   "Anthony Gould|Rec yds",
   "Anthony Richardson|Rush yds",
@@ -6594,6 +6604,7 @@
   "KA|KXNFLTOTAL-26DEC06JACCHI-49|No",
   "KA|KXNFLTOTAL-26DEC06JACCHI-50|No",
   "KA|KXNFLTOTAL-26DEC06JACCHI-51|No",
+  "KA|KXNFLTOTAL-26DEC06JACCHI-56|No",
   "KA|KXNFLTOTAL-26DEC06JACCHI-59|No",
   "KA|KXNFLTOTAL-26DEC06LACTB-40|No",
   "KA|KXNFLTOTAL-26DEC06MIADEN-31|No",
