@@ -832,6 +832,11 @@
    "at": "2026-12-04T20:31:48.801136+00:00",
    "n": 1,
    "sha256": "3d7ba82478a6630c131416001f181f338db2910068340c42400a6e3b6bec3e68"
+  },
+  {
+   "at": "2026-12-04T21:56:48.811689+00:00",
+   "n": 3,
+   "sha256": "29f50d839475c77c844a25f741d9bc58422e97a468aa0ae4c8cfd62f22b9aeb6"
   }
  ],
  "kal_best": [
@@ -4407,6 +4412,11 @@
    "at": "2026-12-04T20:31:49.089585+00:00",
    "ch": "RECEIPTS",
    "id": "1578509151011864659"
+  },
+  {
+   "at": "2026-12-04T21:56:49.301360+00:00",
+   "ch": "RECEIPTS",
+   "id": "1578530542536888451"
   }
  ],
  "parlay_days": {
@@ -6156,9 +6166,10 @@
   "2026-12-02": 0,
   "2026-12-03": 1
  },
- "receipt_at": "2026-12-04T20:31:48.801136+00:00",
+ "receipt_at": "2026-12-04T21:56:48.811689+00:00",
  "receipted": [
   "Aaron Jones|Carries",
+  "Ameer Abdullah|Anytime TD",
   "Anthony Gould|Rec yds",
   "Anthony Richardson|Rush yds",
   "Blake Corum|Catches",
@@ -6178,6 +6189,7 @@
   "Carnell Tate|Rec yds",
   "Chris Godwin|Catches",
   "Chris Godwin|Rec yds",
+  "Chris Rodriguez Jr.|Anytime TD",
   "Christian McCaffrey|Rec yds",
   "Chuba Hubbard|Carries",
   "Dalton Kincaid|Catches",
@@ -6189,6 +6201,7 @@
   "Derrick Henry|Carries",
   "Deshaun Watson|Pass TDs",
   "Deshaun Watson|Pass yds",
+  "Devin Singletary|Anytime TD",
   "Drake London|Catches",
   "Dylan Sampson|Anytime TD",
   "Dylan Sampson|Catches",
