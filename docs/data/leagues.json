@@ -5,16 +5,9 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 13,
-   "at": "2026-12-04T20:29:24Z",
-   "champ_pct": 21.5,
+   "at": "2026-12-04T20:57:54Z",
+   "champ_pct": 21.6,
    "todo": [
-    {
-     "urgent": true,
-     "icon": "\ud83d\udce3",
-     "title": "Status change: KC Concepcion",
-     "detail": "QUESTIONABLE \u2192 ACTIVE. Recheck your lineup.",
-     "tab": "home"
-    },
     {
      "urgent": false,
      "icon": "\ud83d\udd12",
@@ -44,7 +37,7 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-04T20:29:43Z",
+   "at": "2026-12-04T20:58:20Z",
    "champ_pct": 19.2,
    "todo": [
     {
@@ -68,7 +61,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-04T20:29:52Z",
+   "at": "2026-12-04T20:58:31Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -89,7 +82,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at WR: Rashee Rice or Ladd McConkey",
-     "detail": "Rashee Rice 11.2 vs Ladd McConkey 10.2. Keeping Rashee Rice gives you a 64% chance to win vs 63% with Ladd McConkey.",
+     "detail": "Rashee Rice 11.2 vs Ladd McConkey 10.2. Keeping Rashee Rice gives you a 57% chance to win vs 56% with Ladd McConkey.",
      "tab": "home"
     }
    ]
@@ -99,8 +92,8 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-04T20:29:34Z",
-   "champ_pct": 22.3,
+   "at": "2026-12-04T20:58:06Z",
+   "champ_pct": 22.4,
    "todo": [
     {
      "urgent": false,
@@ -113,7 +106,7 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Seahawks D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +2.4 pts a week in your lineup the rest of the way, title odds +2.5%.",
+     "detail": "Real upgrade: about +2.4 pts a week in your lineup the rest of the way, title odds +2.6%.",
      "tab": "waivers"
     },
     {
