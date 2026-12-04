@@ -5,8 +5,8 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 13,
-   "at": "2026-12-04T15:46:33Z",
-   "champ_pct": 22.1,
+   "at": "2026-12-04T16:43:50Z",
+   "champ_pct": 22.0,
    "todo": [
     {
      "urgent": false,
@@ -20,7 +20,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at D: 49ers D/ST or Steelers D/ST",
-     "detail": "49ers D/ST 7.0 vs Steelers D/ST 6.5. Keeping 49ers D/ST gives you a 75% chance to win vs 75% with Steelers D/ST.",
+     "detail": "49ers D/ST 7.0 vs Steelers D/ST 6.5. Keeping 49ers D/ST gives you a 75% chance to win vs 74% with Steelers D/ST.",
      "tab": "home"
     }
    ]
@@ -30,7 +30,7 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-04T16:15:55Z",
+   "at": "2026-12-04T16:44:07Z",
    "champ_pct": 19.1,
    "todo": [
     {
@@ -54,7 +54,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-04T15:47:10Z",
+   "at": "2026-12-04T16:44:16Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -75,7 +75,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at WR: Rashee Rice or Ladd McConkey",
-     "detail": "Rashee Rice 11.2 vs Ladd McConkey 10.2. Keeping Rashee Rice gives you a 61% chance to win vs 60% with Ladd McConkey.",
+     "detail": "Rashee Rice 11.2 vs Ladd McConkey 10.2. Keeping Rashee Rice gives you a 62% chance to win vs 60% with Ladd McConkey.",
      "tab": "home"
     }
    ]
@@ -85,7 +85,7 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-04T16:15:44Z",
+   "at": "2026-12-04T16:43:59Z",
    "champ_pct": 22.9,
    "todo": [
     {
@@ -99,7 +99,7 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Seahawks D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +2.4 pts a week in your lineup the rest of the way, title odds +2.7%.",
+     "detail": "Real upgrade: about +2.4 pts a week in your lineup the rest of the way, title odds +2.8%.",
      "tab": "waivers"
     },
     {
