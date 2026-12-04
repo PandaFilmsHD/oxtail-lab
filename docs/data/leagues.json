@@ -5,9 +5,16 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 13,
-   "at": "2026-12-04T03:20:00Z",
+   "at": "2026-12-04T03:30:45Z",
    "champ_pct": 22.2,
    "todo": [
+    {
+     "urgent": false,
+     "icon": "\ud83d\udd12",
+     "title": "Set your lineup by Sun 10:00 AM PT",
+     "detail": "49ers D/ST, Cade Otton, Chimere Dike, D'Andre Swift, Jahmyr Gibbs, Rome Odunze play first. Players lock when their game starts.",
+     "tab": "home"
+    },
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
@@ -15,6 +22,13 @@
      "detail": "Keep Steelers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
      "pos": "D"
+    },
+    {
+     "urgent": false,
+     "icon": "\ud83e\ude79",
+     "title": "Chimere Dike might not play (56%)",
+     "detail": "If he's ruled out, start Konata Mumpfield (8.4).",
+     "tab": "home"
     },
     {
      "urgent": false,
@@ -30,7 +44,7 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-04T03:20:20Z",
+   "at": "2026-12-04T03:31:07Z",
    "champ_pct": 19.1,
    "todo": [
     {
@@ -43,8 +57,8 @@
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
-     "title": "Toss-up at FLEX: Emmett Johnson or Emeka Egbuka",
-     "detail": "Emmett Johnson 11.6 vs Emeka Egbuka 11.2. Matchups: Emmett Johnson vs #6, Emeka Egbuka vs #24 (32 = easiest).",
+     "title": "Toss-up at FLEX: Emeka Egbuka or Emmett Johnson",
+     "detail": "Emeka Egbuka 11.2 vs Emmett Johnson 11.0. Keeping Emeka Egbuka gives you a 67% chance to win vs 66% with Emmett Johnson.",
      "tab": "home"
     }
    ]
@@ -54,7 +68,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-04T03:20:30Z",
+   "at": "2026-12-04T03:31:16Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -78,8 +92,8 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-04T03:20:10Z",
-   "champ_pct": 22.5,
+   "at": "2026-12-04T03:30:56Z",
+   "champ_pct": 22.3,
    "todo": [
     {
      "urgent": false,
