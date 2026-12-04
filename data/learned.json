@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04T06:06:26+00:00",
+ "at": "2026-12-04T06:34:41+00:00",
  "buckets": {
   "GL|tot": {
    "evidence": 0.032,
@@ -479,13 +479,13 @@
    "u": -1.0
   },
   "LV|pass_yds|Yes|25-50c": {
-   "evidence": 0.153,
-   "hit_pct": 50.0,
-   "k": 0.991,
-   "n": 6,
-   "price_pct": 34.5,
-   "said_pct": 51.0,
-   "u": 1.47
+   "evidence": 0.187,
+   "hit_pct": 57.1,
+   "k": 1.061,
+   "n": 7,
+   "price_pct": 34.3,
+   "said_pct": 51.5,
+   "u": 3.33
   },
   "LV|pass_yds|Yes|<25c": {
    "evidence": 0.298,
@@ -524,13 +524,13 @@
    "u": 5.9
   },
   "LV|rec_yds|Yes|25-50c": {
-   "evidence": 0.188,
-   "hit_pct": 37.5,
-   "k": 0.875,
-   "n": 8,
-   "price_pct": 32.1,
-   "said_pct": 48.0,
-   "u": 0.49
+   "evidence": 0.209,
+   "hit_pct": 33.3,
+   "k": 0.783,
+   "n": 9,
+   "price_pct": 33.9,
+   "said_pct": 50.1,
+   "u": -0.51
   },
   "LV|rec_yds|Yes|50-75c": {
    "evidence": 0.016,
@@ -551,13 +551,13 @@
    "u": -4.0
   },
   "LV|rec|No|25-50c": {
-   "evidence": 0.216,
-   "hit_pct": 62.5,
-   "k": 1.034,
-   "n": 8,
+   "evidence": 0.223,
+   "hit_pct": 66.7,
+   "k": 1.097,
+   "n": 9,
    "price_pct": 41.4,
-   "said_pct": 59.6,
-   "u": 4.32
+   "said_pct": 59.0,
+   "u": 5.59
   },
   "LV|rec|No|50-75c": {
    "evidence": 0.075,
@@ -578,13 +578,13 @@
    "u": 1.14
   },
   "LV|rec|Yes|25-50c": {
-   "evidence": 0.104,
-   "hit_pct": 60.0,
-   "k": 1.059,
-   "n": 5,
-   "price_pct": 37.0,
-   "said_pct": 51.7,
-   "u": 2.72
+   "evidence": 0.138,
+   "hit_pct": 42.9,
+   "k": 0.933,
+   "n": 7,
+   "price_pct": 35.4,
+   "said_pct": 49.9,
+   "u": 0.72
   },
   "LV|rec|Yes|50-75c": {
    "evidence": 0.089,
@@ -605,13 +605,13 @@
    "u": -1.0
   },
   "LV|rush_yds|No|25-50c": {
-   "evidence": 0.282,
-   "hit_pct": 41.7,
-   "k": 0.806,
-   "n": 12,
-   "price_pct": 36.3,
-   "said_pct": 53.7,
-   "u": 1.53
+   "evidence": 0.303,
+   "hit_pct": 38.5,
+   "k": 0.726,
+   "n": 13,
+   "price_pct": 36.8,
+   "said_pct": 54.4,
+   "u": 0.53
   },
   "LV|rush_yds|No|50-75c": {
    "evidence": 0.094,
@@ -623,22 +623,22 @@
    "u": -0.33
   },
   "LV|rush_yds|No|<25c": {
-   "evidence": 0.241,
-   "hit_pct": 14.3,
-   "k": 0.682,
-   "n": 7,
-   "price_pct": 19.7,
-   "said_pct": 36.6,
-   "u": -3.0
+   "evidence": 0.269,
+   "hit_pct": 12.5,
+   "k": 0.617,
+   "n": 8,
+   "price_pct": 19.8,
+   "said_pct": 36.8,
+   "u": -4.0
   },
   "LV|rush_yds|Yes|25-50c": {
-   "evidence": 0.237,
-   "hit_pct": 36.4,
-   "k": 0.757,
-   "n": 11,
-   "price_pct": 36.8,
-   "said_pct": 53.0,
-   "u": -1.18
+   "evidence": 0.256,
+   "hit_pct": 33.3,
+   "k": 0.699,
+   "n": 12,
+   "price_pct": 36.2,
+   "said_pct": 52.4,
+   "u": -2.18
   },
   "LV|rush_yds|Yes|50-75c": {
    "evidence": 0.041,
