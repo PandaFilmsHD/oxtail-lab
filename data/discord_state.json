@@ -1434,6 +1434,12 @@
  ],
  "learn_week": "2026-W49",
  "live_done": {
+  "KXNFLGAME-26DEC03KCLAR-KC|Yes": {
+   "actual": "17.0-10.0",
+   "kind": "game",
+   "u": 1.174,
+   "win": true
+  },
   "KXNFLGAME-26NOV23CINWAS-WAS|Yes": {
    "actual": "20.0-22.0",
    "kind": "game",
@@ -2394,6 +2400,12 @@
    "u": -1,
    "win": false
   },
+  "KXNFLSPREAD-26DEC03KCLAR-LAR3|No": {
+   "actual": "17.0-10.0",
+   "kind": "game",
+   "u": 0.923,
+   "win": true
+  },
   "KXNFLSPREAD-26NOV22MINSF-SF8|Yes": {
    "actual": "10.0-35.0",
    "kind": "game",
@@ -2500,6 +2512,12 @@
    "actual": "38.0-20.0",
    "kind": "game",
    "u": 1.778,
+   "win": true
+  },
+  "KXNFLTOTAL-26DEC03KCLAR-36|No": {
+   "actual": "17.0-10.0",
+   "kind": "game",
+   "u": 1.381,
    "win": true
   },
   "KXNFLTOTAL-26NOV22MINSF-55|No": {
@@ -2613,8 +2631,8 @@
  },
  "live_rec": {
   "l": 125,
-  "u": 10.795,
-  "w": 71
+  "u": 14.273,
+  "w": 74
  },
  "msgs": [
   {
@@ -4236,6 +4254,11 @@
    "at": "2026-12-04T02:14:32.758305+00:00",
    "ch": "RECEIPTS",
    "id": "1578233013584535712"
+  },
+  {
+   "at": "2026-12-04T05:03:24.207718+00:00",
+   "ch": "RESULTS",
+   "id": "1578275507961593987"
   }
  ],
  "parlay_days": {
