@@ -31,6 +31,22 @@
    "day": "2026-12-04",
    "order_id": "01a2423e-b2d8-75d8-8688-7648d49ecd0f",
    "at": "2026-12-04T18:08:54+00:00"
+  },
+  {
+   "ticker": "KXNFLTOTAL-26DEC06JACCHI-47",
+   "side": "No",
+   "label": "JAX @ CHI under 46.5",
+   "game": "CHI-JAX",
+   "player": null,
+   "kick": "2026-12-06T18:00:00+00:00",
+   "count": 43,
+   "price": 57,
+   "p": 64.3,
+   "risk": 24.51,
+   "quote": "live",
+   "day": "2026-12-04",
+   "order_id": "01a2435e-47f0-76dc-b6db-8fd37c1e891a",
+   "at": "2026-12-04T23:23:01+00:00"
   }
  ],
  "week": "2026-W49",
