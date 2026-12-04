@@ -5,7 +5,7 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 13,
-   "at": "2026-12-04T09:37:20Z",
+   "at": "2026-12-04T10:36:07Z",
    "champ_pct": 22.0,
    "todo": [
     {
@@ -30,7 +30,7 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-04T09:37:41Z",
+   "at": "2026-12-04T10:36:29Z",
    "champ_pct": 19.1,
    "todo": [
     {
@@ -54,7 +54,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-04T09:37:49Z",
+   "at": "2026-12-04T10:36:39Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -85,14 +85,14 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-04T09:37:32Z",
+   "at": "2026-12-04T10:36:17Z",
    "champ_pct": 22.9,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83e\ude79",
      "title": "DeVonta Smith might not play (69%)",
-     "detail": "If he's ruled out, start Luther Burden III (13.6).",
+     "detail": "If he's ruled out, start Luther Burden III (13.5).",
      "tab": "home"
     },
     {
@@ -113,7 +113,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Jaylen Warren or Luther Burden III",
-     "detail": "Jaylen Warren 13.9 vs Luther Burden III 13.6. ",
+     "detail": "Jaylen Warren 13.9 vs Luther Burden III 13.5. ",
      "tab": "home"
     }
    ]
