@@ -5,7 +5,7 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 13,
-   "at": "2026-12-04T17:37:16Z",
+   "at": "2026-12-04T18:06:09Z",
    "champ_pct": 21.2,
    "todo": [
     {
@@ -15,13 +15,6 @@
      "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
      "pos": "D"
-    },
-    {
-     "urgent": false,
-     "icon": "\ud83e\udd14",
-     "title": "Toss-up at D: 49ers D/ST or Steelers D/ST",
-     "detail": "49ers D/ST 7.0 vs Steelers D/ST 6.6. ",
-     "tab": "home"
     }
    ]
   },
@@ -30,8 +23,8 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-04T17:37:38Z",
-   "champ_pct": 19.0,
+   "at": "2026-12-04T18:06:36Z",
+   "champ_pct": 19.1,
    "todo": [
     {
      "urgent": false,
@@ -44,7 +37,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Rashee Rice or Emmett Johnson",
-     "detail": "Rashee Rice 11.2 vs Emmett Johnson 11.0. Keeping Rashee Rice gives you a 68% chance to win vs 67% with Emmett Johnson.",
+     "detail": "Rashee Rice 11.2 vs Emmett Johnson 11.0. Keeping Rashee Rice gives you a 69% chance to win vs 68% with Emmett Johnson.",
      "tab": "home"
     }
    ]
@@ -54,9 +47,16 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-04T17:37:47Z",
+   "at": "2026-12-04T18:06:48Z",
    "champ_pct": 0.0,
    "todo": [
+    {
+     "urgent": true,
+     "icon": "\ud83d\udce3",
+     "title": "Status change: Darren Waller",
+     "detail": "QUESTIONABLE \u2192 ACTIVE. Recheck your lineup.",
+     "tab": "home"
+    },
     {
      "urgent": false,
      "icon": "\ud83e\ude79",
@@ -66,16 +66,16 @@
     },
     {
      "urgent": false,
-     "icon": "\ud83e\ude79",
-     "title": "Darren Waller might not play (69%)",
-     "detail": "If he's ruled out, Kyle Pitts Sr. is the best pickup.",
-     "tab": "home"
+     "icon": "\ud83d\udce5",
+     "title": "Claim Caleb Douglas, drop DeMario Douglas",
+     "detail": "Breakout radar gives him 65% to become a weekly starter. Cheap lottery ticket for DeMario Douglas.",
+     "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at WR: Rashee Rice or Ladd McConkey",
-     "detail": "Rashee Rice 11.2 vs Ladd McConkey 10.2. Keeping Rashee Rice gives you a 62% chance to win vs 60% with Ladd McConkey.",
+     "detail": "Rashee Rice 11.2 vs Ladd McConkey 10.2. Keeping Rashee Rice gives you a 64% chance to win vs 63% with Ladd McConkey.",
      "tab": "home"
     }
    ]
@@ -85,8 +85,8 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-04T17:37:27Z",
-   "champ_pct": 23.0,
+   "at": "2026-12-04T18:06:23Z",
+   "champ_pct": 22.9,
    "todo": [
     {
      "urgent": false,
@@ -99,7 +99,7 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Bills D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +1.7 pts a week in your lineup the rest of the way, title odds +2.7%.",
+     "detail": "Real upgrade: about +1.7 pts a week in your lineup the rest of the way, title odds +2.8%.",
      "tab": "waivers"
     },
     {
