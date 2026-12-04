@@ -6604,5 +6604,31 @@
    23.8
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLTOTAL-26DEC03KCLAR-36",
+  "side": "No",
+  "label": "KC @ LA under 35.5",
+  "stat": "total",
+  "strike": 35.5,
+  "cost": 40,
+  "fee": 2.0,
+  "p": 50.0,
+  "edge": 10.0,
+  "ev": 19.1,
+  "at": "2026-12-04T02:34:54+00:00",
+  "date": "2026-12-03",
+  "q": 2,
+  "clock": "1:19",
+  "score": "KC 6, LA 7",
+  "game": "KC @ LAR",
+  "home": "LA",
+  "away": "KC",
+  "week": 13,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": null,
+  "team": null,
+  "posted": true,
+  "msg": "1578238140710395957"
  }
 ]
