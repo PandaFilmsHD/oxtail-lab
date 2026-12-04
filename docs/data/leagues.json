@@ -5,9 +5,23 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 13,
-   "at": "2026-12-04T20:00:47Z",
-   "champ_pct": 21.2,
+   "at": "2026-12-04T20:29:24Z",
+   "champ_pct": 21.5,
    "todo": [
+    {
+     "urgent": true,
+     "icon": "\ud83d\udce3",
+     "title": "Status change: KC Concepcion",
+     "detail": "QUESTIONABLE \u2192 ACTIVE. Recheck your lineup.",
+     "tab": "home"
+    },
+    {
+     "urgent": false,
+     "icon": "\ud83d\udd12",
+     "title": "Set your lineup by Sun 10:00 AM PT",
+     "detail": "49ers D/ST, Cade Otton, D'Andre Swift, Jahmyr Gibbs, KC Concepcion, Rome Odunze play first. Players lock when their game starts.",
+     "tab": "home"
+    },
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
@@ -19,8 +33,8 @@
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
-     "title": "Toss-up at D: 49ers D/ST or Steelers D/ST",
-     "detail": "49ers D/ST 7.0 vs Steelers D/ST 6.5. Keeping 49ers D/ST gives you a 72% chance to win vs 72% with Steelers D/ST.",
+     "title": "Toss-up at WR: KC Concepcion or Konata Mumpfield",
+     "detail": "KC Concepcion 9.1 vs Konata Mumpfield 8.8. KC Concepcion is safer (floor 7.8 vs 2.5).",
      "tab": "home"
     }
    ]
@@ -30,8 +44,8 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-04T20:01:12Z",
-   "champ_pct": 19.1,
+   "at": "2026-12-04T20:29:43Z",
+   "champ_pct": 19.2,
    "todo": [
     {
      "urgent": false,
@@ -54,7 +68,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-04T20:01:23Z",
+   "at": "2026-12-04T20:29:52Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -85,8 +99,8 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-04T20:00:59Z",
-   "champ_pct": 22.2,
+   "at": "2026-12-04T20:29:34Z",
+   "champ_pct": 22.3,
    "todo": [
     {
      "urgent": false,
@@ -99,13 +113,13 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Seahawks D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +2.4 pts a week in your lineup the rest of the way, title odds +2.7%.",
+     "detail": "Real upgrade: about +2.4 pts a week in your lineup the rest of the way, title odds +2.5%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83c\udfc6",
-     "title": "Playoff stash: add Emmett Johnson, drop Jordyn Tyson",
+     "title": "Playoff stash: add Emmett Johnson, drop KC Concepcion",
      "detail": "+8.2 lineup pts over weeks 15, 16, 17 (NE, SF, @LAC). Grab him before someone else does.",
      "tab": "waivers"
     },
