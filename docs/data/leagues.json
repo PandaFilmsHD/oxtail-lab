@@ -5,7 +5,7 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 13,
-   "at": "2026-12-04T07:58:49Z",
+   "at": "2026-12-04T08:40:26Z",
    "champ_pct": 22.0,
    "todo": [
     {
@@ -30,8 +30,8 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-04T08:27:09Z",
-   "champ_pct": 19.0,
+   "at": "2026-12-04T08:40:50Z",
+   "champ_pct": 19.1,
    "todo": [
     {
      "urgent": false,
@@ -54,7 +54,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-04T07:59:21Z",
+   "at": "2026-12-04T08:41:00Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -70,6 +70,13 @@
      "title": "Darren Waller might not play (69%)",
      "detail": "If he's ruled out, Kyle Pitts Sr. is the best pickup.",
      "tab": "home"
+    },
+    {
+     "urgent": false,
+     "icon": "\ud83e\udd14",
+     "title": "Toss-up at WR: Rashee Rice or Ladd McConkey",
+     "detail": "Rashee Rice 11.2 vs Ladd McConkey 10.1. Keeping Rashee Rice gives you a 61% chance to win vs 60% with Ladd McConkey.",
+     "tab": "home"
     }
    ]
   },
@@ -78,7 +85,7 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-04T07:59:00Z",
+   "at": "2026-12-04T08:40:38Z",
    "champ_pct": 22.9,
    "todo": [
     {
