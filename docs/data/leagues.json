@@ -5,7 +5,7 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 13,
-   "at": "2026-12-04T17:12:02Z",
+   "at": "2026-12-04T17:37:16Z",
    "champ_pct": 21.2,
    "todo": [
     {
@@ -20,7 +20,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at D: 49ers D/ST or Steelers D/ST",
-     "detail": "49ers D/ST 7.0 vs Steelers D/ST 6.5. Keeping 49ers D/ST gives you a 75% chance to win vs 74% with Steelers D/ST.",
+     "detail": "49ers D/ST 7.0 vs Steelers D/ST 6.6. ",
      "tab": "home"
     }
    ]
@@ -30,8 +30,8 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-04T17:12:25Z",
-   "champ_pct": 19.1,
+   "at": "2026-12-04T17:37:38Z",
+   "champ_pct": 19.0,
    "todo": [
     {
      "urgent": false,
@@ -44,7 +44,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Rashee Rice or Emmett Johnson",
-     "detail": "Rashee Rice 11.2 vs Emmett Johnson 11.0. Keeping Rashee Rice gives you a 69% chance to win vs 68% with Emmett Johnson.",
+     "detail": "Rashee Rice 11.2 vs Emmett Johnson 11.0. Keeping Rashee Rice gives you a 68% chance to win vs 67% with Emmett Johnson.",
      "tab": "home"
     }
    ]
@@ -54,7 +54,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-04T17:12:36Z",
+   "at": "2026-12-04T17:37:47Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -85,7 +85,7 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-04T17:12:13Z",
+   "at": "2026-12-04T17:37:27Z",
    "champ_pct": 23.0,
    "todo": [
     {
@@ -98,8 +98,8 @@
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
-     "title": "Claim Seahawks D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +2.4 pts a week in your lineup the rest of the way, title odds +2.8%.",
+     "title": "Claim Bills D/ST, drop Eagles D/ST",
+     "detail": "Real upgrade: about +1.7 pts a week in your lineup the rest of the way, title odds +2.7%.",
      "tab": "waivers"
     },
     {

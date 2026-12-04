@@ -817,6 +817,11 @@
    "at": "2026-12-04T16:17:46.767790+00:00",
    "n": 1,
    "sha256": "a05f69017ed1db0c3b01f723dfb18ac59700d04bd1f78a0ca628eea36a31e3a5"
+  },
+  {
+   "at": "2026-12-04T17:39:45.914274+00:00",
+   "n": 4,
+   "sha256": "ffcff481e5787ce3b5f0a7cdb9490ec11ea5df4bf3e78d9b1b5c7ef2ea4eaaca"
   }
  ],
  "kal_best": [
@@ -4377,6 +4382,11 @@
    "at": "2026-12-04T16:17:47.970714+00:00",
    "ch": "RESULTS",
    "id": "1578445225460768819"
+  },
+  {
+   "at": "2026-12-04T17:39:46.218615+00:00",
+   "ch": "RECEIPTS",
+   "id": "1578465853723250812"
   }
  ],
  "parlay_days": {
@@ -6126,8 +6136,9 @@
   "2026-12-02": 0,
   "2026-12-03": 1
  },
- "receipt_at": "2026-12-04T16:17:46.767790+00:00",
+ "receipt_at": "2026-12-04T17:39:45.914274+00:00",
  "receipted": [
+  "Aaron Jones|Carries",
   "Anthony Gould|Rec yds",
   "Anthony Richardson|Rush yds",
   "Blake Corum|Catches",
@@ -6143,6 +6154,8 @@
   "Caleb Williams|Pass yds",
   "Calvin Ridley|Catches",
   "Cam Skattebo|Carries",
+  "Carnell Tate|Catches",
+  "Carnell Tate|Rec yds",
   "Chris Godwin|Catches",
   "Chris Godwin|Rec yds",
   "Christian McCaffrey|Rec yds",
@@ -6163,6 +6176,7 @@
   "Garrett Wilson|Rec yds",
   "Geno Smith|Pass TDs",
   "Germie Bernard|Catches",
+  "Gunnar Helm|Rec yds",
   "G|BUF|tot|Under",
   "G|CHI|tot|Under",
   "G|CIN|tot|Under",
