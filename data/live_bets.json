@@ -6630,5 +6630,40 @@
   "team": null,
   "posted": true,
   "msg": "1578238140710395957"
+ },
+ {
+  "ticker": "KXNFLRSHYDS-26DEC03KCLAR-LARBCORUM24-70",
+  "side": "No",
+  "label": "Blake Corum under 70 rush yds",
+  "stat": "rush_yds",
+  "strike": 69.5,
+  "cost": 43,
+  "fee": 2.0,
+  "p": 63.5,
+  "edge": 20.5,
+  "ev": 41.0,
+  "at": "2026-12-04T02:45:04+00:00",
+  "date": "2026-12-03",
+  "q": 2,
+  "clock": "0:00",
+  "score": "KC 9, LA 7",
+  "game": "KC @ LAR",
+  "home": "LA",
+  "away": "KC",
+  "week": 13,
+  "how": "\ud83e\uddee Halftime re-sim: the rest of the game from KC 9, LA 7 (model trained on 10 seasons of play-by-play)",
+  "player": "Blake Corum",
+  "team": "LA",
+  "had": 32.0,
+  "proj_full": 79.5,
+  "proj_left": 37.5,
+  "line": 70,
+  "need": 37.5,
+  "range": [
+   13.3,
+   28.2,
+   48.2
+  ],
+  "posted": false
  }
 ]
