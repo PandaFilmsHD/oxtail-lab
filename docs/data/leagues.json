@@ -5,7 +5,7 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 13,
-   "at": "2026-12-04T02:22:46Z",
+   "at": "2026-12-04T02:33:26Z",
    "champ_pct": 22.2,
    "todo": [
     {
@@ -30,8 +30,8 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-04T02:23:09Z",
-   "champ_pct": 19.2,
+   "at": "2026-12-04T02:33:49Z",
+   "champ_pct": 19.1,
    "todo": [
     {
      "urgent": false,
@@ -44,7 +44,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Emeka Egbuka or Emmett Johnson",
-     "detail": "Emeka Egbuka 11.2 vs Emmett Johnson 11.1. Keeping Emeka Egbuka gives you a 67% chance to win vs 66% with Emmett Johnson.",
+     "detail": "Emeka Egbuka 11.2 vs Emmett Johnson 11.0. Keeping Emeka Egbuka gives you a 67% chance to win vs 66% with Emmett Johnson.",
      "tab": "home"
     }
    ]
@@ -54,7 +54,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-04T02:23:19Z",
+   "at": "2026-12-04T02:34:00Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -78,21 +78,21 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-04T02:22:56Z",
+   "at": "2026-12-04T02:33:37Z",
    "champ_pct": 22.5,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83e\ude79",
      "title": "DeVonta Smith might not play (56%)",
-     "detail": "If he's ruled out, start Luther Burden III (13.6).",
+     "detail": "If he's ruled out, start Luther Burden III (13.5).",
      "tab": "home"
     },
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Bills D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +1.7 pts a week in your lineup the rest of the way, title odds +2.1%.",
+     "detail": "Real upgrade: about +1.7 pts a week in your lineup the rest of the way, title odds +2.2%.",
      "tab": "waivers"
     },
     {
@@ -106,7 +106,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Jaylen Warren or Luther Burden III",
-     "detail": "Jaylen Warren 13.9 vs Luther Burden III 13.6. ",
+     "detail": "Jaylen Warren 13.9 vs Luther Burden III 13.5. ",
      "tab": "home"
     }
    ]
