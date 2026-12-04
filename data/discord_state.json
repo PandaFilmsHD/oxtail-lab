@@ -1583,6 +1583,12 @@
    "u": -1,
    "win": false
   },
+  "KXNFLPASSYDS-26DEC03KCLAR-KCPMAHOMES15-275|Yes": {
+   "actual": 315,
+   "kind": "player",
+   "u": 1.857,
+   "win": true
+  },
   "KXNFLPASSYDS-26NOV22MINSF-MINKCOUSINS8-250|No": {
    "actual": 235,
    "kind": "player",
@@ -1726,6 +1732,24 @@
    "kind": "player",
    "u": 1.778,
    "win": true
+  },
+  "KXNFLREC-26DEC03KCLAR-KCEJOHNSON10-5|Yes": {
+   "actual": 3,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLREC-26DEC03KCLAR-KCTKELCE87-4|No": {
+   "actual": 3,
+   "kind": "player",
+   "u": 1.273,
+   "win": true
+  },
+  "KXNFLREC-26DEC03KCLAR-LARXSMITH19-1|Yes": {
+   "actual": 0,
+   "kind": "player",
+   "u": -1,
+   "win": false
   },
   "KXNFLREC-26NOV22MINSF-MINJJEFFERSON18-7|No": {
    "actual": 7,
@@ -1885,6 +1909,12 @@
   },
   "KXNFLREC-26NOV30CARTB-CARJMETCHIE13-2|Yes": {
    "actual": 1,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLRECYDS-26DEC03KCLAR-LARXSMITH19-5|Yes": {
+   "actual": 0,
    "kind": "player",
    "u": -1,
    "win": false
@@ -2122,6 +2152,24 @@
    "kind": "player",
    "u": 2.704,
    "win": true
+  },
+  "KXNFLRSHYDS-26DEC03KCLAR-KCEJOHNSON10-30|Yes": {
+   "actual": -2,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLRSHYDS-26DEC03KCLAR-KCKWALKER9-35|No": {
+   "actual": 60,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLRSHYDS-26DEC03KCLAR-LARBCORUM24-70|No": {
+   "actual": 107,
+   "kind": "player",
+   "u": -1,
+   "win": false
   },
   "KXNFLRSHYDS-26NOV22MINSF-MINAJONES33-30|No": {
    "actual": 30,
@@ -2635,9 +2683,9 @@
   }
  },
  "live_rec": {
-  "l": 125,
-  "u": 14.273,
-  "w": 74
+  "l": 131,
+  "u": 11.403,
+  "w": 76
  },
  "msgs": [
   {
@@ -4269,6 +4317,21 @@
    "at": "2026-12-04T05:14:01.369668+00:00",
    "ch": "RECEIPTS",
    "id": "1578278180215595020"
+  },
+  {
+   "at": "2026-12-04T06:06:26.954789+00:00",
+   "ch": "RESULTS",
+   "id": "1578291374422229064"
+  },
+  {
+   "at": "2026-12-04T06:06:28.084663+00:00",
+   "ch": "RESULTS",
+   "id": "1578291378750890046"
+  },
+  {
+   "at": "2026-12-04T06:06:29.106291+00:00",
+   "ch": "RESULTS",
+   "id": "1578291382517244005"
   }
  ],
  "parlay_days": {
@@ -5826,11 +5889,15 @@
    "week": "12"
   },
   "Kyren Williams|Carries": {
+   "actual": 4,
    "at": "2026-12-04T00:00:13.883378+00:00",
    "ch": "best",
+   "graded_at": "2026-12-04T06:06:26.802609+00:00",
    "kick": "2026-12-04T01:15:00Z",
    "price": -125,
+   "result": "loss",
    "text": "Kyren Williams Over 9.5 carries",
+   "u": -0.5,
    "units": 0.5,
    "week": "13"
   },
@@ -6789,9 +6856,9 @@
   "Zonovan Knight|Catches"
  ],
  "record": {
-  "l": 17,
+  "l": 18,
   "p": 0,
-  "u": 2.323,
+  "u": 1.823,
   "w": 20
  },
  "record_by": {
@@ -6823,6 +6890,7 @@
   "2026-11-29T18:00:00Z": "2026-11-29T22:11:22.933330+00:00",
   "2026-11-29T21:05:00Z": "2026-11-30T04:05:54.163054+00:00",
   "2026-11-29T21:25:00Z": "2026-11-30T04:05:54.163054+00:00",
-  "2026-11-30T01:20:00Z": "2026-11-30T06:09:06.178824+00:00"
+  "2026-11-30T01:20:00Z": "2026-11-30T06:09:06.178824+00:00",
+  "2026-12-04T01:15:00Z": "2026-12-04T06:06:26.802609+00:00"
  }
 }
