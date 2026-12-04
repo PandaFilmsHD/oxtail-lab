@@ -5,9 +5,16 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 13,
-   "at": "2026-12-04T01:40:43Z",
+   "at": "2026-12-04T01:51:25Z",
    "champ_pct": 22.2,
    "todo": [
+    {
+     "urgent": false,
+     "icon": "\ud83d\udd12",
+     "title": "Set your lineup by Sun 10:00 AM PT",
+     "detail": "49ers D/ST, Cade Otton, Chimere Dike, D'Andre Swift, Jahmyr Gibbs, Rome Odunze play first. Players lock when their game starts.",
+     "tab": "home"
+    },
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
@@ -15,6 +22,13 @@
      "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
      "pos": "D"
+    },
+    {
+     "urgent": false,
+     "icon": "\ud83e\ude79",
+     "title": "Chimere Dike might not play (56%)",
+     "detail": "If he's ruled out, start Konata Mumpfield (8.4).",
+     "tab": "home"
     },
     {
      "urgent": false,
@@ -30,7 +44,7 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-04T01:41:06Z",
+   "at": "2026-12-04T01:51:46Z",
    "champ_pct": 19.1,
    "todo": [
     {
@@ -43,8 +57,8 @@
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
-     "title": "Toss-up at FLEX: Rashee Rice or Emmett Johnson",
-     "detail": "Rashee Rice 11.0 vs Emmett Johnson 11.0. Keeping Rashee Rice gives you a 67% chance to win vs 66% with Emmett Johnson.",
+     "title": "Toss-up at FLEX: Emeka Egbuka or Emmett Johnson",
+     "detail": "Emeka Egbuka 11.2 vs Emmett Johnson 11.1. Keeping Emeka Egbuka gives you a 67% chance to win vs 66% with Emmett Johnson.",
      "tab": "home"
     }
    ]
@@ -54,7 +68,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-04T01:41:16Z",
+   "at": "2026-12-04T01:51:55Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -78,8 +92,8 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-04T01:40:55Z",
-   "champ_pct": 22.4,
+   "at": "2026-12-04T01:51:35Z",
+   "champ_pct": 22.6,
    "todo": [
     {
      "urgent": false,
@@ -92,7 +106,7 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Bills D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +1.7 pts a week in your lineup the rest of the way, title odds +2.2%.",
+     "detail": "Real upgrade: about +1.7 pts a week in your lineup the rest of the way, title odds +2.1%.",
      "tab": "waivers"
     },
     {
@@ -106,7 +120,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Jaylen Warren or Luther Burden III",
-     "detail": "Jaylen Warren 14.0 vs Luther Burden III 13.6. ",
+     "detail": "Jaylen Warren 13.9 vs Luther Burden III 13.6. ",
      "tab": "home"
     }
    ]
