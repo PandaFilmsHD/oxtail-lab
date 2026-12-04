@@ -5,8 +5,8 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 13,
-   "at": "2026-12-04T19:32:21Z",
-   "champ_pct": 21.3,
+   "at": "2026-12-04T20:00:47Z",
+   "champ_pct": 21.2,
    "todo": [
     {
      "urgent": false,
@@ -30,8 +30,8 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-04T19:32:42Z",
-   "champ_pct": 19.2,
+   "at": "2026-12-04T20:01:12Z",
+   "champ_pct": 19.1,
    "todo": [
     {
      "urgent": false,
@@ -44,7 +44,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Rashee Rice or Emmett Johnson",
-     "detail": "Rashee Rice 11.2 vs Emmett Johnson 11.0. Keeping Rashee Rice gives you a 68% chance to win vs 67% with Emmett Johnson.",
+     "detail": "Rashee Rice 11.2 vs Emmett Johnson 11.0. Keeping Rashee Rice gives you a 64% chance to win vs 63% with Emmett Johnson.",
      "tab": "home"
     }
    ]
@@ -54,7 +54,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-04T19:32:52Z",
+   "at": "2026-12-04T20:01:23Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -75,7 +75,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at WR: Rashee Rice or Ladd McConkey",
-     "detail": "Rashee Rice 11.2 vs Ladd McConkey 10.2. Keeping Rashee Rice gives you a 64% chance to win vs 62% with Ladd McConkey.",
+     "detail": "Rashee Rice 11.2 vs Ladd McConkey 10.2. Keeping Rashee Rice gives you a 64% chance to win vs 63% with Ladd McConkey.",
      "tab": "home"
     }
    ]
@@ -85,8 +85,8 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-04T19:32:32Z",
-   "champ_pct": 22.4,
+   "at": "2026-12-04T20:00:59Z",
+   "champ_pct": 22.2,
    "todo": [
     {
      "urgent": false,
@@ -99,7 +99,7 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Seahawks D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +2.4 pts a week in your lineup the rest of the way, title odds +3.0%.",
+     "detail": "Real upgrade: about +2.4 pts a week in your lineup the rest of the way, title odds +2.7%.",
      "tab": "waivers"
     },
     {
