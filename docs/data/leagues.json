@@ -20,7 +20,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at D: 49ers D/ST or Steelers D/ST",
-     "detail": "49ers D/ST 7.0 vs Steelers D/ST 6.5. ",
+     "detail": "49ers D/ST 7.0 vs Steelers D/ST 6.5. Keeping 49ers D/ST gives you a 75% chance to win vs 75% with Steelers D/ST.",
      "tab": "home"
     }
    ]
@@ -44,7 +44,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Rashee Rice or Emmett Johnson",
-     "detail": "Rashee Rice 11.2 vs Emmett Johnson 11.0. Keeping Rashee Rice gives you a 68% chance to win vs 67% with Emmett Johnson.",
+     "detail": "Rashee Rice 11.2 vs Emmett Johnson 11.0. Keeping Rashee Rice gives you a 68% chance to win vs 68% with Emmett Johnson.",
      "tab": "home"
     }
    ]
@@ -98,8 +98,8 @@
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
-     "title": "Claim Bills D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +1.7 pts a week in your lineup the rest of the way, title odds +2.7%.",
+     "title": "Claim Seahawks D/ST, drop Eagles D/ST",
+     "detail": "Real upgrade: about +2.4 pts a week in your lineup the rest of the way, title odds +2.8%.",
      "tab": "waivers"
     },
     {
