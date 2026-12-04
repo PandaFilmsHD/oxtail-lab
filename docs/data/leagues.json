@@ -11,8 +11,8 @@
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
-     "title": "Two healthy D/STs: drop 49ers D/ST",
-     "detail": "Keep Steelers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "title": "Two healthy D/STs: drop Steelers D/ST",
+     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
      "pos": "D"
     },
@@ -20,7 +20,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at D: 49ers D/ST or Steelers D/ST",
-     "detail": "49ers D/ST 7.0 vs Steelers D/ST 6.5. ",
+     "detail": "49ers D/ST 7.0 vs Steelers D/ST 6.5. Keeping 49ers D/ST gives you a 75% chance to win vs 75% with Steelers D/ST.",
      "tab": "home"
     }
    ]
@@ -44,7 +44,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Rashee Rice or Emmett Johnson",
-     "detail": "Rashee Rice 11.2 vs Emmett Johnson 11.0. Keeping Rashee Rice gives you a 67% chance to win vs 66% with Emmett Johnson.",
+     "detail": "Rashee Rice 11.2 vs Emmett Johnson 11.0. Keeping Rashee Rice gives you a 68% chance to win vs 67% with Emmett Johnson.",
      "tab": "home"
     }
    ]
@@ -61,13 +61,13 @@
      "urgent": false,
      "icon": "\ud83e\ude79",
      "title": "Carnell Tate might not play (69%)",
-     "detail": "If he's ruled out, start Ladd McConkey (9.8).",
+     "detail": "If he's ruled out, start Ladd McConkey (10.1).",
      "tab": "home"
     },
     {
      "urgent": false,
      "icon": "\ud83e\ude79",
-     "title": "Darren Waller might not play (56%)",
+     "title": "Darren Waller might not play (69%)",
      "detail": "If he's ruled out, Kyle Pitts Sr. is the best pickup.",
      "tab": "home"
     }
@@ -84,7 +84,7 @@
     {
      "urgent": false,
      "icon": "\ud83e\ude79",
-     "title": "DeVonta Smith might not play (56%)",
+     "title": "DeVonta Smith might not play (69%)",
      "detail": "If he's ruled out, start Luther Burden III (13.6).",
      "tab": "home"
     },
@@ -92,7 +92,7 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Bills D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +1.7 pts a week in your lineup the rest of the way, title odds +2.2%.",
+     "detail": "Real upgrade: about +1.7 pts a week in your lineup the rest of the way, title odds +2.6%.",
      "tab": "waivers"
     },
     {
