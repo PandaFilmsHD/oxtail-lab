@@ -385,8 +385,8 @@ def pos_card(PW, WX, A, pos):
         sub = f"That's why we lean unders on QBs in the rain. ({yd[2]} rain games since 2009)"
     else:
         rc = fp.get("RB carries")
-        l1, l2 = "Bell-cow backs get", f"{abs(rc[1]):.0f}% more carries in rain."
-        sub = f"Teams run more when it's wet. ({rc[2]} rain games since 2009)"
+        l1, l2 = "Rain barely changes carries.", "Role does."
+        sub = f"League avg in rain is only {sgn(rc[1])}% carries. Our model goes by each back's current role."
     header(c, cfg["kicker"], l1, l2, sub)
 
     # legend
@@ -394,7 +394,7 @@ def pos_card(PW, WX, A, pos):
     if pos == "QB":
         items = [("fewer yards (good for unders)", GREEN), ("more yards", RED)]
     else:
-        items = [("more carries (runs the clock)", GREEN), ("fewer carries", RED)]
+        items = [("more carries in bad weather", GREEN), ("fewer carries", RED)]
     items.append((f"under {MIN_BAD} bad-weather games, league avg shown", FAINT))
     lx = M
     for txt, col in items:
@@ -410,10 +410,10 @@ def pos_card(PW, WX, A, pos):
     yh = 360
     c.t(M, yh + 50, "PLAYER", 12, FAINT, "bold")
     c.t(xN, yh + 28, "NORMAL", 14, TXT, "black", ha="center")
-    c.t(xN, yh + 50, "dry or indoor", 11, DIM, ha="center")
+    c.t(xN, yh + 50, "career, dry", 11, DIM, ha="center")
     c.box(xB0, yh, xB1 - xB0, 66, fc=RAIN_BAND, r=12)
     c.t(xB, yh + 28, "BAD WEATHER", 14, BLUE, "black", ha="center")
-    c.t(xB, yh + 50, "rain or 15+ wind", 11, DIM, ha="center")
+    c.t(xB, yh + 50, "career, rain/wind", 11, DIM, ha="center")
     c.t(xC, yh + 28, "CHANGE", 14, TXT, "black", ha="right")
     c.t(xC, yh + 50, "bad vs normal", 11, DIM, ha="right")
     c.box(xM0, yh, xM1 - xM0, 66, fc=GREEN + "30", r=12)
