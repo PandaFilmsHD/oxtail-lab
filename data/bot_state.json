@@ -53,6 +53,24 @@
    "order_id": "01a243af-afc8-7541-98ba-cffa6ca29c23",
    "at": "2026-12-05T00:51:55+00:00",
    "done": true
+  },
+  {
+   "ticker": "KXNFLTOTAL-26DEC06HOUPIT-40",
+   "side": "No",
+   "label": "HOU @ PIT under 39.5",
+   "game": "HOU-PIT",
+   "player": null,
+   "kick": "2026-12-07T01:20:00+00:00",
+   "count": 41,
+   "price": 58,
+   "p": 70.1,
+   "risk": 23.78,
+   "quote": "live",
+   "day": "2026-12-04",
+   "fee_c": 70.0,
+   "taker": true,
+   "order_id": "01a243d0-e3c8-7156-aea7-96885bd3a6f7",
+   "at": "2026-12-05T01:28:12+00:00"
   }
  ],
  "week": "2026-W49",
