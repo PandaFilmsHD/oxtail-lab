@@ -1,22 +1,6 @@
 {
  "orders": [
   {
-   "ticker": "KXNFLTOTAL-26DEC06WASTEN-47",
-   "side": "No",
-   "label": "WAS @ TEN under 46.5",
-   "game": "TEN-WAS",
-   "player": null,
-   "kick": "2026-12-06T18:00:00+00:00",
-   "count": 40,
-   "price": 61,
-   "p": 70.1,
-   "risk": 24.4,
-   "quote": "live",
-   "day": "2026-12-04",
-   "order_id": "01a2423e-b2d8-7504-bb59-0c488546957b",
-   "at": "2026-12-04T18:08:54+00:00"
-  },
-  {
    "ticker": "KXNFLTOTAL-26DEC06CINCLE-46",
    "side": "No",
    "label": "CIN @ CLE under 45.5",
@@ -47,6 +31,24 @@
    "day": "2026-12-04",
    "order_id": "01a2435e-47f0-76dc-b6db-8fd37c1e891a",
    "at": "2026-12-04T23:23:01+00:00"
+  },
+  {
+   "ticker": "KXNFLTOTAL-26DEC06WASTEN-47",
+   "side": "No",
+   "label": "WAS @ TEN under 46.5",
+   "game": "TEN-WAS",
+   "player": null,
+   "kick": "2026-12-06T18:00:00+00:00",
+   "count": 40,
+   "price": 62,
+   "p": 68.7,
+   "risk": 24.8,
+   "quote": "live",
+   "day": "2026-12-04",
+   "fee_c": 66.0,
+   "taker": true,
+   "order_id": "01a243a6-5158-70fa-86b9-37c98391a65d",
+   "at": "2026-12-05T00:41:43+00:00"
   }
  ],
  "week": "2026-W49",
