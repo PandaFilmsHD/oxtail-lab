@@ -852,6 +852,11 @@
    "at": "2026-12-05T20:15:21.138947+00:00",
    "n": 2,
    "sha256": "4aa4bf90099d02784698b62554152ae1e7149fe8dd9df36c1d9eb6f0ebaf12ba"
+  },
+  {
+   "at": "2026-12-05T21:40:14.924593+00:00",
+   "n": 4,
+   "sha256": "36d8322c9bead73f1e7e5504224208999230f58921ccaf5d0d41b2a508138701"
   }
  ],
  "kal_best": [
@@ -4447,6 +4452,11 @@
    "at": "2026-12-05T20:15:21.490045+00:00",
    "ch": "RECEIPTS",
    "id": "1578867396423450625"
+  },
+  {
+   "at": "2026-12-05T21:40:15.498132+00:00",
+   "ch": "RECEIPTS",
+   "id": "1578888762270687232"
   }
  ],
  "parlay_days": {
@@ -6197,7 +6207,7 @@
   "2026-12-03": 1,
   "2026-12-04": 0
  },
- "receipt_at": "2026-12-05T20:15:21.138947+00:00",
+ "receipt_at": "2026-12-05T21:40:14.924593+00:00",
  "receipted": [
   "Aaron Jones|Carries",
   "Ameer Abdullah|Anytime TD",
@@ -6279,6 +6289,7 @@
   "Joe Milton|Pass yds",
   "Joe Milton|Rush yds",
   "Jonah Coleman|Carries",
+  "Jonah Coleman|Rush yds",
   "Jonathan Taylor|Carries",
   "Jordan Mason|Carries",
   "Jordan Watkins|Catches",
@@ -6443,6 +6454,8 @@
   "KA|KXNFLREC-26NOV30CARTB-TBCOTTON88-4|Yes",
   "KA|KXNFLREC-26NOV30CARTB-TBCOTTON88-5|Yes",
   "KA|KXNFLRECYDS-26DEC06CINCLE-CINJCHASE1-110|Yes",
+  "KA|KXNFLRECYDS-26DEC06DETATL-ATLDLONDON5-110|Yes",
+  "KA|KXNFLRECYDS-26DEC06DETATL-ATLDLONDON5-120|Yes",
   "KA|KXNFLRECYDS-26DEC06SFNYG-NYGDMOONEY17-15|No",
   "KA|KXNFLRECYDS-26NOV22MINSF-MINJJEFFERSON18-70|No",
   "KA|KXNFLRECYDS-26NOV22MINSF-MINJJEFFERSON18-80|No",
@@ -6962,6 +6975,7 @@
   "Omarion Hampton|Rush yds",
   "Patrick Mahomes|Pass yds",
   "Quinshon Judkins|Catches",
+  "RJ Harvey|Catches",
   "Rhamondre Stevenson|Carries",
   "Rome Odunze|Catches",
   "Rome Odunze|Rec yds",
