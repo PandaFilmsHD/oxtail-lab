@@ -5,7 +5,7 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 13,
-   "at": "2026-12-05T02:51:12Z",
+   "at": "2026-12-05T03:47:31Z",
    "champ_pct": 21.6,
    "todo": [
     {
@@ -37,7 +37,7 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-05T02:51:36Z",
+   "at": "2026-12-05T03:47:56Z",
    "champ_pct": 18.8,
    "todo": [
     {
@@ -61,7 +61,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-05T02:51:47Z",
+   "at": "2026-12-05T03:48:08Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -82,7 +82,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at WR: Rashee Rice or Ladd McConkey",
-     "detail": "Rashee Rice 11.2 vs Ladd McConkey 10.2. Keeping Rashee Rice gives you a 63% chance to win vs 62% with Ladd McConkey.",
+     "detail": "Rashee Rice 11.2 vs Ladd McConkey 10.2. Keeping Rashee Rice gives you a 64% chance to win vs 62% with Ladd McConkey.",
      "tab": "home"
     }
    ]
@@ -92,7 +92,7 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-05T02:51:24Z",
+   "at": "2026-12-05T03:47:43Z",
    "champ_pct": 23.5,
    "todo": [
     {
@@ -105,15 +105,15 @@
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
-     "title": "Claim Bills D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +1.6 pts a week in your lineup the rest of the way, title odds +2.4%.",
+     "title": "Claim Emmett Johnson, drop Jordyn Tyson",
+     "detail": "Real upgrade: about +2.9 pts a week in your lineup the rest of the way, title odds +1.8%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
-     "icon": "\ud83c\udfc6",
-     "title": "Playoff stash: add Emmett Johnson, drop KC Concepcion",
-     "detail": "+8.2 lineup pts over weeks 15, 16, 17 (NE, SF, @LAC). Grab him before someone else does.",
+     "icon": "\ud83d\udce5",
+     "title": "Claim Bills D/ST, drop Eagles D/ST",
+     "detail": "Real upgrade: about +1.6 pts a week in your lineup the rest of the way, title odds +2.5%.",
      "tab": "waivers"
     },
     {
