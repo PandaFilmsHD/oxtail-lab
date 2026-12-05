@@ -857,6 +857,11 @@
    "at": "2026-12-05T21:40:14.924593+00:00",
    "n": 4,
    "sha256": "36d8322c9bead73f1e7e5504224208999230f58921ccaf5d0d41b2a508138701"
+  },
+  {
+   "at": "2026-12-05T23:05:37.676535+00:00",
+   "n": 1,
+   "sha256": "3f92bae74fd5eeae0904cd7f43004e5a9e88f4893df6c7bb866e3e3f824c7b02"
   }
  ],
  "kal_best": [
@@ -4457,6 +4462,11 @@
    "at": "2026-12-05T21:40:15.498132+00:00",
    "ch": "RECEIPTS",
    "id": "1578888762270687232"
+  },
+  {
+   "at": "2026-12-05T23:05:38.031015+00:00",
+   "ch": "RECEIPTS",
+   "id": "1578910247920337009"
   }
  ],
  "parlay_days": {
@@ -6207,7 +6217,7 @@
   "2026-12-03": 1,
   "2026-12-04": 0
  },
- "receipt_at": "2026-12-05T21:40:14.924593+00:00",
+ "receipt_at": "2026-12-05T23:05:37.676535+00:00",
  "receipted": [
   "Aaron Jones|Carries",
   "Ameer Abdullah|Anytime TD",
@@ -6979,6 +6989,7 @@
   "Rhamondre Stevenson|Carries",
   "Rome Odunze|Catches",
   "Rome Odunze|Rec yds",
+  "Ryan Flournoy|Catches",
   "Samaje Perine|Carries",
   "Shedeur Sanders|Carries",
   "Stephen Carlson|Catches",
