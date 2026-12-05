@@ -6,7 +6,7 @@ Writes 4 PNGs to docs/cards/:
   rb_weather.png     - main RBs in this week's rain games: carries/game normal vs bad weather
 Run: python scripts/wx_cards.py
 """
-import datetime as dt, json, pathlib
+import datetime as dt, json, math, pathlib
 from zoneinfo import ZoneInfo
 
 import matplotlib
@@ -104,6 +104,35 @@ def header(c, kicker, l1, l2, sub, kcolor=BLUE):
     return y
 
 
+def _z(p):
+    lo, hi = -6.0, 6.0
+    for _ in range(80):
+        m = (lo + hi) / 2
+        if 0.5 * (1 + math.erf(m / math.sqrt(2))) < p:
+            lo = m
+        else:
+            hi = m
+    return (lo + hi) / 2
+
+
+def _cdf(x):
+    return 0.5 * (1 + math.erf(x / math.sqrt(2)))
+
+
+def under_curve(g, b_line, b_p):
+    """P(under L) for any line: normal fit through the sims' under % at the Vegas total and at the model's pick line"""
+    Lv, pv = g["total"], (100 - g["sim"]["over"]) / 100
+    Lb, pb = b_line, b_p / 100
+    sd = (Lb - Lv) / (_z(pb) - _z(pv)) if Lb != Lv and abs(_z(pb) - _z(pv)) > 1e-6 else 13.0
+    if not 6 <= sd <= 22:
+        sd = 13.0
+    mu = Lv - sd * _z(pv)
+    return lambda L: _cdf((L - mu) / sd)
+
+
+CAP = 0.60          # "bet it up to" price must be -150 or better: our chance minus a 5-pt cushion <= 60%
+
+
 # ---------------- 1. this week's weather games ----------------
 def games_card(P, WX, A):
     buys = [b for b in (P.get("kalshi", {}).get("buys") or []) if b.get("angle")]
@@ -120,8 +149,17 @@ def games_card(P, WX, A):
         rain = w.get("rain") if w.get("rain") is not None else gw.get("rain", 0)
         wind = w.get("wind") if w.get("wind") is not None else gw.get("wind", 0)
         kick = dt.datetime.fromisoformat(g["kick"].replace("Z", "+00:00")).astimezone(PT)
-        rows.append(dict(g=g, b=b, rain=rain or 0, wind=wind or 0, kick=kick,
-                         line=float(b["label"].rsplit(" ", 1)[1]), p=b["p"], cost=b["cost"]))
+        bl = float(b["label"].rsplit(" ", 1)[1])
+        f = under_curve(g, bl, b["p"])
+        pv = (100 - g["sim"]["over"]) / 100
+        alt = None
+        L = g["total"] + 1
+        while L <= g["total"] + 4.01:
+            if f(L) - 0.05 <= CAP:
+                alt = (L, f(L))
+            L += 1
+        rows.append(dict(g=g, b=b, rain=rain or 0, wind=wind or 0, kick=kick, line=g["total"], p=100 * pv,
+                         alt=alt, cost=b["cost"]))
     if not rows:
         return None
     rows.sort(key=lambda r: (r["kick"], -r["p"]))
@@ -142,7 +180,7 @@ def games_card(P, WX, A):
     yl = top - 22
     c.t(M + 28, yl, "GAME & FORECAST", 11.5, FAINT, "bold")
     c.t(560, yl, "OUR PICK", 11.5, FAINT, "bold")
-    c.t(W - M - 28, yl, "OUR MODEL'S CHANCE", 11.5, FAINT, "bold", ha="right")
+    c.t(W - M - 28, yl, "OUR MODEL", 11.5, FAINT, "bold", ha="right")
     for i, r in enumerate(rows):
         y = top + i * (rh + gap)
         g = r["g"]
@@ -161,26 +199,27 @@ def games_card(P, WX, A):
             c.box(cx, y + 104, wd, 32, fc=col + "26", ec=col, r=17, lw=1.2)
             c.t(cx + wd / 2, y + 120, lab, 12.5, col, "bold", ha="center", va="center")
             cx += wd + 10
-        # pick
+        # pick at the Vegas line + one alt line if it's still -150 or better
+        bx1 = W - M - 28
         c.t(560, y + 62, f"UNDER {r['line']:g}", 30, GREEN, "black")
-        c.t(560, y + 94, f"total points  ·  Vegas line {g['total']:g}", 13, DIM)
-        # chance vs price bar
-        bx0, bx1 = 560, W - M - 28
-        by = y + 114
-        bw = bx1 - bx0
-        c.box(bx0, by, bw, 14, fc=PANEL2, r=7)
-        c.box(bx0, by, bw * r["p"] / 100, 14, fc=GREEN, r=7)
+        c.t(560, y + 94, "the Vegas line", 13, DIM)
         c.t(bx1, y + 62, f"{r['p']:.0f}%", 30, TXT, "black", ha="right")
-        c.t(bx1, y + 94, f"bet it up to {american((r['p'] - 5) / 100)}", 14.5, TXT, "bold", ha="right")
+        c.t(bx1, y + 94, f"bet it up to {american(r['p'] / 100 - 0.05)}", 14.5, TXT, "bold", ha="right")
+        if r["alt"]:
+            L, pa = r["alt"]
+            c.box(560, y + 108, bx1 - 560, 30, fc=GREEN + "1f", r=10)
+            c.t(574, y + 124, "ALT", 11.5, GREEN, "black", va="center")
+            c.t(612, y + 124, f"Under {L:g}", 14, TXT, "bold", va="center")
+            c.t(bx1 - 12, y + 124, f"{100 * pa:.0f}%  ·  up to {american(pa - 0.05)}", 14, TXT, "bold", ha="right", va="center")
 
     # how to read + how it works
     y = top + n * (rh + gap) + 10
     r0 = rows[0]
     up = (A.get("under_pct") or {}).get("rain")
     a = c.t(M, y + 10, "How to read it:", 14, TXT, "bold")
-    c.t(M + c.width(a) + 8, y + 10, f"our model hits the {r0['line']:g} under {r0['p']:.0f}% of the time. Bet it at "
-                         f"{american((r0['p'] - 5) / 100)} or better.", 14, DIM)
-    c.t(M, y + 36, (f"History backs it: {up:.0f}% of rain games since 2009 went under the Vegas total." if up else
+    c.t(M + c.width(a) + 8, y + 10, f"{r0['p']:.0f}% = our model hits the under {r0['p']:.0f}% of the time. Bet it at "
+                         f"the listed odds or better.", 14, DIM)
+    c.t(M, y + 36, (f"ALT = a higher line for safer odds, still -150 or better. History: {up:.0f}% of rain games since 2009 went under." if up else
                     "The bigger the %, the stronger the play."), 14, DIM)
     y += 66
     c.box(M, y, W - 2 * M, 150, fc=PANEL2)
