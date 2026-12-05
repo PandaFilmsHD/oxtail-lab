@@ -171,15 +171,17 @@ def games_card(P, WX, A):
         c.box(bx0, by, bw, 14, fc=PANEL2, r=7)
         c.box(bx0, by, bw * r["p"] / 100, 14, fc=GREEN, r=7)
         c.t(bx1, y + 62, f"{r['p']:.0f}%", 30, TXT, "black", ha="right")
-        c.t(bx1, y + 94, f"fair odds {american(r['p'] / 100)}", 14, DIM, ha="right")
+        c.t(bx1, y + 94, f"bet it up to {american((r['p'] - 5) / 100)}", 14.5, TXT, "bold", ha="right")
 
     # how to read + how it works
     y = top + n * (rh + gap) + 10
     r0 = rows[0]
+    up = (A.get("under_pct") or {}).get("rain")
     a = c.t(M, y + 10, "How to read it:", 14, TXT, "bold")
-    c.t(M + c.width(a) + 8, y + 10, f"{r0['p']:.0f}% means the under hit in {r0['p']:.0f}% of our sims, so it's worth up to "
-                         f"{american(r0['p'] / 100)}.", 14, DIM)
-    c.t(M, y + 36, f"If your book offers better than that (like {american(r0['cost'] / 100)}), that's value.", 14, DIM)
+    c.t(M + c.width(a) + 8, y + 10, f"our model hits the {r0['line']:g} under {r0['p']:.0f}% of the time. Bet it at "
+                         f"{american((r0['p'] - 5) / 100)} or better.", 14, DIM)
+    c.t(M, y + 36, (f"History backs it: {up:.0f}% of rain games since 2009 went under the Vegas total." if up else
+                    "The bigger the %, the stronger the play."), 14, DIM)
     y += 66
     c.box(M, y, W - 2 * M, 150, fc=PANEL2)
     c.t(M + 28, y + 42, "HOW WE PICK", 12, BLUE, "bold")
