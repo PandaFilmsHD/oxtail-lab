@@ -66,13 +66,6 @@
    "todo": [
     {
      "urgent": false,
-     "icon": "\ud83e\ude79",
-     "title": "Carnell Tate might not play (69%)",
-     "detail": "If he's ruled out, start Ladd McConkey (10.2).",
-     "tab": "home"
-    },
-    {
-     "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Caleb Douglas, drop DeMario Douglas",
      "detail": "Breakout radar gives him 71% to become a weekly starter. Cheap lottery ticket for DeMario Douglas.",
@@ -81,8 +74,8 @@
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
-     "title": "Toss-up at WR: Rashee Rice or Ladd McConkey",
-     "detail": "Rashee Rice 11.2 vs Ladd McConkey 10.2. Keeping Rashee Rice gives you a 63% chance to win vs 62% with Ladd McConkey.",
+     "title": "Toss-up at WR: Carnell Tate or Ladd McConkey",
+     "detail": "Carnell Tate 10.0 vs Ladd McConkey 10.2. Carnell Tate is 87% to play, so if he's ruled out, Ladd McConkey is your guy.",
      "tab": "home"
     }
    ]
@@ -93,7 +86,7 @@
    "team": "Alex's Astounding Team",
    "week": 13,
    "at": "2026-12-05T06:39:03Z",
-   "champ_pct": 23.4,
+   "champ_pct": 23.5,
    "todo": [
     {
      "urgent": false,
