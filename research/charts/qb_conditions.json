@@ -1,0 +1,2416 @@
+{
+ "generated": "2026-12-05",
+ "seasons": "2024-2026 (2026 through week 12), REG+POST",
+ "definitions": {
+  "fp": "0.04/pass yd, 4/pass TD, -2/INT, 0.1/rush yd (incl scrambles), 6/rush TD; no fumbles, no 2-pt",
+  "dropbacks": "pass attempts + sacks + QB scrambles (nflverse pbp), 2-pt tries excluded",
+  "cpoe": "nflverse pbp cpoe averaged over pass attempts; cpoe_vs_own_pts = difference in percentage points",
+  "cond": "indoor = roof dome/closed; rain = pbp weather text rain/shower/drizzle/storm/thunder/mist (forecast wording like \"chance of rain\" ignored); wind15 = outdoor, not rain/snow, wind >= 15 mph (schedule wind, else weather text); rain takes priority over wind; snow games dropped; outdoor_normal = everything else outdoor",
+  "small_sample": "n_db < 40"
+ },
+ "league_avg": {
+  "qb": "League average (all QBs)",
+  "all": {
+   "n_db": 55196,
+   "fp_db": 0.512,
+   "cpoe": 0.5,
+   "cmp_pct": 64.4,
+   "ypa": 7.09,
+   "games": 749
+  },
+  "indoor": {
+   "n_db": 18379,
+   "fp_db": 0.504,
+   "cpoe": -1.0,
+   "cmp_pct": 64.9,
+   "ypa": 7.27,
+   "games": 246,
+   "vs_own_pct": {
+    "fp_db": -1.6,
+    "ypa": 2.5
+   },
+   "cpoe_vs_own_pts": -1.5,
+   "small_sample": false
+  },
+  "outdoor_normal": {
+   "n_db": 30768,
+   "fp_db": 0.52,
+   "cpoe": 1.8,
+   "cmp_pct": 64.7,
+   "ypa": 7.07,
+   "games": 418,
+   "vs_own_pct": {
+    "fp_db": 1.6,
+    "ypa": -0.3
+   },
+   "cpoe_vs_own_pts": 1.3,
+   "small_sample": false
+  },
+  "rain": {
+   "n_db": 2629,
+   "fp_db": 0.431,
+   "cpoe": -2.2,
+   "cmp_pct": 61.1,
+   "ypa": 6.59,
+   "games": 36,
+   "vs_own_pct": {
+    "fp_db": -15.8,
+    "ypa": -7.1
+   },
+   "cpoe_vs_own_pts": -2.7,
+   "small_sample": false
+  },
+  "wind15": {
+   "n_db": 2784,
+   "fp_db": 0.52,
+   "cpoe": -0.9,
+   "cmp_pct": 62.6,
+   "ypa": 6.67,
+   "games": 40,
+   "vs_own_pct": {
+    "fp_db": 1.6,
+    "ypa": -5.9
+   },
+   "cpoe_vs_own_pts": -1.4,
+   "small_sample": false
+  }
+ },
+ "rows": [
+  {
+   "team": "SF",
+   "qb": "Brock Purdy",
+   "gsis_id": "00-0037834",
+   "picked_by": "most dropbacks, last 3 team games (bye/not in proj)",
+   "fp_db_2026": 0.682,
+   "n_db_2026": 325,
+   "small_sample_2026": false,
+   "all": {
+    "n_db": 1236,
+    "fp_db": 0.566,
+    "cpoe": 4.3,
+    "cmp_pct": 67.7,
+    "ypa": 8.33,
+    "games": 36
+   },
+   "indoor": {
+    "n_db": 216,
+    "fp_db": 0.67,
+    "cpoe": 8.1,
+    "cmp_pct": 75.0,
+    "ypa": 9.04,
+    "games": 6,
+    "vs_own_pct": {
+     "fp_db": 18.4,
+     "ypa": 8.5
+    },
+    "cpoe_vs_own_pts": 3.8,
+    "small_sample": false
+   },
+   "outdoor_normal": {
+    "n_db": 871,
+    "fp_db": 0.563,
+    "cpoe": 4.4,
+    "cmp_pct": 67.4,
+    "ypa": 8.42,
+    "games": 25,
+    "vs_own_pct": {
+     "fp_db": -0.5,
+     "ypa": 1.1
+    },
+    "cpoe_vs_own_pts": 0.1,
+    "small_sample": false
+   },
+   "rain": {
+    "n_db": 34,
+    "fp_db": 0.117,
+    "cpoe": -20.0,
+    "cmp_pct": 45.2,
+    "ypa": 4.58,
+    "games": 1,
+    "vs_own_pct": {
+     "fp_db": -79.3,
+     "ypa": -45.0
+    },
+    "cpoe_vs_own_pts": -24.3,
+    "small_sample": true
+   },
+   "wind15": {
+    "n_db": 93,
+    "fp_db": 0.608,
+    "cpoe": 7.2,
+    "cmp_pct": 64.0,
+    "ypa": 7.97,
+    "games": 3,
+    "vs_own_pct": {
+     "fp_db": 7.4,
+     "ypa": -4.3
+    },
+    "cpoe_vs_own_pts": 2.9,
+    "small_sample": false
+   }
+  },
+  {
+   "team": "BUF",
+   "qb": "Josh Allen",
+   "gsis_id": "00-0034857",
+   "picked_by": "week13 projection",
+   "fp_db_2026": 0.647,
+   "n_db_2026": 369,
+   "small_sample_2026": false,
+   "all": {
+    "n_db": 1634,
+    "fp_db": 0.676,
+    "cpoe": 2.4,
+    "cmp_pct": 66.2,
+    "ypa": 7.88,
+    "games": 48
+   },
+   "indoor": {
+    "n_db": 365,
+    "fp_db": 0.673,
+    "cpoe": -2.8,
+    "cmp_pct": 61.6,
+    "ypa": 8.33,
+    "games": 10,
+    "vs_own_pct": {
+     "fp_db": -0.4,
+     "ypa": 5.7
+    },
+    "cpoe_vs_own_pts": -5.2,
+    "small_sample": false
+   },
+   "outdoor_normal": {
+    "n_db": 974,
+    "fp_db": 0.642,
+    "cpoe": 4.6,
+    "cmp_pct": 67.7,
+    "ypa": 7.78,
+    "games": 28,
+    "vs_own_pct": {
+     "fp_db": -5.0,
+     "ypa": -1.3
+    },
+    "cpoe_vs_own_pts": 2.2,
+    "small_sample": false
+   },
+   "rain": {
+    "n_db": 68,
+    "fp_db": 0.424,
+    "cpoe": -7.6,
+    "cmp_pct": 58.9,
+    "ypa": 6.12,
+    "games": 2,
+    "vs_own_pct": {
+     "fp_db": -37.3,
+     "ypa": -22.3
+    },
+    "cpoe_vs_own_pts": -10.0,
+    "small_sample": false
+   },
+   "wind15": {
+    "n_db": 140,
+    "fp_db": 0.877,
+    "cpoe": -0.8,
+    "cmp_pct": 65.6,
+    "ypa": 8.07,
+    "games": 5,
+    "vs_own_pct": {
+     "fp_db": 29.7,
+     "ypa": 2.4
+    },
+    "cpoe_vs_own_pts": -3.2,
+    "small_sample": false
+   }
+  },
+  {
+   "team": "CIN",
+   "qb": "Joe Burrow",
+   "gsis_id": "00-0036442",
+   "picked_by": "week13 projection",
+   "fp_db_2026": 0.629,
+   "n_db_2026": 436,
+   "small_sample_2026": false,
+   "all": {
+    "n_db": 1442,
+    "fp_db": 0.55,
+    "cpoe": 7.2,
+    "cmp_pct": 70.7,
+    "ypa": 7.61,
+    "games": 36
+   },
+   "indoor": {
+    "n_db": 169,
+    "fp_db": 0.59,
+    "cpoe": 3.3,
+    "cmp_pct": 68.2,
+    "ypa": 7.81,
+    "games": 4,
+    "vs_own_pct": {
+     "fp_db": 7.3,
+     "ypa": 2.6
+    },
+    "cpoe_vs_own_pts": -3.9,
+    "small_sample": false
+   },
+   "outdoor_normal": {
+    "n_db": 1210,
+    "fp_db": 0.537,
+    "cpoe": 7.8,
+    "cmp_pct": 71.3,
+    "ypa": 7.57,
+    "games": 30,
+    "vs_own_pct": {
+     "fp_db": -2.4,
+     "ypa": -0.5
+    },
+    "cpoe_vs_own_pts": 0.6,
+    "small_sample": false
+   },
+   "rain": {
+    "n_db": 26,
+    "fp_db": 0.74,
+    "cpoe": 4.5,
+    "cmp_pct": 57.9,
+    "ypa": 7.42,
+    "games": 1,
+    "vs_own_pct": {
+     "fp_db": 34.5,
+     "ypa": -2.5
+    },
+    "cpoe_vs_own_pts": -2.7,
+    "small_sample": true
+   },
+   "wind15": {
+    "n_db": 0,
+    "fp_db": null,
+    "cpoe": null,
+    "cmp_pct": null,
+    "ypa": null,
+    "games": 0,
+    "vs_own_pct": {
+     "fp_db": null,
+     "ypa": null
+    },
+    "cpoe_vs_own_pts": null,
+    "small_sample": true
+   }
+  },
+  {
+   "team": "JAX",
+   "qb": "Trevor Lawrence",
+   "gsis_id": "00-0036971",
+   "picked_by": "week13 projection",
+   "fp_db_2026": 0.561,
+   "n_db_2026": 367,
+   "small_sample_2026": false,
+   "all": {
+    "n_db": 1359,
+    "fp_db": 0.523,
+    "cpoe": -0.1,
+    "cmp_pct": 62.1,
+    "ypa": 7.52,
+    "games": 39
+   },
+   "indoor": {
+    "n_db": 184,
+    "fp_db": 0.493,
+    "cpoe": -4.4,
+    "cmp_pct": 60.5,
+    "ypa": 6.79,
+    "games": 5,
+    "vs_own_pct": {
+     "fp_db": -5.7,
+     "ypa": -9.7
+    },
+    "cpoe_vs_own_pts": -4.3,
+    "small_sample": false
+   },
+   "outdoor_normal": {
+    "n_db": 881,
+    "fp_db": 0.54,
+    "cpoe": 1.8,
+    "cmp_pct": 63.2,
+    "ypa": 7.52,
+    "games": 26,
+    "vs_own_pct": {
+     "fp_db": 3.3,
+     "ypa": 0.0
+    },
+    "cpoe_vs_own_pts": 1.9,
+    "small_sample": false
+   },
+   "rain": {
+    "n_db": 275,
+    "fp_db": 0.446,
+    "cpoe": -3.5,
+    "cmp_pct": 59.1,
+    "ypa": 7.54,
+    "games": 7,
+    "vs_own_pct": {
+     "fp_db": -14.7,
+     "ypa": 0.3
+    },
+    "cpoe_vs_own_pts": -3.4,
+    "small_sample": false
+   },
+   "wind15": {
+    "n_db": 19,
+    "fp_db": 1.126,
+    "cpoe": 10.2,
+    "cmp_pct": 71.4,
+    "ypa": 15.0,
+    "games": 1,
+    "vs_own_pct": {
+     "fp_db": 115.3,
+     "ypa": 99.5
+    },
+    "cpoe_vs_own_pts": 10.3,
+    "small_sample": true
+   }
+  },
+  {
+   "team": "HOU",
+   "qb": "C.J. Stroud",
+   "gsis_id": "00-0039163",
+   "picked_by": "week13 projection",
+   "fp_db_2026": 0.535,
+   "n_db_2026": 433,
+   "small_sample_2026": false,
+   "all": {
+    "n_db": 1692,
+    "fp_db": 0.425,
+    "cpoe": -0.6,
+    "cmp_pct": 63.3,
+    "ypa": 7.25,
+    "games": 46
+   },
+   "indoor": {
+    "n_db": 1032,
+    "fp_db": 0.437,
+    "cpoe": -0.3,
+    "cmp_pct": 65.2,
+    "ypa": 7.71,
+    "games": 28,
+    "vs_own_pct": {
+     "fp_db": 2.8,
+     "ypa": 6.3
+    },
+    "cpoe_vs_own_pts": 0.3,
+    "small_sample": false
+   },
+   "outdoor_normal": {
+    "n_db": 490,
+    "fp_db": 0.419,
+    "cpoe": -0.2,
+    "cmp_pct": 61.5,
+    "ypa": 6.47,
+    "games": 14,
+    "vs_own_pct": {
+     "fp_db": -1.4,
+     "ypa": -10.8
+    },
+    "cpoe_vs_own_pts": 0.4,
+    "small_sample": false
+   },
+   "rain": {
+    "n_db": 35,
+    "fp_db": 0.657,
+    "cpoe": 11.5,
+    "cmp_pct": 70.6,
+    "ypa": 9.18,
+    "games": 1,
+    "vs_own_pct": {
+     "fp_db": 54.6,
+     "ypa": 26.6
+    },
+    "cpoe_vs_own_pts": 12.1,
+    "small_sample": true
+   },
+   "wind15": {
+    "n_db": 83,
+    "fp_db": 0.416,
+    "cpoe": -0.5,
+    "cmp_pct": 59.1,
+    "ypa": 6.91,
+    "games": 2,
+    "vs_own_pct": {
+     "fp_db": -2.1,
+     "ypa": -4.7
+    },
+    "cpoe_vs_own_pts": 0.1,
+    "small_sample": false
+   }
+  },
+  {
+   "team": "KC",
+   "qb": "Patrick Mahomes",
+   "gsis_id": "00-0033873",
+   "picked_by": "week13 projection",
+   "fp_db_2026": 0.533,
+   "n_db_2026": 398,
+   "small_sample_2026": false,
+   "all": {
+    "n_db": 1747,
+    "fp_db": 0.483,
+    "cpoe": 1.5,
+    "cmp_pct": 65.5,
+    "ypa": 7.23,
+    "games": 44
+   },
+   "indoor": {
+    "n_db": 318,
+    "fp_db": 0.56,
+    "cpoe": -1.1,
+    "cmp_pct": 64.1,
+    "ypa": 7.51,
+    "games": 8,
+    "vs_own_pct": {
+     "fp_db": 15.9,
+     "ypa": 3.9
+    },
+    "cpoe_vs_own_pts": -2.6,
+    "small_sample": false
+   },
+   "outdoor_normal": {
+    "n_db": 1288,
+    "fp_db": 0.469,
+    "cpoe": 2.6,
+    "cmp_pct": 66.6,
+    "ypa": 7.26,
+    "games": 32,
+    "vs_own_pct": {
+     "fp_db": -2.9,
+     "ypa": 0.4
+    },
+    "cpoe_vs_own_pts": 1.1,
+    "small_sample": false
+   },
+   "rain": {
+    "n_db": 31,
+    "fp_db": 0.231,
+    "cpoe": -8.1,
+    "cmp_pct": 55.2,
+    "ypa": 6.0,
+    "games": 1,
+    "vs_own_pct": {
+     "fp_db": -52.2,
+     "ypa": -17.0
+    },
+    "cpoe_vs_own_pts": -9.6,
+    "small_sample": true
+   },
+   "wind15": {
+    "n_db": 110,
+    "fp_db": 0.493,
+    "cpoe": -0.4,
+    "cmp_pct": 60.8,
+    "ypa": 6.47,
+    "games": 3,
+    "vs_own_pct": {
+     "fp_db": 2.1,
+     "ypa": -10.5
+    },
+    "cpoe_vs_own_pts": -1.9,
+    "small_sample": false
+   }
+  },
+  {
+   "team": "DAL",
+   "qb": "Dak Prescott",
+   "gsis_id": "00-0033077",
+   "picked_by": "week13 projection",
+   "fp_db_2026": 0.529,
+   "n_db_2026": 491,
+   "small_sample_2026": false,
+   "all": {
+    "n_db": 1461,
+    "fp_db": 0.473,
+    "cpoe": 1.3,
+    "cmp_pct": 66.3,
+    "ypa": 7.4,
+    "games": 37
+   },
+   "indoor": {
+    "n_db": 872,
+    "fp_db": 0.51,
+    "cpoe": 1.6,
+    "cmp_pct": 67.3,
+    "ypa": 7.74,
+    "games": 21,
+    "vs_own_pct": {
+     "fp_db": 7.8,
+     "ypa": 4.6
+    },
+    "cpoe_vs_own_pts": 0.3,
+    "small_sample": false
+   },
+   "outdoor_normal": {
+    "n_db": 485,
+    "fp_db": 0.422,
+    "cpoe": 1.1,
+    "cmp_pct": 64.6,
+    "ypa": 7.04,
+    "games": 13,
+    "vs_own_pct": {
+     "fp_db": -10.8,
+     "ypa": -4.9
+    },
+    "cpoe_vs_own_pts": -0.2,
+    "small_sample": false
+   },
+   "rain": {
+    "n_db": 35,
+    "fp_db": 0.223,
+    "cpoe": 0.2,
+    "cmp_pct": 61.8,
+    "ypa": 5.53,
+    "games": 1,
+    "vs_own_pct": {
+     "fp_db": -52.9,
+     "ypa": -25.3
+    },
+    "cpoe_vs_own_pts": -1.1,
+    "small_sample": true
+   },
+   "wind15": {
+    "n_db": 69,
+    "fp_db": 0.491,
+    "cpoe": 0.6,
+    "cmp_pct": 66.7,
+    "ypa": 6.67,
+    "games": 2,
+    "vs_own_pct": {
+     "fp_db": 3.8,
+     "ypa": -9.9
+    },
+    "cpoe_vs_own_pts": -0.7,
+    "small_sample": false
+   }
+  },
+  {
+   "team": "DET",
+   "qb": "Jared Goff",
+   "gsis_id": "00-0033106",
+   "picked_by": "week13 projection",
+   "fp_db_2026": 0.516,
+   "n_db_2026": 400,
+   "small_sample_2026": false,
+   "all": {
+    "n_db": 1648,
+    "fp_db": 0.511,
+    "cpoe": 2.8,
+    "cmp_pct": 69.2,
+    "ypa": 8.22,
+    "games": 46
+   },
+   "indoor": {
+    "n_db": 1184,
+    "fp_db": 0.517,
+    "cpoe": 1.8,
+    "cmp_pct": 69.2,
+    "ypa": 8.29,
+    "games": 33,
+    "vs_own_pct": {
+     "fp_db": 1.2,
+     "ypa": 0.9
+    },
+    "cpoe_vs_own_pts": -1.0,
+    "small_sample": false
+   },
+   "outdoor_normal": {
+    "n_db": 402,
+    "fp_db": 0.518,
+    "cpoe": 7.9,
+    "cmp_pct": 71.7,
+    "ypa": 8.23,
+    "games": 11,
+    "vs_own_pct": {
+     "fp_db": 1.4,
+     "ypa": 0.1
+    },
+    "cpoe_vs_own_pts": 5.1,
+    "small_sample": false
+   },
+   "rain": {
+    "n_db": 23,
+    "fp_db": 0.426,
+    "cpoe": 18.1,
+    "cmp_pct": 81.8,
+    "ypa": 6.59,
+    "games": 1,
+    "vs_own_pct": {
+     "fp_db": -16.6,
+     "ypa": -19.8
+    },
+    "cpoe_vs_own_pts": 15.3,
+    "small_sample": true
+   },
+   "wind15": {
+    "n_db": 39,
+    "fp_db": 0.313,
+    "cpoe": -30.1,
+    "cmp_pct": 37.8,
+    "ypa": 6.89,
+    "games": 1,
+    "vs_own_pct": {
+     "fp_db": -38.7,
+     "ypa": -16.2
+    },
+    "cpoe_vs_own_pts": -32.9,
+    "small_sample": true
+   }
+  },
+  {
+   "team": "PIT",
+   "qb": "Mason Rudolph",
+   "gsis_id": "00-0034771",
+   "picked_by": "week13 projection",
+   "fp_db_2026": 0.498,
+   "n_db_2026": 22,
+   "small_sample_2026": true,
+   "all": {
+    "n_db": 330,
+    "fp_db": 0.376,
+    "cpoe": 1.0,
+    "cmp_pct": 65.0,
+    "ypa": 6.62,
+    "games": 16
+   },
+   "indoor": {
+    "n_db": 78,
+    "fp_db": 0.411,
+    "cpoe": -4.2,
+    "cmp_pct": 62.5,
+    "ypa": 7.19,
+    "games": 2,
+    "vs_own_pct": {
+     "fp_db": 9.3,
+     "ypa": 8.6
+    },
+    "cpoe_vs_own_pts": -5.2,
+    "small_sample": false
+   },
+   "outdoor_normal": {
+    "n_db": 179,
+    "fp_db": 0.353,
+    "cpoe": 3.9,
+    "cmp_pct": 67.5,
+    "ypa": 6.17,
+    "games": 10,
+    "vs_own_pct": {
+     "fp_db": -6.1,
+     "ypa": -6.8
+    },
+    "cpoe_vs_own_pts": 2.9,
+    "small_sample": false
+   },
+   "rain": {
+    "n_db": 16,
+    "fp_db": 0.605,
+    "cpoe": 8.6,
+    "cmp_pct": 60.0,
+    "ypa": 9.47,
+    "games": 1,
+    "vs_own_pct": {
+     "fp_db": 60.9,
+     "ypa": 43.1
+    },
+    "cpoe_vs_own_pts": 7.6,
+    "small_sample": true
+   },
+   "wind15": {
+    "n_db": 57,
+    "fp_db": 0.335,
+    "cpoe": -2.4,
+    "cmp_pct": 62.0,
+    "ypa": 6.4,
+    "games": 3,
+    "vs_own_pct": {
+     "fp_db": -10.9,
+     "ypa": -3.3
+    },
+    "cpoe_vs_own_pts": -3.4,
+    "small_sample": false
+   }
+  },
+  {
+   "team": "CHI",
+   "qb": "Caleb Williams",
+   "gsis_id": "00-0039918",
+   "picked_by": "week13 projection",
+   "fp_db_2026": 0.49,
+   "n_db_2026": 304,
+   "small_sample_2026": false,
+   "all": {
+    "n_db": 1716,
+    "fp_db": 0.44,
+    "cpoe": -1.0,
+    "cmp_pct": 61.2,
+    "ypa": 6.86,
+    "games": 44
+   },
+   "indoor": {
+    "n_db": 441,
+    "fp_db": 0.347,
+    "cpoe": -2.7,
+    "cmp_pct": 61.5,
+    "ypa": 6.5,
+    "games": 10,
+    "vs_own_pct": {
+     "fp_db": -21.1,
+     "ypa": -5.2
+    },
+    "cpoe_vs_own_pts": -1.7,
+    "small_sample": false
+   },
+   "outdoor_normal": {
+    "n_db": 1091,
+    "fp_db": 0.486,
+    "cpoe": 0.7,
+    "cmp_pct": 61.9,
+    "ypa": 7.22,
+    "games": 29,
+    "vs_own_pct": {
+     "fp_db": 10.5,
+     "ypa": 5.2
+    },
+    "cpoe_vs_own_pts": 1.7,
+    "small_sample": false
+   },
+   "rain": {
+    "n_db": 32,
+    "fp_db": 0.241,
+    "cpoe": -5.6,
+    "cmp_pct": 57.7,
+    "ypa": 5.31,
+    "games": 1,
+    "vs_own_pct": {
+     "fp_db": -45.2,
+     "ypa": -22.6
+    },
+    "cpoe_vs_own_pts": -4.6,
+    "small_sample": true
+   },
+   "wind15": {
+    "n_db": 66,
+    "fp_db": 0.322,
+    "cpoe": -3.2,
+    "cmp_pct": 57.6,
+    "ypa": 5.27,
+    "games": 2,
+    "vs_own_pct": {
+     "fp_db": -26.8,
+     "ypa": -23.2
+    },
+    "cpoe_vs_own_pts": -2.2,
+    "small_sample": false
+   }
+  },
+  {
+   "team": "CLE",
+   "qb": "Shedeur Sanders",
+   "gsis_id": "00-0040668",
+   "picked_by": "week13 projection",
+   "fp_db_2026": 0.486,
+   "n_db_2026": 47,
+   "small_sample_2026": false,
+   "all": {
+    "n_db": 300,
+    "fp_db": 0.367,
+    "cpoe": -5.2,
+    "cmp_pct": 57.5,
+    "ypa": 6.88,
+    "games": 12
+   },
+   "indoor": {
+    "n_db": 64,
+    "fp_db": 0.518,
+    "cpoe": -6.5,
+    "cmp_pct": 58.8,
+    "ypa": 9.92,
+    "games": 2,
+    "vs_own_pct": {
+     "fp_db": 41.1,
+     "ypa": 44.2
+    },
+    "cpoe_vs_own_pts": -1.3,
+    "small_sample": false
+   },
+   "outdoor_normal": {
+    "n_db": 122,
+    "fp_db": 0.361,
+    "cpoe": -5.6,
+    "cmp_pct": 53.9,
+    "ypa": 6.41,
+    "games": 5,
+    "vs_own_pct": {
+     "fp_db": -1.6,
+     "ypa": -6.8
+    },
+    "cpoe_vs_own_pts": -0.4,
+    "small_sample": false
+   },
+   "rain": {
+    "n_db": 29,
+    "fp_db": 0.329,
+    "cpoe": 5.0,
+    "cmp_pct": 70.8,
+    "ypa": 7.75,
+    "games": 2,
+    "vs_own_pct": {
+     "fp_db": -10.4,
+     "ypa": 12.6
+    },
+    "cpoe_vs_own_pts": 10.2,
+    "small_sample": true
+   },
+   "wind15": {
+    "n_db": 85,
+    "fp_db": 0.273,
+    "cpoe": -7.5,
+    "cmp_pct": 57.1,
+    "ypa": 5.04,
+    "games": 3,
+    "vs_own_pct": {
+     "fp_db": -25.6,
+     "ypa": -26.7
+    },
+    "cpoe_vs_own_pts": -2.3,
+    "small_sample": false
+   }
+  },
+  {
+   "team": "GB",
+   "qb": "Jordan Love",
+   "gsis_id": "00-0036264",
+   "picked_by": "week13 projection",
+   "fp_db_2026": 0.478,
+   "n_db_2026": 426,
+   "small_sample_2026": false,
+   "all": {
+    "n_db": 1445,
+    "fp_db": 0.486,
+    "cpoe": 2.0,
+    "cmp_pct": 63.6,
+    "ypa": 7.72,
+    "games": 43
+   },
+   "indoor": {
+    "n_db": 321,
+    "fp_db": 0.491,
+    "cpoe": -1.5,
+    "cmp_pct": 60.9,
+    "ypa": 7.56,
+    "games": 9,
+    "vs_own_pct": {
+     "fp_db": 1.0,
+     "ypa": -2.1
+    },
+    "cpoe_vs_own_pts": -3.5,
+    "small_sample": false
+   },
+   "outdoor_normal": {
+    "n_db": 864,
+    "fp_db": 0.476,
+    "cpoe": 3.0,
+    "cmp_pct": 64.6,
+    "ypa": 7.77,
+    "games": 27,
+    "vs_own_pct": {
+     "fp_db": -2.1,
+     "ypa": 0.6
+    },
+    "cpoe_vs_own_pts": 1.0,
+    "small_sample": false
+   },
+   "rain": {
+    "n_db": 106,
+    "fp_db": 0.458,
+    "cpoe": -2.8,
+    "cmp_pct": 61.0,
+    "ypa": 6.76,
+    "games": 3,
+    "vs_own_pct": {
+     "fp_db": -5.8,
+     "ypa": -12.4
+    },
+    "cpoe_vs_own_pts": -4.8,
+    "small_sample": false
+   },
+   "wind15": {
+    "n_db": 154,
+    "fp_db": 0.552,
+    "cpoe": 6.4,
+    "cmp_pct": 65.3,
+    "ypa": 8.39,
+    "games": 4,
+    "vs_own_pct": {
+     "fp_db": 13.6,
+     "ypa": 8.7
+    },
+    "cpoe_vs_own_pts": 4.4,
+    "small_sample": false
+   }
+  },
+  {
+   "team": "WAS",
+   "qb": "Jayden Daniels",
+   "gsis_id": "00-0039910",
+   "picked_by": "week13 projection",
+   "fp_db_2026": 0.478,
+   "n_db_2026": 336,
+   "small_sample_2026": false,
+   "all": {
+    "n_db": 1311,
+    "fp_db": 0.533,
+    "cpoe": 2.2,
+    "cmp_pct": 66.2,
+    "ypa": 7.17,
+    "games": 36
+   },
+   "indoor": {
+    "n_db": 243,
+    "fp_db": 0.534,
+    "cpoe": 1.7,
+    "cmp_pct": 66.7,
+    "ypa": 7.18,
+    "games": 8,
+    "vs_own_pct": {
+     "fp_db": 0.2,
+     "ypa": 0.1
+    },
+    "cpoe_vs_own_pts": -0.5,
+    "small_sample": false
+   },
+   "outdoor_normal": {
+    "n_db": 992,
+    "fp_db": 0.523,
+    "cpoe": 2.3,
+    "cmp_pct": 65.9,
+    "ypa": 7.13,
+    "games": 26,
+    "vs_own_pct": {
+     "fp_db": -1.9,
+     "ypa": -0.6
+    },
+    "cpoe_vs_own_pts": 0.1,
+    "small_sample": false
+   },
+   "rain": {
+    "n_db": 76,
+    "fp_db": 0.675,
+    "cpoe": 3.2,
+    "cmp_pct": 69.0,
+    "ypa": 7.72,
+    "games": 2,
+    "vs_own_pct": {
+     "fp_db": 26.6,
+     "ypa": 7.7
+    },
+    "cpoe_vs_own_pts": 1.0,
+    "small_sample": false
+   },
+   "wind15": {
+    "n_db": 0,
+    "fp_db": null,
+    "cpoe": null,
+    "cmp_pct": null,
+    "ypa": null,
+    "games": 0,
+    "vs_own_pct": {
+     "fp_db": null,
+     "ypa": null
+    },
+    "cpoe_vs_own_pts": null,
+    "small_sample": true
+   }
+  },
+  {
+   "team": "MIN",
+   "qb": "Kirk Cousins",
+   "gsis_id": "00-0029604",
+   "picked_by": "week13 projection",
+   "fp_db_2026": 0.468,
+   "n_db_2026": 436,
+   "small_sample_2026": false,
+   "all": {
+    "n_db": 1204,
+    "fp_db": 0.409,
+    "cpoe": -0.1,
+    "cmp_pct": 64.9,
+    "ypa": 7.22,
+    "games": 36
+   },
+   "indoor": {
+    "n_db": 829,
+    "fp_db": 0.373,
+    "cpoe": -2.0,
+    "cmp_pct": 63.3,
+    "ypa": 7.04,
+    "games": 24,
+    "vs_own_pct": {
+     "fp_db": -8.8,
+     "ypa": -2.5
+    },
+    "cpoe_vs_own_pts": -1.9,
+    "small_sample": false
+   },
+   "outdoor_normal": {
+    "n_db": 301,
+    "fp_db": 0.54,
+    "cpoe": 4.7,
+    "cmp_pct": 69.3,
+    "ypa": 7.88,
+    "games": 10,
+    "vs_own_pct": {
+     "fp_db": 32.0,
+     "ypa": 9.1
+    },
+    "cpoe_vs_own_pts": 4.8,
+    "small_sample": false
+   },
+   "rain": {
+    "n_db": 35,
+    "fp_db": 0.382,
+    "cpoe": -0.8,
+    "cmp_pct": 63.6,
+    "ypa": 7.09,
+    "games": 1,
+    "vs_own_pct": {
+     "fp_db": -6.6,
+     "ypa": -1.8
+    },
+    "cpoe_vs_own_pts": -0.7,
+    "small_sample": true
+   },
+   "wind15": {
+    "n_db": 39,
+    "fp_db": 0.19,
+    "cpoe": 4.0,
+    "cmp_pct": 68.4,
+    "ypa": 6.18,
+    "games": 1,
+    "vs_own_pct": {
+     "fp_db": -53.5,
+     "ypa": -14.4
+    },
+    "cpoe_vs_own_pts": 4.1,
+    "small_sample": true
+   }
+  },
+  {
+   "team": "PHI",
+   "qb": "Joe Milton III",
+   "gsis_id": "00-0039398",
+   "picked_by": "week13 projection",
+   "fp_db_2026": 0.465,
+   "n_db_2026": 109,
+   "small_sample_2026": false,
+   "all": {
+    "n_db": 167,
+    "fp_db": 0.506,
+    "cpoe": 1.4,
+    "cmp_pct": 62.6,
+    "ypa": 7.66,
+    "games": 8
+   },
+   "indoor": {
+    "n_db": 41,
+    "fp_db": 0.78,
+    "cpoe": 12.6,
+    "cmp_pct": 69.7,
+    "ypa": 10.36,
+    "games": 2,
+    "vs_own_pct": {
+     "fp_db": 54.2,
+     "ypa": 35.2
+    },
+    "cpoe_vs_own_pts": 11.2,
+    "small_sample": false
+   },
+   "outdoor_normal": {
+    "n_db": 126,
+    "fp_db": 0.417,
+    "cpoe": -2.1,
+    "cmp_pct": 60.4,
+    "ypa": 6.82,
+    "games": 6,
+    "vs_own_pct": {
+     "fp_db": -17.6,
+     "ypa": -11.0
+    },
+    "cpoe_vs_own_pts": -3.5,
+    "small_sample": false
+   },
+   "rain": {
+    "n_db": 0,
+    "fp_db": null,
+    "cpoe": null,
+    "cmp_pct": null,
+    "ypa": null,
+    "games": 0,
+    "vs_own_pct": {
+     "fp_db": null,
+     "ypa": null
+    },
+    "cpoe_vs_own_pts": null,
+    "small_sample": true
+   },
+   "wind15": {
+    "n_db": 0,
+    "fp_db": null,
+    "cpoe": null,
+    "cmp_pct": null,
+    "ypa": null,
+    "games": 0,
+    "vs_own_pct": {
+     "fp_db": null,
+     "ypa": null
+    },
+    "cpoe_vs_own_pts": null,
+    "small_sample": true
+   }
+  },
+  {
+   "team": "NYJ",
+   "qb": "Geno Smith",
+   "gsis_id": "00-0030565",
+   "picked_by": "most dropbacks, last 3 team games (bye/not in proj)",
+   "fp_db_2026": 0.448,
+   "n_db_2026": 380,
+   "small_sample_2026": false,
+   "all": {
+    "n_db": 1553,
+    "fp_db": 0.394,
+    "cpoe": 3.7,
+    "cmp_pct": 68.8,
+    "ypa": 7.34,
+    "games": 44
+   },
+   "indoor": {
+    "n_db": 616,
+    "fp_db": 0.406,
+    "cpoe": 2.6,
+    "cmp_pct": 70.3,
+    "ypa": 6.86,
+    "games": 17,
+    "vs_own_pct": {
+     "fp_db": 3.0,
+     "ypa": -6.5
+    },
+    "cpoe_vs_own_pts": -1.1,
+    "small_sample": false
+   },
+   "outdoor_normal": {
+    "n_db": 768,
+    "fp_db": 0.384,
+    "cpoe": 4.6,
+    "cmp_pct": 68.0,
+    "ypa": 7.7,
+    "games": 23,
+    "vs_own_pct": {
+     "fp_db": -2.5,
+     "ypa": 4.9
+    },
+    "cpoe_vs_own_pts": 0.9,
+    "small_sample": false
+   },
+   "rain": {
+    "n_db": 169,
+    "fp_db": 0.395,
+    "cpoe": 3.8,
+    "cmp_pct": 66.9,
+    "ypa": 7.47,
+    "games": 4,
+    "vs_own_pct": {
+     "fp_db": 0.3,
+     "ypa": 1.8
+    },
+    "cpoe_vs_own_pts": 0.1,
+    "small_sample": false
+   },
+   "wind15": {
+    "n_db": 0,
+    "fp_db": null,
+    "cpoe": null,
+    "cmp_pct": null,
+    "ypa": null,
+    "games": 0,
+    "vs_own_pct": {
+     "fp_db": null,
+     "ypa": null
+    },
+    "cpoe_vs_own_pts": null,
+    "small_sample": true
+   }
+  },
+  {
+   "team": "CAR",
+   "qb": "Bryce Young",
+   "gsis_id": "00-0039150",
+   "picked_by": "week13 projection",
+   "fp_db_2026": 0.446,
+   "n_db_2026": 439,
+   "small_sample_2026": false,
+   "all": {
+    "n_db": 1471,
+    "fp_db": 0.437,
+    "cpoe": 1.0,
+    "cmp_pct": 62.0,
+    "ypa": 6.65,
+    "games": 42
+   },
+   "indoor": {
+    "n_db": 289,
+    "fp_db": 0.509,
+    "cpoe": -0.1,
+    "cmp_pct": 62.6,
+    "ypa": 7.24,
+    "games": 7,
+    "vs_own_pct": {
+     "fp_db": 16.5,
+     "ypa": 8.9
+    },
+    "cpoe_vs_own_pts": -1.1,
+    "small_sample": false
+   },
+   "outdoor_normal": {
+    "n_db": 912,
+    "fp_db": 0.431,
+    "cpoe": 1.7,
+    "cmp_pct": 62.2,
+    "ypa": 6.54,
+    "games": 27,
+    "vs_own_pct": {
+     "fp_db": -1.4,
+     "ypa": -1.7
+    },
+    "cpoe_vs_own_pts": 0.7,
+    "small_sample": false
+   },
+   "rain": {
+    "n_db": 108,
+    "fp_db": 0.399,
+    "cpoe": 1.5,
+    "cmp_pct": 64.0,
+    "ypa": 6.74,
+    "games": 3,
+    "vs_own_pct": {
+     "fp_db": -8.7,
+     "ypa": 1.4
+    },
+    "cpoe_vs_own_pts": 0.5,
+    "small_sample": false
+   },
+   "wind15": {
+    "n_db": 162,
+    "fp_db": 0.364,
+    "cpoe": -1.3,
+    "cmp_pct": 59.0,
+    "ypa": 6.11,
+    "games": 5,
+    "vs_own_pct": {
+     "fp_db": -16.7,
+     "ypa": -8.1
+    },
+    "cpoe_vs_own_pts": -2.3,
+    "small_sample": false
+   }
+  },
+  {
+   "team": "LV",
+   "qb": "Fernando Mendoza",
+   "gsis_id": "00-0041562",
+   "picked_by": "most dropbacks, last 3 team games (bye/not in proj)",
+   "fp_db_2026": 0.444,
+   "n_db_2026": 116,
+   "small_sample_2026": false,
+   "all": {
+    "n_db": 116,
+    "fp_db": 0.444,
+    "cpoe": -6.4,
+    "cmp_pct": 58.4,
+    "ypa": 7.1,
+    "games": 4
+   },
+   "indoor": {
+    "n_db": 39,
+    "fp_db": 0.357,
+    "cpoe": -6.8,
+    "cmp_pct": 58.6,
+    "ypa": 4.93,
+    "games": 1,
+    "vs_own_pct": {
+     "fp_db": -19.6,
+     "ypa": -30.6
+    },
+    "cpoe_vs_own_pts": -0.4,
+    "small_sample": true
+   },
+   "outdoor_normal": {
+    "n_db": 53,
+    "fp_db": 0.474,
+    "cpoe": -10.5,
+    "cmp_pct": 53.3,
+    "ypa": 7.0,
+    "games": 2,
+    "vs_own_pct": {
+     "fp_db": 6.8,
+     "ypa": -1.4
+    },
+    "cpoe_vs_own_pts": -4.1,
+    "small_sample": false
+   },
+   "rain": {
+    "n_db": 24,
+    "fp_db": 0.519,
+    "cpoe": 7.3,
+    "cmp_pct": 73.3,
+    "ypa": 11.6,
+    "games": 1,
+    "vs_own_pct": {
+     "fp_db": 16.9,
+     "ypa": 63.4
+    },
+    "cpoe_vs_own_pts": 13.7,
+    "small_sample": true
+   },
+   "wind15": {
+    "n_db": 0,
+    "fp_db": null,
+    "cpoe": null,
+    "cmp_pct": null,
+    "ypa": null,
+    "games": 0,
+    "vs_own_pct": {
+     "fp_db": null,
+     "ypa": null
+    },
+    "cpoe_vs_own_pts": null,
+    "small_sample": true
+   }
+  },
+  {
+   "team": "TEN",
+   "qb": "Cam Ward",
+   "gsis_id": "00-0040676",
+   "picked_by": "week13 projection",
+   "fp_db_2026": 0.411,
+   "n_db_2026": 400,
+   "small_sample_2026": false,
+   "all": {
+    "n_db": 1018,
+    "fp_db": 0.36,
+    "cpoe": -1.3,
+    "cmp_pct": 62.0,
+    "ypa": 6.03,
+    "games": 28
+   },
+   "indoor": {
+    "n_db": 195,
+    "fp_db": 0.314,
+    "cpoe": -5.4,
+    "cmp_pct": 58.5,
+    "ypa": 6.44,
+    "games": 5,
+    "vs_own_pct": {
+     "fp_db": -12.8,
+     "ypa": 6.8
+    },
+    "cpoe_vs_own_pts": -4.1,
+    "small_sample": false
+   },
+   "outdoor_normal": {
+    "n_db": 748,
+    "fp_db": 0.379,
+    "cpoe": -0.8,
+    "cmp_pct": 62.3,
+    "ypa": 5.9,
+    "games": 21,
+    "vs_own_pct": {
+     "fp_db": 5.3,
+     "ypa": -2.2
+    },
+    "cpoe_vs_own_pts": 0.5,
+    "small_sample": false
+   },
+   "rain": {
+    "n_db": 36,
+    "fp_db": 0.262,
+    "cpoe": -0.1,
+    "cmp_pct": 63.9,
+    "ypa": 5.03,
+    "games": 1,
+    "vs_own_pct": {
+     "fp_db": -27.2,
+     "ypa": -16.6
+    },
+    "cpoe_vs_own_pts": 1.2,
+    "small_sample": true
+   },
+   "wind15": {
+    "n_db": 39,
+    "fp_db": 0.313,
+    "cpoe": 6.7,
+    "cmp_pct": 73.5,
+    "ypa": 7.5,
+    "games": 1,
+    "vs_own_pct": {
+     "fp_db": -13.1,
+     "ypa": 24.4
+    },
+    "cpoe_vs_own_pts": 8.0,
+    "small_sample": true
+   }
+  },
+  {
+   "team": "NYG",
+   "qb": "J.J. McCarthy",
+   "gsis_id": "00-0039923",
+   "picked_by": "week13 projection",
+   "fp_db_2026": 0.409,
+   "n_db_2026": 188,
+   "small_sample_2026": false,
+   "all": {
+    "n_db": 475,
+    "fp_db": 0.432,
+    "cpoe": -4.2,
+    "cmp_pct": 58.2,
+    "ypa": 7.34,
+    "games": 16
+   },
+   "indoor": {
+    "n_db": 276,
+    "fp_db": 0.436,
+    "cpoe": -4.6,
+    "cmp_pct": 57.9,
+    "ypa": 7.56,
+    "games": 9,
+    "vs_own_pct": {
+     "fp_db": 0.9,
+     "ypa": 3.0
+    },
+    "cpoe_vs_own_pts": -0.4,
+    "small_sample": false
+   },
+   "outdoor_normal": {
+    "n_db": 98,
+    "fp_db": 0.433,
+    "cpoe": -0.4,
+    "cmp_pct": 60.8,
+    "ypa": 7.59,
+    "games": 4,
+    "vs_own_pct": {
+     "fp_db": 0.2,
+     "ypa": 3.4
+    },
+    "cpoe_vs_own_pts": 3.8,
+    "small_sample": false
+   },
+   "rain": {
+    "n_db": 82,
+    "fp_db": 0.392,
+    "cpoe": -7.4,
+    "cmp_pct": 55.4,
+    "ypa": 6.3,
+    "games": 2,
+    "vs_own_pct": {
+     "fp_db": -9.3,
+     "ypa": -14.2
+    },
+    "cpoe_vs_own_pts": -3.2,
+    "small_sample": false
+   },
+   "wind15": {
+    "n_db": 19,
+    "fp_db": 0.543,
+    "cpoe": -3.6,
+    "cmp_pct": 64.3,
+    "ypa": 7.71,
+    "games": 1,
+    "vs_own_pct": {
+     "fp_db": 25.7,
+     "ypa": 5.0
+    },
+    "cpoe_vs_own_pts": 0.6,
+    "small_sample": true
+   }
+  },
+  {
+   "team": "LA",
+   "qb": "Matthew Stafford",
+   "gsis_id": "00-0026498",
+   "picked_by": "week13 projection",
+   "fp_db_2026": 0.402,
+   "n_db_2026": 416,
+   "small_sample_2026": false,
+   "all": {
+    "n_db": 1797,
+    "fp_db": 0.47,
+    "cpoe": 0.1,
+    "cmp_pct": 64.9,
+    "ypa": 7.48,
+    "games": 49
+   },
+   "indoor": {
+    "n_db": 1034,
+    "fp_db": 0.474,
+    "cpoe": 0.4,
+    "cmp_pct": 67.7,
+    "ypa": 7.51,
+    "games": 29,
+    "vs_own_pct": {
+     "fp_db": 0.9,
+     "ypa": 0.4
+    },
+    "cpoe_vs_own_pts": 0.3,
+    "small_sample": false
+   },
+   "outdoor_normal": {
+    "n_db": 396,
+    "fp_db": 0.52,
+    "cpoe": 2.5,
+    "cmp_pct": 62.5,
+    "ypa": 7.81,
+    "games": 11,
+    "vs_own_pct": {
+     "fp_db": 10.6,
+     "ypa": 4.4
+    },
+    "cpoe_vs_own_pts": 2.4,
+    "small_sample": false
+   },
+   "rain": {
+    "n_db": 167,
+    "fp_db": 0.457,
+    "cpoe": -1.5,
+    "cmp_pct": 61.3,
+    "ypa": 6.98,
+    "games": 4,
+    "vs_own_pct": {
+     "fp_db": -2.8,
+     "ypa": -6.7
+    },
+    "cpoe_vs_own_pts": -1.6,
+    "small_sample": false
+   },
+   "wind15": {
+    "n_db": 104,
+    "fp_db": 0.393,
+    "cpoe": -1.7,
+    "cmp_pct": 62.9,
+    "ypa": 7.31,
+    "games": 3,
+    "vs_own_pct": {
+     "fp_db": -16.4,
+     "ypa": -2.3
+    },
+    "cpoe_vs_own_pts": -1.8,
+    "small_sample": false
+   }
+  },
+  {
+   "team": "ATL",
+   "qb": "Michael Penix Jr.",
+   "gsis_id": "00-0039917",
+   "picked_by": "week13 projection",
+   "fp_db_2026": 0.393,
+   "n_db_2026": 290,
+   "small_sample_2026": false,
+   "all": {
+    "n_db": 705,
+    "fp_db": 0.399,
+    "cpoe": -4.4,
+    "cmp_pct": 60.2,
+    "ypa": 7.24,
+    "games": 23
+   },
+   "indoor": {
+    "n_db": 420,
+    "fp_db": 0.436,
+    "cpoe": -4.4,
+    "cmp_pct": 62.3,
+    "ypa": 7.78,
+    "games": 14,
+    "vs_own_pct": {
+     "fp_db": 9.3,
+     "ypa": 7.5
+    },
+    "cpoe_vs_own_pts": 0.0,
+    "small_sample": false
+   },
+   "outdoor_normal": {
+    "n_db": 260,
+    "fp_db": 0.386,
+    "cpoe": -1.7,
+    "cmp_pct": 59.8,
+    "ypa": 6.6,
+    "games": 8,
+    "vs_own_pct": {
+     "fp_db": -3.3,
+     "ypa": -8.8
+    },
+    "cpoe_vs_own_pts": 2.7,
+    "small_sample": false
+   },
+   "rain": {
+    "n_db": 25,
+    "fp_db": -0.076,
+    "cpoe": -31.3,
+    "cmp_pct": 33.3,
+    "ypa": 5.21,
+    "games": 1,
+    "vs_own_pct": {
+     "fp_db": -119.0,
+     "ypa": -28.0
+    },
+    "cpoe_vs_own_pts": -26.9,
+    "small_sample": true
+   },
+   "wind15": {
+    "n_db": 0,
+    "fp_db": null,
+    "cpoe": null,
+    "cmp_pct": null,
+    "ypa": null,
+    "games": 0,
+    "vs_own_pct": {
+     "fp_db": null,
+     "ypa": null
+    },
+    "cpoe_vs_own_pts": null,
+    "small_sample": true
+   }
+  },
+  {
+   "team": "SEA",
+   "qb": "Sam Darnold",
+   "gsis_id": "00-0034869",
+   "picked_by": "week13 projection",
+   "fp_db_2026": 0.377,
+   "n_db_2026": 275,
+   "small_sample_2026": false,
+   "all": {
+    "n_db": 1563,
+    "fp_db": 0.466,
+    "cpoe": 3.0,
+    "cmp_pct": 65.5,
+    "ypa": 7.89,
+    "games": 46
+   },
+   "indoor": {
+    "n_db": 529,
+    "fp_db": 0.48,
+    "cpoe": 2.8,
+    "cmp_pct": 67.4,
+    "ypa": 7.79,
+    "games": 14,
+    "vs_own_pct": {
+     "fp_db": 3.0,
+     "ypa": -1.3
+    },
+    "cpoe_vs_own_pts": -0.2,
+    "small_sample": false
+   },
+   "outdoor_normal": {
+    "n_db": 837,
+    "fp_db": 0.442,
+    "cpoe": 2.9,
+    "cmp_pct": 63.9,
+    "ypa": 7.88,
+    "games": 27,
+    "vs_own_pct": {
+     "fp_db": -5.2,
+     "ypa": -0.1
+    },
+    "cpoe_vs_own_pts": -0.1,
+    "small_sample": false
+   },
+   "rain": {
+    "n_db": 164,
+    "fp_db": 0.497,
+    "cpoe": 3.0,
+    "cmp_pct": 66.7,
+    "ypa": 7.84,
+    "games": 4,
+    "vs_own_pct": {
+     "fp_db": 6.7,
+     "ypa": -0.6
+    },
+    "cpoe_vs_own_pts": 0.0,
+    "small_sample": false
+   },
+   "wind15": {
+    "n_db": 33,
+    "fp_db": 0.691,
+    "cpoe": 10.9,
+    "cmp_pct": 71.4,
+    "ypa": 9.82,
+    "games": 1,
+    "vs_own_pct": {
+     "fp_db": 48.3,
+     "ypa": 24.5
+    },
+    "cpoe_vs_own_pts": 7.9,
+    "small_sample": true
+   }
+  },
+  {
+   "team": "DEN",
+   "qb": "Bo Nix",
+   "gsis_id": "00-0039732",
+   "picked_by": "week13 projection",
+   "fp_db_2026": 0.374,
+   "n_db_2026": 387,
+   "small_sample_2026": false,
+   "all": {
+    "n_db": 1774,
+    "fp_db": 0.45,
+    "cpoe": -1.1,
+    "cmp_pct": 63.3,
+    "ypa": 6.37,
+    "games": 47
+   },
+   "indoor": {
+    "n_db": 328,
+    "fp_db": 0.479,
+    "cpoe": -2.7,
+    "cmp_pct": 63.3,
+    "ypa": 6.09,
+    "games": 9,
+    "vs_own_pct": {
+     "fp_db": 6.4,
+     "ypa": -4.4
+    },
+    "cpoe_vs_own_pts": -1.6,
+    "small_sample": false
+   },
+   "outdoor_normal": {
+    "n_db": 1306,
+    "fp_db": 0.446,
+    "cpoe": -0.2,
+    "cmp_pct": 63.3,
+    "ypa": 6.55,
+    "games": 34,
+    "vs_own_pct": {
+     "fp_db": -0.9,
+     "ypa": 2.8
+    },
+    "cpoe_vs_own_pts": 0.9,
+    "small_sample": false
+   },
+   "rain": {
+    "n_db": 70,
+    "fp_db": 0.151,
+    "cpoe": -14.5,
+    "cmp_pct": 52.3,
+    "ypa": 3.52,
+    "games": 2,
+    "vs_own_pct": {
+     "fp_db": -66.4,
+     "ypa": -44.7
+    },
+    "cpoe_vs_own_pts": -13.4,
+    "small_sample": false
+   },
+   "wind15": {
+    "n_db": 37,
+    "fp_db": 0.373,
+    "cpoe": -9.1,
+    "cmp_pct": 60.6,
+    "ypa": 3.94,
+    "games": 1,
+    "vs_own_pct": {
+     "fp_db": -17.1,
+     "ypa": -38.1
+    },
+    "cpoe_vs_own_pts": -8.0,
+    "small_sample": true
+   }
+  },
+  {
+   "team": "NE",
+   "qb": "Tommy DeVito",
+   "gsis_id": "00-0038476",
+   "picked_by": "week13 projection",
+   "fp_db_2026": 0.372,
+   "n_db_2026": 65,
+   "small_sample_2026": false,
+   "all": {
+    "n_db": 119,
+    "fp_db": 0.317,
+    "cpoe": 0.5,
+    "cmp_pct": 65.3,
+    "ypa": 5.89,
+    "games": 6
+   },
+   "indoor": {
+    "n_db": 56,
+    "fp_db": 0.392,
+    "cpoe": -2.2,
+    "cmp_pct": 63.0,
+    "ypa": 5.85,
+    "games": 2,
+    "vs_own_pct": {
+     "fp_db": 23.7,
+     "ypa": -0.7
+    },
+    "cpoe_vs_own_pts": -2.7,
+    "small_sample": false
+   },
+   "outdoor_normal": {
+    "n_db": 60,
+    "fp_db": 0.25,
+    "cpoe": 4.5,
+    "cmp_pct": 69.4,
+    "ypa": 5.86,
+    "games": 3,
+    "vs_own_pct": {
+     "fp_db": -21.1,
+     "ypa": -0.5
+    },
+    "cpoe_vs_own_pts": 4.0,
+    "small_sample": false
+   },
+   "rain": {
+    "n_db": 0,
+    "fp_db": null,
+    "cpoe": null,
+    "cmp_pct": null,
+    "ypa": null,
+    "games": 0,
+    "vs_own_pct": {
+     "fp_db": null,
+     "ypa": null
+    },
+    "cpoe_vs_own_pts": null,
+    "small_sample": true
+   },
+   "wind15": {
+    "n_db": 3,
+    "fp_db": 0.28,
+    "cpoe": -21.9,
+    "cmp_pct": 33.3,
+    "ypa": 7.0,
+    "games": 1,
+    "vs_own_pct": {
+     "fp_db": -11.7,
+     "ypa": 18.8
+    },
+    "cpoe_vs_own_pts": -22.4,
+    "small_sample": true
+   }
+  },
+  {
+   "team": "LAC",
+   "qb": "Justin Herbert",
+   "gsis_id": "00-0036355",
+   "picked_by": "week13 projection",
+   "fp_db_2026": 0.354,
+   "n_db_2026": 348,
+   "small_sample_2026": false,
+   "all": {
+    "n_db": 1619,
+    "fp_db": 0.444,
+    "cpoe": 0.0,
+    "cmp_pct": 64.7,
+    "ypa": 7.28,
+    "games": 45
+   },
+   "indoor": {
+    "n_db": 1059,
+    "fp_db": 0.464,
+    "cpoe": -1.0,
+    "cmp_pct": 65.0,
+    "ypa": 7.58,
+    "games": 29,
+    "vs_own_pct": {
+     "fp_db": 4.5,
+     "ypa": 4.1
+    },
+    "cpoe_vs_own_pts": -1.0,
+    "small_sample": false
+   },
+   "outdoor_normal": {
+    "n_db": 560,
+    "fp_db": 0.404,
+    "cpoe": 2.0,
+    "cmp_pct": 64.3,
+    "ypa": 6.73,
+    "games": 16,
+    "vs_own_pct": {
+     "fp_db": -9.0,
+     "ypa": -7.6
+    },
+    "cpoe_vs_own_pts": 2.0,
+    "small_sample": false
+   },
+   "rain": {
+    "n_db": 0,
+    "fp_db": null,
+    "cpoe": null,
+    "cmp_pct": null,
+    "ypa": null,
+    "games": 0,
+    "vs_own_pct": {
+     "fp_db": null,
+     "ypa": null
+    },
+    "cpoe_vs_own_pts": null,
+    "small_sample": true
+   },
+   "wind15": {
+    "n_db": 0,
+    "fp_db": null,
+    "cpoe": null,
+    "cmp_pct": null,
+    "ypa": null,
+    "games": 0,
+    "vs_own_pct": {
+     "fp_db": null,
+     "ypa": null
+    },
+    "cpoe_vs_own_pts": null,
+    "small_sample": true
+   }
+  },
+  {
+   "team": "TB",
+   "qb": "Baker Mayfield",
+   "gsis_id": "00-0034855",
+   "picked_by": "week13 projection",
+   "fp_db_2026": 0.334,
+   "n_db_2026": 267,
+   "small_sample_2026": false,
+   "all": {
+    "n_db": 1563,
+    "fp_db": 0.48,
+    "cpoe": 0.6,
+    "cmp_pct": 66.7,
+    "ypa": 7.26,
+    "games": 43
+   },
+   "indoor": {
+    "n_db": 407,
+    "fp_db": 0.494,
+    "cpoe": -3.7,
+    "cmp_pct": 64.3,
+    "ypa": 6.58,
+    "games": 11,
+    "vs_own_pct": {
+     "fp_db": 2.9,
+     "ypa": -9.4
+    },
+    "cpoe_vs_own_pts": -4.3,
+    "small_sample": false
+   },
+   "outdoor_normal": {
+    "n_db": 1090,
+    "fp_db": 0.473,
+    "cpoe": 2.5,
+    "cmp_pct": 67.9,
+    "ypa": 7.51,
+    "games": 29,
+    "vs_own_pct": {
+     "fp_db": -1.5,
+     "ypa": 3.4
+    },
+    "cpoe_vs_own_pts": 1.9,
+    "small_sample": false
+   },
+   "rain": {
+    "n_db": 33,
+    "fp_db": 0.446,
+    "cpoe": -1.1,
+    "cmp_pct": 64.0,
+    "ypa": 8.12,
+    "games": 2,
+    "vs_own_pct": {
+     "fp_db": -7.1,
+     "ypa": 11.8
+    },
+    "cpoe_vs_own_pts": -1.7,
+    "small_sample": true
+   },
+   "wind15": {
+    "n_db": 33,
+    "fp_db": 0.57,
+    "cpoe": -8.3,
+    "cmp_pct": 57.1,
+    "ypa": 6.18,
+    "games": 1,
+    "vs_own_pct": {
+     "fp_db": 18.8,
+     "ypa": -14.9
+    },
+    "cpoe_vs_own_pts": -8.9,
+    "small_sample": true
+   }
+  },
+  {
+   "team": "BAL",
+   "qb": "Jacoby Brissett",
+   "gsis_id": "00-0033119",
+   "picked_by": "most dropbacks, last 3 team games (bye/not in proj)",
+   "fp_db_2026": 0.333,
+   "n_db_2026": 450,
+   "small_sample_2026": false,
+   "all": {
+    "n_db": 1188,
+    "fp_db": 0.361,
+    "cpoe": 0.0,
+    "cmp_pct": 63.3,
+    "ypa": 6.37,
+    "games": 31
+   },
+   "indoor": {
+    "n_db": 678,
+    "fp_db": 0.39,
+    "cpoe": 0.5,
+    "cmp_pct": 64.0,
+    "ypa": 6.76,
+    "games": 17,
+    "vs_own_pct": {
+     "fp_db": 8.0,
+     "ypa": 6.1
+    },
+    "cpoe_vs_own_pts": 0.5,
+    "small_sample": false
+   },
+   "outdoor_normal": {
+    "n_db": 471,
+    "fp_db": 0.32,
+    "cpoe": -0.5,
+    "cmp_pct": 62.0,
+    "ypa": 5.7,
+    "games": 13,
+    "vs_own_pct": {
+     "fp_db": -11.4,
+     "ypa": -10.5
+    },
+    "cpoe_vs_own_pts": -0.5,
+    "small_sample": false
+   },
+   "rain": {
+    "n_db": 39,
+    "fp_db": 0.352,
+    "cpoe": -2.2,
+    "cmp_pct": 64.9,
+    "ypa": 7.46,
+    "games": 1,
+    "vs_own_pct": {
+     "fp_db": -2.5,
+     "ypa": 17.1
+    },
+    "cpoe_vs_own_pts": -2.2,
+    "small_sample": true
+   },
+   "wind15": {
+    "n_db": 0,
+    "fp_db": null,
+    "cpoe": null,
+    "cmp_pct": null,
+    "ypa": null,
+    "games": 0,
+    "vs_own_pct": {
+     "fp_db": null,
+     "ypa": null
+    },
+    "cpoe_vs_own_pts": null,
+    "small_sample": true
+   }
+  },
+  {
+   "team": "IND",
+   "qb": "Daniel Jones",
+   "gsis_id": "00-0035710",
+   "picked_by": "most dropbacks, last 3 team games (bye/not in proj)",
+   "fp_db_2026": 0.248,
+   "n_db_2026": 393,
+   "small_sample_2026": false,
+   "all": {
+    "n_db": 1206,
+    "fp_db": 0.388,
+    "cpoe": -0.7,
+    "cmp_pct": 63.4,
+    "ypa": 6.64,
+    "games": 34
+   },
+   "indoor": {
+    "n_db": 390,
+    "fp_db": 0.506,
+    "cpoe": 0.8,
+    "cmp_pct": 66.8,
+    "ypa": 7.72,
+    "games": 12,
+    "vs_own_pct": {
+     "fp_db": 30.4,
+     "ypa": 16.3
+    },
+    "cpoe_vs_own_pts": 1.5,
+    "small_sample": false
+   },
+   "outdoor_normal": {
+    "n_db": 730,
+    "fp_db": 0.346,
+    "cpoe": -1.3,
+    "cmp_pct": 61.9,
+    "ypa": 6.15,
+    "games": 19,
+    "vs_own_pct": {
+     "fp_db": -10.8,
+     "ypa": -7.4
+    },
+    "cpoe_vs_own_pts": -0.6,
+    "small_sample": false
+   },
+   "rain": {
+    "n_db": 53,
+    "fp_db": 0.224,
+    "cpoe": -3.0,
+    "cmp_pct": 56.9,
+    "ypa": 6.41,
+    "games": 2,
+    "vs_own_pct": {
+     "fp_db": -42.3,
+     "ypa": -3.5
+    },
+    "cpoe_vs_own_pts": -2.3,
+    "small_sample": false
+   },
+   "wind15": {
+    "n_db": 33,
+    "fp_db": 0.199,
+    "cpoe": -0.8,
+    "cmp_pct": 67.9,
+    "ypa": 5.14,
+    "games": 1,
+    "vs_own_pct": {
+     "fp_db": -48.7,
+     "ypa": -22.6
+    },
+    "cpoe_vs_own_pts": -0.1,
+    "small_sample": true
+   }
+  },
+  {
+   "team": "MIA",
+   "qb": "Kyle McCord",
+   "gsis_id": "00-0040014",
+   "picked_by": "week13 projection",
+   "fp_db_2026": 0.232,
+   "n_db_2026": 119,
+   "small_sample_2026": false,
+   "all": {
+    "n_db": 119,
+    "fp_db": 0.232,
+    "cpoe": -11.3,
+    "cmp_pct": 53.3,
+    "ypa": 5.04,
+    "games": 3
+   },
+   "indoor": {
+    "n_db": 36,
+    "fp_db": 0.41,
+    "cpoe": -10.9,
+    "cmp_pct": 53.1,
+    "ypa": 6.53,
+    "games": 1,
+    "vs_own_pct": {
+     "fp_db": 76.7,
+     "ypa": 29.6
+    },
+    "cpoe_vs_own_pts": 0.4,
+    "small_sample": true
+   },
+   "outdoor_normal": {
+    "n_db": 83,
+    "fp_db": 0.154,
+    "cpoe": -11.6,
+    "cmp_pct": 53.4,
+    "ypa": 4.38,
+    "games": 2,
+    "vs_own_pct": {
+     "fp_db": -33.6,
+     "ypa": -13.1
+    },
+    "cpoe_vs_own_pts": -0.3,
+    "small_sample": false
+   },
+   "rain": {
+    "n_db": 0,
+    "fp_db": null,
+    "cpoe": null,
+    "cmp_pct": null,
+    "ypa": null,
+    "games": 0,
+    "vs_own_pct": {
+     "fp_db": null,
+     "ypa": null
+    },
+    "cpoe_vs_own_pts": null,
+    "small_sample": true
+   },
+   "wind15": {
+    "n_db": 0,
+    "fp_db": null,
+    "cpoe": null,
+    "cmp_pct": null,
+    "ypa": null,
+    "games": 0,
+    "vs_own_pct": {
+     "fp_db": null,
+     "ypa": null
+    },
+    "cpoe_vs_own_pts": null,
+    "small_sample": true
+   }
+  },
+  {
+   "team": "ARI",
+   "qb": "Josh Johnson",
+   "gsis_id": "00-0026300",
+   "picked_by": "most dropbacks, last 3 team games (bye/not in proj)",
+   "fp_db_2026": 0.226,
+   "n_db_2026": 51,
+   "small_sample_2026": false,
+   "all": {
+    "n_db": 119,
+    "fp_db": 0.328,
+    "cpoe": -5.4,
+    "cmp_pct": 58.7,
+    "ypa": 5.87,
+    "games": 8
+   },
+   "indoor": {
+    "n_db": 2,
+    "fp_db": 0.32,
+    "cpoe": 7.9,
+    "cmp_pct": 50.0,
+    "ypa": 8.0,
+    "games": 1,
+    "vs_own_pct": {
+     "fp_db": -2.4,
+     "ypa": 36.3
+    },
+    "cpoe_vs_own_pts": 13.3,
+    "small_sample": true
+   },
+   "outdoor_normal": {
+    "n_db": 82,
+    "fp_db": 0.337,
+    "cpoe": -3.8,
+    "cmp_pct": 59.2,
+    "ypa": 6.18,
+    "games": 6,
+    "vs_own_pct": {
+     "fp_db": 2.7,
+     "ypa": 5.3
+    },
+    "cpoe_vs_own_pts": 1.6,
+    "small_sample": false
+   },
+   "rain": {
+    "n_db": 0,
+    "fp_db": null,
+    "cpoe": null,
+    "cmp_pct": null,
+    "ypa": null,
+    "games": 0,
+    "vs_own_pct": {
+     "fp_db": null,
+     "ypa": null
+    },
+    "cpoe_vs_own_pts": null,
+    "small_sample": true
+   },
+   "wind15": {
+    "n_db": 35,
+    "fp_db": 0.306,
+    "cpoe": -9.4,
+    "cmp_pct": 58.1,
+    "ypa": 5.0,
+    "games": 1,
+    "vs_own_pct": {
+     "fp_db": -6.7,
+     "ypa": -14.8
+    },
+    "cpoe_vs_own_pts": -4.0,
+    "small_sample": true
+   }
+  },
+  {
+   "team": "NO",
+   "qb": "Spencer Rattler",
+   "gsis_id": "00-0039376",
+   "picked_by": "week13 projection",
+   "fp_db_2026": 0.0,
+   "n_db_2026": 1,
+   "small_sample_2026": true,
+   "all": {
+    "n_db": 556,
+    "fp_db": 0.316,
+    "cpoe": -3.1,
+    "cmp_pct": 62.6,
+    "ypa": 5.97,
+    "games": 17
+   },
+   "indoor": {
+    "n_db": 358,
+    "fp_db": 0.324,
+    "cpoe": -5.0,
+    "cmp_pct": 62.5,
+    "ypa": 6.14,
+    "games": 11,
+    "vs_own_pct": {
+     "fp_db": 2.5,
+     "ypa": 2.8
+    },
+    "cpoe_vs_own_pts": -1.9,
+    "small_sample": false
+   },
+   "outdoor_normal": {
+    "n_db": 197,
+    "fp_db": 0.304,
+    "cpoe": 0.9,
+    "cmp_pct": 62.9,
+    "ypa": 5.71,
+    "games": 5,
+    "vs_own_pct": {
+     "fp_db": -3.8,
+     "ypa": -4.4
+    },
+    "cpoe_vs_own_pts": 4.0,
+    "small_sample": false
+   },
+   "rain": {
+    "n_db": 1,
+    "fp_db": 0.0,
+    "cpoe": -48.6,
+    "cmp_pct": 0.0,
+    "ypa": 0.0,
+    "games": 1,
+    "vs_own_pct": {
+     "fp_db": -100.0,
+     "ypa": -100.0
+    },
+    "cpoe_vs_own_pts": -45.5,
+    "small_sample": true
+   },
+   "wind15": {
+    "n_db": 0,
+    "fp_db": null,
+    "cpoe": null,
+    "cmp_pct": null,
+    "ypa": null,
+    "games": 0,
+    "vs_own_pct": {
+     "fp_db": null,
+     "ypa": null
+    },
+    "cpoe_vs_own_pts": null,
+    "small_sample": true
+   }
+  }
+ ]
+}

@@ -1,0 +1,1076 @@
+{
+ "generated": "2026-12-05",
+ "method": "Recomputed from saved CSV/parquet (kal_rows.csv.gz, rain_props/bets.csv.gz, wx_rb/rb_bets.csv.gz, rain_props/wx_games.csv, nflverse weekly stats in /home/claude/rpdata, wx_score/tg_lab.parquet, refs/walkforward_bets.csv.gz). ROI = profit / stake incl. Kalshi taker fee. CIs = bootstrap over games.",
+ "rule": "DROP if n < 30 (bets or games) or not reproducible.",
+ "claims": [
+  {
+   "id": "1a",
+   "claim": "Weather unders ROI, 1 day out",
+   "claimed": "+17.7%",
+   "verified": "+16.6%",
+   "n_bets": 106,
+   "games": 106,
+   "hit_rate": "72.6%",
+   "seasons": "2025-2026",
+   "verdict": "ADJUST",
+   "correct_value": "+16.6% (n=106)",
+   "caveat": "+17.7% (n=105) came from the older wx_lead run whose rows live only in /tmp; the saved kal_rows dataset that every other number uses gives +16.6%."
+  },
+  {
+   "id": "1b",
+   "claim": "ROI 2 days out",
+   "claimed": "+19.3%",
+   "verified": "+19.3%",
+   "n_bets": 128,
+   "games": 128,
+   "hit_rate": "74.2%",
+   "ci95": "+7% to +31%",
+   "seasons": "2025-2026",
+   "verdict": "OK",
+   "caveat": "Best lead time. 2025 +21.7% (n=65), 2026 +16.8% (n=63). 15 of the 128 are preseason games; without them +19.7% (n=113)."
+  },
+  {
+   "id": "1c",
+   "claim": "ROI 3 days out",
+   "claimed": "+15%",
+   "verified": "+15.0%",
+   "n_bets": 120,
+   "games": 120,
+   "hit_rate": "71.7%",
+   "ci95": "+2% to +28%",
+   "seasons": "2025-2026",
+   "verdict": "OK",
+   "caveat": "Holds in both seasons (+16.5 / +13.3)."
+  },
+  {
+   "id": "1d",
+   "claim": "ROI 4 days out",
+   "claimed": "+14.2%",
+   "verified": "+14.2%",
+   "n_bets": 90,
+   "games": 90,
+   "hit_rate": "71.1%",
+   "ci95": "-2% to +29%",
+   "seasons": "2025-2026",
+   "verdict": "OK",
+   "caveat": "Range includes zero; label as weaker."
+  },
+  {
+   "id": "1e",
+   "claim": "ROI 5 days out",
+   "claimed": "+9.8%",
+   "verified": "+9.8%",
+   "n_bets": 76,
+   "games": 76,
+   "hit_rate": "68.4%",
+   "ci95": "-7% to +26%",
+   "seasons": "2025-2026",
+   "verdict": "OK",
+   "caveat": "Range includes zero; forecasts 5 days out are noisy."
+  },
+  {
+   "id": "1f",
+   "claim": "ROI 6 days out",
+   "claimed": "+11.8%",
+   "verified": "+11.8%",
+   "n_bets": 43,
+   "games": 43,
+   "hit_rate": "69.8%",
+   "ci95": "-10% to +34%",
+   "seasons": "2025-2026",
+   "verdict": "OK",
+   "caveat": "Smallest lead-time sample (n=43); range includes zero; 2026 only +5%."
+  },
+  {
+   "id": "1g",
+   "claim": "Average price",
+   "claimed": "~60.5c",
+   "verified": "60.5-60.7c (62.2c with fee)",
+   "n_bets": 128,
+   "seasons": "2025-2026",
+   "verdict": "OK",
+   "caveat": "Fee adds ~1.7c, so you need to win about 62% just to break even."
+  },
+  {
+   "id": "1h",
+   "claim": "Overall hit rate / n",
+   "claimed": "(not given)",
+   "verified": "Headline (2 days out): 128 bets, 74.2% won, +19.3%. All leads pooled: 563 bets on 198 games, 71.8% won, +15.2%",
+   "n_bets": 128,
+   "games": 128,
+   "seasons": "2025-2026",
+   "verdict": "OK",
+   "caveat": "Pooled numbers count the same game up to 6 times, so use one lead time (2 days) as the headline n."
+  },
+  {
+   "id": "2a",
+   "claim": "Rain + wind",
+   "claimed": "+34%",
+   "verified": "+33.8%",
+   "n_bets": 24,
+   "games": 24,
+   "hit_rate": "83.3%",
+   "ci95": "+8% to +54%",
+   "seasons": "2025-2026",
+   "verdict": "DROP",
+   "caveat": "n=24 is under 30. If you want a rain bar, use 'rain in the forecast (with or without wind): +27.2%, n=49, 79.6% won'."
+  },
+  {
+   "id": "2b",
+   "claim": "Rain only",
+   "claimed": "+21%",
+   "verified": "+20.9%",
+   "n_bets": 25,
+   "games": 25,
+   "hit_rate": "76.0%",
+   "ci95": "-6% to +47%",
+   "seasons": "2025-2026",
+   "verdict": "DROP",
+   "caveat": "n=25 is under 30 and the range includes zero. Merge it with rain+wind (see 2a)."
+  },
+  {
+   "id": "2c",
+   "claim": "Wind only",
+   "claimed": "+14%",
+   "verified": "+14.3%",
+   "n_bets": 79,
+   "games": 79,
+   "hit_rate": "70.9%",
+   "ci95": "-2% to +31%",
+   "seasons": "2025-2026",
+   "verdict": "OK",
+   "caveat": "Real sample but range includes zero; 2026 only +8%."
+  },
+  {
+   "id": "2d",
+   "claim": "Totals that already fell 2+ points",
+   "claimed": "+42%",
+   "verified": "+42.0%",
+   "n_bets": 32,
+   "games": 32,
+   "hit_rate": "87.5%",
+   "ci95": "+21% to +58%",
+   "seasons": "2025-2026",
+   "verdict": "DROP",
+   "caveat": "Number checks out at 2 days out, but the same filter 1 day out gives +19.3% (n=34), no better than the base rule. That makes it look like a lucky slice; don't put it on a public graphic."
+  },
+  {
+   "id": "2e",
+   "claim": "Over after forecast clears",
+   "claimed": "-16.5%",
+   "verified": "-16.5%",
+   "n_bets": 59,
+   "games": 59,
+   "hit_rate": "44.1%",
+   "ci95": "-39% to +7%",
+   "seasons": "2025-2026",
+   "verdict": "OK",
+   "caveat": "Buying the over at the 50c line 1 day out after a 3-4 day storm forecast went away. Range includes zero, so say 'don't chase the over', not 'fade it'."
+  },
+  {
+   "id": "3a",
+   "claim": "QB pass yds in rain",
+   "claimed": "-12%",
+   "verified": "-12.1%",
+   "n_games": 155,
+   "player_games": 282,
+   "ci95": "-16% to -8%",
+   "seasons": "2009-2025",
+   "verdict": "OK",
+   "caveat": "Rain = 2mm+ actually measured during the game (hindsight), compared with dry calm games. Vegas already prices some of it (-9.8% after adjusting for the total); a separate team-level build gives -10.4%."
+  },
+  {
+   "id": "3b",
+   "claim": "QB pass TDs in rain",
+   "claimed": "-20%",
+   "verified": "-20.1%",
+   "n_games": 155,
+   "player_games": 282,
+   "ci95": "-29% to -11%",
+   "seasons": "2009-2025",
+   "verdict": "OK",
+   "caveat": "Mostly happens when it's rainy AND windy (-29%); rain with no wind is only about -11% and could be zero."
+  },
+  {
+   "id": "3c",
+   "claim": "RB carries in rain",
+   "claimed": "+5-7%",
+   "verified": "+7.0% per RB (player level), +5.0% team RB carries",
+   "n_games": 154,
+   "player_games": 298,
+   "ci95": "+2% to +12% (player); +2% to +8% (team)",
+   "seasons": "2009-2025",
+   "verdict": "OK",
+   "caveat": "Use one number: +7% per RB (or +5% team-wide). Like the QB numbers, this is mostly from rain+wind (+10%); rain without wind is about +3%."
+  },
+  {
+   "id": "3d",
+   "claim": "D/ST fantasy pts in rain",
+   "claimed": "+8%",
+   "verified": "+8.4%",
+   "n_games": 195,
+   "team_games": 390,
+   "ci95": "+0.04 to +1.09 pts (barely above zero)",
+   "seasons": "2012-2026 regular season",
+   "verdict": "OK",
+   "caveat": "DraftKings scoring, measured after accounting for the Vegas total/spread (raw gap is +14%). Odd detail: in rain+wind it's only +4% and not significant."
+  },
+  {
+   "id": "3e",
+   "claim": "Kicker fantasy pts in rain",
+   "claimed": "-6.5%",
+   "verified": "-6.5%",
+   "n_games": 195,
+   "team_games": 390,
+   "ci95": "-0.94 to -0.10 pts",
+   "seasons": "2012-2026 regular season",
+   "verdict": "OK",
+   "caveat": "After accounting for the Vegas lines; raw gap is about -10%. Mostly fewer/missed extra points."
+  },
+  {
+   "id": "3f",
+   "claim": "Kicker fantasy pts, rain + wind 10+",
+   "claimed": "-10%",
+   "verified": "-9.9%",
+   "n_games": 80,
+   "team_games": 160,
+   "ci95": "-1.34 to -0.20 pts",
+   "seasons": "2012-2026 regular season",
+   "verdict": "OK",
+   "caveat": "Label it 'rain AND wind 10+'. Wind alone (15+ mph, dry) is -6.4%."
+  },
+  {
+   "id": "3g",
+   "claim": "Kicker fantasy pts in snow",
+   "claimed": "-16%",
+   "verified": "-15.8%",
+   "n_games": 30,
+   "team_games": 60,
+   "ci95": "-2.43 to -0.40 pts",
+   "seasons": "2012-2026 regular season",
+   "verdict": "OK",
+   "caveat": "Exactly at the 30-game limit. FG makes in snow show no drop in 2021-25, so call it a small sample."
+  },
+  {
+   "id": "3h",
+   "claim": "Game points vs closing total, rain/wind games",
+   "claimed": "(new)",
+   "verified": "Rain 0.5mm+ or wind 10+ (no snow): 1.5 pts under the total on average, 57.0% went under (n=1146). Rain 2mm+: 3.0 pts under, 60.9% under (n=229). Rain + wind 10+: 3.8 pts under, 64.3% under (n=184). Dry calm games: 1.1 pts OVER, 48.2% under (n=2093)",
+   "n_games": 1146,
+   "seasons": "2009-2026 (2026 thru wk 12)",
+   "verdict": "OK",
+   "caveat": "Uses weather measured during the game, so it includes surprise rain the line never saw. That inflates the under rate; don't present it as a betting record. Breakeven at -110 is 52.4%."
+  },
+  {
+   "id": "4a",
+   "claim": "QB pass TDs under (50-70c rung), rain 60%+",
+   "claimed": "+29%",
+   "verified": "+28.6%",
+   "n_bets": 28,
+   "games": 18,
+   "hit_rate": "82.1%",
+   "ci95": "+9% to +48%",
+   "seasons": "2025-2026 (24 of 28 bets in 2026)",
+   "verdict": "DROP",
+   "caveat": "n=28 bets from only 18 games, almost all 2026. The same bet in normal weather: -1%."
+  },
+  {
+   "id": "4b",
+   "claim": "QB pass yds under, 50c rung, rain 70%+",
+   "claimed": "+47%",
+   "verified": "+47.2%",
+   "n_bets": 18,
+   "games": 10,
+   "hit_rate": "72.2%",
+   "ci95": "+18% to +80%",
+   "seasons": "2025-2026",
+   "verdict": "DROP",
+   "caveat": "n=18 bets in 10 games. At rain 60%+ the same bet is only +9% (n=31), and 1-2 days out it's +15%, so the 70% cutoff looks hand-picked."
+  },
+  {
+   "id": "4c",
+   "claim": "QB pass yds under, wind 15+",
+   "claimed": "+46%",
+   "verified": "+46.4%",
+   "n_bets": 14,
+   "games": 7,
+   "hit_rate": "78.6%",
+   "ci95": "-9% to +88%",
+   "seasons": "2025 only",
+   "verdict": "DROP",
+   "caveat": "14 bets, 7 games, all 2025, range includes losing money."
+  },
+  {
+   "id": "4d",
+   "claim": "Bell-cow RB rush yds under, rain 60%+",
+   "claimed": "~+30%, n=42",
+   "verified": "+29.6%, n=42",
+   "n_bets": 42,
+   "games": 28,
+   "hit_rate": "66.7%",
+   "ci95": "+3% to +56%",
+   "seasons": "2025-2026 (30 of 42 in 2026)",
+   "verdict": "OK",
+   "caveat": "Holds only for the 50c rung bought 1-2 days out (3-24h out: +32%, n=31; 60c rung: +19%, range includes zero). Bell cow = 60%+ of RB carries or 15+ carries/game. Only 28 games, so it's borderline."
+  },
+  {
+   "id": "4e",
+   "claim": "WR unders and overs in rain = no edge",
+   "claimed": "no edge",
+   "verified": "no edge",
+   "n_bets": 194,
+   "games": 21,
+   "seasons": "2025-2026",
+   "verdict": "OK",
+   "caveat": "WR catches+yds under, rain 60%+, 3-24h out: +1.2% (n=194, range -16% to +19%); 1-2 days out: -15%. Overs lose (-10%). Only 21 games underneath it."
+  },
+  {
+   "id": "5",
+   "claim": "Refs: no edge (walk-forward <= +0.6%)",
+   "claimed": "<= +0.6%",
+   "verified": "best of 26 strategies +0.61% (n=1186, 52.7% win, p=0.84); 24 of 26 lose money",
+   "n_bets": 1186,
+   "seasons": "2012-2025 (crew stats from prior seasons only)",
+   "verdict": "OK",
+   "caveat": "Bets at -110 against closing totals/spreads. Refs do have stable habits (holding calls, flags), but that doesn't turn into points vs the line."
+  }
+ ],
+ "chart_data": {
+  "points_vs_total_measured": {
+   "note": "Points scored minus closing total, outdoor games 2009-2026 (2026 thru wk 12), weather MEASURED during game (ERA5, kickoff hour + 3). Hindsight. % under excludes pushes. Buckets are mutually exclusive.",
+   "rows": [
+    {
+     "bucket": "dry_calm",
+     "n_games": 2093,
+     "avg_pts_vs_close": 1.07,
+     "ci95": [
+      0.53,
+      1.6
+     ],
+     "median": 0.5,
+     "pct_under": 48.2,
+     "pushes": 27,
+     "seasons": "2009-2026"
+    },
+    {
+     "bucket": "wind_10_14_dry",
+     "n_games": 520,
+     "avg_pts_vs_close": -1.88,
+     "ci95": [
+      -2.98,
+      -0.8
+     ],
+     "median": -2.5,
+     "pct_under": 58.6,
+     "pushes": 3,
+     "seasons": "2009-2026"
+    },
+    {
+     "bucket": "wind_15plus_dry",
+     "n_games": 119,
+     "avg_pts_vs_close": 0.27,
+     "ci95": [
+      -1.92,
+      2.5
+     ],
+     "median": 0.5,
+     "pct_under": 48.3,
+     "pushes": 1,
+     "seasons": "2009-2025"
+    },
+    {
+     "bucket": "light_rain_0.5_2mm_calm",
+     "n_games": 190,
+     "avg_pts_vs_close": 0.5,
+     "ci95": [
+      -1.42,
+      2.33
+     ],
+     "median": -1.0,
+     "pct_under": 52.7,
+     "pushes": 2,
+     "seasons": "2009-2026"
+    },
+    {
+     "bucket": "rain_2mm_plus_calm",
+     "n_games": 133,
+     "avg_pts_vs_close": -1.25,
+     "ci95": [
+      -3.36,
+      0.94
+     ],
+     "median": -1.0,
+     "pct_under": 54.6,
+     "pushes": 3,
+     "seasons": "2009-2026"
+    },
+    {
+     "bucket": "rain_0.5mm_plus_and_wind_10plus",
+     "n_games": 184,
+     "avg_pts_vs_close": -3.77,
+     "ci95": [
+      -5.66,
+      -2.0
+     ],
+     "median": -4.0,
+     "pct_under": 64.3,
+     "pushes": 2,
+     "seasons": "2009-2026"
+    },
+    {
+     "bucket": "snow",
+     "n_games": 40,
+     "avg_pts_vs_close": 3.28,
+     "ci95": [
+      -1.04,
+      7.7
+     ],
+     "median": 2.5,
+     "pct_under": 41.0,
+     "pushes": 1,
+     "seasons": "2009-2025"
+    },
+    {
+     "bucket": "ALL_rain_or_wind10_nosnow",
+     "n_games": 1146,
+     "avg_pts_vs_close": -1.49,
+     "ci95": [
+      -2.27,
+      -0.75
+     ],
+     "median": -2.0,
+     "pct_under": 57.0,
+     "pushes": 11,
+     "seasons": "2009-2026"
+    },
+    {
+     "bucket": "rain_2mm_plus_any_wind",
+     "n_games": 229,
+     "avg_pts_vs_close": -2.99,
+     "ci95": [
+      -4.68,
+      -1.27
+     ],
+     "median": -3.5,
+     "pct_under": 60.9,
+     "pushes": 4,
+     "seasons": "2009-2026"
+    },
+    {
+     "bucket": "recent_2021_2026_rain_or_wind10",
+     "n_games": 401,
+     "avg_pts_vs_close": -1.99,
+     "ci95": [
+      -3.23,
+      -0.79
+     ],
+     "median": -2.5,
+     "pct_under": 60.6,
+     "pushes": 5,
+     "seasons": "2021-2026"
+    },
+    {
+     "bucket": "recent_2021_2026_dry_calm",
+     "n_games": 608,
+     "avg_pts_vs_close": 0.91,
+     "ci95": [
+      -0.07,
+      1.91
+     ],
+     "median": 0.5,
+     "pct_under": 48.4,
+     "pushes": 5,
+     "seasons": "2021-2026"
+    }
+   ]
+  },
+  "points_vs_total_forecast": {
+   "note": "Same, but bucketed by the 1-day-ahead FORECAST (rain = precip probability), 2025-2026 only. Small n: most buckets under 30; do not chart rain_40_69 / rain_70plus / rain_and_wind / wind_15plus alone.",
+   "rows": [
+    {
+     "bucket": "dry",
+     "n_games": 207,
+     "avg_pts_vs_close": 1.64,
+     "ci95": [
+      -0.31,
+      3.45
+     ],
+     "median": 1.5,
+     "pct_under": 44.0,
+     "pushes": 0,
+     "seasons": "2025-2026"
+    },
+    {
+     "bucket": "wind_10_14",
+     "n_games": 50,
+     "avg_pts_vs_close": -1.86,
+     "ci95": [
+      -4.98,
+      1.36
+     ],
+     "median": -2.5,
+     "pct_under": 62.0,
+     "pushes": 0,
+     "seasons": "2025-2026"
+    },
+    {
+     "bucket": "wind_15plus",
+     "n_games": 14,
+     "avg_pts_vs_close": 1.71,
+     "ci95": [
+      -6.79,
+      9.86
+     ],
+     "median": 0.0,
+     "pct_under": 50.0,
+     "pushes": 0,
+     "seasons": "2025-2025"
+    },
+    {
+     "bucket": "rain_40_69",
+     "n_games": 7,
+     "avg_pts_vs_close": 5.79,
+     "ci95": [
+      -3.22,
+      14.36
+     ],
+     "median": 10.5,
+     "pct_under": 42.9,
+     "pushes": 0,
+     "seasons": "2025-2026"
+    },
+    {
+     "bucket": "rain_70plus",
+     "n_games": 4,
+     "avg_pts_vs_close": -7.75,
+     "ci95": [
+      -19.5,
+      4.75
+     ],
+     "median": -11.5,
+     "pct_under": 75.0,
+     "pushes": 0,
+     "seasons": "2025-2026"
+    },
+    {
+     "bucket": "rain_and_wind",
+     "n_games": 13,
+     "avg_pts_vs_close": -9.04,
+     "ci95": [
+      -15.27,
+      -2.58
+     ],
+     "median": -9.5,
+     "pct_under": 69.2,
+     "pushes": 0,
+     "seasons": "2025-2026"
+    },
+    {
+     "bucket": "ALL_qualifying",
+     "n_games": 88,
+     "avg_pts_vs_close": -2.01,
+     "ci95": [
+      -4.77,
+      0.55
+     ],
+     "median": -2.5,
+     "pct_under": 60.2,
+     "pushes": 0,
+     "seasons": "2025-2026"
+    }
+   ]
+  },
+  "qb_pass_yds_vs_own_avg": {
+   "note": "QB passing yards / his own season-to-date average (3+ prior games, 20+ att/g), outdoor games 2009-2025. pct_vs_dry_calm = relative to dry calm games (dry calm itself is 0.987 because players regress a bit). Rain measured in mm during game.",
+   "rows": [
+    {
+     "bucket": "dry_calm",
+     "ratio_vs_own_avg": 0.987,
+     "ci": [
+      0.973,
+      1.001
+     ],
+     "games": 1399,
+     "player_games": 2559,
+     "pct_vs_dry_calm": 0.0
+    },
+    {
+     "bucket": "light_rain_0.5_2mm",
+     "ratio_vs_own_avg": 0.942,
+     "ci": [
+      0.905,
+      0.982
+     ],
+     "games": 212,
+     "player_games": 384,
+     "pct_vs_dry_calm": -4.6
+    },
+    {
+     "bucket": "rain_2_4mm",
+     "ratio_vs_own_avg": 0.894,
+     "ci": [
+      0.847,
+      0.945
+     ],
+     "games": 86,
+     "player_games": 149,
+     "pct_vs_dry_calm": -9.4
+    },
+    {
+     "bucket": "heavy_rain_4mm_plus",
+     "ratio_vs_own_avg": 0.837,
+     "ci": [
+      0.784,
+      0.891
+     ],
+     "games": 69,
+     "player_games": 133,
+     "pct_vs_dry_calm": -15.2
+    },
+    {
+     "bucket": "rain_2mm_plus",
+     "ratio_vs_own_avg": 0.868,
+     "ci": [
+      0.828,
+      0.906
+     ],
+     "games": 155,
+     "player_games": 282,
+     "pct_vs_dry_calm": -12.1
+    },
+    {
+     "bucket": "rain_2mm_plus_wind10",
+     "ratio_vs_own_avg": 0.836,
+     "ci": [
+      0.786,
+      0.887
+     ],
+     "games": 78,
+     "player_games": 140,
+     "pct_vs_dry_calm": -15.3
+    },
+    {
+     "bucket": "rain_2mm_plus_calm",
+     "ratio_vs_own_avg": 0.899,
+     "ci": [
+      0.848,
+      0.947
+     ],
+     "games": 77,
+     "player_games": 142,
+     "pct_vs_dry_calm": -8.9
+    },
+    {
+     "bucket": "wind_15plus_dry",
+     "ratio_vs_own_avg": 0.914,
+     "ci": [
+      0.863,
+      0.965
+     ],
+     "games": 112,
+     "player_games": 209,
+     "pct_vs_dry_calm": -7.4
+    },
+    {
+     "bucket": "snow",
+     "ratio_vs_own_avg": 0.875,
+     "ci": [
+      0.798,
+      0.953
+     ],
+     "games": 40,
+     "player_games": 74,
+     "pct_vs_dry_calm": -11.3
+    }
+   ]
+  },
+  "qb_pass_tds_vs_own_avg": {
+   "note": "Same for passing TDs.",
+   "rows": [
+    {
+     "bucket": "dry_calm",
+     "ratio_vs_own_avg": 1.015,
+     "ci": [
+      0.982,
+      1.044
+     ],
+     "games": 1399,
+     "player_games": 2559,
+     "pct_vs_dry_calm": 0.0
+    },
+    {
+     "bucket": "light_rain_0.5_2mm",
+     "ratio_vs_own_avg": 0.924,
+     "ci": [
+      0.842,
+      1.009
+     ],
+     "games": 212,
+     "player_games": 384,
+     "pct_vs_dry_calm": -9.0
+    },
+    {
+     "bucket": "rain_2_4mm",
+     "ratio_vs_own_avg": 0.858,
+     "ci": [
+      0.748,
+      0.983
+     ],
+     "games": 86,
+     "player_games": 149,
+     "pct_vs_dry_calm": -15.5
+    },
+    {
+     "bucket": "heavy_rain_4mm_plus",
+     "ratio_vs_own_avg": 0.758,
+     "ci": [
+      0.623,
+      0.908
+     ],
+     "games": 69,
+     "player_games": 133,
+     "pct_vs_dry_calm": -25.3
+    },
+    {
+     "bucket": "rain_2mm_plus",
+     "ratio_vs_own_avg": 0.811,
+     "ci": [
+      0.723,
+      0.901
+     ],
+     "games": 155,
+     "player_games": 282,
+     "pct_vs_dry_calm": -20.1
+    },
+    {
+     "bucket": "rain_2mm_plus_wind10",
+     "ratio_vs_own_avg": 0.717,
+     "ci": [
+      0.599,
+      0.844
+     ],
+     "games": 78,
+     "player_games": 140,
+     "pct_vs_dry_calm": -29.4
+    },
+    {
+     "bucket": "rain_2mm_plus_calm",
+     "ratio_vs_own_avg": 0.905,
+     "ci": [
+      0.777,
+      1.034
+     ],
+     "games": 77,
+     "player_games": 142,
+     "pct_vs_dry_calm": -10.8
+    },
+    {
+     "bucket": "wind_15plus_dry",
+     "ratio_vs_own_avg": 0.896,
+     "ci": [
+      0.792,
+      1.01
+     ],
+     "games": 112,
+     "player_games": 209,
+     "pct_vs_dry_calm": -11.7
+    },
+    {
+     "bucket": "snow",
+     "ratio_vs_own_avg": 0.996,
+     "ci": [
+      0.77,
+      1.235
+     ],
+     "games": 40,
+     "player_games": 74,
+     "pct_vs_dry_calm": -1.9
+    }
+   ]
+  },
+  "rb_carries_vs_own_avg": {
+   "note": "Same for RB carries (10+ carries/g).",
+   "rows": [
+    {
+     "bucket": "dry_calm",
+     "ratio_vs_own_avg": 0.97,
+     "ci": [
+      0.956,
+      0.983
+     ],
+     "games": 1377,
+     "player_games": 2608,
+     "pct_vs_dry_calm": 0.0
+    },
+    {
+     "bucket": "light_rain_0.5_2mm",
+     "ratio_vs_own_avg": 0.991,
+     "ci": [
+      0.957,
+      1.024
+     ],
+     "games": 208,
+     "player_games": 415,
+     "pct_vs_dry_calm": 2.2
+    },
+    {
+     "bucket": "rain_2_4mm",
+     "ratio_vs_own_avg": 1.036,
+     "ci": [
+      0.976,
+      1.106
+     ],
+     "games": 85,
+     "player_games": 164,
+     "pct_vs_dry_calm": 6.8
+    },
+    {
+     "bucket": "heavy_rain_4mm_plus",
+     "ratio_vs_own_avg": 1.04,
+     "ci": [
+      0.978,
+      1.107
+     ],
+     "games": 69,
+     "player_games": 134,
+     "pct_vs_dry_calm": 7.2
+    },
+    {
+     "bucket": "rain_2mm_plus",
+     "ratio_vs_own_avg": 1.038,
+     "ci": [
+      0.992,
+      1.084
+     ],
+     "games": 154,
+     "player_games": 298,
+     "pct_vs_dry_calm": 7.0
+    },
+    {
+     "bucket": "rain_2mm_plus_wind10",
+     "ratio_vs_own_avg": 1.07,
+     "ci": [
+      0.998,
+      1.143
+     ],
+     "games": 78,
+     "player_games": 157,
+     "pct_vs_dry_calm": 10.3
+    },
+    {
+     "bucket": "rain_2mm_plus_calm",
+     "ratio_vs_own_avg": 1.004,
+     "ci": [
+      0.95,
+      1.057
+     ],
+     "games": 76,
+     "player_games": 141,
+     "pct_vs_dry_calm": 3.5
+    },
+    {
+     "bucket": "wind_15plus_dry",
+     "ratio_vs_own_avg": 0.979,
+     "ci": [
+      0.927,
+      1.032
+     ],
+     "games": 110,
+     "player_games": 209,
+     "pct_vs_dry_calm": 0.9
+    },
+    {
+     "bucket": "snow",
+     "ratio_vs_own_avg": 1.109,
+     "ci": [
+      0.985,
+      1.262
+     ],
+     "games": 38,
+     "player_games": 70,
+     "pct_vs_dry_calm": 14.3
+    }
+   ]
+  },
+  "kicker_dst_vs_expected": {
+   "note": "DK fantasy points, incremental vs Vegas-based expectation (OLS), regular season 2012-2026.",
+   "rows": [
+    {
+     "key": "dst_pts|rain",
+     "incr": 0.59,
+     "pct": 8.4,
+     "team_games": 390,
+     "games": 195,
+     "raw_pct": 14.3,
+     "seasons": "2012-2026"
+    },
+    {
+     "key": "dst_pts|rain_wind10",
+     "incr": 0.28,
+     "pct": 4.0,
+     "team_games": 160,
+     "games": 80,
+     "raw_pct": 13.7,
+     "seasons": "2012-2026"
+    },
+    {
+     "key": "dst_pts|wind15any",
+     "incr": 0.22,
+     "pct": 3.1,
+     "team_games": 304,
+     "games": 152,
+     "raw_pct": 12.3,
+     "seasons": "2012-2026"
+    },
+    {
+     "key": "dst_pts|snow",
+     "incr": -0.35,
+     "pct": -5.0,
+     "team_games": 60,
+     "games": 30,
+     "raw_pct": 3.2,
+     "seasons": "2012-2026"
+    },
+    {
+     "key": "k_pts|rain",
+     "incr": -0.51,
+     "pct": -6.5,
+     "team_games": 390,
+     "games": 195,
+     "raw_pct": -9.9,
+     "seasons": "2012-2026"
+    },
+    {
+     "key": "k_pts|rain_wind10",
+     "incr": -0.77,
+     "pct": -9.9,
+     "team_games": 160,
+     "games": 80,
+     "raw_pct": -15.2,
+     "seasons": "2012-2026"
+    },
+    {
+     "key": "k_pts|wind15any",
+     "incr": -0.5,
+     "pct": -6.4,
+     "team_games": 304,
+     "games": 152,
+     "raw_pct": -13.7,
+     "seasons": "2012-2026"
+    },
+    {
+     "key": "k_pts|snow",
+     "incr": -1.23,
+     "pct": -15.8,
+     "team_games": 60,
+     "games": 30,
+     "raw_pct": -24.6,
+     "seasons": "2012-2026"
+    }
+   ]
+  },
+  "kalshi_under_roi_by_lead": {
+   "note": "Kalshi NFL total markets, 2025 season (incl. a few preseason + playoff games) and 2026 through Nov 30; forecasts = open-meteo previous runs; cost = NO price + taker fee on a $25 order",
+   "rows": [
+    {
+     "days": 1,
+     "n": 106,
+     "hit": 72.6,
+     "roi": 16.6
+    },
+    {
+     "days": 2,
+     "n": 128,
+     "hit": 74.2,
+     "roi": 19.3,
+     "ci": [
+      7,
+      31
+     ]
+    },
+    {
+     "days": 3,
+     "n": 120,
+     "hit": 71.7,
+     "roi": 15.0,
+     "ci": [
+      2,
+      28
+     ]
+    },
+    {
+     "days": 4,
+     "n": 90,
+     "hit": 71.1,
+     "roi": 14.2,
+     "ci": [
+      -2,
+      29
+     ]
+    },
+    {
+     "days": 5,
+     "n": 76,
+     "hit": 68.4,
+     "roi": 9.8,
+     "ci": [
+      -7,
+      26
+     ]
+    },
+    {
+     "days": 6,
+     "n": 43,
+     "hit": 69.8,
+     "roi": 11.8,
+     "ci": [
+      -10,
+      34
+     ]
+    }
+   ],
+   "control": "Same bet in outdoor games WITHOUT the weather flag, 2 days out: -13.9% (n=205)"
+  },
+  "kalshi_under_roi_by_condition": {
+   "note": "Kalshi NFL total markets, 2025 season (incl. a few preseason + playoff games) and 2026 through Nov 30; forecasts = open-meteo previous runs; cost = NO price + taker fee on a $25 order; 2 days out",
+   "rows": [
+    {
+     "cond": "rain in forecast (40%+), any wind",
+     "n": 49,
+     "hit": 79.6,
+     "roi": 27.2,
+     "ci": [
+      8,
+      44
+     ]
+    },
+    {
+     "cond": "wind 10+ only",
+     "n": 79,
+     "hit": 70.9,
+     "roi": 14.3,
+     "ci": [
+      -2,
+      31
+     ]
+    },
+    {
+     "cond": "all qualifying",
+     "n": 128,
+     "hit": 74.2,
+     "roi": 19.3,
+     "ci": [
+      7,
+      31
+     ]
+    }
+   ]
+  }
+ },
+ "other_flags": [
+  "scripts/wx_cards.py footer says 'NFL games since 2016' but the player-effect numbers come from 2009-2025 (kicker/DST 2012-2026); fix the footer.",
+  "scripts/wx_cards.py default roi dict {rain_wind:34, rain:21, wind:14} feeds the public card; 2 of those 3 are n<30.",
+  "Kalshi samples include ~15 preseason games (2 days out); excluding them changes the headline from +19.3% to +19.7%.",
+  "Wind 15+ dry games did NOT go under historically (avg +0.3 pts vs total, 48% under, n=119), even though 10-14 mph wind did (-1.9 pts, 59% under, n=520). Don't make 'stronger wind = bigger under' graphics."
+ ]
+}

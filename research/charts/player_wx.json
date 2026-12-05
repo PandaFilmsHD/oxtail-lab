@@ -1,0 +1,4235 @@
+{
+ "generated": "2026-12-05",
+ "week": 13,
+ "wx_now_at": "2026-12-05T08:42:23.555482+00:00",
+ "definitions": {
+  "bad": "outdoor (roof not dome/closed), not snow, and (rain in nflverse pbp weather text OR wind >= 15 mph)",
+  "rain": "pbp weather condition text (before \"Temp:\") matches rain/shower/drizzle/storm/thunder/mist, excluding forecast words (chance, threat, forecast, possible, likely, later); ERA5 precip >= 2 mm only if text missing",
+  "snow": "text matches snow/flurries/sleet/wintry/freezing (ERA5 snow >= 0.5 cm if text missing); excluded from both bad and normal",
+  "wind": "nflverse schedule wind; else parsed from weather text; else ERA5 mean wind",
+  "normal": "all other games (outdoor normal + indoor), restricted to the seasons the player had a bad-weather game",
+  "sample": "REG+POST 2016 through 2026 week 12; QB games need >= 10 attempts; RB/WR/TE any game with a stat line",
+  "league_pos_change": "regulars only (season avg QB att>=20, RB car>=8, WR tgt>=4, TE tgt>=3): bad-weather actual vs same player-season normal average"
+ },
+ "league_pos_change_pct": {
+  "QB": {
+   "passing_yards": -9.3,
+   "passing_tds": -13.1,
+   "cmp_pct": -3.5,
+   "n_player_games": 679
+  },
+  "RB": {
+   "carries": 1.7,
+   "rushing_yards": -0.3,
+   "receiving_yards": -9.9,
+   "n_player_games": 844
+  },
+  "WR": {
+   "targets": -3.5,
+   "receiving_yards": -10.6,
+   "n_player_games": 1556
+  },
+  "TE": {
+   "targets": -2.7,
+   "receiving_yards": -11.4,
+   "n_player_games": 656
+  }
+ },
+ "players": [
+  {
+   "game": "JAX@CHI",
+   "team": "JAX",
+   "opp": "CHI",
+   "pos": "QB",
+   "name": "Trevor Lawrence",
+   "gsis_id": "00-0036971",
+   "wx_now": {
+    "home": "CHI",
+    "away": "JAX",
+    "kick": "2026-12-06T18:00:00Z",
+    "total": 43.5,
+    "qual": true,
+    "outdoor": true,
+    "wind": 6,
+    "rain": 98,
+    "snow": false,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 90,
+   "seasons": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "proj_week13": {
+    "pass_yds": 249.6,
+    "pass_tds": 1.5
+   },
+   "n_bad": 17,
+   "n_rain": 12,
+   "n_wind15": 5,
+   "n_normal": 73,
+   "bad": {
+    "passing_yards": 242.0,
+    "passing_tds": 1.47,
+    "cmp_pct": 63.3
+   },
+   "normal": {
+    "passing_yards": 233.51,
+    "passing_tds": 1.4,
+    "cmp_pct": 63.0
+   },
+   "change_pct": {
+    "passing_yards": 3.6,
+    "passing_tds": 5.0,
+    "cmp_pct": 0.5
+   },
+   "bad_games": [
+    "2021 wk9 vs BUF (wind15)",
+    "2021 wk11 vs SF (wind15)",
+    "2021 wk18 vs IND (wind15)",
+    "2022 wk2 vs IND (rain)",
+    "2022 wk4 vs PHI (rain)",
+    "2022 wk12 vs BAL (wind15)",
+    "2022 wk16 vs NYJ (rain)",
+    "2023 wk2 vs KC (rain)",
+    "2023 wk8 vs PIT (rain)",
+    "2024 wk5 vs IND (rain)",
+    "2025 wk1 vs CAR (rain)",
+    "2025 wk7 vs LA (rain)",
+    "2025 wk14 vs IND (rain)",
+    "2026 wk6 vs HOU (rain)",
+    "2026 wk8 vs IND (wind15)",
+    "2026 wk9 vs BAL (rain)",
+    "2026 wk11 vs NYG (rain)"
+   ],
+   "cmp_pct_diff_pts": 0.3,
+   "usage_last4": 34.8
+  },
+  {
+   "game": "JAX@CHI",
+   "team": "JAX",
+   "opp": "CHI",
+   "pos": "RB",
+   "name": "Chris Rodriguez Jr.",
+   "gsis_id": "00-0038611",
+   "wx_now": {
+    "home": "CHI",
+    "away": "JAX",
+    "kick": "2026-12-06T18:00:00Z",
+    "total": 43.5,
+    "qual": true,
+    "outdoor": true,
+    "wind": 6,
+    "rain": 98,
+    "snow": false,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 39,
+   "seasons": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "proj_week13": {},
+   "n_bad": 4,
+   "n_rain": 3,
+   "n_wind15": 1,
+   "n_normal": 7,
+   "bad": {
+    "carries": 7.75,
+    "rushing_yards": 35.75,
+    "receiving_yards": 10.75
+   },
+   "normal": {
+    "carries": 6.29,
+    "rushing_yards": 22.29,
+    "receiving_yards": 0.86
+   },
+   "change_pct": {
+    "carries": 23.2,
+    "rushing_yards": 60.4,
+    "receiving_yards": null
+   },
+   "bad_games": [
+    "2026 wk6 vs HOU (rain)",
+    "2026 wk8 vs IND (wind15)",
+    "2026 wk9 vs BAL (rain)",
+    "2026 wk11 vs NYG (rain)"
+   ],
+   "tiny_base": "some % changes blank: normal-game average too small to compare",
+   "usage_last4": 8.5
+  },
+  {
+   "game": "JAX@CHI",
+   "team": "JAX",
+   "opp": "CHI",
+   "pos": "RB",
+   "name": "Ameer Abdullah",
+   "gsis_id": "00-0032104",
+   "wx_now": {
+    "home": "CHI",
+    "away": "JAX",
+    "kick": "2026-12-06T18:00:00Z",
+    "total": 43.5,
+    "qual": true,
+    "outdoor": true,
+    "wind": 6,
+    "rain": 98,
+    "snow": false,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 140,
+   "seasons": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "proj_week13": {},
+   "n_bad": 13,
+   "n_rain": 5,
+   "n_wind15": 8,
+   "n_normal": 100,
+   "bad": {
+    "carries": 2.23,
+    "rushing_yards": 5.85,
+    "receiving_yards": 9.38
+   },
+   "normal": {
+    "carries": 3.34,
+    "rushing_yards": 13.3,
+    "receiving_yards": 10.77
+   },
+   "change_pct": {
+    "carries": -33.2,
+    "rushing_yards": -56.0,
+    "receiving_yards": -12.9
+   },
+   "bad_games": [
+    "2017 wk11 vs CHI (wind15)",
+    "2019 wk9 vs KC (wind15)",
+    "2020 wk5 vs SEA (rain)",
+    "2020 wk8 vs GB (wind15)",
+    "2021 wk1 vs CIN (wind15)",
+    "2021 wk9 vs NE (wind15)",
+    "2022 wk16 vs PIT (wind15)",
+    "2024 wk11 vs MIA (wind15)",
+    "2025 wk14 vs JAX (rain)",
+    "2026 wk6 vs HOU (rain)",
+    "2026 wk8 vs IND (wind15)",
+    "2026 wk9 vs BAL (rain)",
+    "2026 wk11 vs NYG (rain)"
+   ],
+   "usage_last4": 5.8
+  },
+  {
+   "game": "JAX@CHI",
+   "team": "JAX",
+   "opp": "CHI",
+   "pos": "WR",
+   "name": "Jakobi Meyers",
+   "gsis_id": "00-0034960",
+   "wx_now": {
+    "home": "CHI",
+    "away": "JAX",
+    "kick": "2026-12-06T18:00:00Z",
+    "total": 43.5,
+    "qual": true,
+    "outdoor": true,
+    "wind": 6,
+    "rain": 98,
+    "snow": false,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 113,
+   "seasons": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "proj_week13": {},
+   "n_bad": 14,
+   "n_rain": 10,
+   "n_wind15": 4,
+   "n_normal": 69,
+   "bad": {
+    "targets": 7.71,
+    "receiving_yards": 52.79
+   },
+   "normal": {
+    "targets": 6.57,
+    "receiving_yards": 53.36
+   },
+   "change_pct": {
+    "targets": 17.4,
+    "receiving_yards": -1.1
+   },
+   "bad_games": [
+    "2019 wk8 vs CLE (rain)",
+    "2019 wk12 vs DAL (rain)",
+    "2020 wk8 vs BUF (rain)",
+    "2020 wk10 vs BAL (rain)",
+    "2021 wk1 vs MIA (wind15)",
+    "2021 wk4 vs TB (rain)",
+    "2021 wk9 vs CAR (wind15)",
+    "2024 wk11 vs MIA (wind15)",
+    "2025 wk1 vs NE (rain)",
+    "2025 wk14 vs IND (rain)",
+    "2026 wk6 vs HOU (rain)",
+    "2026 wk8 vs IND (wind15)",
+    "2026 wk9 vs BAL (rain)",
+    "2026 wk11 vs NYG (rain)"
+   ],
+   "usage_last4": 7.5
+  },
+  {
+   "game": "JAX@CHI",
+   "team": "JAX",
+   "opp": "CHI",
+   "pos": "WR",
+   "name": "Josh Cameron",
+   "gsis_id": "00-0041100",
+   "wx_now": {
+    "home": "CHI",
+    "away": "JAX",
+    "kick": "2026-12-06T18:00:00Z",
+    "total": 43.5,
+    "qual": true,
+    "outdoor": true,
+    "wind": 6,
+    "rain": 98,
+    "snow": false,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 11,
+   "seasons": [
+    2026
+   ],
+   "proj_week13": {},
+   "n_bad": 4,
+   "n_rain": 3,
+   "n_wind15": 1,
+   "n_normal": 7,
+   "bad": {
+    "targets": 2.25,
+    "receiving_yards": 12.5
+   },
+   "normal": {
+    "targets": 3.0,
+    "receiving_yards": 34.57
+   },
+   "change_pct": {
+    "targets": -25.0,
+    "receiving_yards": -63.8
+   },
+   "bad_games": [
+    "2026 wk6 vs HOU (rain)",
+    "2026 wk8 vs IND (wind15)",
+    "2026 wk9 vs BAL (rain)",
+    "2026 wk11 vs NYG (rain)"
+   ],
+   "usage_last4": 4.2
+  },
+  {
+   "game": "JAX@CHI",
+   "team": "JAX",
+   "opp": "CHI",
+   "pos": "WR",
+   "name": "Brian Thomas Jr",
+   "gsis_id": "00-0039893",
+   "wx_now": {
+    "home": "CHI",
+    "away": "JAX",
+    "kick": "2026-12-06T18:00:00Z",
+    "total": 43.5,
+    "qual": true,
+    "outdoor": true,
+    "wind": 6,
+    "rain": 98,
+    "snow": false,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 42,
+   "seasons": [
+    2024,
+    2025,
+    2026
+   ],
+   "proj_week13": {},
+   "n_bad": 8,
+   "n_rain": 6,
+   "n_wind15": 2,
+   "n_normal": 34,
+   "bad": {
+    "targets": 5.62,
+    "receiving_yards": 46.5
+   },
+   "normal": {
+    "targets": 6.21,
+    "receiving_yards": 53.21
+   },
+   "change_pct": {
+    "targets": -9.5,
+    "receiving_yards": -12.6
+   },
+   "bad_games": [
+    "2024 wk5 vs IND (rain)",
+    "2024 wk17 vs TEN (wind15)",
+    "2025 wk1 vs CAR (rain)",
+    "2025 wk7 vs LA (rain)",
+    "2025 wk14 vs IND (rain)",
+    "2026 wk6 vs HOU (rain)",
+    "2026 wk8 vs IND (wind15)",
+    "2026 wk11 vs NYG (rain)"
+   ],
+   "usage_last4": 2.8
+  },
+  {
+   "game": "JAX@CHI",
+   "team": "JAX",
+   "opp": "CHI",
+   "pos": "TE",
+   "name": "Nate Boerkircher",
+   "gsis_id": "00-0041503",
+   "wx_now": {
+    "home": "CHI",
+    "away": "JAX",
+    "kick": "2026-12-06T18:00:00Z",
+    "total": 43.5,
+    "qual": true,
+    "outdoor": true,
+    "wind": 6,
+    "rain": 98,
+    "snow": false,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 9,
+   "seasons": [
+    2026
+   ],
+   "proj_week13": {},
+   "n_bad": 3,
+   "n_rain": 2,
+   "n_wind15": 1,
+   "n_normal": 6,
+   "bad": {
+    "targets": 2.0,
+    "receiving_yards": 33.33
+   },
+   "normal": {
+    "targets": 1.5,
+    "receiving_yards": 9.83
+   },
+   "change_pct": {
+    "targets": 33.3,
+    "receiving_yards": null
+   },
+   "bad_games": [
+    "2026 wk6 vs HOU (rain)",
+    "2026 wk8 vs IND (wind15)",
+    "2026 wk9 vs BAL (rain)"
+   ],
+   "tiny_base": "some % changes blank: normal-game average too small to compare",
+   "note": "small sample",
+   "usage_last4": 1.8
+  },
+  {
+   "game": "JAX@CHI",
+   "team": "CHI",
+   "opp": "JAX",
+   "pos": "QB",
+   "name": "Caleb Williams",
+   "gsis_id": "00-0039918",
+   "wx_now": {
+    "home": "CHI",
+    "away": "JAX",
+    "kick": "2026-12-06T18:00:00Z",
+    "total": 43.5,
+    "qual": true,
+    "outdoor": true,
+    "wind": 6,
+    "rain": 98,
+    "snow": false,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 42,
+   "seasons": [
+    2024,
+    2025,
+    2026
+   ],
+   "proj_week13": {
+    "pass_yds": 233.1,
+    "pass_tds": 1.5
+   },
+   "n_bad": 3,
+   "n_rain": 1,
+   "n_wind15": 2,
+   "n_normal": 39,
+   "bad": {
+    "passing_yards": 149.67,
+    "passing_tds": 0.67,
+    "cmp_pct": 57.6
+   },
+   "normal": {
+    "passing_yards": 237.1,
+    "passing_tds": 1.49,
+    "cmp_pct": 61.8
+   },
+   "change_pct": {
+    "passing_yards": -36.9,
+    "passing_tds": -55.0,
+    "cmp_pct": -6.8
+   },
+   "bad_games": [
+    "2024 wk4 vs LA (wind15)",
+    "2025 wk13 vs PHI (wind15)",
+    "2026 wk2 vs MIN (rain)"
+   ],
+   "cmp_pct_diff_pts": -4.2,
+   "note": "small sample",
+   "usage_last4": 34.5
+  },
+  {
+   "game": "JAX@CHI",
+   "team": "CHI",
+   "opp": "JAX",
+   "pos": "RB",
+   "name": "D'Andre Swift",
+   "gsis_id": "00-0036275",
+   "wx_now": {
+    "home": "CHI",
+    "away": "JAX",
+    "kick": "2026-12-06T18:00:00Z",
+    "total": 43.5,
+    "qual": true,
+    "outdoor": true,
+    "wind": 6,
+    "rain": 98,
+    "snow": false,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 101,
+   "seasons": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "proj_week13": {
+    "rush_att": 12.6,
+    "rush_yds": 50.0,
+    "rec_yds": 20.9
+   },
+   "n_bad": 11,
+   "n_rain": 6,
+   "n_wind15": 5,
+   "n_normal": 77,
+   "bad": {
+    "carries": 11.55,
+    "rushing_yards": 62.09,
+    "receiving_yards": 16.64
+   },
+   "normal": {
+    "carries": 13.18,
+    "rushing_yards": 55.47,
+    "receiving_yards": 24.36
+   },
+   "change_pct": {
+    "carries": -12.4,
+    "rushing_yards": 11.9,
+    "receiving_yards": -31.7
+   },
+   "bad_games": [
+    "2021 wk11 vs CLE (rain)",
+    "2021 wk17 vs SEA (rain)",
+    "2022 wk11 vs NYG (wind15)",
+    "2023 wk1 vs NE (rain)",
+    "2023 wk7 vs MIA (wind15)",
+    "2023 wk12 vs BUF (rain)",
+    "2023 wk13 vs SF (wind15)",
+    "2023 wk15 vs SEA (rain)",
+    "2024 wk4 vs LA (wind15)",
+    "2025 wk13 vs PHI (wind15)",
+    "2026 wk2 vs MIN (rain)"
+   ],
+   "usage_last4": 18.8
+  },
+  {
+   "game": "JAX@CHI",
+   "team": "CHI",
+   "opp": "JAX",
+   "pos": "RB",
+   "name": "Kyle Monangai",
+   "gsis_id": "00-0040236",
+   "wx_now": {
+    "home": "CHI",
+    "away": "JAX",
+    "kick": "2026-12-06T18:00:00Z",
+    "total": 43.5,
+    "qual": true,
+    "outdoor": true,
+    "wind": 6,
+    "rain": 98,
+    "snow": false,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 23,
+   "seasons": [
+    2025,
+    2026
+   ],
+   "proj_week13": {
+    "rush_att": 9.1,
+    "rush_yds": 36.6
+   },
+   "n_bad": 2,
+   "n_rain": 1,
+   "n_wind15": 1,
+   "n_normal": 21,
+   "bad": {
+    "carries": 16.0,
+    "rushing_yards": 88.5,
+    "receiving_yards": 5.5
+   },
+   "normal": {
+    "carries": 10.19,
+    "rushing_yards": 45.81,
+    "receiving_yards": 10.86
+   },
+   "change_pct": {
+    "carries": 57.0,
+    "rushing_yards": 93.2,
+    "receiving_yards": -49.4
+   },
+   "bad_games": [
+    "2025 wk13 vs PHI (wind15)",
+    "2026 wk2 vs MIN (rain)"
+   ],
+   "note": "small sample",
+   "usage_last4": 15.0
+  },
+  {
+   "game": "JAX@CHI",
+   "team": "CHI",
+   "opp": "JAX",
+   "pos": "WR",
+   "name": "Luther Burden III",
+   "gsis_id": "00-0040735",
+   "wx_now": {
+    "home": "CHI",
+    "away": "JAX",
+    "kick": "2026-12-06T18:00:00Z",
+    "total": 43.5,
+    "qual": true,
+    "outdoor": true,
+    "wind": 6,
+    "rain": 98,
+    "snow": false,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 26,
+   "seasons": [
+    2025,
+    2026
+   ],
+   "proj_week13": {
+    "rec_yds": 67.8,
+    "rec": 5.3
+   },
+   "n_bad": 2,
+   "n_rain": 1,
+   "n_wind15": 1,
+   "n_normal": 24,
+   "bad": {
+    "targets": 6.5,
+    "receiving_yards": 32.5
+   },
+   "normal": {
+    "targets": 5.29,
+    "receiving_yards": 53.17
+   },
+   "change_pct": {
+    "targets": 22.9,
+    "receiving_yards": -38.9
+   },
+   "bad_games": [
+    "2025 wk13 vs PHI (wind15)",
+    "2026 wk2 vs MIN (rain)"
+   ],
+   "note": "small sample",
+   "usage_last4": 7.2
+  },
+  {
+   "game": "JAX@CHI",
+   "team": "CHI",
+   "opp": "JAX",
+   "pos": "WR",
+   "name": "Rome Odunze",
+   "gsis_id": "00-0039919",
+   "wx_now": {
+    "home": "CHI",
+    "away": "JAX",
+    "kick": "2026-12-06T18:00:00Z",
+    "total": 43.5,
+    "qual": true,
+    "outdoor": true,
+    "wind": 6,
+    "rain": 98,
+    "snow": false,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 40,
+   "seasons": [
+    2024,
+    2025,
+    2026
+   ],
+   "proj_week13": {
+    "rec_yds": 60.8,
+    "rec": 4.2
+   },
+   "n_bad": 3,
+   "n_rain": 1,
+   "n_wind15": 2,
+   "n_normal": 37,
+   "bad": {
+    "targets": 4.33,
+    "receiving_yards": 20.33
+   },
+   "normal": {
+    "targets": 6.43,
+    "receiving_yards": 52.76
+   },
+   "change_pct": {
+    "targets": -32.7,
+    "receiving_yards": -61.5
+   },
+   "bad_games": [
+    "2024 wk4 vs LA (wind15)",
+    "2025 wk13 vs PHI (wind15)",
+    "2026 wk2 vs MIN (rain)"
+   ],
+   "note": "small sample",
+   "usage_last4": 6.5
+  },
+  {
+   "game": "JAX@CHI",
+   "team": "CHI",
+   "opp": "JAX",
+   "pos": "WR",
+   "name": "Kalif Raymond",
+   "gsis_id": "00-0032464",
+   "wx_now": {
+    "home": "CHI",
+    "away": "JAX",
+    "kick": "2026-12-06T18:00:00Z",
+    "total": 43.5,
+    "qual": true,
+    "outdoor": true,
+    "wind": 6,
+    "rain": 98,
+    "snow": false,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 126,
+   "seasons": [
+    2016,
+    2017,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "proj_week13": {
+    "rec_yds": 30.7,
+    "rec": 3.0
+   },
+   "n_bad": 10,
+   "n_rain": 4,
+   "n_wind15": 6,
+   "n_normal": 106,
+   "bad": {
+    "targets": 1.9,
+    "receiving_yards": 12.8
+   },
+   "normal": {
+    "targets": 2.67,
+    "receiving_yards": 24.69
+   },
+   "change_pct": {
+    "targets": -28.8,
+    "receiving_yards": -48.2
+   },
+   "bad_games": [
+    "2016 wk16 vs KC (rain)",
+    "2017 wk11 vs KC (wind15)",
+    "2017 wk17 vs WAS (wind15)",
+    "2020 wk8 vs CIN (wind15)",
+    "2021 wk11 vs CLE (rain)",
+    "2022 wk11 vs NYG (wind15)",
+    "2023 wk7 vs BAL (wind15)",
+    "2024 wk9 vs GB (rain)",
+    "2025 wk11 vs PHI (wind15)",
+    "2026 wk2 vs MIN (rain)"
+   ],
+   "usage_last4": 4.8
+  },
+  {
+   "game": "JAX@CHI",
+   "team": "CHI",
+   "opp": "JAX",
+   "pos": "TE",
+   "name": "Sam Roush",
+   "gsis_id": "00-0041558",
+   "wx_now": {
+    "home": "CHI",
+    "away": "JAX",
+    "kick": "2026-12-06T18:00:00Z",
+    "total": 43.5,
+    "qual": true,
+    "outdoor": true,
+    "wind": 6,
+    "rain": 98,
+    "snow": false,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 8,
+   "seasons": [
+    2026
+   ],
+   "proj_week13": {
+    "rec_yds": 28.3,
+    "rec": 3.3
+   },
+   "n_bad": 1,
+   "n_rain": 1,
+   "n_wind15": 0,
+   "n_normal": 7,
+   "bad": {
+    "targets": 3.0,
+    "receiving_yards": 9.0
+   },
+   "normal": {
+    "targets": 1.43,
+    "receiving_yards": 13.86
+   },
+   "change_pct": {
+    "targets": null,
+    "receiving_yards": -35.1
+   },
+   "bad_games": [
+    "2026 wk2 vs MIN (rain)"
+   ],
+   "tiny_base": "some % changes blank: normal-game average too small to compare",
+   "note": "small sample",
+   "usage_last4": 2.0
+  },
+  {
+   "game": "CIN@CLE",
+   "team": "CIN",
+   "opp": "CLE",
+   "pos": "QB",
+   "name": "Joe Burrow",
+   "gsis_id": "00-0036442",
+   "wx_now": {
+    "home": "CLE",
+    "away": "CIN",
+    "kick": "2026-12-06T18:00:00Z",
+    "total": 40.5,
+    "qual": true,
+    "outdoor": true,
+    "wind": 11,
+    "rain": 96,
+    "snow": false,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 93,
+   "seasons": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "proj_week13": {
+    "pass_yds": 259.0,
+    "pass_tds": 2.0
+   },
+   "n_bad": 6,
+   "n_rain": 1,
+   "n_wind15": 5,
+   "n_normal": 45,
+   "bad": {
+    "passing_yards": 201.0,
+    "passing_tds": 1.5,
+    "cmp_pct": 65.0
+   },
+   "normal": {
+    "passing_yards": 283.18,
+    "passing_tds": 1.96,
+    "cmp_pct": 69.5
+   },
+   "change_pct": {
+    "passing_yards": -29.0,
+    "passing_tds": -23.5,
+    "cmp_pct": -6.5
+   },
+   "bad_games": [
+    "2020 wk8 vs TEN (wind15)",
+    "2020 wk10 vs PIT (wind15)",
+    "2021 wk1 vs MIN (wind15)",
+    "2021 wk15 vs DEN (wind15)",
+    "2023 wk6 vs SEA (wind15)",
+    "2026 wk12 vs NO (rain)"
+   ],
+   "cmp_pct_diff_pts": -4.5,
+   "usage_last4": 33.0
+  },
+  {
+   "game": "CIN@CLE",
+   "team": "CIN",
+   "opp": "CLE",
+   "pos": "RB",
+   "name": "Chase Brown",
+   "gsis_id": "00-0038597",
+   "wx_now": {
+    "home": "CLE",
+    "away": "CIN",
+    "kick": "2026-12-06T18:00:00Z",
+    "total": 40.5,
+    "qual": true,
+    "outdoor": true,
+    "wind": 11,
+    "rain": 96,
+    "snow": false,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 55,
+   "seasons": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "proj_week13": {
+    "rush_att": 12.1,
+    "rush_yds": 48.1,
+    "rec_yds": 25.1
+   },
+   "n_bad": 4,
+   "n_rain": 2,
+   "n_wind15": 2,
+   "n_normal": 35,
+   "bad": {
+    "carries": 7.75,
+    "rushing_yards": 32.5,
+    "receiving_yards": 9.75
+   },
+   "normal": {
+    "carries": 10.4,
+    "rushing_yards": 43.4,
+    "receiving_yards": 23.46
+   },
+   "change_pct": {
+    "carries": -25.5,
+    "rushing_yards": -25.1,
+    "receiving_yards": -58.4
+   },
+   "bad_games": [
+    "2023 wk6 vs SEA (wind15)",
+    "2023 wk12 vs PIT (rain)",
+    "2025 wk11 vs PIT (wind15)",
+    "2026 wk12 vs NO (rain)"
+   ],
+   "usage_last4": 14.8
+  },
+  {
+   "game": "CIN@CLE",
+   "team": "CIN",
+   "opp": "CLE",
+   "pos": "RB",
+   "name": "Samaje Perine",
+   "gsis_id": "00-0033526",
+   "wx_now": {
+    "home": "CLE",
+    "away": "CIN",
+    "kick": "2026-12-06T18:00:00Z",
+    "total": 40.5,
+    "qual": true,
+    "outdoor": true,
+    "wind": 11,
+    "rain": 96,
+    "snow": false,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 130,
+   "seasons": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "proj_week13": {
+    "rush_att": 9.0,
+    "rush_yds": 40.6,
+    "rec_yds": 12.3
+   },
+   "n_bad": 10,
+   "n_rain": 2,
+   "n_wind15": 8,
+   "n_normal": 80,
+   "bad": {
+    "carries": 4.5,
+    "rushing_yards": 21.9,
+    "receiving_yards": 6.8
+   },
+   "normal": {
+    "carries": 4.94,
+    "rushing_yards": 19.35,
+    "receiving_yards": 16.92
+   },
+   "change_pct": {
+    "carries": -8.9,
+    "rushing_yards": 13.2,
+    "receiving_yards": -59.8
+   },
+   "bad_games": [
+    "2017 wk9 vs SEA (rain)",
+    "2017 wk17 vs NYG (wind15)",
+    "2020 wk8 vs TEN (wind15)",
+    "2020 wk10 vs PIT (wind15)",
+    "2021 wk1 vs MIN (wind15)",
+    "2021 wk15 vs DEN (wind15)",
+    "2023 wk6 vs KC (wind15)",
+    "2024 wk15 vs CLE (wind15)",
+    "2024 wk20 vs HOU (wind15)",
+    "2026 wk12 vs NO (rain)"
+   ],
+   "usage_last4": 11.2
+  },
+  {
+   "game": "CIN@CLE",
+   "team": "CIN",
+   "opp": "CLE",
+   "pos": "WR",
+   "name": "Ja'Marr Chase",
+   "gsis_id": "00-0036900",
+   "wx_now": {
+    "home": "CLE",
+    "away": "CIN",
+    "kick": "2026-12-06T18:00:00Z",
+    "total": 40.5,
+    "qual": true,
+    "outdoor": true,
+    "wind": 11,
+    "rain": 96,
+    "snow": false,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 94,
+   "seasons": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "proj_week13": {
+    "rec_yds": 91.1,
+    "rec": 7.2
+   },
+   "n_bad": 7,
+   "n_rain": 3,
+   "n_wind15": 4,
+   "n_normal": 56,
+   "bad": {
+    "targets": 7.0,
+    "receiving_yards": 48.0
+   },
+   "normal": {
+    "targets": 9.59,
+    "receiving_yards": 89.2
+   },
+   "change_pct": {
+    "targets": -27.0,
+    "receiving_yards": -46.2
+   },
+   "bad_games": [
+    "2021 wk1 vs MIN (wind15)",
+    "2021 wk15 vs DEN (wind15)",
+    "2021 wk18 vs CLE (rain)",
+    "2023 wk6 vs SEA (wind15)",
+    "2023 wk12 vs PIT (rain)",
+    "2025 wk11 vs PIT (wind15)",
+    "2026 wk12 vs NO (rain)"
+   ],
+   "usage_last4": 10.0
+  },
+  {
+   "game": "CIN@CLE",
+   "team": "CIN",
+   "opp": "CLE",
+   "pos": "WR",
+   "name": "Tee Higgins",
+   "gsis_id": "00-0036410",
+   "wx_now": {
+    "home": "CLE",
+    "away": "CIN",
+    "kick": "2026-12-06T18:00:00Z",
+    "total": 40.5,
+    "qual": true,
+    "outdoor": true,
+    "wind": 11,
+    "rain": 96,
+    "snow": false,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 97,
+   "seasons": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "proj_week13": {},
+   "n_bad": 6,
+   "n_rain": 0,
+   "n_wind15": 6,
+   "n_normal": 53,
+   "bad": {
+    "targets": 6.33,
+    "receiving_yards": 59.5
+   },
+   "normal": {
+    "targets": 7.04,
+    "receiving_yards": 63.42
+   },
+   "change_pct": {
+    "targets": -10.1,
+    "receiving_yards": -6.2
+   },
+   "bad_games": [
+    "2020 wk8 vs TEN (wind15)",
+    "2020 wk10 vs PIT (wind15)",
+    "2021 wk1 vs MIN (wind15)",
+    "2021 wk15 vs DEN (wind15)",
+    "2023 wk6 vs SEA (wind15)",
+    "2025 wk11 vs PIT (wind15)"
+   ],
+   "usage_last4": 6.5
+  },
+  {
+   "game": "CIN@CLE",
+   "team": "CIN",
+   "opp": "CLE",
+   "pos": "WR",
+   "name": "Mitchell Tinsley",
+   "gsis_id": "00-0038839",
+   "wx_now": {
+    "home": "CLE",
+    "away": "CIN",
+    "kick": "2026-12-06T18:00:00Z",
+    "total": 40.5,
+    "qual": true,
+    "outdoor": true,
+    "wind": 11,
+    "rain": 96,
+    "snow": false,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 11,
+   "seasons": [
+    2025,
+    2026
+   ],
+   "proj_week13": {},
+   "n_bad": 0,
+   "note": "no bad-weather games",
+   "league_pos_change_pct": {
+    "targets": -3.5,
+    "receiving_yards": -10.6,
+    "n_player_games": 1556
+   },
+   "usage_last4": 3.0
+  },
+  {
+   "game": "CIN@CLE",
+   "team": "CIN",
+   "opp": "CLE",
+   "pos": "TE",
+   "name": "Mike Gesicki",
+   "gsis_id": "00-0034829",
+   "wx_now": {
+    "home": "CLE",
+    "away": "CIN",
+    "kick": "2026-12-06T18:00:00Z",
+    "total": 40.5,
+    "qual": true,
+    "outdoor": true,
+    "wind": 11,
+    "rain": 96,
+    "snow": false,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 130,
+   "seasons": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "proj_week13": {},
+   "n_bad": 13,
+   "n_rain": 3,
+   "n_wind15": 10,
+   "n_normal": 90,
+   "bad": {
+    "targets": 4.54,
+    "receiving_yards": 30.08
+   },
+   "normal": {
+    "targets": 4.39,
+    "receiving_yards": 31.43
+   },
+   "change_pct": {
+    "targets": 3.4,
+    "receiving_yards": -4.3
+   },
+   "bad_games": [
+    "2018 wk1 vs TEN (rain)",
+    "2018 wk9 vs NYJ (wind15)",
+    "2019 wk13 vs PHI (wind15)",
+    "2019 wk15 vs NYG (wind15)",
+    "2019 wk16 vs CIN (wind15)",
+    "2020 wk6 vs NYJ (wind15)",
+    "2021 wk1 vs NE (wind15)",
+    "2021 wk4 vs IND (wind15)",
+    "2021 wk9 vs HOU (wind15)",
+    "2022 wk9 vs CHI (wind15)",
+    "2023 wk1 vs PHI (rain)",
+    "2023 wk8 vs MIA (wind15)",
+    "2026 wk12 vs NO (rain)"
+   ],
+   "usage_last4": 3.0
+  },
+  {
+   "game": "CIN@CLE",
+   "team": "CLE",
+   "opp": "CIN",
+   "pos": "QB",
+   "name": "Shedeur Sanders",
+   "gsis_id": "00-0040668",
+   "wx_now": {
+    "home": "CLE",
+    "away": "CIN",
+    "kick": "2026-12-06T18:00:00Z",
+    "total": 40.5,
+    "qual": true,
+    "outdoor": true,
+    "wind": 11,
+    "rain": 96,
+    "snow": false,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 9,
+   "seasons": [
+    2025,
+    2026
+   ],
+   "proj_week13": {
+    "pass_yds": 205.4,
+    "pass_tds": 1.1
+   },
+   "n_bad": 4,
+   "n_rain": 1,
+   "n_wind15": 3,
+   "n_normal": 4,
+   "bad": {
+    "passing_yards": 134.75,
+    "passing_tds": 0.75,
+    "cmp_pct": 61.3
+   },
+   "normal": {
+    "passing_yards": 215.25,
+    "passing_tds": 1.0,
+    "cmp_pct": 52.9
+   },
+   "change_pct": {
+    "passing_yards": -37.4,
+    "passing_tds": -25.0,
+    "cmp_pct": 15.9
+   },
+   "bad_games": [
+    "2025 wk11 vs BAL (wind15)",
+    "2025 wk13 vs SF (wind15)",
+    "2025 wk16 vs BUF (wind15)",
+    "2025 wk17 vs PIT (rain)"
+   ],
+   "cmp_pct_diff_pts": 8.4,
+   "usage_last4": 8.8
+  },
+  {
+   "game": "CIN@CLE",
+   "team": "CLE",
+   "opp": "CIN",
+   "pos": "RB",
+   "name": "Quinshon Judkins",
+   "gsis_id": "00-0040784",
+   "wx_now": {
+    "home": "CLE",
+    "away": "CIN",
+    "kick": "2026-12-06T18:00:00Z",
+    "total": 40.5,
+    "qual": true,
+    "outdoor": true,
+    "wind": 11,
+    "rain": 96,
+    "snow": false,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 24,
+   "seasons": [
+    2025,
+    2026
+   ],
+   "proj_week13": {
+    "rush_att": 14.5,
+    "rush_yds": 51.2,
+    "rec_yds": 12.1
+   },
+   "n_bad": 7,
+   "n_rain": 3,
+   "n_wind15": 4,
+   "n_normal": 17,
+   "bad": {
+    "carries": 15.57,
+    "rushing_yards": 54.29,
+    "receiving_yards": 15.71
+   },
+   "normal": {
+    "carries": 15.24,
+    "rushing_yards": 53.65,
+    "receiving_yards": 14.94
+   },
+   "change_pct": {
+    "carries": 2.2,
+    "rushing_yards": 1.2,
+    "receiving_yards": 5.2
+   },
+   "bad_games": [
+    "2025 wk7 vs MIA (rain)",
+    "2025 wk11 vs BAL (wind15)",
+    "2025 wk13 vs SF (wind15)",
+    "2025 wk16 vs BUF (wind15)",
+    "2026 wk5 vs NYJ (rain)",
+    "2026 wk10 vs HOU (wind15)",
+    "2026 wk12 vs LV (rain)"
+   ],
+   "usage_last4": 14.5
+  },
+  {
+   "game": "CIN@CLE",
+   "team": "CLE",
+   "opp": "CIN",
+   "pos": "RB",
+   "name": "Dylan Sampson",
+   "gsis_id": "00-0040162",
+   "wx_now": {
+    "home": "CLE",
+    "away": "CIN",
+    "kick": "2026-12-06T18:00:00Z",
+    "total": 40.5,
+    "qual": true,
+    "outdoor": true,
+    "wind": 11,
+    "rain": 96,
+    "snow": false,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 21,
+   "seasons": [
+    2025,
+    2026
+   ],
+   "proj_week13": {
+    "rush_att": 5.6,
+    "rush_yds": 19.6,
+    "rec_yds": 23.6
+   },
+   "n_bad": 6,
+   "n_rain": 3,
+   "n_wind15": 3,
+   "n_normal": 15,
+   "bad": {
+    "carries": 4.33,
+    "rushing_yards": 15.67,
+    "receiving_yards": 10.0
+   },
+   "normal": {
+    "carries": 4.07,
+    "rushing_yards": 11.4,
+    "receiving_yards": 25.53
+   },
+   "change_pct": {
+    "carries": 6.4,
+    "rushing_yards": 37.5,
+    "receiving_yards": -60.8
+   },
+   "bad_games": [
+    "2025 wk7 vs MIA (rain)",
+    "2025 wk11 vs BAL (wind15)",
+    "2025 wk13 vs SF (wind15)",
+    "2025 wk17 vs PIT (rain)",
+    "2026 wk10 vs HOU (wind15)",
+    "2026 wk12 vs LV (rain)"
+   ],
+   "usage_last4": 10.2
+  },
+  {
+   "game": "CIN@CLE",
+   "team": "CLE",
+   "opp": "CIN",
+   "pos": "WR",
+   "name": "KC Concepcion",
+   "gsis_id": "00-0041547",
+   "wx_now": {
+    "home": "CLE",
+    "away": "CIN",
+    "kick": "2026-12-06T18:00:00Z",
+    "total": 40.5,
+    "qual": true,
+    "outdoor": true,
+    "wind": 11,
+    "rain": 96,
+    "snow": false,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 11,
+   "seasons": [
+    2026
+   ],
+   "proj_week13": {},
+   "n_bad": 3,
+   "n_rain": 2,
+   "n_wind15": 1,
+   "n_normal": 8,
+   "bad": {
+    "targets": 5.67,
+    "receiving_yards": 29.33
+   },
+   "normal": {
+    "targets": 6.75,
+    "receiving_yards": 54.0
+   },
+   "change_pct": {
+    "targets": -16.0,
+    "receiving_yards": -45.7
+   },
+   "bad_games": [
+    "2026 wk5 vs NYJ (rain)",
+    "2026 wk10 vs HOU (wind15)",
+    "2026 wk12 vs LV (rain)"
+   ],
+   "note": "small sample",
+   "usage_last4": 6.5
+  },
+  {
+   "game": "CIN@CLE",
+   "team": "CLE",
+   "opp": "CIN",
+   "pos": "WR",
+   "name": "Jerry Jeudy",
+   "gsis_id": "00-0036407",
+   "wx_now": {
+    "home": "CLE",
+    "away": "CIN",
+    "kick": "2026-12-06T18:00:00Z",
+    "total": 40.5,
+    "qual": true,
+    "outdoor": true,
+    "wind": 11,
+    "rain": 96,
+    "snow": false,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 98,
+   "seasons": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "proj_week13": {},
+   "n_bad": 19,
+   "n_rain": 4,
+   "n_wind15": 15,
+   "n_normal": 79,
+   "bad": {
+    "targets": 7.63,
+    "receiving_yards": 47.84
+   },
+   "normal": {
+    "targets": 6.15,
+    "receiving_yards": 52.81
+   },
+   "change_pct": {
+    "targets": 24.1,
+    "receiving_yards": -9.4
+   },
+   "bad_games": [
+    "2020 wk15 vs BUF (wind15)",
+    "2021 wk1 vs NYG (wind15)",
+    "2021 wk10 vs PHI (wind15)",
+    "2021 wk13 vs KC (wind15)",
+    "2021 wk15 vs CIN (wind15)",
+    "2022 wk7 vs NYJ (wind15)",
+    "2023 wk6 vs KC (wind15)",
+    "2024 wk1 vs DAL (wind15)",
+    "2024 wk15 vs KC (wind15)",
+    "2024 wk17 vs MIA (wind15)",
+    "2024 wk18 vs BAL (wind15)",
+    "2025 wk7 vs MIA (rain)",
+    "2025 wk11 vs BAL (wind15)",
+    "2025 wk13 vs SF (wind15)",
+    "2025 wk16 vs BUF (wind15)",
+    "2025 wk17 vs PIT (rain)",
+    "2026 wk5 vs NYJ (rain)",
+    "2026 wk10 vs HOU (wind15)",
+    "2026 wk12 vs LV (rain)"
+   ],
+   "usage_last4": 4.2
+  },
+  {
+   "game": "CIN@CLE",
+   "team": "CLE",
+   "opp": "CIN",
+   "pos": "WR",
+   "name": "Tylan Wallace",
+   "gsis_id": "00-0036630",
+   "wx_now": {
+    "home": "CLE",
+    "away": "CIN",
+    "kick": "2026-12-06T18:00:00Z",
+    "total": 40.5,
+    "qual": true,
+    "outdoor": true,
+    "wind": 11,
+    "rain": 96,
+    "snow": false,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 52,
+   "seasons": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "proj_week13": {},
+   "n_bad": 10,
+   "n_rain": 5,
+   "n_wind15": 5,
+   "n_normal": 42,
+   "bad": {
+    "targets": 1.4,
+    "receiving_yards": 6.2
+   },
+   "normal": {
+    "targets": 0.83,
+    "receiving_yards": 8.64
+   },
+   "change_pct": {
+    "targets": null,
+    "receiving_yards": null
+   },
+   "bad_games": [
+    "2021 wk6 vs LAC (wind15)",
+    "2021 wk18 vs PIT (rain)",
+    "2022 wk1 vs NYJ (rain)",
+    "2023 wk14 vs LA (rain)",
+    "2023 wk18 vs PIT (rain)",
+    "2024 wk18 vs CLE (wind15)",
+    "2025 wk6 vs LA (wind15)",
+    "2025 wk11 vs CLE (wind15)",
+    "2026 wk10 vs HOU (wind15)",
+    "2026 wk12 vs LV (rain)"
+   ],
+   "tiny_base": "some % changes blank: normal-game average too small to compare",
+   "usage_last4": 2.5
+  },
+  {
+   "game": "CIN@CLE",
+   "team": "CLE",
+   "opp": "CIN",
+   "pos": "TE",
+   "name": "Harold Fannin Jr.",
+   "gsis_id": "00-0040663",
+   "wx_now": {
+    "home": "CLE",
+    "away": "CIN",
+    "kick": "2026-12-06T18:00:00Z",
+    "total": 40.5,
+    "qual": true,
+    "outdoor": true,
+    "wind": 11,
+    "rain": 96,
+    "snow": false,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 27,
+   "seasons": [
+    2025,
+    2026
+   ],
+   "proj_week13": {},
+   "n_bad": 8,
+   "n_rain": 4,
+   "n_wind15": 4,
+   "n_normal": 19,
+   "bad": {
+    "targets": 5.38,
+    "receiving_yards": 39.5
+   },
+   "normal": {
+    "targets": 7.0,
+    "receiving_yards": 53.21
+   },
+   "change_pct": {
+    "targets": -23.1,
+    "receiving_yards": -25.8
+   },
+   "bad_games": [
+    "2025 wk7 vs MIA (rain)",
+    "2025 wk11 vs BAL (wind15)",
+    "2025 wk13 vs SF (wind15)",
+    "2025 wk16 vs BUF (wind15)",
+    "2025 wk17 vs PIT (rain)",
+    "2026 wk5 vs NYJ (rain)",
+    "2026 wk10 vs HOU (wind15)",
+    "2026 wk12 vs LV (rain)"
+   ],
+   "usage_last4": 7.5
+  },
+  {
+   "game": "HOU@PIT",
+   "team": "HOU",
+   "opp": "PIT",
+   "pos": "QB",
+   "name": "C.J. Stroud",
+   "gsis_id": "00-0039163",
+   "wx_now": {
+    "home": "PIT",
+    "away": "HOU",
+    "kick": "2026-12-07T01:20:00Z",
+    "total": 37.5,
+    "qual": true,
+    "outdoor": true,
+    "wind": 13,
+    "rain": 97,
+    "snow": false,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 61,
+   "seasons": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "proj_week13": {
+    "pass_yds": 227.4,
+    "pass_tds": 1.4
+   },
+   "n_bad": 5,
+   "n_rain": 2,
+   "n_wind15": 3,
+   "n_normal": 41,
+   "bad": {
+    "passing_yards": 206.8,
+    "passing_tds": 1.2,
+    "cmp_pct": 59.0
+   },
+   "normal": {
+    "passing_yards": 261.68,
+    "passing_tds": 1.56,
+    "cmp_pct": 64.2
+   },
+   "change_pct": {
+    "passing_yards": -21.0,
+    "passing_tds": -23.1,
+    "cmp_pct": -8.1
+   },
+   "bad_games": [
+    "2023 wk14 vs NYJ (rain)",
+    "2023 wk20 vs BAL (wind15)",
+    "2024 wk20 vs KC (wind15)",
+    "2026 wk6 vs JAX (rain)",
+    "2026 wk10 vs CLE (wind15)"
+   ],
+   "cmp_pct_diff_pts": -5.2,
+   "usage_last4": 35.5
+  },
+  {
+   "game": "HOU@PIT",
+   "team": "HOU",
+   "opp": "PIT",
+   "pos": "RB",
+   "name": "Woody Marks",
+   "gsis_id": "00-0040583",
+   "wx_now": {
+    "home": "PIT",
+    "away": "HOU",
+    "kick": "2026-12-07T01:20:00Z",
+    "total": 37.5,
+    "qual": true,
+    "outdoor": true,
+    "wind": 13,
+    "rain": 97,
+    "snow": false,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 27,
+   "seasons": [
+    2025,
+    2026
+   ],
+   "proj_week13": {
+    "rush_att": 10.0,
+    "rush_yds": 32.7,
+    "rec_yds": 13.6
+   },
+   "n_bad": 2,
+   "n_rain": 1,
+   "n_wind15": 1,
+   "n_normal": 8,
+   "bad": {
+    "carries": 13.5,
+    "rushing_yards": 53.0,
+    "receiving_yards": 20.0
+   },
+   "normal": {
+    "carries": 10.88,
+    "rushing_yards": 37.25,
+    "receiving_yards": 13.5
+   },
+   "change_pct": {
+    "carries": 24.1,
+    "rushing_yards": 42.3,
+    "receiving_yards": 48.1
+   },
+   "bad_games": [
+    "2026 wk6 vs JAX (rain)",
+    "2026 wk10 vs CLE (wind15)"
+   ],
+   "note": "small sample",
+   "usage_last4": 17.2
+  },
+  {
+   "game": "HOU@PIT",
+   "team": "HOU",
+   "opp": "PIT",
+   "pos": "RB",
+   "name": "David Montgomery",
+   "gsis_id": "00-0035685",
+   "wx_now": {
+    "home": "PIT",
+    "away": "HOU",
+    "kick": "2026-12-07T01:20:00Z",
+    "total": 37.5,
+    "qual": true,
+    "outdoor": true,
+    "wind": 13,
+    "rain": 97,
+    "snow": false,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 116,
+   "seasons": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "proj_week13": {
+    "rush_att": 14.1,
+    "rush_yds": 45.7,
+    "rec_yds": 13.0
+   },
+   "n_bad": 10,
+   "n_rain": 3,
+   "n_wind15": 7,
+   "n_normal": 82,
+   "bad": {
+    "carries": 13.8,
+    "rushing_yards": 50.4,
+    "receiving_yards": 20.7
+   },
+   "normal": {
+    "carries": 13.63,
+    "rushing_yards": 56.22,
+    "receiving_yards": 18.35
+   },
+   "change_pct": {
+    "carries": 1.2,
+    "rushing_yards": -10.4,
+    "receiving_yards": 12.8
+   },
+   "bad_games": [
+    "2019 wk5 vs LV (wind15)",
+    "2020 wk8 vs NO (wind15)",
+    "2021 wk3 vs CLE (wind15)",
+    "2022 wk1 vs SF (rain)",
+    "2022 wk9 vs MIA (wind15)",
+    "2022 wk12 vs NYJ (rain)",
+    "2022 wk15 vs PHI (wind15)",
+    "2022 wk16 vs BUF (wind15)",
+    "2024 wk9 vs GB (rain)",
+    "2025 wk11 vs PHI (wind15)"
+   ],
+   "usage_last4": 15.2
+  },
+  {
+   "game": "HOU@PIT",
+   "team": "HOU",
+   "opp": "PIT",
+   "pos": "WR",
+   "name": "Nico Collins",
+   "gsis_id": "00-0036554",
+   "wx_now": {
+    "home": "PIT",
+    "away": "HOU",
+    "kick": "2026-12-07T01:20:00Z",
+    "total": 37.5,
+    "qual": true,
+    "outdoor": true,
+    "wind": 13,
+    "rain": 97,
+    "snow": false,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 80,
+   "seasons": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "proj_week13": {
+    "rec_yds": 70.2,
+    "rec": 5.2
+   },
+   "n_bad": 7,
+   "n_rain": 2,
+   "n_wind15": 5,
+   "n_normal": 57,
+   "bad": {
+    "targets": 7.57,
+    "receiving_yards": 57.71
+   },
+   "normal": {
+    "targets": 6.7,
+    "receiving_yards": 67.21
+   },
+   "change_pct": {
+    "targets": 13.0,
+    "receiving_yards": -14.1
+   },
+   "bad_games": [
+    "2021 wk9 vs MIA (wind15)",
+    "2022 wk10 vs NYG (wind15)",
+    "2023 wk14 vs NYJ (rain)",
+    "2023 wk20 vs BAL (wind15)",
+    "2024 wk20 vs KC (wind15)",
+    "2026 wk6 vs JAX (rain)",
+    "2026 wk10 vs CLE (wind15)"
+   ],
+   "usage_last4": 8.2
+  },
+  {
+   "game": "HOU@PIT",
+   "team": "HOU",
+   "opp": "PIT",
+   "pos": "WR",
+   "name": "Tank Dell",
+   "gsis_id": "00-0038977",
+   "wx_now": {
+    "home": "PIT",
+    "away": "HOU",
+    "kick": "2026-12-07T01:20:00Z",
+    "total": 37.5,
+    "qual": true,
+    "outdoor": true,
+    "wind": 13,
+    "rain": 97,
+    "snow": false,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 29,
+   "seasons": [
+    2023,
+    2024,
+    2026
+   ],
+   "proj_week13": {
+    "rec_yds": 38.7,
+    "rec": 2.9
+   },
+   "n_bad": 1,
+   "n_rain": 0,
+   "n_wind15": 1,
+   "n_normal": 4,
+   "bad": {
+    "targets": 4.0,
+    "receiving_yards": 21.0
+   },
+   "normal": {
+    "targets": 5.0,
+    "receiving_yards": 59.75
+   },
+   "change_pct": {
+    "targets": -20.0,
+    "receiving_yards": -64.9
+   },
+   "bad_games": [
+    "2026 wk10 vs CLE (wind15)"
+   ],
+   "note": "small sample",
+   "usage_last4": 5.8
+  },
+  {
+   "game": "HOU@PIT",
+   "team": "HOU",
+   "opp": "PIT",
+   "pos": "WR",
+   "name": "Xavier Hutchinson",
+   "gsis_id": "00-0038618",
+   "wx_now": {
+    "home": "PIT",
+    "away": "HOU",
+    "kick": "2026-12-07T01:20:00Z",
+    "total": 37.5,
+    "qual": true,
+    "outdoor": true,
+    "wind": 13,
+    "rain": 97,
+    "snow": false,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 58,
+   "seasons": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "proj_week13": {
+    "rec_yds": 31.7,
+    "rec": 2.7
+   },
+   "n_bad": 5,
+   "n_rain": 2,
+   "n_wind15": 3,
+   "n_normal": 36,
+   "bad": {
+    "targets": 4.6,
+    "receiving_yards": 26.4
+   },
+   "normal": {
+    "targets": 2.58,
+    "receiving_yards": 14.97
+   },
+   "change_pct": {
+    "targets": 78.3,
+    "receiving_yards": 76.4
+   },
+   "bad_games": [
+    "2023 wk14 vs NYJ (rain)",
+    "2023 wk20 vs BAL (wind15)",
+    "2024 wk20 vs KC (wind15)",
+    "2026 wk6 vs JAX (rain)",
+    "2026 wk10 vs CLE (wind15)"
+   ],
+   "usage_last4": 5.0
+  },
+  {
+   "game": "HOU@PIT",
+   "team": "HOU",
+   "opp": "PIT",
+   "pos": "TE",
+   "name": "Dalton Schultz",
+   "gsis_id": "00-0034383",
+   "wx_now": {
+    "home": "PIT",
+    "away": "HOU",
+    "kick": "2026-12-07T01:20:00Z",
+    "total": 37.5,
+    "qual": true,
+    "outdoor": true,
+    "wind": 13,
+    "rain": 97,
+    "snow": false,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 132,
+   "seasons": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "proj_week13": {
+    "rec_yds": 25.9,
+    "rec": 2.9
+   },
+   "n_bad": 10,
+   "n_rain": 3,
+   "n_wind15": 7,
+   "n_normal": 94,
+   "bad": {
+    "targets": 5.8,
+    "receiving_yards": 34.3
+   },
+   "normal": {
+    "targets": 5.29,
+    "receiving_yards": 38.5
+   },
+   "change_pct": {
+    "targets": 9.6,
+    "receiving_yards": -10.9
+   },
+   "bad_games": [
+    "2019 wk12 vs NE (rain)",
+    "2020 wk8 vs PHI (wind15)",
+    "2021 wk11 vs KC (wind15)",
+    "2021 wk14 vs WAS (wind15)",
+    "2022 wk17 vs TEN (rain)",
+    "2022 wk20 vs SF (wind15)",
+    "2023 wk20 vs BAL (wind15)",
+    "2024 wk20 vs KC (wind15)",
+    "2026 wk6 vs JAX (rain)",
+    "2026 wk10 vs CLE (wind15)"
+   ],
+   "usage_last4": 3.0
+  },
+  {
+   "game": "HOU@PIT",
+   "team": "PIT",
+   "opp": "HOU",
+   "pos": "QB",
+   "name": "Mason Rudolph",
+   "gsis_id": "00-0034771",
+   "wx_now": {
+    "home": "PIT",
+    "away": "HOU",
+    "kick": "2026-12-07T01:20:00Z",
+    "total": 37.5,
+    "qual": true,
+    "outdoor": true,
+    "wind": 13,
+    "rain": 97,
+    "snow": false,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 26,
+   "seasons": [
+    2019,
+    2020,
+    2021,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "proj_week13": {
+    "pass_yds": 167.3,
+    "pass_tds": 0.9
+   },
+   "n_bad": 5,
+   "n_rain": 3,
+   "n_wind15": 2,
+   "n_normal": 19,
+   "bad": {
+    "passing_yards": 149.0,
+    "passing_tds": 1.0,
+    "cmp_pct": 69.6
+   },
+   "normal": {
+    "passing_yards": 203.42,
+    "passing_tds": 1.32,
+    "cmp_pct": 63.6
+   },
+   "change_pct": {
+    "passing_yards": -26.8,
+    "passing_tds": -24.2,
+    "cmp_pct": 9.4
+   },
+   "bad_games": [
+    "2019 wk5 vs BAL (rain)",
+    "2023 wk18 vs BAL (rain)",
+    "2024 wk17 vs JAX (wind15)",
+    "2025 wk11 vs CIN (wind15)",
+    "2026 wk12 vs DEN (rain)"
+   ],
+   "cmp_pct_diff_pts": 6.0,
+   "usage_last4": 4.8
+  },
+  {
+   "game": "HOU@PIT",
+   "team": "PIT",
+   "opp": "HOU",
+   "pos": "RB",
+   "name": "Jaylen Warren",
+   "gsis_id": "00-0037228",
+   "wx_now": {
+    "home": "PIT",
+    "away": "HOU",
+    "kick": "2026-12-07T01:20:00Z",
+    "total": 37.5,
+    "qual": true,
+    "outdoor": true,
+    "wind": 13,
+    "rain": 97,
+    "snow": false,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 77,
+   "seasons": [
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "proj_week13": {
+    "rush_att": 16.8,
+    "rush_yds": 68.0,
+    "rec_yds": 21.0
+   },
+   "n_bad": 13,
+   "n_rain": 6,
+   "n_wind15": 7,
+   "n_normal": 64,
+   "bad": {
+    "carries": 10.0,
+    "rushing_yards": 43.92,
+    "receiving_yards": 21.77
+   },
+   "normal": {
+    "carries": 9.27,
+    "rushing_yards": 45.25,
+    "receiving_yards": 20.08
+   },
+   "change_pct": {
+    "carries": 7.9,
+    "rushing_yards": -2.9,
+    "receiving_yards": 8.4
+   },
+   "bad_games": [
+    "2022 wk3 vs CLE (wind15)",
+    "2022 wk5 vs BUF (wind15)",
+    "2022 wk10 vs NO (wind15)",
+    "2022 wk16 vs LV (wind15)",
+    "2023 wk8 vs JAX (rain)",
+    "2023 wk12 vs CIN (rain)",
+    "2023 wk18 vs BAL (rain)",
+    "2024 wk16 vs BAL (wind15)",
+    "2025 wk11 vs CIN (wind15)",
+    "2025 wk13 vs BUF (wind15)",
+    "2025 wk17 vs CLE (rain)",
+    "2026 wk5 vs IND (rain)",
+    "2026 wk12 vs DEN (rain)"
+   ],
+   "usage_last4": 16.5
+  },
+  {
+   "game": "HOU@PIT",
+   "team": "PIT",
+   "opp": "HOU",
+   "pos": "RB",
+   "name": "Rico Dowdle",
+   "gsis_id": "00-0036139",
+   "wx_now": {
+    "home": "PIT",
+    "away": "HOU",
+    "kick": "2026-12-07T01:20:00Z",
+    "total": 37.5,
+    "qual": true,
+    "outdoor": true,
+    "wind": 13,
+    "rain": 97,
+    "snow": false,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 66,
+   "seasons": [
+    2020,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "proj_week13": {
+    "rush_att": 10.1,
+    "rush_yds": 39.1,
+    "rec_yds": 11.3
+   },
+   "n_bad": 11,
+   "n_rain": 5,
+   "n_wind15": 6,
+   "n_normal": 48,
+   "bad": {
+    "carries": 10.73,
+    "rushing_yards": 47.82,
+    "receiving_yards": 11.27
+   },
+   "normal": {
+    "carries": 10.75,
+    "rushing_yards": 47.83,
+    "receiving_yards": 14.54
+   },
+   "change_pct": {
+    "carries": -0.2,
+    "rushing_yards": -0.0,
+    "receiving_yards": -22.5
+   },
+   "bad_games": [
+    "2023 wk1 vs NYG (rain)",
+    "2023 wk15 vs BUF (rain)",
+    "2023 wk16 vs MIA (wind15)",
+    "2024 wk1 vs CLE (wind15)",
+    "2025 wk1 vs JAX (rain)",
+    "2025 wk6 vs DAL (wind15)",
+    "2025 wk9 vs GB (wind15)",
+    "2025 wk10 vs NO (wind15)",
+    "2025 wk18 vs TB (rain)",
+    "2025 wk19 vs LA (wind15)",
+    "2026 wk12 vs DEN (rain)"
+   ],
+   "usage_last4": 11.0
+  },
+  {
+   "game": "HOU@PIT",
+   "team": "PIT",
+   "opp": "HOU",
+   "pos": "WR",
+   "name": "DK Metcalf",
+   "gsis_id": "00-0035640",
+   "wx_now": {
+    "home": "PIT",
+    "away": "HOU",
+    "kick": "2026-12-07T01:20:00Z",
+    "total": 37.5,
+    "qual": true,
+    "outdoor": true,
+    "wind": 13,
+    "rain": 97,
+    "snow": false,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 127,
+   "seasons": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "proj_week13": {
+    "rec_yds": 39.1,
+    "rec": 3.0
+   },
+   "n_bad": 19,
+   "n_rain": 14,
+   "n_wind15": 5,
+   "n_normal": 108,
+   "bad": {
+    "targets": 7.74,
+    "receiving_yards": 72.47
+   },
+   "normal": {
+    "targets": 7.35,
+    "receiving_yards": 62.21
+   },
+   "change_pct": {
+    "targets": 5.3,
+    "receiving_yards": 16.5
+   },
+   "bad_games": [
+    "2019 wk3 vs NO (rain)",
+    "2019 wk6 vs CLE (wind15)",
+    "2019 wk7 vs BAL (rain)",
+    "2019 wk12 vs PHI (rain)",
+    "2019 wk18 vs PHI (wind15)",
+    "2020 wk5 vs MIN (rain)",
+    "2020 wk12 vs PHI (rain)",
+    "2021 wk7 vs NO (rain)",
+    "2021 wk17 vs DET (rain)",
+    "2022 wk8 vs NYG (rain)",
+    "2022 wk18 vs LA (rain)",
+    "2022 wk19 vs SF (rain)",
+    "2023 wk6 vs CIN (wind15)",
+    "2023 wk15 vs PHI (rain)",
+    "2024 wk16 vs MIN (rain)",
+    "2025 wk11 vs CIN (wind15)",
+    "2025 wk13 vs BUF (wind15)",
+    "2026 wk5 vs IND (rain)",
+    "2026 wk12 vs DEN (rain)"
+   ],
+   "usage_last4": 5.0
+  },
+  {
+   "game": "HOU@PIT",
+   "team": "PIT",
+   "opp": "HOU",
+   "pos": "WR",
+   "name": "Germie Bernard",
+   "gsis_id": "00-0041489",
+   "wx_now": {
+    "home": "PIT",
+    "away": "HOU",
+    "kick": "2026-12-07T01:20:00Z",
+    "total": 37.5,
+    "qual": true,
+    "outdoor": true,
+    "wind": 13,
+    "rain": 97,
+    "snow": false,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 10,
+   "seasons": [
+    2026
+   ],
+   "proj_week13": {
+    "rec_yds": 30.1,
+    "rec": 3.1
+   },
+   "n_bad": 2,
+   "n_rain": 2,
+   "n_wind15": 0,
+   "n_normal": 8,
+   "bad": {
+    "targets": 5.5,
+    "receiving_yards": 69.0
+   },
+   "normal": {
+    "targets": 5.75,
+    "receiving_yards": 30.5
+   },
+   "change_pct": {
+    "targets": -4.3,
+    "receiving_yards": 126.2
+   },
+   "bad_games": [
+    "2026 wk5 vs IND (rain)",
+    "2026 wk12 vs DEN (rain)"
+   ],
+   "note": "small sample",
+   "usage_last4": 5.0
+  },
+  {
+   "game": "HOU@PIT",
+   "team": "PIT",
+   "opp": "HOU",
+   "pos": "WR",
+   "name": "Michael Pittman Jr.",
+   "gsis_id": "00-0036252",
+   "wx_now": {
+    "home": "PIT",
+    "away": "HOU",
+    "kick": "2026-12-07T01:20:00Z",
+    "total": 37.5,
+    "qual": true,
+    "outdoor": true,
+    "wind": 13,
+    "rain": 97,
+    "snow": false,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 100,
+   "seasons": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "proj_week13": {
+    "rec_yds": 22.0,
+    "rec": 2.0
+   },
+   "n_bad": 8,
+   "n_rain": 5,
+   "n_wind15": 3,
+   "n_normal": 62,
+   "bad": {
+    "targets": 7.62,
+    "receiving_yards": 60.75
+   },
+   "normal": {
+    "targets": 7.42,
+    "receiving_yards": 55.42
+   },
+   "change_pct": {
+    "targets": 2.7,
+    "receiving_yards": 9.6
+   },
+   "bad_games": [
+    "2021 wk4 vs MIA (wind15)",
+    "2021 wk7 vs SF (rain)",
+    "2021 wk18 vs JAX (wind15)",
+    "2023 wk3 vs BAL (rain)",
+    "2024 wk5 vs JAX (rain)",
+    "2024 wk15 vs DEN (wind15)",
+    "2025 wk14 vs JAX (rain)",
+    "2026 wk12 vs DEN (rain)"
+   ],
+   "usage_last4": 3.5
+  },
+  {
+   "game": "HOU@PIT",
+   "team": "PIT",
+   "opp": "HOU",
+   "pos": "TE",
+   "name": "Darnell Washington",
+   "gsis_id": "00-0038558",
+   "wx_now": {
+    "home": "PIT",
+    "away": "HOU",
+    "kick": "2026-12-07T01:20:00Z",
+    "total": 37.5,
+    "qual": true,
+    "outdoor": true,
+    "wind": 13,
+    "rain": 97,
+    "snow": false,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 45,
+   "seasons": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "proj_week13": {},
+   "n_bad": 5,
+   "n_rain": 3,
+   "n_wind15": 2,
+   "n_normal": 27,
+   "bad": {
+    "targets": 3.0,
+    "receiving_yards": 29.8
+   },
+   "normal": {
+    "targets": 2.7,
+    "receiving_yards": 20.63
+   },
+   "change_pct": {
+    "targets": 11.1,
+    "receiving_yards": 44.4
+   },
+   "bad_games": [
+    "2023 wk12 vs CIN (rain)",
+    "2025 wk11 vs CIN (wind15)",
+    "2025 wk13 vs BUF (wind15)",
+    "2025 wk17 vs CLE (rain)",
+    "2026 wk5 vs IND (rain)"
+   ],
+   "usage_last4": 3.0
+  },
+  {
+   "game": "WAS@TEN",
+   "team": "WAS",
+   "opp": "TEN",
+   "pos": "QB",
+   "name": "Jayden Daniels",
+   "gsis_id": "00-0039910",
+   "wx_now": {
+    "home": "TEN",
+    "away": "WAS",
+    "kick": "2026-12-06T18:00:00Z",
+    "total": 43.5,
+    "qual": true,
+    "outdoor": true,
+    "wind": 16,
+    "rain": 92,
+    "snow": false,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 35,
+   "seasons": [
+    2024,
+    2025,
+    2026
+   ],
+   "proj_week13": {
+    "pass_yds": 212.5,
+    "pass_tds": 1.5
+   },
+   "n_bad": 2,
+   "n_rain": 2,
+   "n_wind15": 0,
+   "n_normal": 7,
+   "bad": {
+    "passing_yards": 224.0,
+    "passing_tds": 1.5,
+    "cmp_pct": 69.0
+   },
+   "normal": {
+    "passing_yards": 214.29,
+    "passing_tds": 1.0,
+    "cmp_pct": 64.5
+   },
+   "change_pct": {
+    "passing_yards": 4.5,
+    "passing_tds": 50.0,
+    "cmp_pct": 7.0
+   },
+   "bad_games": [
+    "2026 wk5 vs NYG (rain)",
+    "2026 wk10 vs NYG (rain)"
+   ],
+   "cmp_pct_diff_pts": 4.5,
+   "note": "small sample",
+   "usage_last4": 33.2
+  },
+  {
+   "game": "WAS@TEN",
+   "team": "WAS",
+   "opp": "TEN",
+   "pos": "RB",
+   "name": "Jacory Croskey-Merritt",
+   "gsis_id": "00-0040242",
+   "wx_now": {
+    "home": "TEN",
+    "away": "WAS",
+    "kick": "2026-12-06T18:00:00Z",
+    "total": 43.5,
+    "qual": true,
+    "outdoor": true,
+    "wind": 16,
+    "rain": 92,
+    "snow": false,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 24,
+   "seasons": [
+    2025,
+    2026
+   ],
+   "proj_week13": {
+    "rush_att": 14.8,
+    "rush_yds": 57.4,
+    "rec_yds": 13.1
+   },
+   "n_bad": 2,
+   "n_rain": 2,
+   "n_wind15": 0,
+   "n_normal": 5,
+   "bad": {
+    "carries": 15.0,
+    "rushing_yards": 59.0,
+    "receiving_yards": 3.5
+   },
+   "normal": {
+    "carries": 12.4,
+    "rushing_yards": 37.8,
+    "receiving_yards": 11.8
+   },
+   "change_pct": {
+    "carries": 21.0,
+    "rushing_yards": 56.1,
+    "receiving_yards": -70.3
+   },
+   "bad_games": [
+    "2026 wk3 vs SEA (rain)",
+    "2026 wk5 vs NYG (rain)"
+   ],
+   "note": "small sample",
+   "usage_last4": 14.0
+  },
+  {
+   "game": "WAS@TEN",
+   "team": "WAS",
+   "opp": "TEN",
+   "pos": "RB",
+   "name": "Austin Ekeler",
+   "gsis_id": "00-0033699",
+   "wx_now": {
+    "home": "TEN",
+    "away": "WAS",
+    "kick": "2026-12-06T18:00:00Z",
+    "total": 43.5,
+    "qual": true,
+    "outdoor": true,
+    "wind": 16,
+    "rain": 92,
+    "snow": false,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 129,
+   "seasons": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "proj_week13": {},
+   "n_bad": 10,
+   "n_rain": 4,
+   "n_wind15": 6,
+   "n_normal": 92,
+   "bad": {
+    "carries": 9.1,
+    "rushing_yards": 41.1,
+    "receiving_yards": 29.4
+   },
+   "normal": {
+    "carries": 9.27,
+    "rushing_yards": 39.76,
+    "receiving_yards": 36.02
+   },
+   "change_pct": {
+    "carries": -1.8,
+    "rushing_yards": 3.4,
+    "receiving_yards": -18.4
+   },
+   "bad_games": [
+    "2017 wk8 vs NE (rain)",
+    "2018 wk10 vs LV (wind15)",
+    "2019 wk4 vs MIA (wind15)",
+    "2019 wk17 vs KC (wind15)",
+    "2021 wk3 vs KC (wind15)",
+    "2021 wk6 vs BAL (wind15)",
+    "2022 wk5 vs CLE (wind15)",
+    "2023 wk13 vs NE (rain)",
+    "2026 wk5 vs NYG (rain)",
+    "2026 wk10 vs NYG (rain)"
+   ],
+   "usage_last4": 11.0
+  },
+  {
+   "game": "WAS@TEN",
+   "team": "WAS",
+   "opp": "TEN",
+   "pos": "WR",
+   "name": "Stefon Diggs",
+   "gsis_id": "00-0031588",
+   "wx_now": {
+    "home": "TEN",
+    "away": "WAS",
+    "kick": "2026-12-06T18:00:00Z",
+    "total": 43.5,
+    "qual": true,
+    "outdoor": true,
+    "wind": 16,
+    "rain": 92,
+    "snow": false,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 169,
+   "seasons": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "proj_week13": {},
+   "n_bad": 28,
+   "n_rain": 13,
+   "n_wind15": 15,
+   "n_normal": 117,
+   "bad": {
+    "targets": 8.68,
+    "receiving_yards": 70.36
+   },
+   "normal": {
+    "targets": 8.36,
+    "receiving_yards": 71.69
+   },
+   "change_pct": {
+    "targets": 3.8,
+    "receiving_yards": -1.9
+   },
+   "bad_games": [
+    "2016 wk7 vs PHI (wind15)",
+    "2018 wk7 vs NYJ (wind15)",
+    "2019 wk9 vs KC (wind15)",
+    "2020 wk1 vs NYJ (wind15)",
+    "2020 wk3 vs LA (wind15)",
+    "2020 wk6 vs KC (rain)",
+    "2020 wk8 vs NE (rain)",
+    "2020 wk15 vs DEN (wind15)",
+    "2021 wk1 vs PIT (wind15)",
+    "2021 wk3 vs WAS (wind15)",
+    "2021 wk4 vs HOU (rain)",
+    "2021 wk5 vs KC (rain)",
+    "2021 wk9 vs JAX (wind15)",
+    "2021 wk13 vs NE (wind15)",
+    "2022 wk4 vs BAL (rain)",
+    "2022 wk5 vs PIT (wind15)",
+    "2022 wk6 vs KC (wind15)",
+    "2022 wk9 vs NYJ (wind15)",
+    "2022 wk14 vs NYJ (rain)",
+    "2022 wk16 vs CHI (wind15)",
+    "2023 wk1 vs NYJ (rain)",
+    "2023 wk3 vs WAS (rain)",
+    "2023 wk12 vs PHI (rain)",
+    "2023 wk15 vs DAL (rain)",
+    "2025 wk1 vs LV (rain)",
+    "2025 wk7 vs TEN (wind15)",
+    "2026 wk3 vs SEA (rain)",
+    "2026 wk10 vs NYG (rain)"
+   ],
+   "usage_last4": 7.0
+  },
+  {
+   "game": "WAS@TEN",
+   "team": "WAS",
+   "opp": "TEN",
+   "pos": "WR",
+   "name": "Treylon Burks",
+   "gsis_id": "00-0037742",
+   "wx_now": {
+    "home": "TEN",
+    "away": "WAS",
+    "kick": "2026-12-06T18:00:00Z",
+    "total": 43.5,
+    "qual": true,
+    "outdoor": true,
+    "wind": 16,
+    "rain": 92,
+    "snow": false,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 42,
+   "seasons": [
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "proj_week13": {},
+   "n_bad": 4,
+   "n_rain": 4,
+   "n_wind15": 0,
+   "n_normal": 16,
+   "bad": {
+    "targets": 4.5,
+    "receiving_yards": 33.0
+   },
+   "normal": {
+    "targets": 4.12,
+    "receiving_yards": 38.75
+   },
+   "change_pct": {
+    "targets": 9.2,
+    "receiving_yards": -14.8
+   },
+   "bad_games": [
+    "2022 wk17 vs DAL (rain)",
+    "2026 wk3 vs SEA (rain)",
+    "2026 wk5 vs NYG (rain)",
+    "2026 wk10 vs NYG (rain)"
+   ],
+   "usage_last4": 3.2
+  },
+  {
+   "game": "WAS@TEN",
+   "team": "WAS",
+   "opp": "TEN",
+   "pos": "WR",
+   "name": "Van Jefferson",
+   "gsis_id": "00-0036415",
+   "wx_now": {
+    "home": "TEN",
+    "away": "WAS",
+    "kick": "2026-12-06T18:00:00Z",
+    "total": 43.5,
+    "qual": true,
+    "outdoor": true,
+    "wind": 16,
+    "rain": 92,
+    "snow": false,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 92,
+   "seasons": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "proj_week13": {},
+   "n_bad": 5,
+   "n_rain": 2,
+   "n_wind15": 3,
+   "n_normal": 63,
+   "bad": {
+    "targets": 3.2,
+    "receiving_yards": 25.8
+   },
+   "normal": {
+    "targets": 3.11,
+    "receiving_yards": 20.95
+   },
+   "change_pct": {
+    "targets": 2.9,
+    "receiving_yards": 23.2
+   },
+   "bad_games": [
+    "2020 wk3 vs BUF (wind15)",
+    "2022 wk18 vs SEA (rain)",
+    "2023 wk15 vs CAR (rain)",
+    "2024 wk16 vs BAL (wind15)",
+    "2025 wk7 vs NE (wind15)"
+   ],
+   "usage_last4": 3.0
+  },
+  {
+   "game": "WAS@TEN",
+   "team": "WAS",
+   "opp": "TEN",
+   "pos": "TE",
+   "name": "Ben Sinnott",
+   "gsis_id": "00-0039912",
+   "wx_now": {
+    "home": "TEN",
+    "away": "WAS",
+    "kick": "2026-12-06T18:00:00Z",
+    "total": 43.5,
+    "qual": true,
+    "outdoor": true,
+    "wind": 16,
+    "rain": 92,
+    "snow": false,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 21,
+   "seasons": [
+    2024,
+    2025,
+    2026
+   ],
+   "proj_week13": {},
+   "n_bad": 3,
+   "n_rain": 3,
+   "n_wind15": 0,
+   "n_normal": 1,
+   "bad": {
+    "targets": 1.67,
+    "receiving_yards": 14.0
+   },
+   "normal": {
+    "targets": 1.0,
+    "receiving_yards": 6.0
+   },
+   "change_pct": {
+    "targets": null,
+    "receiving_yards": null
+   },
+   "bad_games": [
+    "2026 wk3 vs SEA (rain)",
+    "2026 wk5 vs NYG (rain)",
+    "2026 wk10 vs NYG (rain)"
+   ],
+   "tiny_base": "some % changes blank: normal-game average too small to compare",
+   "note": "small sample",
+   "usage_last4": 1.5
+  },
+  {
+   "game": "WAS@TEN",
+   "team": "TEN",
+   "opp": "WAS",
+   "pos": "QB",
+   "name": "Cam Ward",
+   "gsis_id": "00-0040676",
+   "wx_now": {
+    "home": "TEN",
+    "away": "WAS",
+    "kick": "2026-12-06T18:00:00Z",
+    "total": 43.5,
+    "qual": true,
+    "outdoor": true,
+    "wind": 16,
+    "rain": 92,
+    "snow": false,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 27,
+   "seasons": [
+    2025,
+    2026
+   ],
+   "proj_week13": {
+    "pass_yds": 193.3,
+    "pass_tds": 1.2
+   },
+   "n_bad": 2,
+   "n_rain": 1,
+   "n_wind15": 1,
+   "n_normal": 25,
+   "bad": {
+    "passing_yards": 218.0,
+    "passing_tds": 1.0,
+    "cmp_pct": 68.6
+   },
+   "normal": {
+    "passing_yards": 195.84,
+    "passing_tds": 0.96,
+    "cmp_pct": 61.3
+   },
+   "change_pct": {
+    "passing_yards": 11.3,
+    "passing_tds": 4.2,
+    "cmp_pct": 11.9
+   },
+   "bad_games": [
+    "2025 wk7 vs NE (wind15)",
+    "2026 wk3 vs NYG (rain)"
+   ],
+   "cmp_pct_diff_pts": 7.3,
+   "note": "small sample",
+   "usage_last4": 36.2
+  },
+  {
+   "game": "WAS@TEN",
+   "team": "TEN",
+   "opp": "WAS",
+   "pos": "RB",
+   "name": "Tony Pollard",
+   "gsis_id": "00-0035261",
+   "wx_now": {
+    "home": "TEN",
+    "away": "WAS",
+    "kick": "2026-12-06T18:00:00Z",
+    "total": 43.5,
+    "qual": true,
+    "outdoor": true,
+    "wind": 16,
+    "rain": 92,
+    "snow": false,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 126,
+   "seasons": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "proj_week13": {
+    "rush_att": 21.0,
+    "rush_yds": 80.7,
+    "rec_yds": 22.6
+   },
+   "n_bad": 9,
+   "n_rain": 4,
+   "n_wind15": 5,
+   "n_normal": 101,
+   "bad": {
+    "carries": 9.33,
+    "rushing_yards": 42.56,
+    "receiving_yards": 16.78
+   },
+   "normal": {
+    "carries": 11.32,
+    "rushing_yards": 52.5,
+    "receiving_yards": 15.75
+   },
+   "change_pct": {
+    "carries": -17.6,
+    "rushing_yards": -18.9,
+    "receiving_yards": 6.5
+   },
+   "bad_games": [
+    "2019 wk12 vs NE (rain)",
+    "2020 wk8 vs PHI (wind15)",
+    "2021 wk11 vs KC (wind15)",
+    "2022 wk20 vs SF (wind15)",
+    "2023 wk1 vs NYG (rain)",
+    "2023 wk15 vs BUF (rain)",
+    "2023 wk16 vs MIA (wind15)",
+    "2025 wk7 vs NE (wind15)",
+    "2026 wk3 vs NYG (rain)"
+   ],
+   "usage_last4": 22.8
+  },
+  {
+   "game": "WAS@TEN",
+   "team": "TEN",
+   "opp": "WAS",
+   "pos": "RB",
+   "name": "Nicholas Singleton",
+   "gsis_id": "00-0040886",
+   "wx_now": {
+    "home": "TEN",
+    "away": "WAS",
+    "kick": "2026-12-06T18:00:00Z",
+    "total": 43.5,
+    "qual": true,
+    "outdoor": true,
+    "wind": 16,
+    "rain": 92,
+    "snow": false,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 3,
+   "seasons": [
+    2026
+   ],
+   "proj_week13": {},
+   "n_bad": 0,
+   "note": "no bad-weather games",
+   "league_pos_change_pct": {
+    "carries": 1.7,
+    "rushing_yards": -0.3,
+    "receiving_yards": -9.9,
+    "n_player_games": 844
+   },
+   "usage_last4": 2.7
+  },
+  {
+   "game": "WAS@TEN",
+   "team": "TEN",
+   "opp": "WAS",
+   "pos": "WR",
+   "name": "Carnell Tate",
+   "gsis_id": "00-0041438",
+   "wx_now": {
+    "home": "TEN",
+    "away": "WAS",
+    "kick": "2026-12-06T18:00:00Z",
+    "total": 43.5,
+    "qual": true,
+    "outdoor": true,
+    "wind": 16,
+    "rain": 92,
+    "snow": false,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 9,
+   "seasons": [
+    2026
+   ],
+   "proj_week13": {
+    "rec_yds": 64.4,
+    "rec": 5.3
+   },
+   "n_bad": 1,
+   "n_rain": 1,
+   "n_wind15": 0,
+   "n_normal": 8,
+   "bad": {
+    "targets": 9.0,
+    "receiving_yards": 58.0
+   },
+   "normal": {
+    "targets": 7.0,
+    "receiving_yards": 69.25
+   },
+   "change_pct": {
+    "targets": 28.6,
+    "receiving_yards": -16.2
+   },
+   "bad_games": [
+    "2026 wk3 vs NYG (rain)"
+   ],
+   "note": "small sample",
+   "usage_last4": 7.0
+  },
+  {
+   "game": "WAS@TEN",
+   "team": "TEN",
+   "opp": "WAS",
+   "pos": "WR",
+   "name": "Elic Ayomanor",
+   "gsis_id": "00-0040170",
+   "wx_now": {
+    "home": "TEN",
+    "away": "WAS",
+    "kick": "2026-12-06T18:00:00Z",
+    "total": 43.5,
+    "qual": true,
+    "outdoor": true,
+    "wind": 16,
+    "rain": 92,
+    "snow": false,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 27,
+   "seasons": [
+    2025,
+    2026
+   ],
+   "proj_week13": {},
+   "n_bad": 2,
+   "n_rain": 1,
+   "n_wind15": 1,
+   "n_normal": 25,
+   "bad": {
+    "targets": 4.0,
+    "receiving_yards": 20.0
+   },
+   "normal": {
+    "targets": 4.96,
+    "receiving_yards": 32.8
+   },
+   "change_pct": {
+    "targets": -19.4,
+    "receiving_yards": -39.0
+   },
+   "bad_games": [
+    "2025 wk7 vs NE (wind15)",
+    "2026 wk3 vs NYG (rain)"
+   ],
+   "note": "small sample",
+   "usage_last4": 5.5
+  },
+  {
+   "game": "WAS@TEN",
+   "team": "TEN",
+   "opp": "WAS",
+   "pos": "WR",
+   "name": "Calvin Ridley",
+   "gsis_id": "00-0034837",
+   "wx_now": {
+    "home": "TEN",
+    "away": "WAS",
+    "kick": "2026-12-06T18:00:00Z",
+    "total": 43.5,
+    "qual": true,
+    "outdoor": true,
+    "wind": 16,
+    "rain": 92,
+    "snow": false,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 98,
+   "seasons": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "proj_week13": {},
+   "n_bad": 4,
+   "n_rain": 3,
+   "n_wind15": 1,
+   "n_normal": 38,
+   "bad": {
+    "targets": 6.25,
+    "receiving_yards": 49.75
+   },
+   "normal": {
+    "targets": 6.61,
+    "receiving_yards": 52.68
+   },
+   "change_pct": {
+    "targets": -5.4,
+    "receiving_yards": -5.6
+   },
+   "bad_games": [
+    "2023 wk2 vs KC (rain)",
+    "2023 wk8 vs PIT (rain)",
+    "2024 wk17 vs JAX (wind15)",
+    "2026 wk3 vs NYG (rain)"
+   ],
+   "usage_last4": 3.0
+  },
+  {
+   "game": "WAS@TEN",
+   "team": "TEN",
+   "opp": "WAS",
+   "pos": "TE",
+   "name": "Gunnar Helm",
+   "gsis_id": "00-0040584",
+   "wx_now": {
+    "home": "TEN",
+    "away": "WAS",
+    "kick": "2026-12-06T18:00:00Z",
+    "total": 43.5,
+    "qual": true,
+    "outdoor": true,
+    "wind": 16,
+    "rain": 92,
+    "snow": false,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 26,
+   "seasons": [
+    2025,
+    2026
+   ],
+   "proj_week13": {
+    "rec_yds": 23.9,
+    "rec": 3.0
+   },
+   "n_bad": 2,
+   "n_rain": 1,
+   "n_wind15": 1,
+   "n_normal": 24,
+   "bad": {
+    "targets": 4.5,
+    "receiving_yards": 25.0
+   },
+   "normal": {
+    "targets": 3.46,
+    "receiving_yards": 22.04
+   },
+   "change_pct": {
+    "targets": 30.1,
+    "receiving_yards": 13.4
+   },
+   "bad_games": [
+    "2025 wk7 vs NE (wind15)",
+    "2026 wk3 vs NYG (rain)"
+   ],
+   "note": "small sample",
+   "usage_last4": 5.0
+  },
+  {
+   "game": "MIA@DEN",
+   "team": "MIA",
+   "opp": "DEN",
+   "pos": "QB",
+   "name": "Kyle McCord",
+   "gsis_id": "00-0040014",
+   "wx_now": {
+    "home": "DEN",
+    "away": "MIA",
+    "kick": "2026-12-06T21:05:00Z",
+    "total": 36.5,
+    "qual": false,
+    "outdoor": true,
+    "wind": 7,
+    "rain": 0,
+    "snow": true,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 3,
+   "seasons": [
+    2026
+   ],
+   "proj_week13": {
+    "pass_yds": 143.8,
+    "pass_tds": 0.5
+   },
+   "n_bad": 0,
+   "note": "no bad-weather games",
+   "league_pos_change_pct": {
+    "passing_yards": -9.3,
+    "passing_tds": -13.1,
+    "cmp_pct": -3.5,
+    "n_player_games": 679
+   },
+   "usage_last4": 35.0
+  },
+  {
+   "game": "MIA@DEN",
+   "team": "MIA",
+   "opp": "DEN",
+   "pos": "RB",
+   "name": "Ollie Gordon II",
+   "gsis_id": "00-0040198",
+   "wx_now": {
+    "home": "DEN",
+    "away": "MIA",
+    "kick": "2026-12-06T21:05:00Z",
+    "total": 36.5,
+    "qual": false,
+    "outdoor": true,
+    "wind": 7,
+    "rain": 0,
+    "snow": true,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 27,
+   "seasons": [
+    2025,
+    2026
+   ],
+   "proj_week13": {
+    "rush_yds": 55.4,
+    "rec_yds": 17.6
+   },
+   "n_bad": 3,
+   "n_rain": 1,
+   "n_wind15": 2,
+   "n_normal": 24,
+   "bad": {
+    "carries": 10.0,
+    "rushing_yards": 30.0,
+    "receiving_yards": 0.67
+   },
+   "normal": {
+    "carries": 8.08,
+    "rushing_yards": 32.58,
+    "receiving_yards": 5.75
+   },
+   "change_pct": {
+    "carries": 23.8,
+    "rushing_yards": -7.9,
+    "receiving_yards": null
+   },
+   "bad_games": [
+    "2025 wk4 vs NYJ (wind15)",
+    "2025 wk7 vs CLE (rain)",
+    "2026 wk8 vs NE (wind15)"
+   ],
+   "tiny_base": "some % changes blank: normal-game average too small to compare",
+   "note": "small sample",
+   "usage_last4": 19.8
+  },
+  {
+   "game": "MIA@DEN",
+   "team": "MIA",
+   "opp": "DEN",
+   "pos": "RB",
+   "name": "Jaylen Wright",
+   "gsis_id": "00-0039874",
+   "wx_now": {
+    "home": "DEN",
+    "away": "MIA",
+    "kick": "2026-12-06T21:05:00Z",
+    "total": 36.5,
+    "qual": false,
+    "outdoor": true,
+    "wind": 7,
+    "rain": 0,
+    "snow": true,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 31,
+   "seasons": [
+    2024,
+    2025,
+    2026
+   ],
+   "proj_week13": {},
+   "n_bad": 2,
+   "n_rain": 0,
+   "n_wind15": 2,
+   "n_normal": 20,
+   "bad": {
+    "carries": 3.5,
+    "rushing_yards": 4.5,
+    "receiving_yards": 1.0
+   },
+   "normal": {
+    "carries": 4.65,
+    "rushing_yards": 14.45,
+    "receiving_yards": 1.2
+   },
+   "change_pct": {
+    "carries": -24.7,
+    "rushing_yards": -68.9,
+    "receiving_yards": null
+   },
+   "bad_games": [
+    "2024 wk11 vs LV (wind15)",
+    "2026 wk8 vs NE (wind15)"
+   ],
+   "tiny_base": "some % changes blank: normal-game average too small to compare",
+   "note": "small sample",
+   "usage_last4": 4.0
+  },
+  {
+   "game": "MIA@DEN",
+   "team": "MIA",
+   "opp": "DEN",
+   "pos": "WR",
+   "name": "Caleb Douglas",
+   "gsis_id": "00-0041523",
+   "wx_now": {
+    "home": "DEN",
+    "away": "MIA",
+    "kick": "2026-12-06T21:05:00Z",
+    "total": 36.5,
+    "qual": false,
+    "outdoor": true,
+    "wind": 7,
+    "rain": 0,
+    "snow": true,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 8,
+   "seasons": [
+    2026
+   ],
+   "proj_week13": {
+    "rec_yds": 46.1,
+    "rec": 3.4
+   },
+   "n_bad": 1,
+   "n_rain": 0,
+   "n_wind15": 1,
+   "n_normal": 7,
+   "bad": {
+    "targets": 6.0,
+    "receiving_yards": 43.0
+   },
+   "normal": {
+    "targets": 6.86,
+    "receiving_yards": 57.57
+   },
+   "change_pct": {
+    "targets": -12.5,
+    "receiving_yards": -25.3
+   },
+   "bad_games": [
+    "2026 wk8 vs NE (wind15)"
+   ],
+   "note": "small sample",
+   "usage_last4": 8.8
+  },
+  {
+   "game": "MIA@DEN",
+   "team": "MIA",
+   "opp": "DEN",
+   "pos": "WR",
+   "name": "Chris Bell",
+   "gsis_id": "00-0041525",
+   "wx_now": {
+    "home": "DEN",
+    "away": "MIA",
+    "kick": "2026-12-06T21:05:00Z",
+    "total": 36.5,
+    "qual": false,
+    "outdoor": true,
+    "wind": 7,
+    "rain": 0,
+    "snow": true,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 10,
+   "seasons": [
+    2026
+   ],
+   "proj_week13": {
+    "rec_yds": 21.7,
+    "rec": 2.2
+   },
+   "n_bad": 1,
+   "n_rain": 0,
+   "n_wind15": 1,
+   "n_normal": 9,
+   "bad": {
+    "targets": 5.0,
+    "receiving_yards": 31.0
+   },
+   "normal": {
+    "targets": 3.22,
+    "receiving_yards": 16.56
+   },
+   "change_pct": {
+    "targets": 55.3,
+    "receiving_yards": 87.2
+   },
+   "bad_games": [
+    "2026 wk8 vs NE (wind15)"
+   ],
+   "note": "small sample",
+   "usage_last4": 3.8
+  },
+  {
+   "game": "MIA@DEN",
+   "team": "MIA",
+   "opp": "DEN",
+   "pos": "WR",
+   "name": "Kevin Coleman Jr.",
+   "gsis_id": "00-0041529",
+   "wx_now": {
+    "home": "DEN",
+    "away": "MIA",
+    "kick": "2026-12-06T21:05:00Z",
+    "total": 36.5,
+    "qual": false,
+    "outdoor": true,
+    "wind": 7,
+    "rain": 0,
+    "snow": true,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 10,
+   "seasons": [
+    2026
+   ],
+   "proj_week13": {
+    "rec_yds": 18.2,
+    "rec": 1.7
+   },
+   "n_bad": 1,
+   "n_rain": 0,
+   "n_wind15": 1,
+   "n_normal": 9,
+   "bad": {
+    "targets": 3.0,
+    "receiving_yards": 46.0
+   },
+   "normal": {
+    "targets": 3.22,
+    "receiving_yards": 4.67
+   },
+   "change_pct": {
+    "targets": -6.8,
+    "receiving_yards": null
+   },
+   "bad_games": [
+    "2026 wk8 vs NE (wind15)"
+   ],
+   "tiny_base": "some % changes blank: normal-game average too small to compare",
+   "note": "small sample",
+   "usage_last4": 2.8
+  },
+  {
+   "game": "MIA@DEN",
+   "team": "MIA",
+   "opp": "DEN",
+   "pos": "TE",
+   "name": "Greg Dulcich",
+   "gsis_id": "00-0037252",
+   "wx_now": {
+    "home": "DEN",
+    "away": "MIA",
+    "kick": "2026-12-06T21:05:00Z",
+    "total": 36.5,
+    "qual": false,
+    "outdoor": true,
+    "wind": 7,
+    "rain": 0,
+    "snow": true,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 35,
+   "seasons": [
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "proj_week13": {
+    "rec_yds": 25.1,
+    "rec": 3.1
+   },
+   "n_bad": 5,
+   "n_rain": 1,
+   "n_wind15": 4,
+   "n_normal": 21,
+   "bad": {
+    "targets": 4.2,
+    "receiving_yards": 21.6
+   },
+   "normal": {
+    "targets": 4.71,
+    "receiving_yards": 32.67
+   },
+   "change_pct": {
+    "targets": -10.8,
+    "receiving_yards": -33.9
+   },
+   "bad_games": [
+    "2022 wk7 vs NYJ (wind15)",
+    "2022 wk12 vs CAR (wind15)",
+    "2023 wk6 vs KC (wind15)",
+    "2024 wk4 vs NYJ (rain)",
+    "2026 wk8 vs NE (wind15)"
+   ],
+   "usage_last4": 5.2
+  },
+  {
+   "game": "MIA@DEN",
+   "team": "DEN",
+   "opp": "MIA",
+   "pos": "QB",
+   "name": "Bo Nix",
+   "gsis_id": "00-0039732",
+   "wx_now": {
+    "home": "DEN",
+    "away": "MIA",
+    "kick": "2026-12-06T21:05:00Z",
+    "total": 36.5,
+    "qual": false,
+    "outdoor": true,
+    "wind": 7,
+    "rain": 0,
+    "snow": true,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 46,
+   "seasons": [
+    2024,
+    2025,
+    2026
+   ],
+   "proj_week13": {
+    "pass_yds": 205.1,
+    "pass_tds": 1.5
+   },
+   "n_bad": 3,
+   "n_rain": 2,
+   "n_wind15": 1,
+   "n_normal": 25,
+   "bad": {
+    "passing_yards": 119.67,
+    "passing_tds": 1.33,
+    "cmp_pct": 55.1
+   },
+   "normal": {
+    "passing_yards": 214.52,
+    "passing_tds": 1.36,
+    "cmp_pct": 63.6
+   },
+   "change_pct": {
+    "passing_yards": -44.2,
+    "passing_tds": -2.2,
+    "cmp_pct": -13.4
+   },
+   "bad_games": [
+    "2024 wk4 vs NYJ (rain)",
+    "2024 wk15 vs IND (wind15)",
+    "2026 wk12 vs PIT (rain)"
+   ],
+   "cmp_pct_diff_pts": -8.5,
+   "note": "small sample",
+   "usage_last4": 36.0
+  },
+  {
+   "game": "MIA@DEN",
+   "team": "DEN",
+   "opp": "MIA",
+   "pos": "RB",
+   "name": "Jonah Coleman",
+   "gsis_id": "00-0041496",
+   "wx_now": {
+    "home": "DEN",
+    "away": "MIA",
+    "kick": "2026-12-06T21:05:00Z",
+    "total": 36.5,
+    "qual": false,
+    "outdoor": true,
+    "wind": 7,
+    "rain": 0,
+    "snow": true,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 7,
+   "seasons": [
+    2026
+   ],
+   "proj_week13": {
+    "rush_att": 20.4,
+    "rush_yds": 82.3,
+    "rec_yds": 22.1
+   },
+   "n_bad": 1,
+   "n_rain": 1,
+   "n_wind15": 0,
+   "n_normal": 6,
+   "bad": {
+    "carries": 15.0,
+    "rushing_yards": 26.0,
+    "receiving_yards": 46.0
+   },
+   "normal": {
+    "carries": 11.83,
+    "rushing_yards": 50.33,
+    "receiving_yards": 24.33
+   },
+   "change_pct": {
+    "carries": 26.8,
+    "rushing_yards": -48.3,
+    "receiving_yards": 89.1
+   },
+   "bad_games": [
+    "2026 wk12 vs PIT (rain)"
+   ],
+   "note": "small sample",
+   "usage_last4": 22.8
+  },
+  {
+   "game": "MIA@DEN",
+   "team": "DEN",
+   "opp": "MIA",
+   "pos": "RB",
+   "name": "Tyler Badie",
+   "gsis_id": "00-0037085",
+   "wx_now": {
+    "home": "DEN",
+    "away": "MIA",
+    "kick": "2026-12-06T21:05:00Z",
+    "total": 36.5,
+    "qual": false,
+    "outdoor": true,
+    "wind": 7,
+    "rain": 0,
+    "snow": true,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 29,
+   "seasons": [
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   "proj_week13": {},
+   "n_bad": 2,
+   "n_rain": 2,
+   "n_wind15": 0,
+   "n_normal": 8,
+   "bad": {
+    "carries": 1.0,
+    "rushing_yards": 5.5,
+    "receiving_yards": -2.0
+   },
+   "normal": {
+    "carries": 2.25,
+    "rushing_yards": 14.5,
+    "receiving_yards": 8.62
+   },
+   "change_pct": {
+    "carries": -55.6,
+    "rushing_yards": -62.1,
+    "receiving_yards": null
+   },
+   "bad_games": [
+    "2024 wk4 vs NYJ (rain)",
+    "2026 wk12 vs PIT (rain)"
+   ],
+   "tiny_base": "some % changes blank: normal-game average too small to compare",
+   "note": "small sample",
+   "usage_last4": 2.0
+  },
+  {
+   "game": "MIA@DEN",
+   "team": "DEN",
+   "opp": "MIA",
+   "pos": "WR",
+   "name": "Courtland Sutton",
+   "gsis_id": "00-0034348",
+   "wx_now": {
+    "home": "DEN",
+    "away": "MIA",
+    "kick": "2026-12-06T21:05:00Z",
+    "total": 36.5,
+    "qual": false,
+    "outdoor": true,
+    "wind": 7,
+    "rain": 0,
+    "snow": true,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 125,
+   "seasons": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "proj_week13": {
+    "rec_yds": 30.8,
+    "rec": 2.5
+   },
+   "n_bad": 16,
+   "n_rain": 5,
+   "n_wind15": 11,
+   "n_normal": 89,
+   "bad": {
+    "targets": 6.81,
+    "receiving_yards": 44.62
+   },
+   "normal": {
+    "targets": 6.47,
+    "receiving_yards": 52.8
+   },
+   "change_pct": {
+    "targets": 5.3,
+    "receiving_yards": -15.5
+   },
+   "bad_games": [
+    "2018 wk3 vs BAL (rain)",
+    "2018 wk16 vs LV (rain)",
+    "2019 wk1 vs LV (wind15)",
+    "2019 wk3 vs GB (rain)",
+    "2019 wk12 vs BUF (wind15)",
+    "2021 wk1 vs NYG (wind15)",
+    "2021 wk7 vs CLE (wind15)",
+    "2021 wk10 vs PHI (wind15)",
+    "2021 wk13 vs KC (wind15)",
+    "2021 wk15 vs CIN (wind15)",
+    "2022 wk7 vs NYJ (wind15)",
+    "2022 wk12 vs CAR (wind15)",
+    "2023 wk6 vs KC (wind15)",
+    "2024 wk4 vs NYJ (rain)",
+    "2024 wk15 vs IND (wind15)",
+    "2026 wk12 vs PIT (rain)"
+   ],
+   "usage_last4": 5.8
+  },
+  {
+   "game": "MIA@DEN",
+   "team": "DEN",
+   "opp": "MIA",
+   "pos": "WR",
+   "name": "Jaylen Waddle",
+   "gsis_id": "00-0036613",
+   "wx_now": {
+    "home": "DEN",
+    "away": "MIA",
+    "kick": "2026-12-06T21:05:00Z",
+    "total": 36.5,
+    "qual": false,
+    "outdoor": true,
+    "wind": 7,
+    "rain": 0,
+    "snow": true,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 91,
+   "seasons": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "proj_week13": {
+    "rec_yds": 47.7,
+    "rec": 3.5
+   },
+   "n_bad": 14,
+   "n_rain": 3,
+   "n_wind15": 11,
+   "n_normal": 77,
+   "bad": {
+    "targets": 6.36,
+    "receiving_yards": 61.71
+   },
+   "normal": {
+    "targets": 6.92,
+    "receiving_yards": 61.05
+   },
+   "change_pct": {
+    "targets": -8.1,
+    "receiving_yards": 1.1
+   },
+   "bad_games": [
+    "2021 wk1 vs NE (wind15)",
+    "2021 wk4 vs IND (wind15)",
+    "2021 wk9 vs HOU (wind15)",
+    "2022 wk9 vs CHI (wind15)",
+    "2023 wk7 vs PHI (wind15)",
+    "2023 wk8 vs NE (wind15)",
+    "2023 wk9 vs KC (rain)",
+    "2023 wk15 vs NYJ (wind15)",
+    "2023 wk16 vs DAL (wind15)",
+    "2023 wk19 vs KC (wind15)",
+    "2024 wk11 vs LV (wind15)",
+    "2025 wk4 vs NYJ (wind15)",
+    "2025 wk7 vs CLE (rain)",
+    "2026 wk12 vs PIT (rain)"
+   ],
+   "usage_last4": 5.2
+  },
+  {
+   "game": "MIA@DEN",
+   "team": "DEN",
+   "opp": "MIA",
+   "pos": "WR",
+   "name": "Pat Bryant",
+   "gsis_id": "00-0040134",
+   "wx_now": {
+    "home": "DEN",
+    "away": "MIA",
+    "kick": "2026-12-06T21:05:00Z",
+    "total": 36.5,
+    "qual": false,
+    "outdoor": true,
+    "wind": 7,
+    "rain": 0,
+    "snow": true,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 22,
+   "seasons": [
+    2025,
+    2026
+   ],
+   "proj_week13": {
+    "rec_yds": 34.6,
+    "rec": 2.8
+   },
+   "n_bad": 1,
+   "n_rain": 1,
+   "n_wind15": 0,
+   "n_normal": 6,
+   "bad": {
+    "targets": 7.0,
+    "receiving_yards": 42.0
+   },
+   "normal": {
+    "targets": 3.5,
+    "receiving_yards": 36.83
+   },
+   "change_pct": {
+    "targets": 100.0,
+    "receiving_yards": 14.0
+   },
+   "bad_games": [
+    "2026 wk12 vs PIT (rain)"
+   ],
+   "note": "small sample",
+   "usage_last4": 4.8
+  },
+  {
+   "game": "MIA@DEN",
+   "team": "DEN",
+   "opp": "MIA",
+   "pos": "TE",
+   "name": "Evan Engram",
+   "gsis_id": "00-0033881",
+   "wx_now": {
+    "home": "DEN",
+    "away": "MIA",
+    "kick": "2026-12-06T21:05:00Z",
+    "total": 36.5,
+    "qual": false,
+    "outdoor": true,
+    "wind": 7,
+    "rain": 0,
+    "snow": true,
+    "src": "open-meteo"
+   },
+   "career_games_2016plus": 138,
+   "seasons": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "proj_week13": {
+    "rec_yds": 22.0,
+    "rec": 2.3
+   },
+   "n_bad": 14,
+   "n_rain": 10,
+   "n_wind15": 4,
+   "n_normal": 97,
+   "bad": {
+    "targets": 5.57,
+    "receiving_yards": 33.5
+   },
+   "normal": {
+    "targets": 6.63,
+    "receiving_yards": 45.61
+   },
+   "change_pct": {
+    "targets": -16.0,
+    "receiving_yards": -26.6
+   },
+   "bad_games": [
+    "2017 wk11 vs KC (wind15)",
+    "2018 wk1 vs JAX (rain)",
+    "2018 wk15 vs TEN (rain)",
+    "2019 wk7 vs ARI (rain)",
+    "2020 wk10 vs PHI (wind15)",
+    "2020 wk14 vs ARI (wind15)",
+    "2021 wk18 vs WAS (rain)",
+    "2022 wk2 vs IND (rain)",
+    "2022 wk4 vs PHI (rain)",
+    "2022 wk12 vs BAL (wind15)",
+    "2022 wk16 vs NYJ (rain)",
+    "2023 wk2 vs KC (rain)",
+    "2023 wk8 vs PIT (rain)",
+    "2026 wk12 vs PIT (rain)"
+   ],
+   "usage_last4": 4.5
+  }
+ ],
+ "team_points": {
+  "CHI": {
+   "2016_2026": {
+    "n_bad": 18,
+    "pts_bad": 16.4,
+    "n_normal": 156,
+    "pts_normal": 21.1,
+    "change_pct": -22.1,
+    "small_sample": false
+   },
+   "2024_2026": {
+    "n_bad": 3,
+    "pts_bad": 17.0,
+    "n_normal": 42,
+    "pts_normal": 24.0,
+    "change_pct": -29.2,
+    "small_sample": true
+   }
+  },
+  "CIN": {
+   "2016_2026": {
+    "n_bad": 15,
+    "pts_bad": 20.6,
+    "n_normal": 164,
+    "pts_normal": 23.1,
+    "change_pct": -10.9,
+    "small_sample": false
+   },
+   "2024_2026": {
+    "n_bad": 2,
+    "pts_bad": 15.5,
+    "n_normal": 42,
+    "pts_normal": 27.1,
+    "change_pct": -42.8,
+    "small_sample": true
+   }
+  },
+  "CLE": {
+   "2016_2026": {
+    "n_bad": 41,
+    "pts_bad": 19.0,
+    "n_normal": 134,
+    "pts_normal": 20.0,
+    "change_pct": -5.3,
+    "small_sample": false
+   },
+   "2024_2026": {
+    "n_bad": 12,
+    "pts_bad": 14.8,
+    "n_normal": 32,
+    "pts_normal": 16.8,
+    "change_pct": -12.1,
+    "small_sample": false
+   }
+  },
+  "DEN": {
+   "2016_2026": {
+    "n_bad": 19,
+    "pts_bad": 13.9,
+    "n_normal": 156,
+    "pts_normal": 21.2,
+    "change_pct": -34.1,
+    "small_sample": false
+   },
+   "2024_2026": {
+    "n_bad": 3,
+    "pts_bad": 15.3,
+    "n_normal": 44,
+    "pts_normal": 23.4,
+    "change_pct": -34.5,
+    "small_sample": true
+   }
+  },
+  "HOU": {
+   "2016_2026": {
+    "n_bad": 10,
+    "pts_bad": 14.0,
+    "n_normal": 175,
+    "pts_normal": 22.1,
+    "change_pct": -36.7,
+    "small_sample": false
+   },
+   "2024_2026": {
+    "n_bad": 3,
+    "pts_bad": 24.0,
+    "n_normal": 45,
+    "pts_normal": 23.7,
+    "change_pct": 1.4,
+    "small_sample": true
+   }
+  },
+  "JAX": {
+   "2016_2026": {
+    "n_bad": 27,
+    "pts_bad": 21.1,
+    "n_normal": 154,
+    "pts_normal": 21.4,
+    "change_pct": -1.2,
+    "small_sample": false
+   },
+   "2024_2026": {
+    "n_bad": 9,
+    "pts_bad": 27.8,
+    "n_normal": 37,
+    "pts_normal": 24.1,
+    "change_pct": 15.2,
+    "small_sample": false
+   }
+  },
+  "MIA": {
+   "2016_2026": {
+    "n_bad": 33,
+    "pts_bad": 21.4,
+    "n_normal": 146,
+    "pts_normal": 21.3,
+    "change_pct": 0.5,
+    "small_sample": false
+   },
+   "2024_2026": {
+    "n_bad": 5,
+    "pts_bad": 21.2,
+    "n_normal": 40,
+    "pts_normal": 18.9,
+    "change_pct": 12.3,
+    "small_sample": false
+   }
+  },
+  "PIT": {
+   "2016_2026": {
+    "n_bad": 28,
+    "pts_bad": 20.6,
+    "n_normal": 153,
+    "pts_normal": 22.5,
+    "change_pct": -8.3,
+    "small_sample": false
+   },
+   "2024_2026": {
+    "n_bad": 6,
+    "pts_bad": 20.8,
+    "n_normal": 40,
+    "pts_normal": 22.4,
+    "change_pct": -6.8,
+    "small_sample": false
+   }
+  },
+  "TEN": {
+   "2016_2026": {
+    "n_bad": 12,
+    "pts_bad": 15.0,
+    "n_normal": 170,
+    "pts_normal": 21.7,
+    "change_pct": -31.0,
+    "small_sample": false
+   },
+   "2024_2026": {
+    "n_bad": 3,
+    "pts_bad": 11.0,
+    "n_normal": 42,
+    "pts_normal": 18.5,
+    "change_pct": -40.7,
+    "small_sample": true
+   }
+  },
+  "WAS": {
+   "2016_2026": {
+    "n_bad": 22,
+    "pts_bad": 20.2,
+    "n_normal": 158,
+    "pts_normal": 21.3,
+    "change_pct": -5.1,
+    "small_sample": false
+   },
+   "2024_2026": {
+    "n_bad": 3,
+    "pts_bad": 28.0,
+    "n_normal": 45,
+    "pts_normal": 24.3,
+    "change_pct": 15.3,
+    "small_sample": true
+   }
+  }
+ }
+}

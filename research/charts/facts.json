@@ -1,0 +1,126 @@
+{
+ "subtitle": "Backtested on real Kalshi prices (2025-26 seasons) \u00b7 forecast weather only, fee included",
+ "bars_cond": [
+  [
+   "Any rain in forecast",
+   27.2,
+   49
+  ],
+  [
+   "Wind 10+ only",
+   14.3,
+   79
+  ],
+  [
+   "Unders with NO weather",
+   -13.9,
+   null
+  ],
+  [
+   "Over after rain clears",
+   -16.5,
+   59
+  ]
+ ],
+ "note_cond": "Buy the NO on the over ~3 pts above the total, 2 days out. Bets with fewer than 30 games left off.",
+ "bars_lead": [
+  [
+   "1 day out",
+   16.6,
+   106
+  ],
+  [
+   "2 days out",
+   19.3,
+   128
+  ],
+  [
+   "3 days out",
+   15.0,
+   120
+  ],
+  [
+   "4 days out",
+   14.2,
+   90
+  ],
+  [
+   "5 days out",
+   9.8,
+   76
+  ],
+  [
+   "6 days out",
+   11.8,
+   43
+  ]
+ ],
+ "note_lead": "2 days out: won 74% of bets at an avg 62\u00a2 cost (break-even is 62%).",
+ "bars_pos": [
+  [
+   "QB pass yards",
+   -12.1,
+   155
+  ],
+  [
+   "QB pass TDs",
+   -20.1,
+   155
+  ],
+  [
+   "RB carries",
+   7,
+   154
+  ],
+  [
+   "D/ST points",
+   8.4,
+   195
+  ],
+  [
+   "Kicker points",
+   -6.5,
+   195
+  ],
+  [
+   "Kicker, rain AND wind",
+   -9.9,
+   80
+  ],
+  [
+   "Kicker in snow",
+   -15.8,
+   30
+  ]
+ ],
+ "note_pos": "Measured rain games 2009-2025 (kickers & D/ST 2012-26), vs each player's normal. n = games.",
+ "footer": "NFL games 2009-26 \u00b7 Kalshi 2025-26",
+ "roi": {
+  "rain_wind": 27.2,
+  "rain": 27.2,
+  "wind": 14.3
+ },
+ "roi_n": {
+  "rain_wind": 49,
+  "rain": 49,
+  "wind": 79
+ },
+ "cond_name": {
+  "rain_wind": "rain",
+  "rain": "rain",
+  "wind": "windy (10+ mph)"
+ },
+ "qb_yds": -12.1,
+ "qb_td": -20.1,
+ "under_pct": {
+  "rain": 61,
+  "rain_wind": 64,
+  "wind": 59
+ },
+ "under_pts": {
+  "rain": 3.0,
+  "rain_wind": 3.8,
+  "wind": 1.9
+ },
+ "since": 2009
+}
