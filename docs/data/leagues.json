@@ -5,16 +5,9 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 13,
-   "at": "2026-12-05T14:25:10Z",
+   "at": "2026-12-05T14:53:11Z",
    "champ_pct": 21.6,
    "todo": [
-    {
-     "urgent": false,
-     "icon": "\ud83d\udd12",
-     "title": "Set your lineup by Sun 10:00 AM PT",
-     "detail": "49ers D/ST, Cade Otton, D'Andre Swift, Jahmyr Gibbs, KC Concepcion, Rome Odunze play first. Players lock when their game starts.",
-     "tab": "home"
-    },
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
@@ -26,8 +19,8 @@
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
-     "title": "Toss-up at WR: KC Concepcion or Konata Mumpfield",
-     "detail": "KC Concepcion 8.9 vs Konata Mumpfield 8.8. KC Concepcion is safer (floor 7.8 vs 2.5).",
+     "title": "Toss-up at WR: Konata Mumpfield or KC Concepcion",
+     "detail": "Konata Mumpfield 8.8 vs KC Concepcion 8.7. Matchups: Konata Mumpfield vs #13, KC Concepcion vs #23 (32 = easiest).",
      "tab": "home"
     }
    ]
@@ -37,14 +30,14 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-05T14:25:28Z",
-   "champ_pct": 18.8,
+   "at": "2026-12-05T14:53:29Z",
+   "champ_pct": 18.9,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Caleb Douglas, drop DeMario Douglas",
-     "detail": "Breakout radar gives him 70% to become a weekly starter. Cheap lottery ticket for DeMario Douglas.",
+     "detail": "Breakout radar gives him 71% to become a weekly starter. Cheap lottery ticket for DeMario Douglas.",
      "tab": "waivers"
     },
     {
@@ -61,7 +54,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-05T14:25:37Z",
+   "at": "2026-12-05T14:53:38Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -75,7 +68,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at WR: Carnell Tate or Ladd McConkey",
-     "detail": "Carnell Tate 10.0 vs Ladd McConkey 10.2. Carnell Tate is 87% to play, so if he's ruled out, Ladd McConkey is your guy.",
+     "detail": "Carnell Tate 9.8 vs Ladd McConkey 10.2. Carnell Tate is 87% to play, so if he's ruled out, Ladd McConkey is your guy.",
      "tab": "home"
     }
    ]
@@ -85,7 +78,7 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-05T14:25:19Z",
+   "at": "2026-12-05T14:53:20Z",
    "champ_pct": 23.5,
    "todo": [
     {
@@ -106,7 +99,7 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Bills D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +1.7 pts a week in your lineup the rest of the way, title odds +2.5%.",
+     "detail": "Real upgrade: about +1.7 pts a week in your lineup the rest of the way, title odds +3.1%.",
      "tab": "waivers"
     },
     {
