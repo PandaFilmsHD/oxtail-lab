@@ -1,30 +1,40 @@
-"""Shareable dark-mode graphics for weather games and the weather edges.
-Writes PNGs to docs/cards/.  Run: python scripts/wx_cards.py
+"""Shareable dark-mode weather graphics (Instagram size, 1080 wide).
+Writes 4 PNGs to docs/cards/:
+  weather_games.png  - this week's weather-game under picks, one row per game
+  weather_edges.png  - why weather matters, 3 audited facts
+  qb_weather.png     - QBs in this week's rain games: pass yds/game normal vs bad weather
+  rb_weather.png     - main RBs in this week's rain games: carries/game normal vs bad weather
+Run: python scripts/wx_cards.py
 """
-import datetime as dt, json, math, pathlib, statistics
+import datetime as dt, json, pathlib
 from zoneinfo import ZoneInfo
 
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib import font_manager as fm
-from matplotlib.patches import FancyBboxPatch
+from matplotlib.patches import FancyBboxPatch, Rectangle
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 OUT = ROOT / "docs" / "cards"
 PT = ZoneInfo("America/Los_Angeles")
-for f in pathlib.Path("/usr/share/fonts/opentype/inter").glob("Inter*.otf"):
+for f in pathlib.Path("/usr/share/fonts/opentype/inter").glob("Inter-*.otf"):
     fm.fontManager.addfont(str(f))
 plt.rcParams["font.family"] = "Inter"
 
-BG, PANEL, LINE = "#0d1117", "#161b22", "#30363d"
-TXT, DIM = "#e6edf3", "#8b949e"
-GREEN, RED, BLUE, GOLD = "#3fb950", "#f85149", "#58a6ff", "#d29922"
-NAMES = {"CHI": "Soldier Field", "CLE": "Huntington Bank Field", "PIT": "Acrisure Stadium", "TEN": "Nissan Stadium",
-         "DEN": "Empower Field", "NYG": "MetLife Stadium", "TB": "Raymond James", "NE": "Gillette Stadium", "SEA": "Lumen Field",
-         "BUF": "Highmark Stadium", "GB": "Lambeau Field", "KC": "Arrowhead", "PHI": "Lincoln Financial", "BAL": "M&T Bank Stadium",
-         "WAS": "Northwest Stadium", "NYJ": "MetLife Stadium", "CIN": "Paycor Stadium", "JAX": "EverBank Stadium",
-         "CAR": "Bank of America Stadium", "MIA": "Hard Rock Stadium", "SF": "Levi's Stadium"}
+BG, PANEL, PANEL2, LINE = "#0d1117", "#161b22", "#1c232c", "#2d333b"
+TXT, DIM, FAINT = "#e6edf3", "#8b949e", "#5c6570"
+GREEN, RED, BLUE, PURPLE, BRAND = "#3fb950", "#f85149", "#58a6ff", "#bc8cff", "#f85149"
+RAIN_BAND, WIND_BAND = "#16304f", "#2e2150"
+W = 1080
+M = 60                      # outer margin
+MINUS = "−"
+
+OUTPUTS = ["weather_games.png", "weather_edges.png", "qb_weather.png", "rb_weather.png"]
+OLD = ["game_*.png", "qb_by_conditions.png", "rb_by_conditions.png", "rain_game_players.png"]
+
+# player cards are info only: no player bet is labeled a pick (owner's no-bet list includes Swift, Stroud,
+# Lawrence, Warren, Croskey-Merritt, Chase, Odunze, Hutchinson, Concepcion, Sampson)
 
 
 def load(p, d=None):
@@ -34,343 +44,406 @@ def load(p, d=None):
         return d
 
 
-def z_of(p):
-    """inverse normal cdf (Acklam-ish via bisection, plenty for a chart)"""
-    lo, hi = -6.0, 6.0
-    for _ in range(80):
-        m = (lo + hi) / 2
-        if 0.5 * (1 + math.erf(m / math.sqrt(2))) < p:
-            lo = m
+def sgn(v, d=0):
+    s = f"{abs(v):.{d}f}"
+    if float(s) == 0:
+        return s
+    return ("+" if v > 0 else MINUS if v < 0 else "") + s
+
+
+# ---------------- drawing helpers (pixel coords, y grows downward) ----------------
+class Card:
+    def __init__(self, h):
+        self.h = h
+        self.fig = plt.figure(figsize=(W / 100, h / 100), dpi=100, facecolor=BG)
+        self.ax = self.fig.add_axes([0, 0, 1, 1])
+        self.ax.set_axis_off()
+        self.ax.set_xlim(0, W)
+        self.ax.set_ylim(h, 0)
+
+    def t(self, x, y, s, size=16, color=TXT, weight="regular", ha="left", va="baseline", **k):
+        return self.ax.text(x, y, s, fontsize=size, color=color, weight=weight, ha=ha, va=va, **k)
+
+    def width(self, artist):
+        r = self.fig.canvas.get_renderer()
+        return artist.get_window_extent(renderer=r).width
+
+    def box(self, x, y, w, h, fc=PANEL, ec="none", r=18, lw=1.2):
+        self.ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle=f"round,pad=0,rounding_size={r}",
+                                         fc=fc, ec=ec, lw=lw))
+
+    def rect(self, x, y, w, h, fc):
+        self.ax.add_patch(Rectangle((x, y), w, h, fc=fc, ec="none"))
+
+    def line(self, x0, y0, x1, y1, color=LINE, lw=1.2):
+        self.ax.plot([x0, x1], [y0, y1], color=color, lw=lw, solid_capstyle="butt")
+
+    def brand(self):
+        self.t(W - M, 62, "OXTAIL LAB", 13, BRAND, "black", ha="right")
+
+    def footer(self, txt):
+        y = self.h - 46
+        self.line(M, y - 26, W - M, y - 26)
+        self.t(M, y, txt, 11.5, FAINT)
+
+    def save(self, name):
+        fn = OUT / name
+        self.fig.savefig(fn, facecolor=BG)
+        plt.close(self.fig)
+        return fn
+
+
+def header(c, kicker, l1, l2, sub, kcolor=BLUE):
+    c.brand()
+    c.t(M, 62, kicker, 14, kcolor, "bold")
+    c.t(M, 140, l1, 44, TXT, "black")
+    if l2:
+        c.t(M, 205, l2, 44, GREEN, "black")
+    y = 255 if l2 else 190
+    c.t(M, y, sub, 17, DIM)
+    return y
+
+
+# ---------------- 1. this week's weather games ----------------
+def games_card(P, WX, A):
+    buys = [b for b in (P.get("kalshi", {}).get("buys") or []) if b.get("angle")]
+    rows = []
+    for g in P.get("games", []):
+        if g.get("started"):
+            continue
+        picks = [b for b in buys if b.get("home") == g["home"] and b.get("away") == g["away"]]
+        if not picks:
+            continue
+        b = max(picks, key=lambda x: x.get("ev") or 0)
+        w = WX.get(f"{g['away']}@{g['home']}") or {}
+        gw = g.get("weather") or {}
+        rain = w.get("rain") if w.get("rain") is not None else gw.get("rain", 0)
+        wind = w.get("wind") if w.get("wind") is not None else gw.get("wind", 0)
+        kick = dt.datetime.fromisoformat(g["kick"].replace("Z", "+00:00")).astimezone(PT)
+        rows.append(dict(g=g, b=b, rain=rain or 0, wind=wind or 0, kick=kick,
+                         line=float(b["label"].rsplit(" ", 1)[1]), p=b["p"], cost=b["cost"]))
+    if not rows:
+        return None
+    rows.sort(key=lambda r: (r["kick"], -r["p"]))
+    n = len(rows)
+    rh, gap = 150, 14
+    top = 322
+    h = max(1350, top + n * (rh + gap) + 300)
+    c = Card(h)
+    days = sorted({r["kick"].strftime("%a %b %-d") for r in rows})
+    nword = {1: "One", 2: "Two", 3: "Three", 4: "Four", 5: "Five", 6: "Six"}.get(n, str(n))
+    allrain = all(r["rain"] >= 40 for r in rows)
+    kind = "rain" if allrain else "weather"
+    header(c, f"THIS WEEK'S WEATHER GAMES  ·  {' / '.join(days).upper()}",
+           f"{nword} {kind} game{'s' if n > 1 else ''}.", f"We like the under in {'all ' + str(n) if n > 1 else 'it'}.",
+           "Bad weather makes scoring harder, so fewer total points.")
+
+    # column labels
+    yl = top - 22
+    c.t(M + 28, yl, "GAME & FORECAST", 11.5, FAINT, "bold")
+    c.t(560, yl, "OUR PICK", 11.5, FAINT, "bold")
+    c.t(W - M - 28, yl, "OUR CHANCE vs KALSHI PRICE", 11.5, FAINT, "bold", ha="right")
+    for i, r in enumerate(rows):
+        y = top + i * (rh + gap)
+        g = r["g"]
+        c.box(M, y, W - 2 * M, rh, fc=PANEL)
+        c.rect(M, y + 22, 5, rh - 44, GREEN)
+        x = M + 28
+        c.t(x, y + 58, f"{g['away']} @ {g['home']}", 34, TXT, "black")
+        c.t(x, y + 90, f"{r['kick']:%a %-I:%M %p} PT", 14.5, DIM)
+        # weather chips
+        cx = x
+        for lab, on, col in [(f"RAIN {r['rain']:.0f}%", r["rain"] >= 40, BLUE),
+                             (f"WIND {r['wind']:.0f} MPH", r["wind"] >= 10, PURPLE)]:
+            if not on:
+                continue
+            wd = 22 + len(lab) * 11.2
+            c.box(cx, y + 104, wd, 32, fc=col + "26", ec=col, r=17, lw=1.2)
+            c.t(cx + wd / 2, y + 120, lab, 12.5, col, "bold", ha="center", va="center")
+            cx += wd + 10
+        # pick
+        c.t(560, y + 62, f"UNDER {r['line']:g}", 30, GREEN, "black")
+        c.t(560, y + 94, f"total points  ·  Vegas line {g['total']:g}", 13, DIM)
+        # chance vs price bar
+        bx0, bx1 = 560, W - M - 28
+        by = y + 114
+        bw = bx1 - bx0
+        c.box(bx0, by, bw, 14, fc=PANEL2, r=7)
+        c.box(bx0, by, bw * r["p"] / 100, 14, fc=GREEN, r=7)
+        px = bx0 + bw * r["cost"] / 100
+        c.line(px, by - 7, px, by + 21, TXT, 2.5)
+        c.t(bx1, y + 62, f"{r['p']:.0f}%", 30, TXT, "black", ha="right")
+        c.t(bx1, y + 94, f"vs {r['cost']:.0f}¢ price", 14, DIM, ha="right")
+
+    # how to read + how it works
+    y = top + n * (rh + gap) + 10
+    a = c.t(M, y + 10, "How to read it:", 14, TXT, "bold")
+    c.t(M + c.width(a) + 8, y + 10, f"a {rows[0]['cost']:.0f}¢ Kalshi share pays $1 if the under hits, so the market is saying "
+                         f"{rows[0]['cost']:.0f}%.", 14, DIM)
+    c.t(M, y + 36, "Green bar = our chance. White tick = the price. The bigger the gap, the better the bet.", 14, DIM)
+    y += 66
+    c.box(M, y, W - 2 * M, 150, fc=PANEL2)
+    c.t(M + 28, y + 42, "HOW WE PICK", 12, BLUE, "bold")
+    c.t(M + 28, y + 80, "We simulate every game 50,000 times using the Vegas line and the forecast.", 16, TXT)
+    lead = A.get("bars_lead") or []
+    best = max(lead, key=lambda r: r[1]) if lead else None
+    note = A.get("note_lead", "")
+    won = f", won {note.split('won ')[1].split('%')[0]}%" if "won " in note else ""
+    if best:
+        a = c.t(M + 28, y + 122, f"{sgn(best[1])}%", 26, GREEN, "black")
+        c.t(M + 28 + c.width(a) + 12, y + 120,
+            f"profit in our backtest: {best[2]} bets bought {best[0]}{won}.", 16, TXT)
+    c.footer("Kalshi 2025-26 backtest, fee included  ·  forecast as of "
+             f"{dt.datetime.now(PT):%b %-d}  ·  not financial advice")
+    return c.save("weather_games.png")
+
+
+# ---------------- 2. why weather matters ----------------
+def edges_card(A, AU):
+    cond = {r[0]: r for r in A.get("bars_cond", [])}
+    lead = A.get("bars_lead", [])
+    pos = {r[0]: r for r in A.get("bars_pos", [])}
+    ctrl_n = None
+    try:
+        ctrl = AU["chart_data"]["kalshi_under_roi_by_lead"]["control"]
+        ctrl_n = int(ctrl.split("n=")[1].split(")")[0])
+    except Exception:
+        for v in (AU or {}).get("chart_data", {}).values():
+            if isinstance(v, dict) and "control" in v:
+                try:
+                    ctrl_n = int(v["control"].split("n=")[1].split(")")[0])
+                except Exception:
+                    pass
+    c = Card(1350)
+    header(c, "WHY WEATHER MATTERS", "Rain games go under.", "Here's the proof.",
+           "Green = good for the under bettor.  Red = bad.")
+
+    # --- fact 1: profit by forecast
+    y = 310
+    c.box(M, y, W - 2 * M, 370, fc=PANEL)
+    c.t(M + 30, y + 52, "Profit per $100 bet on the under (Kalshi)", 21, TXT, "black")
+    c.t(M + 30, y + 82, "Real Kalshi prices, 2025-26, bought 2 days before kickoff, fee included", 13.5, DIM)
+    bars = [("Rain in the forecast", cond.get("Any rain in forecast")),
+            ("Wind 10+ mph, no rain", cond.get("Wind 10+ only")),
+            ("No bad weather", cond.get("Unders with NO weather"))]
+    zero = 560
+    scale = 300 / 30
+    for i, (lab, r) in enumerate(bars):
+        if not r:
+            continue
+        v, nb = r[1], r[2] if r[2] is not None else ctrl_n
+        yy = y + 140 + i * 74
+        c.t(M + 30, yy + 8, lab, 18, TXT, "bold", va="center")
+        c.t(M + 30, yy + 34, f"{nb} bets" if nb else "", 12, FAINT, va="center")
+        col = GREEN if v > 0 else RED
+        bw = abs(v) * scale
+        c.box(zero if v > 0 else zero - bw, yy - 10, bw, 34, fc=col, r=6)
+        txt = f"{'+' if v > 0 else MINUS}${abs(v):.0f}"
+        if v > 0:
+            c.t(zero + bw + 14, yy + 8, txt, 22, col, "black", va="center")
         else:
-            hi = m
-    return (lo + hi) / 2
+            c.t(zero - bw - 14, yy + 8, txt, 22, col, "black", va="center", ha="right")
+    c.line(zero, y + 112, zero, y + 340, DIM, 1.2)
+
+    # --- fact 2: QB tiles
+    y = 710
+    tw = (W - 2 * M - 24) / 2
+    qy, qt = pos.get("QB pass yards"), pos.get("QB pass TDs")
+    for i, (r, big_lab) in enumerate([(qy, "QB passing yards"), (qt, "QB passing TDs")]):
+        if not r:
+            continue
+        x = M + i * (tw + 24)
+        c.box(x, y, tw, 230, fc=PANEL)
+        c.t(x + 30, y + 52, "IN RAIN", 12, BLUE, "bold")
+        c.t(x + 30, y + 138, f"{sgn(r[1])}%", 64, GREEN, "black")
+        c.t(x + 30, y + 180, big_lab, 19, TXT, "bold")
+        c.t(x + 30, y + 206, f"vs dry games  ·  {r[2]} rain games, 2009-25", 12.5, DIM)
+
+    # --- fact 3: timing
+    y = 970
+    c.box(M, y, W - 2 * M, 240, fc=PANEL)
+    best = max(lead, key=lambda r: r[1]) if lead else None
+    if best:
+        c.t(M + 30, y + 52, "TIMING", 12, BLUE, "bold")
+        c.t(M + 30, y + 104, f"Buy {best[0].replace(' out', '')} early", 30, TXT, "black")
+        hit = None
+        try:
+            hit = next(r["hit"] for r in AU["chart_data"]["kalshi_under_roi_by_lead"]["rows"]
+                       if f"{r['days']} day" in best[0])
+        except Exception:
+            note = A.get("note_lead", "")
+            if "won " in note:
+                hit = float(note.split("won ")[1].split("%")[0])
+        c.t(M + 30, y + 146, f"{sgn(best[1])}% profit on {best[2]} bets", 17, GREEN, "bold")
+        if hit:
+            c.t(M + 30, y + 174, f"won {hit:.0f}% of them", 17, TXT)
+        c.t(M + 30, y + 210, "Prices catch up to the forecast by game day.", 13.5, DIM)
+        # mini bars
+        x0, bwid, bgap, base = 590, 52, 16, y + 170
+        mx = max(r[1] for r in lead)
+        for i, r in enumerate(lead):
+            hh = 110 * r[1] / mx
+            xx = x0 + i * (bwid + bgap)
+            on = r is best
+            c.box(xx, base - hh, bwid, hh, fc=GREEN if on else "#2f5f3a", r=5)
+            c.t(xx + bwid / 2, base - hh - 10, f"+{r[1]:.0f}", 12.5, TXT if on else DIM, "bold", ha="center")
+            c.t(xx + bwid / 2, base + 24, r[0].split()[0], 13, TXT if on else DIM, "bold", ha="center")
+        c.t(x0 + (len(lead) * (bwid + bgap) - bgap) / 2, base + 44, "days before kickoff", 11.5, FAINT, ha="center")
+    c.footer("Kalshi 2025-26, fee included, forecast weather only  ·  QB stats 2009-25  ·  not financial advice")
+    return c.save("weather_edges.png")
 
 
-def box(ax, x, y, w, h, fc=PANEL, ec=LINE, r=0.012):
-    ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle=f"round,pad=0,rounding_size={r}", fc=fc, ec=ec, lw=1.2,
-                                transform=ax.transAxes))
+# ---------------- 3/4. QBs / RBs in this week's weather games ----------------
+POS = {
+    "QB": dict(stat="passing_yards", sub="passing_tds", unit="yds", sub_unit="TD", file="qb_weather.png",
+               kicker="THIS WEEK'S RAIN GAMES  \u00b7  QUARTERBACKS", col="PASS YARDS PER GAME", fmt="{:.0f}", sub_fmt="{:.1f}"),
+    "RB": dict(stat="carries", sub="rushing_yards", unit="car", sub_unit="rush yds", file="rb_weather.png",
+               kicker="THIS WEEK'S RAIN GAMES  \u00b7  RUNNING BACKS", col="CARRIES PER GAME", fmt="{:.1f}", sub_fmt="{:.0f}"),
+}
+MIN_BAD = 4
 
 
-def canvas(h=13.5):
-    fig = plt.figure(figsize=(10.8, h), dpi=100, facecolor=BG)
-    ax = fig.add_axes([0, 0, 1, 1]); ax.set_axis_off(); ax.set_xlim(0, 1); ax.set_ylim(0, 1)
-    return fig, ax
-
-
-def footer(ax, txt):
-    ax.plot([0.05, 0.95], [0.045, 0.045], color=LINE, lw=1, transform=ax.transAxes)
-    ax.text(0.05, 0.022, "OXTAIL LAB", color=RED, fontsize=13, weight="black", transform=ax.transAxes, va="center")
-    ax.text(0.95, 0.022, txt, color=DIM, fontsize=11, ha="right", transform=ax.transAxes, va="center")
-
-
-# ---------------- game card ----------------
-def game_card(g, pick, wx, fx):
-    fig, ax = canvas()
-    home, away = g["home"], g["away"]
-    kick = dt.datetime.fromisoformat(g["kick"].replace("Z", "+00:00")).astimezone(PT)
-    line = float(pick["label"].rsplit(" ", 1)[1])
-    p = pick["p"] / 100
-    price = pick["cost"]
-    fee = pick.get("fee", 0)
-    sim = g["sim"]
-
-    ax.text(0.05, 0.95, f"{away} @ {home}", color=TXT, fontsize=50, weight="black", va="top")
-    ax.text(0.05, 0.885, f"{kick:%a %b %-d} · {kick:%-I:%M %p} PT · {NAMES.get(home, home)}", color=DIM, fontsize=16, va="top")
-    ax.text(0.95, 0.95, "WEATHER\nGAME", color=BLUE, fontsize=15, weight="black", va="top", ha="right", linespacing=1.1)
-
-    # the play
-    box(ax, 0.05, 0.735, 0.90, 0.115, fc="#1f1416", ec=RED)
-    ax.text(0.08, 0.818, "THE PLAY", color=RED, fontsize=14, weight="bold", va="center")
-    ax.text(0.08, 0.770, f"UNDER {line:g}", color=TXT, fontsize=38, weight="black", va="center")
-    ax.text(0.92, 0.805, f"Kalshi NO  {price}¢", color=TXT, fontsize=19, weight="bold", ha="right", va="center")
-    ax.text(0.92, 0.765, f"Our sims: {p:.0%}  ·  edge +{100 * p - price - fee:.0f} pts", color=GREEN, fontsize=16,
-            weight="bold", ha="right", va="center")
-
-    # weather tiles
-    tiles = [("RAIN", f"{wx['rain']:.0f}%", wx["rain"] >= 40),
-             ("WIND", f"{wx['wind']:.0f} mph", wx["wind"] >= 10),
-             ("TEMP", f"{wx['temp']:.0f}°" if wx.get("temp") is not None else "—", False),
-             ("VEGAS TOTAL", f"{g['total']:g}", False)]
-    for i, (k, v, hot) in enumerate(tiles):
-        x = 0.05 + i * 0.2275
-        box(ax, x, 0.615, 0.2125, 0.095)
-        ax.text(x + 0.02, 0.69, k, color=DIM, fontsize=12, weight="bold", va="center")
-        ax.text(x + 0.02, 0.645, v, color=BLUE if hot else TXT, fontsize=27, weight="black", va="center")
-
-    # distribution of total points (smooth fit through the sims' mean and their under % at the pick line)
-    mu = sim["fair_total"]
-    sd = max(9.0, (line - mu) / z_of(p)) if p > 0.5 else 13.0
-    a2 = fig.add_axes([0.08, 0.335, 0.84, 0.225], facecolor=BG)
-    xs = [mu - 3.2 * sd + i * (6.4 * sd / 400) for i in range(401)]
-    ys = [math.exp(-0.5 * ((x - mu) / sd) ** 2) for x in xs]
-    a2.fill_between([x for x in xs if x <= line], [y for x, y in zip(xs, ys) if x <= line], color=GREEN, alpha=0.35, lw=0)
-    a2.fill_between([x for x in xs if x >= line], [y for x, y in zip(xs, ys) if x >= line], color=RED, alpha=0.18, lw=0)
-    a2.plot(xs, ys, color=TXT, lw=2)
-    for v, c, ls in [(g["total"], GOLD, "--"), (line, GREEN, "-"), (mu, BLUE, ":")]:
-        a2.axvline(v, color=c, lw=2.4, ls=ls)
-    a2.set_xlim(max(0, mu - 3 * sd), mu + 3 * sd)
-    for i, (c, lab) in enumerate([(BLUE, f"Model avg {mu:.1f}"), (GOLD, f"Vegas {g['total']:g}"), (GREEN, f"Our line {line:g}")]):
-        x = 0.08 + i * 0.29
-        ax.plot([x, x + 0.03], [0.585, 0.585], color=c, lw=4, transform=ax.transAxes)
-        ax.text(x + 0.04, 0.585, lab, color=c, fontsize=14, weight="bold", va="center", transform=ax.transAxes)
-    a2.set_yticks([]); a2.set_ylim(0, 1.05)
-    a2.tick_params(colors=DIM, labelsize=12)
-    for s in ("top", "right", "left"):
-        a2.spines[s].set_visible(False)
-    a2.spines["bottom"].set_color(LINE)
-    a2.set_xlabel("Total points scored", color=DIM, fontsize=12)
-    ax.text(0.05, 0.61 - 0.012, "", fontsize=1)
-    ax.text(0.08, 0.268, f"Under {line:g} in {p:.0%} of 50,000 simulations  ·  "
-            f"avg score {away} {sim['away_pts']:.1f}, {home} {sim['home_pts']:.1f}", color=TXT, fontsize=14, weight="bold")
-
-    # why
-    ax.text(0.05, 0.228, "WHY", color=RED, fontsize=14, weight="bold")
-    why = [b for b in fx["why_lines"](wx, g)]
-    for i, (big, small) in enumerate(why[:3]):
-        y = 0.188 - i * 0.047
-        ax.text(0.05, y, big, color=GREEN, fontsize=19, weight="black", va="center")
-        ax.text(0.20, y, small, color=TXT, fontsize=14, va="center")
-    footer(ax, "50,000 sims · Kalshi backtest 2025-26 · history 2009-25 · not financial advice")
-    return fig
-
-
-def why_lines(fx):
-    def f(wx, g):
+def wx_players(PW, WX, pos):
+    """players in this week's rain/wind games (no snow games). QBs: all. RBs: top 1-2 per team."""
+    def live(game):
+        w = WX.get(game) or (PW.get("players") and next((x["wx_now"] for x in PW["players"] if x["game"] == game), {}))
+        return w and w.get("qual") and not w.get("snow") and ((w.get("rain") or 0) >= 40 or (w.get("wind") or 0) >= 15)
+    ps = [x for x in PW.get("players", []) if x["pos"] == pos and live(x["game"])]
+    if pos == "RB":
         out = []
-        rain, wind = wx["rain"] >= 40, wx["wind"] >= 10
-        cond = "rain_wind" if rain and wind else "rain" if rain else "wind"
-        r = fx["roi"].get(cond)
-        if r is not None:
-            out.append((f"+{r:.0f}%", f"Kalshi ROI on this bet in {fx['cond_name'][cond]} games ({fx['roi_n'].get(cond, '?')} bets, 2025-26)"))
-        if rain and fx.get("qb_yds") is not None:
-            out.append((f"{fx['qb_yds']:+.0f}%", f"QB passing yards in rain vs normal  ·  pass TDs {fx['qb_td']:+.0f}%"))
-        if fx.get("under_pct"):
-            k = cond if cond in fx["under_pct"] else ("rain" if rain else "wind")
-            nm = {"rain_wind": "rain + wind", "rain": "rain", "wind": "10-14 mph wind"}[k]
-            out.append((f"{fx['under_pct'][k]:.0f}%", f"of {nm} games went under the closing total since {fx['since']} "
-                                                       f"(avg {fx['under_pts'].get(k, 0):.1f} pts under)"))
-        return out
-    return f
+        for team in dict.fromkeys(x["team"] for x in ps):
+            tm = [x for x in ps if x["team"] == team and x.get("normal")]
+            tm.sort(key=lambda x: (-((x.get("proj_week13") or {}).get("rush_att") or 0), -(x.get("usage_last4") or 0)))
+            out += tm[:1] + [x for x in tm[1:2] if ((x.get("proj_week13") or {}).get("rush_att") or 0) >= 8]
+        ps = out
+    order = {g: i for i, g in enumerate(sorted({x["game"] for x in ps},
+                                               key=lambda g: ((WX.get(g) or {}).get("kick", ""), g)))}
+    ps.sort(key=lambda x: (order[x["game"]], x["team"] != x["game"].split("@")[0]))
+    return ps
 
 
-def hbar(fig, rect, rows, title, fmt="{:+.0f}%", note=None, xmax=None):
-    a = fig.add_axes(rect, facecolor=BG)
-    labs = [r[0] for r in rows][::-1]; vals = [r[1] for r in rows][::-1]; ns = [r[2] if len(r) > 2 else None for r in rows][::-1]
-    cols = [GREEN if v > 0 else RED for v in vals]
-    a.barh(range(len(vals)), vals, color=cols, height=0.62)
-    m = xmax or max(abs(v) for v in vals) * 1.35
-    a.set_xlim(min(0, min(vals) - m * 0.45), max(0, max(vals)) + m * 0.35)
-    for i, (v, n) in enumerate(zip(vals, ns)):
-        t = fmt.format(v) + (f"   n={n}" if n else "")
-        a.text(v + (m * 0.02 if v >= 0 else -m * 0.02), i, t, color=TXT, fontsize=14, weight="bold", va="center",
-               ha="left" if v >= 0 else "right")
-    a.set_yticks(range(len(labs))); a.set_yticklabels(labs, color=TXT, fontsize=14)
-    a.set_xticks([]); a.axvline(0, color=LINE, lw=1.2)
-    for sp in a.spines.values():
-        sp.set_visible(False)
-    a.tick_params(length=0)
-    fig.text(0.05, rect[1] + rect[3] + 0.018, title, color=TXT, fontsize=18, weight="black")
-    if note:
-        fig.text(0.05, rect[1] - 0.022, note, color=DIM, fontsize=12, va="top")
-    return a
+def pos_card(PW, WX, A, pos):
+    cfg = POS[pos]
+    ps = wx_players(PW, WX, pos)
+    if not ps:
+        return None
+    lgb = (PW.get("league_pos_change_pct") or {}).get(pos, {})
+    fp = {r[0]: r for r in A.get("bars_pos", [])}
+    rh = 84 if len(ps) <= 9 else 62
+    body_h = len(ps) * rh
+    h = max(1350, 438 + body_h + 175)
+    c = Card(h)
+    if pos == "QB":
+        yd, td = fp.get("QB pass yards"), fp.get("QB pass TDs")
+        l1, l2 = f"Rain cuts QB passing yards", f"{abs(yd[1]):.0f}% and TDs {abs(td[1]):.0f}%."
+        sub = f"That's why we lean unders on QBs in the rain. ({yd[2]} rain games since 2009)"
+    else:
+        rc = fp.get("RB carries")
+        l1, l2 = "Bell-cow backs get", f"{abs(rc[1]):.0f}% more carries in rain."
+        sub = f"Teams run more when it's wet. ({rc[2]} rain games since 2009)"
+    header(c, cfg["kicker"], l1, l2, sub)
 
+    # legend
+    ly = 312
+    if pos == "QB":
+        items = [("fewer yards (good for unders)", GREEN), ("more yards", RED)]
+    else:
+        items = [("more carries (runs the clock)", GREEN), ("fewer carries", RED)]
+    items.append((f"under {MIN_BAD} bad-weather games, league avg shown", FAINT))
+    lx = M
+    for txt, col in items:
+        c.box(lx, ly - 8, 16, 16, fc=col, r=4)
+        a = c.t(lx + 24, ly, txt, 12.5, DIM, va="center")
+        lx += 24 + c.width(a) + 26
 
-def edges_card(A):
-    fig, ax = canvas(16)
-    ax.text(0.05, 0.965, "WEATHER", color=TXT, fontsize=46, weight="black", va="top")
-    ax.text(0.40, 0.965, "EDGES", color=RED, fontsize=46, weight="black", va="top")
-    ax.text(0.05, 0.917, A.get("subtitle", "Backtested on real Kalshi prices · forecasts only (no hindsight weather)"),
-            color=DIM, fontsize=14, va="top")
-    ax.plot([0.05, 0.95], [0.895, 0.895], color=RED, lw=2)
-    hbar(fig, [0.30, 0.68, 0.62, 0.17], A["bars_cond"], "Game total UNDERS on Kalshi · ROI by weather",
-         note=A.get("note_cond"))
-    hbar(fig, [0.30, 0.43, 0.62, 0.17], A["bars_lead"], "When you buy matters · ROI by days before kickoff",
-         note=A.get("note_lead"))
-    hbar(fig, [0.30, 0.13, 0.62, 0.22], A["bars_pos"], "What rain does to players · vs their normal", note=A.get("note_pos"))
-    footer(ax, A.get("footer", "Oxtail Lab · Kalshi 2025-26 · NFL games since 2016"))
-    return fig
+    # columns
+    xN, xB0, xB1, xC = 560, 640, 830, W - M - 24
+    xB = (xB0 + xB1) / 2
+    yh = 360
+    c.t(M, yh + 50, "PLAYER", 12, FAINT, "bold")
+    c.t(xN, yh + 28, "NORMAL", 17, TXT, "black", ha="center")
+    c.t(xN, yh + 50, "dry, calm or indoor", 11, DIM, ha="center")
+    c.box(xB0, yh, xB1 - xB0, 66, fc=RAIN_BAND, r=12)
+    c.t(xB, yh + 28, "BAD WEATHER", 17, BLUE, "black", ha="center")
+    c.t(xB, yh + 50, "rain or 15+ mph wind", 11, DIM, ha="center")
+    c.t(xC, yh + 28, "CHANGE", 17, TXT, "black", ha="right")
+    c.t(xC, yh + 50, cfg["col"].lower(), 11, DIM, ha="right")
+    body_top = yh + 78
+    c.box(xB0, body_top, xB1 - xB0, body_h + 8, fc=RAIN_BAND + "55", r=12)
+
+    st, sb = cfg["stat"], cfg["sub"]
+    prev = None
+    for i, x in enumerate(ps):
+        y = body_top + 4 + i * rh + rh / 2
+        if prev and x["game"] != prev:
+            c.line(M, y - rh / 2, W - M, y - rh / 2, LINE)
+        prev = x["game"]
+        small = (x.get("n_bad") or 0) < MIN_BAD
+        nc = DIM if small else TXT
+        w = (WX.get(x["game"]) or x.get("wx_now") or {})
+        tag = f"RAIN {w.get('rain', 0):.0f}%" if (w.get("rain") or 0) >= 40 else f"WIND {w.get('wind', 0):.0f}"
+        c.t(M, y - 8, x["name"], 19 if rh > 70 else 18, nc, "bold", va="center")
+        c.t(M, y + 16, f"{x['team']} vs {x['opp']}  ·  {tag}  ·  {x.get('n_bad', 0)} bad-weather games",
+            11.5, DIM if not small else FAINT, va="center")
+        nv, bv = (x.get("normal") or {}).get(st), (x.get("bad") or {}).get(st)
+        ns, bs = (x.get("normal") or {}).get(sb), (x.get("bad") or {}).get(sb)
+        if nv is not None:
+            c.t(xN, y - 6, cfg["fmt"].format(nv), 22, nc, "bold", ha="center", va="center")
+            if ns is not None:
+                c.t(xN, y + 18, f"{cfg['sub_fmt'].format(ns)} {cfg['sub_unit']}", 11.5, DIM, ha="center", va="center")
+        if small:
+            c.t(xB, y - 6, "few games", 15, FAINT, "bold", ha="center", va="center")
+            c.t(xB, y + 18, f"only {x.get('n_bad', 0)}", 11.5, FAINT, ha="center", va="center")
+            lv = lgb.get(st)
+            c.t(xC, y - 6, f"{sgn(lv)}%" if lv is not None else "", 22, FAINT, "black", ha="right", va="center")
+            c.t(xC, y + 18, "league avg", 11.5, FAINT, ha="right", va="center")
+            continue
+        if bv is not None:
+            c.t(xB, y - 6, cfg["fmt"].format(bv), 22, TXT, "black", ha="center", va="center")
+            if bs is not None:
+                c.t(xB, y + 18, f"{cfg['sub_fmt'].format(bs)} {cfg['sub_unit']}", 11.5, DIM, ha="center", va="center")
+        ch = (x.get("change_pct") or {}).get(st)
+        if ch is not None:
+            good = ch <= -5 if pos == "QB" else ch >= 5
+            bad = ch >= 5 if pos == "QB" else ch <= -5
+            col = GREEN if good else RED if bad else TXT
+            c.t(xC, y - 6, f"{sgn(ch)}%", 24, col, "black", ha="right", va="center")
+        cs = (x.get("change_pct") or {}).get(sb)
+        if cs is not None:
+            c.t(xC, y + 18, f"{cfg['sub_unit'] + 's' if pos == 'QB' else cfg['sub_unit']} {sgn(cs)}%", 11.5, DIM,
+                ha="right", va="center")
+
+    y = body_top + body_h + 50
+    if pos == "QB":
+        lt = (f"League in bad weather (rain or 15+ wind, 2016-26): pass yds {sgn(lgb.get('passing_yards', 0), 1)}%, "
+              f"pass TDs {sgn(lgb.get('passing_tds', 0), 1)}%, {lgb.get('n_player_games', '?')} QB games.")
+    else:
+        lt = (f"League in bad weather (rain or 15+ wind, 2016-26): carries {sgn(lgb.get('carries', 0), 1)}%, "
+              f"rush yds {sgn(lgb.get('rushing_yards', 0), 1)}%, {lgb.get('n_player_games', '?')} RB games.")
+    c.t(M, y, lt, 12.5, DIM)
+    c.t(M, y + 26, "Career games since 2016. Raw averages, not adjusted for opponent or role. Info only, not bet picks.",
+        12.5, DIM)
+    c.footer("nflverse 2016-26 (thru wk 12)  ·  headline: rain games 2009-25  ·  not financial advice")
+    return c.save(cfg["file"])
 
 
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
+    for pat in OLD:
+        for f in OUT.glob(pat):
+            f.unlink()
     P = load(ROOT / "docs" / "data" / "props_lab.json", {})
-    W = (load(ROOT / "data" / "wx_now.json", {}) or {}).get("games", {})
+    WX = (load(ROOT / "data" / "wx_now.json", {}) or {}).get("games", {})
     A = load(ROOT / "research" / "charts" / "facts.json", {})
-    fx = {"roi": A.get("roi", {}),
-          "roi_n": A.get("roi_n", {}),
-          "cond_name": A.get("cond_name", {"rain_wind": "rain", "rain": "rain", "wind": "windy (10+ mph)"}),
-          "under_pts": A.get("under_pts", {}),
-          "qb_yds": A.get("qb_yds"), "qb_td": A.get("qb_td"),
-          "under_pct": A.get("under_pct"), "since": A.get("since", 2009)}
-    fx["why_lines"] = why_lines(fx)
-    buys = [b for b in (P.get("kalshi", {}).get("buys") or []) if b.get("angle")]
-    made = []
-    for g in P.get("games", []):
-        key = f"{g['away']}@{g['home']}"
-        picks = [b for b in buys if b.get("home") == g["home"] and b.get("away") == g["away"]]
-        if not picks or g.get("started"):
-            continue
-        pick = max(picks, key=lambda b: b.get("ev") or 0)
-        w = W.get(key) or {}
-        wx = {"rain": w.get("rain") if w.get("rain") is not None else (g.get("weather") or {}).get("rain", 0),
-              "wind": w.get("wind") if w.get("wind") is not None else (g.get("weather") or {}).get("wind", 0),
-              "temp": (g.get("weather") or {}).get("temp")}
-        fig = game_card(g, pick, wx, fx)
-        fn = OUT / f"game_{g['away']}_{g['home']}.png"
-        fig.savefig(fn, facecolor=BG); plt.close(fig); made.append(fn)
+    AU = load(ROOT / "research" / "charts" / "audit.json", {})
+    made = [games_card(P, WX, A)]
     if A.get("bars_cond"):
-        fig = edges_card(A); fn = OUT / "weather_edges.png"; fig.savefig(fn, facecolor=BG); plt.close(fig); made.append(fn)
-    print("\n".join(str(m) for m in made))
-
-
-
-
-# ---------------- by-conditions heatmaps ----------------
-GROUPS = [("indoor", "INDOOR"), ("outdoor_normal", "OUTDOOR NORMAL"), ("rain", "RAIN"), ("wind15", "WIND 15+ MPH")]
-
-
-def heat(pct, small):
-    """cell color from % vs own mark"""
-    if pct is None:
-        return PANEL
-    t = max(-1.0, min(1.0, pct / 30.0))
-    base = (0x16, 0x1b, 0x22)
-    tgt = (0x23, 0x86, 0x36) if t > 0 else (0xb6, 0x2a, 0x2a)
-    k = abs(t) * (0.45 if small else 1.0)
-    c = tuple(int(b + (g - b) * k) for b, g in zip(base, tgt))
-    return "#%02x%02x%02x" % c
-
-
-def cond_table(D, kind, top=24):
-    qb = kind == "qb"
-    rows = D["rows"][:top]
-    mets = [("fp_db", "FP/DB", "{:.2f}"), ("ypa", "YPA", "{:.1f}")] if qb else \
-           [("car_pg", "CAR/G", "{:.1f}"), ("ypc", "YPC", "{:.1f}"), ("ppr_per_touch", "PTS/TCH", "{:.2f}")]
-    n_key = "n_db" if qb else "n_touches"
-    H = 3.9 + 0.43 * (len(rows) + 1)
-    fig, ax = canvas(H)
-    ax.set_ylim(0, H); ax.set_xlim(0, 10.8)
-    T = lambda x, y, s, **k: ax.text(x, y, s, transform=ax.transData, **k)
-    T(0.5, H - 0.45, "QB PLAY BY" if qb else "RB PLAY BY", color=TXT, fontsize=40, weight="black", va="top")
-    T(4.55 if qb else 4.5, H - 0.45, "CONDITIONS", color=RED, fontsize=40, weight="black", va="top")
-    sub = ("Fantasy pts per dropback & yards per attempt" if qb else "Carries per game, yards per carry & PPR pts per touch") + \
-          f"  ·  color = vs his own mark  ·  2024-26 seasons"
-    T(0.5, H - 1.25, sub, color=DIM, fontsize=12, va="top")
-    ax.plot([0.5, 10.3], [H - 1.6, H - 1.6], color=RED, lw=2)
-    x0, gw = 3.3, 1.75
-    cw = gw / len(mets)
-    yh = H - 2.05
-    for gi, (g, lab) in enumerate(GROUPS):
-        gx = x0 + gi * gw
-        T(gx + gw / 2, yh, lab, color=BLUE if g in ("rain", "wind15") else TXT, fontsize=11.5, weight="black", ha="center")
-        for mi, (_, ml, _) in enumerate(mets):
-            T(gx + (mi + 0.5) * cw, yh - 0.32, ml, color=DIM, fontsize=9.5, weight="bold", ha="center")
-    T(0.5, yh - 0.32, "PLAYER", color=DIM, fontsize=9.5, weight="bold")
-    allrows = [dict(D["league_avg"], **{"_name": "LEAGUE AVERAGE", "_lg": True})] + rows
-    for ri, r in enumerate(allrows):
-        y = yh - 0.75 - ri * 0.43
-        lg = r.get("_lg")
-        name = r.get("_name") or f"{r.get('qb') or r.get('rb')}"
-        T(0.5, y, ("" if lg else f"{ri:>2}  ") + name, color=RED if lg else TXT, fontsize=12, weight="black" if lg else "bold", va="center")
-        if not lg:
-            T(3.15, y, r.get("team", ""), color=DIM, fontsize=10, ha="right", va="center")
-        for gi, (g, _) in enumerate(GROUPS):
-            c = r.get(g) or {}
-            small = c.get("small_sample", False) or not c
-            for mi, (mk, _, f) in enumerate(mets):
-                x = x0 + gi * gw + mi * cw
-                v = c.get(mk)
-                pct = (c.get("vs_own_pct") or {}).get(mk)
-                ax.add_patch(FancyBboxPatch((x + 0.03, y - 0.18), cw - 0.06, 0.36, boxstyle="round,pad=0,rounding_size=0.04",
-                                            fc=heat(pct, small), ec=LINE if small else "none", lw=0.8, ls="--" if small else "-"))
-                if v is None or not c.get(n_key):
-                    T(x + cw / 2, y, "—", color=DIM, fontsize=10, ha="center", va="center"); continue
-                T(x + cw / 2, y + 0.04, f.format(v), color=TXT if not small else DIM, fontsize=11, weight="black", ha="center", va="center")
-                if pct is not None and mi == 0:
-                    T(x + cw / 2, y - 0.12, f"{'▲' if pct >= 0 else '▼'}{abs(pct):.0f}% · {c.get(n_key)}", color=DIM, fontsize=6.5,
-                      ha="center", va="center")
-                elif pct is not None:
-                    T(x + cw / 2, y - 0.12, f"{'▲' if pct >= 0 else '▼'}{abs(pct):.0f}%", color=DIM, fontsize=6.5, ha="center", va="center")
-        if lg:
-            ax.plot([0.5, 10.3], [y - 0.24, y - 0.24], color=LINE, lw=1)
-    lab = "dropbacks" if qb else "touches"
-    T(0.5, 0.8, f"▲▼ vs that player's own 2024-26 average · small number = {lab} · dashed = under 40 {lab} (small sample)  ·  "
-                 "rain/wind from nflverse game data", color=DIM, fontsize=9.5)
-    ax.plot([0.5, 10.3], [0.5, 0.5], color=LINE, lw=1)
-    T(0.5, 0.25, "OXTAIL LAB", color=RED, fontsize=13, weight="black", va="center")
-    lg = D["league_avg"]["rain"]["vs_own_pct"]
-    k = "fp_db" if qb else "ypc"
-    T(10.3, 0.25, f"League in rain: {'FP/DB' if qb else 'YPC'} {lg[k]:+.0f}% vs normal", color=TXT, fontsize=11, weight="bold",
-      ha="right", va="center")
-    return fig
-
-
-MAIN = {"QB": ("passing_yards", "pass yds"), "RB": ("rushing_yards", "rush yds"), "WR": ("receiving_yards", "rec yds"),
-        "TE": ("receiving_yards", "rec yds")}
-
-
-def players_card(P, top=14):
-    rows = []
-    for x in P["players"]:
-        if not x.get("n_bad") or x["n_bad"] < 4 or x["game"].endswith("DEN"):
-            continue
-        k, lab = MAIN[x["pos"]]
-        ch = (x.get("change_pct") or {}).get(k)
-        if ch is None or (x["normal"].get(k) or 0) < 10:
-            continue
-        rows.append((x, k, lab, ch))
-    rows.sort(key=lambda r: r[3])
-    pick = rows[:top - 4] + rows[-4:] if len(rows) > top else rows
-    H = 4.2 + 0.62 * len(pick)
-    fig, ax = canvas(H)
-    ax.set_ylim(0, H); ax.set_xlim(0, 10.8)
-    T = lambda x, y, s_, **k: ax.text(x, y, s_, transform=ax.transData, **k)
-    T(0.5, H - 0.45, "RAIN GAME", color=TXT, fontsize=40, weight="black", va="top")
-    T(4.95, H - 0.45, "PLAYERS", color=RED, fontsize=40, weight="black", va="top")
-    T(0.5, H - 1.25, "Week 13 players in rain/wind games · their career bad-weather games vs normal games (4+ bad games only)",
-      color=DIM, fontsize=12, va="top")
-    ax.plot([0.5, 10.3], [H - 1.6, H - 1.6], color=RED, lw=2)
-    yh = H - 2.0
-    for x_, t, ha in [(0.5, "PLAYER", "left"), (4.3, "BAD GAMES", "center"), (5.4, "NORMAL → BAD", "center"),
-                      (8.6, "CHANGE", "center")]:
-        T(x_, yh, t, color=DIM, fontsize=10.5, weight="bold", ha=ha)
-    for i, (x, k, lab, ch) in enumerate(pick):
-        y = yh - 0.6 - i * 0.62
-        if i == len(pick) - 4 and len(rows) > top:
-            ax.plot([0.5, 10.3], [y + 0.31, y + 0.31], color=LINE, lw=1, ls="--")
-        T(0.5, y + 0.08, x["name"], color=TXT, fontsize=14, weight="black", va="center")
-        T(0.5, y - 0.2, f"{x['pos']} · {x['team']} vs {x['opp']}", color=DIM, fontsize=10, va="center")
-        T(4.3, y, str(x["n_bad"]), color=TXT, fontsize=14, weight="bold", ha="center", va="center")
-        T(5.4, y, f"{x['normal'][k]:.0f} → {x['bad'][k]:.0f} {lab}", color=TXT, fontsize=13, ha="center", va="center")
-        w = max(-1, min(1, ch / 70)) * 1.1
-        c = GREEN if ch > 0 else RED
-        ax.add_patch(FancyBboxPatch((8.6 + min(0, w), y - 0.14), abs(w), 0.28, boxstyle="round,pad=0,rounding_size=0.05", fc=c, ec="none"))
-        ax.plot([8.6, 8.6], [y - 0.24, y + 0.24], color=LINE, lw=1)
-        T(8.6 + w + (0.08 if ch > 0 else -0.08), y, f"{ch:+.0f}%", color=c, fontsize=13, weight="black",
-          ha="left" if ch > 0 else "right", va="center")
-    lp = P.get("league_pos_change_pct") or {}
-    T(0.5, 0.85, "Raw averages, not adjusted for opponent or role. Bad weather = outdoor rain or 15+ mph wind, 2016-26 (nflverse).",
-      color=DIM, fontsize=9.5)
-    ax.plot([0.5, 10.3], [0.55, 0.55], color=LINE, lw=1)
-    T(0.5, 0.28, "OXTAIL LAB", color=RED, fontsize=13, weight="black", va="center")
-    T(10.3, 0.28, "League in bad weather: QB pass yds -9% · WR rec yds -11%", color=TXT, fontsize=11, weight="bold", ha="right", va="center")
-    return fig
-
-
-def tables():
-    out = []
-    for kind in ("qb", "rb"):
-        D = load(ROOT / "research" / "charts" / f"{kind}_conditions.json")
-        if not D:
-            continue
-        fig = cond_table(D, kind, 24 if kind == "qb" else 24)
-        fn = OUT / f"{kind}_by_conditions.png"; fig.savefig(fn, facecolor=BG); plt.close(fig); out.append(fn)
-    P = load(ROOT / "research" / "charts" / "player_wx.json")
-    if P:
-        fig = players_card(P); fn = OUT / "rain_game_players.png"; fig.savefig(fn, facecolor=BG); plt.close(fig); out.append(fn)
-    return out
+        made.append(edges_card(A, AU))
+    PW = load(ROOT / "research" / "charts" / "player_wx.json", {})
+    for pos in ("QB", "RB"):
+        made.append(pos_card(PW, WX, A, pos))
+    print("\n".join(str(m) for m in made if m))
 
 
 if __name__ == "__main__":
     main()
-    print("\n".join(str(x) for x in tables()))
