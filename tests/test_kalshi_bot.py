@@ -25,6 +25,7 @@ ACCT = {"balance": 20000, "portfolio_value": 0}       # cents
 MKT = {}                                              # ticker -> overrides
 
 
+ORDERS = {}     # order_id -> status for GET/DELETE /portfolio/orders
 LIVE_BOOK = {}   # ticker -> real-exchange quote overrides
 public = []
 
@@ -55,7 +56,14 @@ def fake_request(method, url, headers=None, json=None, params=None, timeout=None
         m = {"ticker": t, "status": "active", "yes_bid_dollars": "0.4700", "yes_ask_dollars": "0.4900"}
         m.update(MKT.get(t, {}))
         return Resp(200, {"market": m})
+    if "/portfolio/orders/" in path:
+        oid = path.rsplit("/", 1)[1]
+        if method == "DELETE":
+            ORDERS[oid]["status"] = "canceled"; return Resp(200, {"order": ORDERS[oid]})
+        return Resp(200, {"order": ORDERS.get(oid, {"status": "executed", "fill_count": "0"})})
     if path.endswith("/portfolio/events/orders"):
+        if not json["post_only"]:
+            return Resp(201, {"order_id": "o-take", "fill_count": json["count"], "remaining_count": "0", "ts_ms": 1})
         return Resp(201, {"order_id": "o1", "fill_count": "0.00", "remaining_count": json["count"], "ts_ms": 1})
     return Resp(404, {})
 
@@ -63,7 +71,7 @@ def fake_request(method, url, headers=None, json=None, params=None, timeout=None
 def setup(picks, cfg=None):
     tmp = pathlib.Path(tempfile.mkdtemp())
     (tmp / "picks.json").write_text(json.dumps({"kalshi": {"buys": picks}}))
-    c = {"bankroll": 200.0, "max_day_risk": 20.0}      # small numbers keep the math easy to read
+    c = {"bankroll": 200.0, "max_day_risk": 20.0, "demo_take": False}      # small numbers keep the math easy to read
     c.update(cfg or {})
     (tmp / "config.json").write_text(json.dumps({"bot": c}))
     bot.PICKS, bot.STATE, bot.CONFIG = tmp / "picks.json", tmp / "state.json", tmp / "config.json"
@@ -82,6 +90,29 @@ def pick(label, ticker, p, player, game, side="Yes", news=None, hours=3):
     kick = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=hours)).isoformat()
     return {"label": label, "side": side, "p": p, "edge": p - 48, "kick": kick, "ticker": ticker,
             "player": player, "game": game, "news": news or []}
+
+
+def run_take():
+    """demo_take: unfilled resting orders get canceled and re-bought at the demo ask, fee counted"""
+    kick = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=30)).isoformat()
+    pk = lambda lab, t, p: {"label": lab, "side": "No", "p": p, "edge": 9, "kick": kick, "ticker": t, "player": None,
+                            "game": t, "news": [], "angle": True}
+    setup([pk("G1 under 46.5", "T-G1", 70), pk("G2 under 45.5", "T-G2", 70), pk("G3 under 40.5", "T-G3", 56)],
+          {"demo_take": True, "max_day_risk": 100.0, "angle_lead_hours": 48})
+    today = dt.datetime.now(bot.PT).date().isoformat()
+    old = lambda t, oid: {"ticker": t, "side": "No", "label": t, "game": t, "player": None, "kick": kick, "count": 10,
+                          "price": 50, "p": 70, "risk": 5.0, "quote": "live", "day": today, "order_id": oid, "at": "x"}
+    bot.STATE.write_text(json.dumps({"orders": [old("T-G1", "r1"), old("T-G2", "r2")], "env": "demo",
+                                     "week": dt.datetime.now(bot.PT).strftime("%G-W%V"), "week_start_bank": 200}))
+    ORDERS.clear(); ORDERS.update(r1={"status": "resting", "fill_count": "0"}, r2={"status": "resting", "fill_count": "4"})
+    bot.main()
+    o = orders(); S = state()
+    assert [x["ticker"] for x in o] == ["T-G1"], o            # G1 re-bought, G2 kept its 4 filled, G3 edge too small after fee
+    assert o[0]["post_only"] is False and o[0]["price"] == "0.4700"   # NO at the 53c ask = sell YES at 47c
+    assert ORDERS["r1"]["status"] == "canceled" and ORDERS["r2"]["status"] == "canceled"
+    g2 = next(x for x in S["orders"] if x["ticker"] == "T-G2"); assert g2["count"] == 4 and g2["done"]
+    g1 = [x for x in S["orders"] if x["ticker"] == "T-G1"]; assert len(g1) == 1 and g1[0]["taker"] and g1[0]["fee_c"] > 0
+    print("demo take: ok")
 
 
 def run():
@@ -221,3 +252,4 @@ def run():
 
 if __name__ == "__main__":
     run()
+    run_take()

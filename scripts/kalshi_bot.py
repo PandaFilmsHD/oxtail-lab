@@ -133,6 +133,57 @@ class Kalshi:
                 "cancel_order_on_pause": True}
         return self.req("POST", "/portfolio/events/orders", body)
 
+    def order(self, oid):
+        j = self.req("GET", f"/portfolio/orders/{oid}")
+        return j.get("order", j)
+
+    def cancel(self, oid):
+        return self.req("DELETE", f"/portfolio/orders/{oid}")
+
+
+def fnum(o, *keys):
+    for k in keys:
+        if o.get(k) not in (None, ""):
+            return float(o[k])
+    return 0.0
+
+
+def taker_fee_c(n, price_c):
+    """Kalshi taker fee for the whole order in cents: ceil(7 * n * p * (1-p))"""
+    c = price_c / 100
+    return math.ceil(7 * n * c * (1 - c) - 1e-9)
+
+
+def demo_chase(K, S, now, say, live_picks=()):
+    """demo only: resting orders 1c under the ask almost never fill, so the paper record goes blank.
+    Cancel unfilled leftovers so the main loop can re-buy them at the ask (fee counted)."""
+    keep = []
+    for o in S["orders"]:
+        if o.get("kick", "") <= now.isoformat() or o.get("done") or not o.get("order_id") \
+                or (o["ticker"], o["side"]) not in live_picks:    # only cancel what the loop below will re-buy
+            keep.append(o); continue
+        try:
+            st = K.order(o["order_id"])
+        except Exception as e:
+            print(f"  order check failed {o['label']}: {e}"); keep.append(o); continue
+        filled = fnum(st, "fill_count", "fill_count_fp")
+        status = (st.get("status") or "").lower()
+        if status == "resting":
+            try:
+                K.cancel(o["order_id"])
+            except Exception as e:
+                print(f"  cancel failed {o['label']}: {e}"); keep.append(o); continue
+            status = "canceled"
+        if filled >= 1:
+            o["count"], o["risk"], o["done"] = int(filled), round(int(filled) * o["price"] / 100, 2), True
+            keep.append(o)
+            say(f"[DEMO] {o['label']}: {int(filled)} filled" + (" (rest canceled to re-buy)" if status == "canceled" else ""))
+        elif status in ("canceled", "expired", "cancelled"):
+            say(f"[DEMO] {o['label']}: never filled at {o['price']}c, re-buying at the ask")
+        else:
+            keep.append(o)
+    S["orders"] = keep
+
 
 # ---------------- quotes from a market object ----------------
 def cents(m, *keys):
@@ -201,6 +252,10 @@ def main():
     if total < S["week_start_bank"] * (1 - R["week_stop_pct"] / 100):
         say(f"bot: down {R['week_stop_pct']:.0f}%+ this week, stopped until next week"); save(S, dry); return
 
+    take = env == "demo" and R.get("demo_take", True)    # demo: buy at the ask so the paper record actually fills
+    if take and not dry:
+        demo_chase(K, S, now, say, {(b.get("ticker"), b.get("side")) for b in
+                                    ((load(PICKS, {}) or {}).get("kalshi", {}).get("buys") or [])})
     placed_today = sum(o["risk"] for o in S["orders"] if o["day"] == today)
     picks = (load(PICKS, {}) or {}).get("kalshi", {}).get("buys") or []
     done = {(o["ticker"], o["side"]) for o in S["orders"]}
@@ -270,10 +325,25 @@ def main():
         if n < 1:
             print(f"  skip {x['label']}: " + ("daily limit reached" if left * 100 < price else "bet rounds to 0 contracts")); continue
 
+        fee = 0
+        if take and not demo_missing:
+            _, dask = quote(m, x["side"])
+            if dask is None:
+                print(f"  skip {x['label']}: no demo ask"); continue
+            price = dask
+            n = size(p, price, bank, R)
+            n = min(n, int(left * 100 // price))
+            fee = taker_fee_c(max(n, 1), price) / max(n, 1)
+            edge = 100 * p - price - fee
+            risk = n * price / 100
+            if not (R["min_price"] <= price <= R["max_price"]) or edge < R["min_edge"] or n < 1:
+                print(f"  skip {x['label']}: demo ask {price}c, edge {edge:.1f} after fee"); continue
         expire = int(kick.timestamp() - 60 * R["cancel_before_kick_min"])
         # on demo the price comes from the real book; if demo's own ask is already at/below it, take it (fills at demo's price, which is <= ours)
         post_only = True
-        if mq is not m:
+        if take and not demo_missing:
+            post_only = False
+        elif mq is not m:
             _, dask = quote(m, x["side"])
             if dask is not None and dask <= price:
                 post_only = False
@@ -291,7 +361,7 @@ def main():
                 say("ALERT ONLY (not on demo) " + line); alerts.append((x, alert, price, max_pay))
                 S["alerted"].append([x["ticker"], x["side"]]); new.append(line)
         else:
-            coid = "oxtail-" + hashlib.sha1(f"{env}|{x['ticker']}|{x['side']}|{today}".encode()).hexdigest()[:24]
+            coid = "oxtail-" + hashlib.sha1(f"{env}|{x['ticker']}|{x['side']}|{today}|{'take' if take else 'rest'}|{now.hour}".encode()).hexdigest()[:24]
             try:
                 r = K.buy(x["ticker"], x["side"], n, price, expire, post_only, coid)
             except (RuntimeError, requests.RequestException) as e:
@@ -301,7 +371,7 @@ def main():
             say(line + f" | filled {r.get('fill_count', '0')}/{n}")
             S["orders"].append({"ticker": x["ticker"], "side": x["side"], "label": x["label"], "game": game, "player": player,
                                 "kick": kick.isoformat(), "count": n, "price": price, "p": x["p"], "risk": round(risk, 2),
-                                "quote": "live" if mq is not m else env, "day": today, "order_id": r.get("order_id"), "at": now.isoformat(timespec="seconds")})
+                                "quote": "live" if mq is not m else env, "day": today, "fee_c": round(fee * n, 2), "taker": not post_only, "order_id": r.get("order_id"), "at": now.isoformat(timespec="seconds")})
             new.append(line)
             alerts.append((x, alert, price, max_pay))
             save(S, dry)     # save after every order so a crash later in the run can't cause a repeat
