@@ -56,7 +56,7 @@ def fake_request(method, url, headers=None, json=None, params=None, timeout=None
         m = {"ticker": t, "status": "active", "yes_bid_dollars": "0.4700", "yes_ask_dollars": "0.4900"}
         m.update(MKT.get(t, {}))
         return Resp(200, {"market": m})
-    if "/portfolio/orders/" in path:
+    if "/portfolio/orders/" in path or (method == "DELETE" and "/portfolio/events/orders/" in path):
         oid = path.rsplit("/", 1)[1]
         if method == "DELETE":
             ORDERS[oid]["status"] = "canceled"; return Resp(200, {"order": ORDERS[oid]})

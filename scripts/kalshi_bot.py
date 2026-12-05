@@ -137,8 +137,8 @@ class Kalshi:
         j = self.req("GET", f"/portfolio/orders/{oid}")
         return j.get("order", j)
 
-    def cancel(self, oid):
-        return self.req("DELETE", f"/portfolio/orders/{oid}")
+    def cancel(self, oid, ticker=None):
+        return self.req("DELETE", f"/portfolio/events/orders/{oid}", params={"market_ticker": ticker} if ticker else None)
 
 
 def fnum(o, *keys):
@@ -170,7 +170,7 @@ def demo_chase(K, S, now, say, live_picks=()):
         status = (st.get("status") or "").lower()
         if status == "resting":
             try:
-                K.cancel(o["order_id"])
+                K.cancel(o["order_id"], o["ticker"])
             except Exception as e:
                 print(f"  cancel failed {o['label']}: {e}"); keep.append(o); continue
             status = "canceled"
