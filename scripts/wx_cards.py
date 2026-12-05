@@ -142,7 +142,7 @@ def games_card(P, WX, A):
     yl = top - 22
     c.t(M + 28, yl, "GAME & FORECAST", 11.5, FAINT, "bold")
     c.t(560, yl, "OUR PICK", 11.5, FAINT, "bold")
-    c.t(W - M - 28, yl, "OUR CHANCE vs KALSHI PRICE", 11.5, FAINT, "bold", ha="right")
+    c.t(W - M - 28, yl, "OUR MODEL'S CHANCE", 11.5, FAINT, "bold", ha="right")
     for i, r in enumerate(rows):
         y = top + i * (rh + gap)
         g = r["g"]
@@ -170,21 +170,20 @@ def games_card(P, WX, A):
         bw = bx1 - bx0
         c.box(bx0, by, bw, 14, fc=PANEL2, r=7)
         c.box(bx0, by, bw * r["p"] / 100, 14, fc=GREEN, r=7)
-        px = bx0 + bw * r["cost"] / 100
-        c.line(px, by - 7, px, by + 21, TXT, 2.5)
         c.t(bx1, y + 62, f"{r['p']:.0f}%", 30, TXT, "black", ha="right")
-        c.t(bx1, y + 94, f"vs {r['cost']:.0f}¢ price", 14, DIM, ha="right")
+        c.t(bx1, y + 94, f"fair odds {american(r['p'] / 100)}", 14, DIM, ha="right")
 
     # how to read + how it works
     y = top + n * (rh + gap) + 10
+    r0 = rows[0]
     a = c.t(M, y + 10, "How to read it:", 14, TXT, "bold")
-    c.t(M + c.width(a) + 8, y + 10, f"a {rows[0]['cost']:.0f}¢ Kalshi share pays $1 if the under hits, so the market is saying "
-                         f"{rows[0]['cost']:.0f}%.", 14, DIM)
-    c.t(M, y + 36, "Green bar = our chance. White tick = the price. The bigger the gap, the better the bet.", 14, DIM)
+    c.t(M + c.width(a) + 8, y + 10, f"{r0['p']:.0f}% means the under hit in {r0['p']:.0f}% of our sims, so it's worth up to "
+                         f"{american(r0['p'] / 100)}.", 14, DIM)
+    c.t(M, y + 36, f"If your book offers better than that (like {american(r0['cost'] / 100)}), that's value.", 14, DIM)
     y += 66
     c.box(M, y, W - 2 * M, 150, fc=PANEL2)
     c.t(M + 28, y + 42, "HOW WE PICK", 12, BLUE, "bold")
-    c.t(M + 28, y + 80, "We simulate every game 50,000 times using the Vegas line and the forecast.", 16, TXT)
+    c.t(M + 28, y + 80, "Our model plays out every game 50,000 times from real NFL results + the forecast.", 16, TXT)
     lead = A.get("bars_lead") or []
     best = max(lead, key=lambda r: r[1]) if lead else None
     note = A.get("note_lead", "")
@@ -193,7 +192,7 @@ def games_card(P, WX, A):
         a = c.t(M + 28, y + 122, f"{sgn(best[1])}%", 26, GREEN, "black")
         c.t(M + 28 + c.width(a) + 12, y + 120,
             f"profit in our backtest: {best[2]} bets bought {best[0]}{won}.", 16, TXT)
-    c.footer("Kalshi 2025-26 backtest, fee included  ·  forecast as of "
+    c.footer("Backtest on real Kalshi prices 2025-26, fee included  ·  forecast as of "
              f"{dt.datetime.now(PT):%b %-d}  ·  not financial advice")
     return c.save("weather_games.png")
 
@@ -303,6 +302,12 @@ POS = {
 MIN_BAD = 4
 
 
+def american(p):
+    """win chance (0-1) -> American odds string"""
+    p = min(max(p, 0.01), 0.99)
+    return f"-{round(100 * p / (1 - p))}" if p >= 0.5 else f"+{round(100 * (1 - p) / p)}"
+
+
 def wx_players(PW, WX, pos):
     """players in this week's rain/wind games (no snow games). QBs: all. RBs: top 1-2 per team."""
     def live(game):
@@ -357,19 +362,25 @@ def pos_card(PW, WX, A, pos):
         lx += 24 + c.width(a) + 26
 
     # columns
-    xN, xB0, xB1, xC = 560, 640, 830, W - M - 24
+    xN, xB0, xB1, xC = 415, 474, 630, 762
+    xM0, xM1 = 790, W - M
+    xM = (xM0 + xM1) / 2
     xB = (xB0 + xB1) / 2
     yh = 360
     c.t(M, yh + 50, "PLAYER", 12, FAINT, "bold")
-    c.t(xN, yh + 28, "NORMAL", 17, TXT, "black", ha="center")
-    c.t(xN, yh + 50, "dry, calm or indoor", 11, DIM, ha="center")
+    c.t(xN, yh + 28, "NORMAL", 14, TXT, "black", ha="center")
+    c.t(xN, yh + 50, "dry or indoor", 11, DIM, ha="center")
     c.box(xB0, yh, xB1 - xB0, 66, fc=RAIN_BAND, r=12)
-    c.t(xB, yh + 28, "BAD WEATHER", 17, BLUE, "black", ha="center")
-    c.t(xB, yh + 50, "rain or 15+ mph wind", 11, DIM, ha="center")
-    c.t(xC, yh + 28, "CHANGE", 17, TXT, "black", ha="right")
-    c.t(xC, yh + 50, cfg["col"].lower(), 11, DIM, ha="right")
+    c.t(xB, yh + 28, "BAD WEATHER", 14, BLUE, "black", ha="center")
+    c.t(xB, yh + 50, "rain or 15+ wind", 11, DIM, ha="center")
+    c.t(xC, yh + 28, "CHANGE", 14, TXT, "black", ha="right")
+    c.t(xC, yh + 50, "bad vs normal", 11, DIM, ha="right")
+    c.box(xM0, yh, xM1 - xM0, 66, fc=GREEN + "30", r=12)
+    c.t(xM, yh + 28, "OUR MODEL", 14, GREEN, "black", ha="center")
+    c.t(xM, yh + 50, "predicts this week", 11, DIM, ha="center")
     body_top = yh + 78
     c.box(xB0, body_top, xB1 - xB0, body_h + 8, fc=RAIN_BAND + "55", r=12)
+    c.box(xM0, body_top, xM1 - xM0, body_h + 8, fc=GREEN + "14", r=12)
 
     st, sb = cfg["stat"], cfg["sub"]
     prev = None
@@ -380,17 +391,25 @@ def pos_card(PW, WX, A, pos):
         prev = x["game"]
         small = (x.get("n_bad") or 0) < MIN_BAD
         nc = DIM if small else TXT
+        pj = x.get("proj_week13") or {}
+        mk, ms = ("pass_yds", "pass_tds") if pos == "QB" else ("rush_att", "rush_yds")
+        if pj.get(mk) is not None:
+            c.t(xM, y - 6, cfg["fmt"].format(pj[mk]), 22, GREEN, "black", ha="center", va="center")
+            if pj.get(ms) is not None:
+                c.t(xM, y + 18, (f"{pj[ms]:.1f} TD" if pos == "QB" else f"{pj[ms]:.0f} yds"), 11.5, DIM, ha="center", va="center")
+        else:
+            c.t(xM, y, "—", 18, FAINT, ha="center", va="center")
         w = (WX.get(x["game"]) or x.get("wx_now") or {})
         tag = f"RAIN {w.get('rain', 0):.0f}%" if (w.get("rain") or 0) >= 40 else f"WIND {w.get('wind', 0):.0f}"
         c.t(M, y - 8, x["name"], 19 if rh > 70 else 18, nc, "bold", va="center")
-        c.t(M, y + 16, f"{x['team']} vs {x['opp']}  ·  {tag}  ·  {x.get('n_bad', 0)} bad-weather games",
+        c.t(M, y + 16, f"{x['team']} vs {x['opp']}  ·  {tag}",
             11.5, DIM if not small else FAINT, va="center")
         nv, bv = (x.get("normal") or {}).get(st), (x.get("bad") or {}).get(st)
         ns, bs = (x.get("normal") or {}).get(sb), (x.get("bad") or {}).get(sb)
         if nv is not None:
             c.t(xN, y - 6, cfg["fmt"].format(nv), 22, nc, "bold", ha="center", va="center")
             if ns is not None:
-                c.t(xN, y + 18, f"{cfg['sub_fmt'].format(ns)} {cfg['sub_unit']}", 11.5, DIM, ha="center", va="center")
+                c.t(xN, y + 18, f"{cfg['sub_fmt'].format(ns)} {cfg['sub_unit'].replace('rush ', '')}", 11.5, DIM, ha="center", va="center")
         if small:
             c.t(xB, y - 6, "few games", 15, FAINT, "bold", ha="center", va="center")
             c.t(xB, y + 18, f"only {x.get('n_bad', 0)}", 11.5, FAINT, ha="center", va="center")
@@ -401,7 +420,7 @@ def pos_card(PW, WX, A, pos):
         if bv is not None:
             c.t(xB, y - 6, cfg["fmt"].format(bv), 22, TXT, "black", ha="center", va="center")
             if bs is not None:
-                c.t(xB, y + 18, f"{cfg['sub_fmt'].format(bs)} {cfg['sub_unit']}", 11.5, DIM, ha="center", va="center")
+                c.t(xB, y + 18, f"{cfg['sub_fmt'].format(bs)} {cfg['sub_unit'].replace('rush ', '')} · {x.get('n_bad', 0)} gms", 11.5, DIM, ha="center", va="center")
         ch = (x.get("change_pct") or {}).get(st)
         if ch is not None:
             good = ch <= -5 if pos == "QB" else ch >= 5
@@ -421,7 +440,7 @@ def pos_card(PW, WX, A, pos):
         lt = (f"League in bad weather (rain or 15+ wind, 2016-26): carries {sgn(lgb.get('carries', 0), 1)}%, "
               f"rush yds {sgn(lgb.get('rushing_yards', 0), 1)}%, {lgb.get('n_player_games', '?')} RB games.")
     c.t(M, y, lt, 12.5, DIM)
-    c.t(M, y + 26, "Career games since 2016. Raw averages, not adjusted for opponent or role. Info only, not bet picks.",
+    c.t(M, y + 26, "Our model: usage + Vegas line + forecast, played out 50,000 times. Career games since 2016. Info only.",
         12.5, DIM)
     c.footer("nflverse 2016-26 (thru wk 12)  ·  headline: rain games 2009-25  ·  not financial advice")
     return c.save(cfg["file"])
