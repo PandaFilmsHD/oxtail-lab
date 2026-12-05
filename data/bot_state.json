@@ -61,16 +61,17 @@
    "game": "HOU-PIT",
    "player": null,
    "kick": "2026-12-07T01:20:00+00:00",
-   "count": 41,
+   "count": 22,
    "price": 58,
    "p": 70.1,
-   "risk": 23.78,
+   "risk": 12.76,
    "quote": "live",
    "day": "2026-12-04",
    "fee_c": 70.0,
    "taker": true,
    "order_id": "01a243d0-e3c8-7156-aea7-96885bd3a6f7",
-   "at": "2026-12-05T01:28:12+00:00"
+   "at": "2026-12-05T01:28:12+00:00",
+   "done": true
   }
  ],
  "week": "2026-W49",
