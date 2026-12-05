@@ -847,6 +847,11 @@
    "at": "2026-12-05T07:09:43.494755+00:00",
    "n": 1,
    "sha256": "7a242acc49eaf477881bdeda1a7a291017a3e380f3006c2b55910d299f790fdf"
+  },
+  {
+   "at": "2026-12-05T20:15:21.138947+00:00",
+   "n": 2,
+   "sha256": "4aa4bf90099d02784698b62554152ae1e7149fe8dd9df36c1d9eb6f0ebaf12ba"
   }
  ],
  "kal_best": [
@@ -4437,6 +4442,11 @@
    "at": "2026-12-05T07:09:43.886104+00:00",
    "ch": "RECEIPTS",
    "id": "1578669686915334176"
+  },
+  {
+   "at": "2026-12-05T20:15:21.490045+00:00",
+   "ch": "RECEIPTS",
+   "id": "1578867396423450625"
   }
  ],
  "parlay_days": {
@@ -6187,7 +6197,7 @@
   "2026-12-03": 1,
   "2026-12-04": 0
  },
- "receipt_at": "2026-12-05T07:09:43.494755+00:00",
+ "receipt_at": "2026-12-05T20:15:21.138947+00:00",
  "receipted": [
   "Aaron Jones|Carries",
   "Ameer Abdullah|Anytime TD",
@@ -6977,6 +6987,8 @@
   "Xavier Hutchinson|Rec yds",
   "Xavier Worthy|Rec yds",
   "Zach Charbonnet|Carries",
+  "Zach Charbonnet|Catches",
+  "Zach Charbonnet|Rec yds",
   "Zach Charbonnet|Rush yds",
   "Zonovan Knight|Carries",
   "Zonovan Knight|Catches"
