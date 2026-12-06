@@ -8183,5 +8183,40 @@
    4.8
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLPASSTDS-26DEC06SFNYG-NYGJMCCARTHY9-1",
+  "side": "No",
+  "label": "J.J. McCarthy under 1 pass TDs",
+  "stat": "pass_tds",
+  "strike": 0.5,
+  "cost": 35,
+  "fee": 2.0,
+  "p": 51.3,
+  "edge": 16.3,
+  "ev": 38.5,
+  "at": "2026-12-06T19:09:13+00:00",
+  "date": "2026-12-06",
+  "q": 2,
+  "clock": "5:06",
+  "score": "SF 13, NYG 10",
+  "game": "SF @ NYG",
+  "home": "NYG",
+  "away": "SF",
+  "week": 13,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": "J.J. McCarthy",
+  "team": "NYG",
+  "had": 0.0,
+  "proj_full": 1.2,
+  "proj_left": 0.7,
+  "line": 1,
+  "need": 0.5,
+  "range": [
+   0.0,
+   0.0,
+   1.2
+  ],
+  "posted": false
  }
 ]
