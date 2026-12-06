@@ -10166,5 +10166,40 @@
   "team": "NE",
   "posted": true,
   "msg": "1579260809895215178"
+ },
+ {
+  "ticker": "KXNFLREC-26DEC06MIADEN-DENJWADDLE17-7",
+  "side": "Yes",
+  "label": "Jaylen Waddle 7+ catches",
+  "stat": "rec",
+  "strike": 6.5,
+  "cost": 29,
+  "fee": 2.0,
+  "p": 43.1,
+  "edge": 14.1,
+  "ev": 39.0,
+  "at": "2026-12-06T22:30:05+00:00",
+  "date": "2026-12-06",
+  "q": 2,
+  "clock": "0:00",
+  "score": "MIA 3, DEN 20",
+  "game": "MIA @ DEN",
+  "home": "DEN",
+  "away": "MIA",
+  "week": 13,
+  "how": "\ud83e\uddee Halftime re-sim: the rest of the game from MIA 3, DEN 20 (model trained on 10 seasons of play-by-play)",
+  "player": "Jaylen Waddle",
+  "team": "DEN",
+  "had": 5.0,
+  "proj_full": 3.5,
+  "proj_left": 1.5,
+  "line": 7,
+  "need": 1.5,
+  "range": [
+   0.0,
+   1.3,
+   2.3
+  ],
+  "posted": false
  }
 ]
