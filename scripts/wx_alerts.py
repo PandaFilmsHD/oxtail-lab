@@ -61,6 +61,21 @@ def post(text, title, body, tag, click):
         print("wx_alerts: push failed", type(e).__name__)
 
 
+WIND_ONLY_MIN = 12      # wind-only games are the weakest type (+14%, range includes 0), so 10-11 mph wind-only doesn't alert
+HOLD_HRS = 3            # a forecast has to qualify for 3 straight hours before we alert (stops buy-then-skip flip-flops)
+
+
+def strength(x):
+    rain, wind = (x.get("rain") or 0) >= 40, (x.get("wind") or 0) >= 10
+    if rain and wind:
+        return "STRONG", "rain + wind", "full unit"
+    if rain:
+        return "GOOD", "rain", "full unit"
+    if (x.get("wind") or 0) >= WIND_ONLY_MIN:
+        return "WEAK", "wind only", "half unit"
+    return None, None, None
+
+
 def why(x):
     bits = []
     if (x.get("wind") or 0) >= 10:
@@ -77,24 +92,32 @@ for key, x in NOW.items():
     if hrs <= 0:
         continue
     g = kal_game(x["home"], x["away"]); u = best_under(g, x.get("total"))
-    if x["qual"] and not s.get("alerted") and hrs <= 48:
+    tier, kind, size = strength(x) if x["qual"] else (None, None, None)
+    if tier:
+        s.setdefault("q_since", now.isoformat())
+    else:
+        s.pop("q_since", None)
+    held = tier and (now - datetime.datetime.fromisoformat(s["q_since"])).total_seconds() / 3600 >= HOLD_HRS
+    if held and not s.get("alerted") and hrs <= 48:
         s["alerted"] = now.isoformat(); s["why"] = why(x)
         if u and u[2] and u[2] * 100 <= MAX_PRICE:
             strike, nb, na, tk = u
             lim = max(int(round(100 * na)) - 1, int(round(100 * (nb or 0))))
-            text = (f"🌧️ **Weather under is on: {x['away']} @ {x['home']}** ({why(x)} forecast, kickoff <t:{int(kick.timestamp())}:f>)\n"
+            text = (f"🌧️ **{tier}: weather under is on, {x['away']} @ {x['home']}** ({why(x)} forecast, kickoff <t:{int(kick.timestamp())}:f>). Size: **{size}**.\n"
                     f"Buy **under {strike:g}** (NO) with a **limit at {lim}¢** (ask {round(100 * na)}¢). Total is {x.get('total')}; this rung is ~3 pts above it.\n"
                     f"Bad weather unders made +16% on Kalshi (rain +26%), bought 1 to 2 days out off the forecast (+17%). 👉 [Open on Kalshi]({link(tk)})")
-            post(text, f"🌧️ Weather under: {x['away']} @ {x['home']}", f"{why(x)}. Under {strike:g} limit {lim}¢", f"wx{key}", link(tk))
+            post(text, f"🌧️ {tier} weather under: {x['away']} @ {x['home']}", f"{why(x)}, {size}. Under {strike:g} limit {lim}¢", f"wx{key}", link(tk))
         else:
             text = (f"🌧️ **Weather under watch: {x['away']} @ {x['home']}** ({why(x)} forecast, kickoff <t:{int(kick.timestamp())}:f>). "
                     f"No Kalshi under at 67¢ or less yet; I'll keep checking.")
             post(text, f"🌧️ Weather watch: {x['away']} @ {x['home']}", why(x), f"wx{key}", None)
             s["alerted"] = None; s["watching"] = now.isoformat()   # alert again once a buyable under shows up
         s["qual"] = True
-    elif x["qual"]:
+    elif tier:
         s["qual"] = True
-    elif s.get("qual") and not x["qual"] and hrs > 0.5 and not s.get("cleared"):
+    elif not s.get("alerted"):
+        s["qual"] = False
+    elif s.get("qual") and not tier and hrs > 0.5 and not s.get("cleared") and s.get("alerted"):
         s["cleared"] = now.isoformat(); s["qual"] = False
         sell = f" The under is bid about **{round(100 * u[1])}¢** right now if you want out." if u and u[1] else ""
         reason = "turned to snow (snow games go OVER)" if x.get("snow") else f"cleared (now wind {x.get('wind')} mph, {x.get('rain') or 0}% rain)"
