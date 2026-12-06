@@ -10411,5 +10411,40 @@
    0.9
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLREC-26DEC06MIADEN-MIACDOUGLAS7-5",
+  "side": "Yes",
+  "label": "Caleb Douglas 5+ catches",
+  "stat": "rec",
+  "strike": 4.5,
+  "cost": 48,
+  "fee": 2.0,
+  "p": 60.5,
+  "edge": 12.5,
+  "ev": 21.1,
+  "at": "2026-12-06T22:53:00+00:00",
+  "date": "2026-12-06",
+  "q": 3,
+  "clock": "12:27",
+  "score": "MIA 3, DEN 20",
+  "game": "MIA @ DEN",
+  "home": "DEN",
+  "away": "MIA",
+  "week": 13,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": "Caleb Douglas",
+  "team": "MIA",
+  "had": 3.0,
+  "proj_full": 3.5,
+  "proj_left": 2.5,
+  "line": 5,
+  "need": 1.5,
+  "range": [
+   1.0,
+   2.0,
+   3.2
+  ],
+  "posted": false
  }
 ]
