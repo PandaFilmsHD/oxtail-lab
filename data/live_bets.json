@@ -8349,5 +8349,31 @@
    36.0
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLTOTAL-26DEC06JACCHI-35",
+  "side": "No",
+  "label": "JAX @ CHI under 34.5",
+  "stat": "total",
+  "strike": 34.5,
+  "cost": 28,
+  "fee": 2.0,
+  "p": 37.2,
+  "edge": 9.2,
+  "ev": 24.1,
+  "at": "2026-12-06T19:31:38+00:00",
+  "date": "2026-12-06",
+  "q": 2,
+  "clock": "0:28",
+  "score": "JAX 9, CHI 7",
+  "game": "JAX @ CHI",
+  "home": "CHI",
+  "away": "JAX",
+  "week": 13,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": null,
+  "team": null,
+  "posted": true,
+  "msg": "1579218785427259538"
  }
 ]
