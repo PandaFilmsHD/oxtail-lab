@@ -8218,5 +8218,31 @@
    1.2
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLTOTAL-26DEC06CINCLE-44",
+  "side": "No",
+  "label": "CIN @ CLE under 43.5",
+  "stat": "total",
+  "strike": 43.5,
+  "cost": 48,
+  "fee": 2.0,
+  "p": 58.8,
+  "edge": 10.8,
+  "ev": 17.5,
+  "at": "2026-12-06T19:24:36+00:00",
+  "date": "2026-12-06",
+  "q": 2,
+  "clock": "2:00",
+  "score": "CIN 7, CLE 14",
+  "game": "CIN @ CLE",
+  "home": "CLE",
+  "away": "CIN",
+  "week": 13,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": null,
+  "team": null,
+  "posted": true,
+  "msg": "1579217014411632701"
  }
 ]
