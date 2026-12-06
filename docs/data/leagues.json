@@ -5,8 +5,8 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 13,
-   "at": "2026-12-06T22:55:24Z",
-   "champ_pct": 20.4,
+   "at": "2026-12-06T23:04:44Z",
+   "champ_pct": 20.3,
    "todo": [
     {
      "urgent": false,
@@ -27,7 +27,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at D: 49ers D/ST or Steelers D/ST",
-     "detail": "49ers D/ST 6.8 vs Steelers D/ST 6.5. ",
+     "detail": "49ers D/ST 6.9 vs Steelers D/ST 6.5. ",
      "tab": "home"
     }
    ]
@@ -37,21 +37,21 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-06T22:55:52Z",
-   "champ_pct": 18.8,
+   "at": "2026-12-06T23:05:09Z",
+   "champ_pct": 18.9,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Caleb Douglas, drop DeMario Douglas",
-     "detail": "Breakout radar gives him 72% to become a weekly starter. Cheap lottery ticket for DeMario Douglas.",
+     "detail": "Breakout radar gives him 74% to become a weekly starter. Cheap lottery ticket for DeMario Douglas.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83c\udfc6",
      "title": "Playoff stash: add Bo Nix, drop Austin Ekeler",
-     "detail": "+3.2 lineup pts over weeks 15, 16, 17 (@LV, BUF, @NE). Grab him before someone else does.",
+     "detail": "+3.1 lineup pts over weeks 15, 16, 17 (@LV, BUF, @NE). Grab him before someone else does.",
      "tab": "waivers"
     },
     {
@@ -68,21 +68,21 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-06T22:56:03Z",
+   "at": "2026-12-06T23:05:21Z",
    "champ_pct": 0.0,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Kyle Pitts Sr., drop Darren Waller",
-     "detail": "Real upgrade: about +1.5 pts a week in your lineup the rest of the way.",
+     "detail": "Fills a hole this week (+3.1 pts). You can drop him again after.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Caleb Douglas, drop DeMario Douglas",
-     "detail": "Breakout radar gives him 72% to become a weekly starter. Cheap lottery ticket for DeMario Douglas.",
+     "detail": "Breakout radar gives him 74% to become a weekly starter. Cheap lottery ticket for DeMario Douglas.",
      "tab": "waivers"
     },
     {
@@ -99,21 +99,21 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-06T22:55:38Z",
-   "champ_pct": 27.8,
+   "at": "2026-12-06T23:04:56Z",
+   "champ_pct": 27.6,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Emmett Johnson, drop Jordyn Tyson",
-     "detail": "Real upgrade: about +2.8 pts a week in your lineup the rest of the way, title odds +1.7%.",
+     "detail": "Real upgrade: about +2.9 pts a week in your lineup the rest of the way, title odds +1.8%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
-     "title": "Claim Bills D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +1.5 pts a week in your lineup the rest of the way, title odds +2.7%.",
+     "title": "Claim Seahawks D/ST, drop Eagles D/ST",
+     "detail": "Real upgrade: about +2.3 pts a week in your lineup the rest of the way, title odds +2.5%.",
      "tab": "waivers"
     },
     {
@@ -126,8 +126,8 @@
     {
      "urgent": false,
      "icon": "\ud83e\udd1d",
-     "title": "Offer Luther Burden III + Christian McCaffrey for Chuba Hubbard + Javonte Williams (Big Deal Neil)",
-     "detail": "Title odds +11.8%. Would you do Luther Burden III and Christian McCaffrey for Chuba Hubbard and Javonte Williams? I think Burden slides right into your WR spot over Bernard, and Williams is just sitting on your bench.",
+     "title": "Offer Luther Burden III + Jaylen Warren for Javonte Williams (Big Deal Neil)",
+     "detail": "Title odds +5.8%. Would you do Luther Burden III and Jaylen Warren for Javonte Williams? I think it bumps your lineup about 4.8 pts a week, and Burden slides right into your WR spot over Bernard.",
      "tab": "trades"
     }
    ]
