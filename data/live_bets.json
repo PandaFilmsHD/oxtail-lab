@@ -9398,5 +9398,31 @@
   "team": "PHI",
   "posted": true,
   "msg": "1579244722587705416"
+ },
+ {
+  "ticker": "KXNFLSPREAD-26DEC06MIADEN-DEN18",
+  "side": "Yes",
+  "label": "DEN by 18+",
+  "stat": "spread",
+  "strike": 17.5,
+  "cost": 42,
+  "fee": 2.0,
+  "p": 55.0,
+  "edge": 13.0,
+  "ev": 25.0,
+  "at": "2026-12-06T21:17:16+00:00",
+  "date": "2026-12-06",
+  "q": 1,
+  "clock": "9:40",
+  "score": "MIA 0, DEN 3",
+  "game": "MIA @ DEN",
+  "home": "DEN",
+  "away": "MIA",
+  "week": 13,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": null,
+  "team": "DEN",
+  "posted": true,
+  "msg": "1579245368095281194"
  }
 ]
