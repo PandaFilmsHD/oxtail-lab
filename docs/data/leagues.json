@@ -5,7 +5,7 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 13,
-   "at": "2026-12-06T19:35:57Z",
+   "at": "2026-12-06T19:46:04Z",
    "champ_pct": 20.6,
    "todo": [
     {
@@ -15,6 +15,13 @@
      "detail": "Keep Steelers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
      "pos": "D"
+    },
+    {
+     "urgent": false,
+     "icon": "\ud83d\udce5",
+     "title": "Claim Chargers D/ST, drop 49ers D/ST",
+     "detail": "Real upgrade: about +1.0 pts a week in your lineup the rest of the way, title odds +1.0%.",
+     "tab": "waivers"
     },
     {
      "urgent": false,
@@ -30,8 +37,8 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-06T19:36:15Z",
-   "champ_pct": 19.0,
+   "at": "2026-12-06T19:46:32Z",
+   "champ_pct": 18.7,
    "todo": [
     {
      "urgent": false,
@@ -54,7 +61,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-06T19:36:23Z",
+   "at": "2026-12-06T19:46:45Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -85,14 +92,14 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-06T19:36:06Z",
-   "champ_pct": 24.3,
+   "at": "2026-12-06T19:46:19Z",
+   "champ_pct": 24.9,
    "todo": [
     {
-     "urgent": false,
-     "icon": "\ud83e\ude79",
-     "title": "DeVonta Smith might not play (69%)",
-     "detail": "If he's ruled out, start Luther Burden III (12.8).",
+     "urgent": true,
+     "icon": "\ud83d\udce3",
+     "title": "Status change: DeVonta Smith",
+     "detail": "QUESTIONABLE \u2192 ACTIVE. Recheck your lineup.",
      "tab": "home"
     },
     {
@@ -106,14 +113,14 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Bills D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +1.7 pts a week in your lineup the rest of the way, title odds +2.8%.",
+     "detail": "Real upgrade: about +1.7 pts a week in your lineup the rest of the way, title odds +2.0%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Jaylen Warren or Luther Burden III",
-     "detail": "Jaylen Warren 13.8 vs Luther Burden III 12.8. Keeping Jaylen Warren gives you a 72% chance to win vs 71% with Luther Burden III.",
+     "detail": "Jaylen Warren 13.8 vs Luther Burden III 12.8. Keeping Jaylen Warren gives you a 74% chance to win vs 73% with Luther Burden III.",
      "tab": "home"
     }
    ]
