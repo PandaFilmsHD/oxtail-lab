@@ -9171,5 +9171,40 @@
    1.4
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLREC-26DEC06LACTB-TBEEGBUKA2-5",
+  "side": "Yes",
+  "label": "Emeka Egbuka 5+ catches",
+  "stat": "rec",
+  "strike": 4.5,
+  "cost": 16,
+  "fee": 1.0,
+  "p": 32.1,
+  "edge": 16.1,
+  "ev": 88.7,
+  "at": "2026-12-06T20:33:39+00:00",
+  "date": "2026-12-06",
+  "q": 4,
+  "clock": "6:50",
+  "score": "LAC 9, TB 20",
+  "game": "LAC @ TB",
+  "home": "TB",
+  "away": "LAC",
+  "week": 13,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": "Emeka Egbuka",
+  "team": "TB",
+  "had": 4.0,
+  "proj_full": 4.2,
+  "proj_left": 0.4,
+  "line": 5,
+  "need": 0.5,
+  "range": [
+   0.0,
+   0.0,
+   0.7
+  ],
+  "posted": false
  }
 ]
