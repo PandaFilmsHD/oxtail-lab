@@ -7546,5 +7546,31 @@
    86.1
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLSPREAD-26DEC06JACCHI-CHI2",
+  "side": "No",
+  "label": "CHI not by 2+",
+  "stat": "spread",
+  "strike": 1.5,
+  "cost": 35,
+  "fee": 2.0,
+  "p": 45.8,
+  "edge": 10.8,
+  "ev": 23.7,
+  "at": "2026-12-06T18:16:21+00:00",
+  "date": "2026-12-06",
+  "q": 1,
+  "clock": "10:15",
+  "score": "JAX 0, CHI 0",
+  "game": "JAX @ CHI",
+  "home": "CHI",
+  "away": "JAX",
+  "week": 13,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": null,
+  "team": "CHI",
+  "posted": true,
+  "msg": "1579199837000179825"
  }
 ]
