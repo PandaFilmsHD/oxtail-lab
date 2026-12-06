@@ -8655,5 +8655,40 @@
    50.4
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLREC-26DEC06SFNYG-NYGMNABERS1-4",
+  "side": "No",
+  "label": "Malik Nabers under 4 catches",
+  "stat": "rec",
+  "strike": 3.5,
+  "cost": 23,
+  "fee": 2.0,
+  "p": 37.4,
+  "edge": 14.4,
+  "ev": 49.5,
+  "at": "2026-12-06T19:48:31+00:00",
+  "date": "2026-12-06",
+  "q": 3,
+  "clock": "12:46",
+  "score": "SF 20, NYG 16",
+  "game": "SF @ NYG",
+  "home": "NYG",
+  "away": "SF",
+  "week": 13,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": "Malik Nabers",
+  "team": "NYG",
+  "had": 2.0,
+  "proj_full": 5.8,
+  "proj_left": 2.9,
+  "line": 4,
+  "need": 1.5,
+  "range": [
+   1.2,
+   2.4,
+   3.7
+  ],
+  "posted": false
  }
 ]
