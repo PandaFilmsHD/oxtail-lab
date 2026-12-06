@@ -5,16 +5,9 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 13,
-   "at": "2026-12-06T20:46:29Z",
+   "at": "2026-12-06T20:56:59Z",
    "champ_pct": 20.2,
    "todo": [
-    {
-     "urgent": true,
-     "icon": "\ud83d\udce3",
-     "title": "Status change: Jahmyr Gibbs",
-     "detail": "ACTIVE \u2192 QUESTIONABLE. Recheck your lineup.",
-     "tab": "home"
-    },
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
@@ -27,7 +20,7 @@
      "urgent": false,
      "icon": "\ud83e\ude79",
      "title": "Jahmyr Gibbs might not play (70%)",
-     "detail": "If he's ruled out, start Dylan Sampson (9.1).",
+     "detail": "If he's ruled out, start Dylan Sampson (9.0).",
      "tab": "home"
     },
     {
@@ -44,8 +37,8 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-06T20:46:49Z",
-   "champ_pct": 19.0,
+   "at": "2026-12-06T20:57:19Z",
+   "champ_pct": 18.9,
    "todo": [
     {
      "urgent": false,
@@ -58,7 +51,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Rashee Rice or Emmett Johnson",
-     "detail": "Rashee Rice 11.2 vs Emmett Johnson 11.0. Keeping Rashee Rice gives you a 58% chance to win vs 58% with Emmett Johnson.",
+     "detail": "Rashee Rice 11.2 vs Emmett Johnson 11.0. Keeping Rashee Rice gives you a 59% chance to win vs 59% with Emmett Johnson.",
      "tab": "home"
     }
    ]
@@ -68,7 +61,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-06T20:46:57Z",
+   "at": "2026-12-06T20:57:28Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -84,13 +77,6 @@
      "title": "Claim Caleb Douglas, drop DeMario Douglas",
      "detail": "Breakout radar gives him 72% to become a weekly starter. Cheap lottery ticket for DeMario Douglas.",
      "tab": "waivers"
-    },
-    {
-     "urgent": false,
-     "icon": "\ud83e\udd14",
-     "title": "Toss-up at WR: Rashee Rice or Ladd McConkey",
-     "detail": "Rashee Rice 11.2 vs Ladd McConkey 10.6. Keeping Rashee Rice gives you a 57% chance to win vs 56% with Ladd McConkey.",
-     "tab": "home"
     }
    ]
   },
@@ -99,14 +85,14 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-06T20:46:39Z",
-   "champ_pct": 24.6,
+   "at": "2026-12-06T20:57:10Z",
+   "champ_pct": 24.5,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Emmett Johnson, drop Jordyn Tyson",
-     "detail": "Real upgrade: about +2.8 pts a week in your lineup the rest of the way, title odds +1.5%.",
+     "detail": "Real upgrade: about +2.8 pts a week in your lineup the rest of the way, title odds +2.0%.",
      "tab": "waivers"
     },
     {
@@ -118,16 +104,16 @@
     },
     {
      "urgent": false,
-     "icon": "\ud83e\udd1d",
-     "title": "Offer Luther Burden III + Jaylen Warren for Javonte Williams (Big Deal Neil)",
-     "detail": "Title odds +5.7%. Would you do Luther Burden III and Jaylen Warren for Javonte Williams? I think it bumps your lineup about 4.1 pts a week, and Burden slides right into your WR spot over Bernard.",
-     "tab": "trades"
+     "icon": "\ud83e\udd14",
+     "title": "Toss-up at FLEX: Jaylen Warren or Luther Burden III",
+     "detail": "Jaylen Warren 13.8 vs Luther Burden III 12.6. Keeping Jaylen Warren gives you a 76% chance to win vs 75% with Luther Burden III.",
+     "tab": "home"
     },
     {
-     "urgent": true,
-     "icon": "\u23f3",
-     "title": "Trade deadline in 3 days",
-     "detail": "After that, trades lock for the season. Send any offers you want before then.",
+     "urgent": false,
+     "icon": "\ud83e\udd1d",
+     "title": "Offer Luther Burden III + Jaylen Warren for Javonte Williams (Big Deal Neil)",
+     "detail": "Title odds +5.6%. Would you do Luther Burden III and Jaylen Warren for Javonte Williams? I think it bumps your lineup about 4.1 pts a week, and Burden slides right into your WR spot over Bernard.",
      "tab": "trades"
     }
    ]
