@@ -8725,5 +8725,40 @@
    9.4
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLRSHYDS-26DEC06JACCHI-CHIDSWIFT4-20",
+  "side": "No",
+  "label": "D'Andre Swift under 20 rush yds",
+  "stat": "rush_yds",
+  "strike": 19.5,
+  "cost": 20,
+  "fee": 2.0,
+  "p": 39.5,
+  "edge": 19.5,
+  "ev": 79.7,
+  "at": "2026-12-06T19:53:41+00:00",
+  "date": "2026-12-06",
+  "q": 3,
+  "clock": "15:00",
+  "score": "JAX 9, CHI 10",
+  "game": "JAX @ CHI",
+  "home": "CHI",
+  "away": "JAX",
+  "week": 13,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": "D'Andre Swift",
+  "team": "CHI",
+  "had": 11.0,
+  "proj_full": 50.1,
+  "proj_left": 21.2,
+  "line": 20,
+  "need": 8.5,
+  "range": [
+   2.6,
+   13.9,
+   31.6
+  ],
+  "posted": false
  }
 ]
