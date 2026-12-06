@@ -920,6 +920,11 @@
    "at": "2026-12-06T18:58:23.132972+00:00",
    "n": 1,
    "sha256": "ad8c3f3537c10ba2d3aac6377f13af2b19f50ace98cee33eba233cce8082d00e"
+  },
+  {
+   "at": "2026-12-06T20:08:18.321889+00:00",
+   "n": 5,
+   "sha256": "1cd0410928f758dd80971a1a1f18fd07060fdc99ed7e42b480ba9066c410cdb3"
   }
  ],
  "kal_best": [
@@ -4676,6 +4681,11 @@
    "at": "2026-12-06T19:48:15.940020+00:00",
    "ch": "KALSHI",
    "id": "1579222966460223661"
+  },
+  {
+   "at": "2026-12-06T20:08:18.603756+00:00",
+   "ch": "RECEIPTS",
+   "id": "1579228010886725757"
   }
  ],
  "parlay_days": {
@@ -6536,7 +6546,7 @@
   "2026-12-04": 0,
   "2026-12-05": 0
  },
- "receipt_at": "2026-12-06T18:58:23.132972+00:00",
+ "receipt_at": "2026-12-06T20:08:18.321889+00:00",
  "receipted": [
   "Aaron Jones|Carries",
   "Ameer Abdullah|Anytime TD",
@@ -6562,6 +6572,9 @@
   "Chris Rodriguez Jr.|Anytime TD",
   "Christian McCaffrey|Rec yds",
   "Chuba Hubbard|Carries",
+  "DJ Moore|Anytime TD",
+  "DJ Moore|Catches",
+  "DJ Moore|Rec yds",
   "Dalton Kincaid|Catches",
   "Dalton Schultz|Catches",
   "Dalton Schultz|Rec yds",
@@ -7294,6 +7307,8 @@
   "Kayshon Boutte|Rec yds",
   "Kenneth Walker III|Carries",
   "Kenny Gainwell|Carries",
+  "Khalil Shakir|Catches",
+  "Khalil Shakir|Rec yds",
   "Kimani Vidal|Rush yds",
   "Kirk Cousins|Pass yds",
   "Kyle Juszczyk|Catches",
