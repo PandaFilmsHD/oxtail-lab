@@ -5,7 +5,7 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 13,
-   "at": "2026-12-06T21:27:26Z",
+   "at": "2026-12-06T21:35:59Z",
    "champ_pct": 20.4,
    "todo": [
     {
@@ -20,7 +20,7 @@
      "urgent": false,
      "icon": "\ud83e\ude79",
      "title": "Jahmyr Gibbs might not play (70%)",
-     "detail": "If he's ruled out, start Dylan Sampson (10.0).",
+     "detail": "If he's ruled out, start Dylan Sampson (9.4).",
      "tab": "home"
     },
     {
@@ -37,8 +37,8 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-06T21:27:52Z",
-   "champ_pct": 17.6,
+   "at": "2026-12-06T21:36:26Z",
+   "champ_pct": 18.0,
    "todo": [
     {
      "urgent": false,
@@ -68,7 +68,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-06T21:28:03Z",
+   "at": "2026-12-06T21:36:38Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -89,7 +89,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at WR: Rashee Rice or Ladd McConkey",
-     "detail": "Rashee Rice 11.2 vs Ladd McConkey 10.6. Keeping Rashee Rice gives you a 53% chance to win vs 53% with Ladd McConkey.",
+     "detail": "Rashee Rice 11.2 vs Ladd McConkey 10.6. Keeping Rashee Rice gives you a 53% chance to win vs 52% with Ladd McConkey.",
      "tab": "home"
     }
    ]
@@ -99,8 +99,8 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-06T21:27:39Z",
-   "champ_pct": 25.4,
+   "at": "2026-12-06T21:36:13Z",
+   "champ_pct": 25.6,
    "todo": [
     {
      "urgent": false,
@@ -120,14 +120,14 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Jaylen Warren or Luther Burden III",
-     "detail": "Jaylen Warren 13.8 vs Luther Burden III 12.6. Keeping Jaylen Warren gives you a 72% chance to win vs 72% with Luther Burden III.",
+     "detail": "Jaylen Warren 13.8 vs Luther Burden III 13.2. ",
      "tab": "home"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd1d",
      "title": "Offer Luther Burden III + Christian McCaffrey for Chuba Hubbard + Javonte Williams (Big Deal Neil)",
-     "detail": "Title odds +12.2%. Would you do Luther Burden III and Christian McCaffrey for Chuba Hubbard and Javonte Williams? I think Burden slides right into your WR spot over Bernard, and Williams is just sitting on your bench.",
+     "detail": "Title odds +12.1%. Would you do Luther Burden III and Christian McCaffrey for Chuba Hubbard and Javonte Williams? I think Burden slides right into your WR spot over Bernard, and Williams is just sitting on your bench.",
      "tab": "trades"
     }
    ]
