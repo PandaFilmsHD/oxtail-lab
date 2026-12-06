@@ -5,8 +5,8 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 13,
-   "at": "2026-12-06T23:04:44Z",
-   "champ_pct": 20.3,
+   "at": "2026-12-06T23:14:46Z",
+   "champ_pct": 20.2,
    "todo": [
     {
      "urgent": false,
@@ -27,7 +27,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at D: 49ers D/ST or Steelers D/ST",
-     "detail": "49ers D/ST 6.9 vs Steelers D/ST 6.5. ",
+     "detail": "49ers D/ST 6.8 vs Steelers D/ST 6.5. ",
      "tab": "home"
     }
    ]
@@ -37,21 +37,14 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-06T23:05:09Z",
-   "champ_pct": 18.9,
+   "at": "2026-12-06T23:15:08Z",
+   "champ_pct": 19.2,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Caleb Douglas, drop DeMario Douglas",
      "detail": "Breakout radar gives him 74% to become a weekly starter. Cheap lottery ticket for DeMario Douglas.",
-     "tab": "waivers"
-    },
-    {
-     "urgent": false,
-     "icon": "\ud83c\udfc6",
-     "title": "Playoff stash: add Bo Nix, drop Austin Ekeler",
-     "detail": "+3.1 lineup pts over weeks 15, 16, 17 (@LV, BUF, @NE). Grab him before someone else does.",
      "tab": "waivers"
     },
     {
@@ -68,14 +61,14 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-06T23:05:21Z",
+   "at": "2026-12-06T23:15:17Z",
    "champ_pct": 0.0,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Kyle Pitts Sr., drop Darren Waller",
-     "detail": "Fills a hole this week (+3.1 pts). You can drop him again after.",
+     "detail": "Real upgrade: about +1.6 pts a week in your lineup the rest of the way.",
      "tab": "waivers"
     },
     {
@@ -99,21 +92,21 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-06T23:04:56Z",
-   "champ_pct": 27.6,
+   "at": "2026-12-06T23:14:57Z",
+   "champ_pct": 27.8,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Emmett Johnson, drop Jordyn Tyson",
-     "detail": "Real upgrade: about +2.9 pts a week in your lineup the rest of the way, title odds +1.8%.",
+     "detail": "Real upgrade: about +2.9 pts a week in your lineup the rest of the way, title odds +1.7%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Seahawks D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +2.3 pts a week in your lineup the rest of the way, title odds +2.5%.",
+     "detail": "Real upgrade: about +2.3 pts a week in your lineup the rest of the way, title odds +2.7%.",
      "tab": "waivers"
     },
     {
@@ -127,7 +120,7 @@
      "urgent": false,
      "icon": "\ud83e\udd1d",
      "title": "Offer Luther Burden III + Jaylen Warren for Javonte Williams (Big Deal Neil)",
-     "detail": "Title odds +5.8%. Would you do Luther Burden III and Jaylen Warren for Javonte Williams? I think it bumps your lineup about 4.8 pts a week, and Burden slides right into your WR spot over Bernard.",
+     "detail": "Title odds +5.9%. Would you do Luther Burden III and Jaylen Warren for Javonte Williams? I think it bumps your lineup about 4.8 pts a week, and Burden slides right into your WR spot over Bernard.",
      "tab": "trades"
     }
    ]
