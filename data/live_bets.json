@@ -9808,5 +9808,31 @@
    84.3
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLTOTAL-26DEC06MIADEN-39",
+  "side": "No",
+  "label": "MIA @ DEN under 38.5",
+  "stat": "total",
+  "strike": 38.5,
+  "cost": 44,
+  "fee": 2.0,
+  "p": 57.1,
+  "edge": 13.1,
+  "ev": 24.1,
+  "at": "2026-12-06T21:55:38+00:00",
+  "date": "2026-12-06",
+  "q": 2,
+  "clock": "11:27",
+  "score": "MIA 3, DEN 6",
+  "game": "MIA @ DEN",
+  "home": "DEN",
+  "away": "MIA",
+  "week": 13,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": null,
+  "team": null,
+  "posted": true,
+  "msg": "1579255024523935838"
  }
 ]
