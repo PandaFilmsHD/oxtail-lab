@@ -9136,5 +9136,40 @@
    15.8
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLREC-26DEC06JACCHI-CHIRODUNZE15-5",
+  "side": "Yes",
+  "label": "Rome Odunze 5+ catches",
+  "stat": "rec",
+  "strike": 4.5,
+  "cost": 44,
+  "fee": 2.0,
+  "p": 62.3,
+  "edge": 18.3,
+  "ev": 35.3,
+  "at": "2026-12-06T20:32:20+00:00",
+  "date": "2026-12-06",
+  "q": 4,
+  "clock": "15:00",
+  "score": "JAX 9, CHI 17",
+  "game": "JAX @ CHI",
+  "home": "CHI",
+  "away": "JAX",
+  "week": 13,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": "Rome Odunze",
+  "team": "CHI",
+  "had": 4.0,
+  "proj_full": 4.2,
+  "proj_left": 1.0,
+  "line": 5,
+  "need": 0.5,
+  "range": [
+   0.0,
+   0.8,
+   1.4
+  ],
+  "posted": false
  }
 ]
