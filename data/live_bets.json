@@ -8970,5 +8970,31 @@
    0.8
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLGAME-26DEC06LACTB-TB",
+  "side": "No",
+  "label": "TB to lose",
+  "stat": "ml",
+  "strike": null,
+  "cost": 13,
+  "fee": 1.0,
+  "p": 25.0,
+  "edge": 12.0,
+  "ev": 78.7,
+  "at": "2026-12-06T20:21:59+00:00",
+  "date": "2026-12-06",
+  "q": 4,
+  "clock": "11:02",
+  "score": "LAC 9, TB 13",
+  "game": "LAC @ TB",
+  "home": "TB",
+  "away": "LAC",
+  "week": 13,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": null,
+  "team": "TB",
+  "posted": true,
+  "msg": "1579231456406937681"
  }
 ]
