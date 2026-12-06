@@ -903,6 +903,11 @@
    "at": "2026-12-06T16:46:47.735116+00:00",
    "n": 1,
    "sha256": "c5e60c71b06d75d097baf4f2af9cfadd2defc9c5f9f63cf80148c62aa6d7bc72"
+  },
+  {
+   "at": "2026-12-06T16:56:49.081322+00:00",
+   "n": 1,
+   "sha256": "015048f3c88838ae7028ea162574a0765db032d3ca3d6428be41f215e832408f"
   }
  ],
  "kal_best": [
@@ -4612,6 +4617,11 @@
    "at": "2026-12-06T16:46:49.058743+00:00",
    "ch": "KALSHI",
    "id": "1579177303836066006"
+  },
+  {
+   "at": "2026-12-06T16:56:49.444846+00:00",
+   "ch": "RECEIPTS",
+   "id": "1579179821555257386"
   }
  ],
  "parlay_days": {
@@ -6458,7 +6468,7 @@
   "2026-12-04": 0,
   "2026-12-05": 0
  },
- "receipt_at": "2026-12-06T16:46:47.735116+00:00",
+ "receipt_at": "2026-12-06T16:56:49.081322+00:00",
  "receipted": [
   "Aaron Jones|Carries",
   "Ameer Abdullah|Anytime TD",
@@ -7208,6 +7218,7 @@
   "KC Concepcion|Rec yds",
   "Kaelon Black|Carries",
   "Kaelon Black|Rush yds",
+  "Kaleb Johnson|Anytime TD",
   "Kaleb Johnson|Rush yds",
   "Kayshon Boutte|Rec yds",
   "Kenneth Walker III|Carries",
