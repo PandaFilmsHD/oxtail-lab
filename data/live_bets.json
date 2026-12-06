@@ -7572,5 +7572,31 @@
   "team": "CHI",
   "posted": true,
   "msg": "1579199837000179825"
+ },
+ {
+  "ticker": "KXNFLTOTAL-26DEC06LACTB-42",
+  "side": "No",
+  "label": "LAC @ TB under 41.5",
+  "stat": "total",
+  "strike": 41.5,
+  "cost": 46,
+  "fee": 2.0,
+  "p": 55.8,
+  "edge": 9.8,
+  "ev": 16.2,
+  "at": "2026-12-06T18:27:56+00:00",
+  "date": "2026-12-06",
+  "q": 1,
+  "clock": "0:36",
+  "score": "LAC 3, TB 3",
+  "game": "LAC @ TB",
+  "home": "TB",
+  "away": "LAC",
+  "week": 13,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": null,
+  "team": null,
+  "posted": true,
+  "msg": "1579202753392279715"
  }
 ]
