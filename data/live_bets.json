@@ -8996,5 +8996,40 @@
   "team": "TB",
   "posted": true,
   "msg": "1579231456406937681"
+ },
+ {
+  "ticker": "KXNFLREC-26DEC06GBNO-GBTKRAFT85-3",
+  "side": "Yes",
+  "label": "Tucker Kraft 3+ catches",
+  "stat": "rec",
+  "strike": 2.5,
+  "cost": 41,
+  "fee": 2.0,
+  "p": 54.1,
+  "edge": 13.1,
+  "ev": 25.8,
+  "at": "2026-12-06T20:23:17+00:00",
+  "date": "2026-12-06",
+  "q": 4,
+  "clock": "15:00",
+  "score": "GB 27, NO 13",
+  "game": "GB @ NO",
+  "home": "NO",
+  "away": "GB",
+  "week": 13,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": "Tucker Kraft",
+  "team": "GB",
+  "had": 2.0,
+  "proj_full": 4.1,
+  "proj_left": 0.7,
+  "line": 3,
+  "need": 0.5,
+  "range": [
+   0.0,
+   0.6,
+   1.0
+  ],
+  "posted": false
  }
 ]
