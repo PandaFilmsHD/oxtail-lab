@@ -9346,5 +9346,31 @@
    4.6
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLTOTAL-26DEC06PHIARI-37",
+  "side": "No",
+  "label": "PHI @ ARI under 36.5",
+  "stat": "total",
+  "strike": 36.5,
+  "cost": 43,
+  "fee": 2.0,
+  "p": 52.2,
+  "edge": 9.2,
+  "ev": 15.9,
+  "at": "2026-12-06T21:13:24+00:00",
+  "date": "2026-12-06",
+  "q": 1,
+  "clock": "8:47",
+  "score": "PHI 0, ARI 0",
+  "game": "PHI @ ARI",
+  "home": "ARI",
+  "away": "PHI",
+  "week": 13,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": null,
+  "team": null,
+  "posted": true,
+  "msg": "1579244394773749902"
  }
 ]
