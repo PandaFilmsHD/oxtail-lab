@@ -9677,5 +9677,40 @@
    3.8
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLRSHYDS-26DEC06MIADEN-MIAOGORDON0-25",
+  "side": "Yes",
+  "label": "Ollie Gordon II 25+ rush yds",
+  "stat": "rush_yds",
+  "strike": 24.5,
+  "cost": 55,
+  "fee": 2.0,
+  "p": 85.0,
+  "edge": 30.0,
+  "ev": 49.1,
+  "at": "2026-12-06T21:44:06+00:00",
+  "date": "2026-12-06",
+  "q": 2,
+  "clock": "14:21",
+  "score": "MIA 3, DEN 6",
+  "game": "MIA @ DEN",
+  "home": "DEN",
+  "away": "MIA",
+  "week": 13,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": "Ollie Gordon II",
+  "team": "MIA",
+  "had": 14.0,
+  "proj_full": 55.0,
+  "proj_left": 41.3,
+  "line": 25,
+  "need": 10.5,
+  "range": [
+   17.1,
+   32.9,
+   53.7
+  ],
+  "posted": false
  }
 ]
