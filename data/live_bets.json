@@ -8585,5 +8585,40 @@
    3.2
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLRECYDS-26DEC06LACTB-TBTHURST17-25",
+  "side": "Yes",
+  "label": "Ted Hurst III 25+ rec yds",
+  "stat": "rec_yds",
+  "strike": 24.5,
+  "cost": 43,
+  "fee": 2.0,
+  "p": 59.5,
+  "edge": 16.5,
+  "ev": 32.3,
+  "at": "2026-12-06T19:44:38+00:00",
+  "date": "2026-12-06",
+  "q": 3,
+  "clock": "14:51",
+  "score": "LAC 3, TB 13",
+  "game": "LAC @ TB",
+  "home": "TB",
+  "away": "LAC",
+  "week": 13,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": "Ted Hurst III",
+  "team": "TB",
+  "had": 20.0,
+  "proj_full": 29.0,
+  "proj_left": 13.4,
+  "line": 25,
+  "need": 4.5,
+  "range": [
+   0.0,
+   7.8,
+   20.1
+  ],
+  "posted": false
  }
 ]
