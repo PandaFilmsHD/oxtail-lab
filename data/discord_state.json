@@ -882,6 +882,11 @@
    "at": "2026-12-06T11:16:54.080851+00:00",
    "n": 1,
    "sha256": "636fa6ed5600dd66684391482771480dc5280b49f348eb7c46ff3cc7982620b5"
+  },
+  {
+   "at": "2026-12-06T13:11:00.136127+00:00",
+   "n": 2,
+   "sha256": "325c491e685eef55aac5254dd839db6feb55637a11be5adbb5b13901a304e1bd"
   }
  ],
  "kal_best": [
@@ -4507,6 +4512,11 @@
    "at": "2026-12-06T11:16:54.457369+00:00",
    "ch": "RECEIPTS",
    "id": "1579094278683230220"
+  },
+  {
+   "at": "2026-12-06T13:11:00.537310+00:00",
+   "ch": "RECEIPTS",
+   "id": "1579122993173364768"
   }
  ],
  "parlay_days": {
@@ -6257,7 +6267,7 @@
   "2026-12-03": 1,
   "2026-12-04": 0
  },
- "receipt_at": "2026-12-06T11:16:54.080851+00:00",
+ "receipt_at": "2026-12-06T13:11:00.136127+00:00",
  "receipted": [
   "Aaron Jones|Carries",
   "Ameer Abdullah|Anytime TD",
@@ -6909,6 +6919,7 @@
   "KA|KXNFLTOTAL-26DEC06HOUPIT-43|No",
   "KA|KXNFLTOTAL-26DEC06HOUPIT-48|No",
   "KA|KXNFLTOTAL-26DEC06HOUPIT-51|No",
+  "KA|KXNFLTOTAL-26DEC06JACCHI-35|No",
   "KA|KXNFLTOTAL-26DEC06JACCHI-38|No",
   "KA|KXNFLTOTAL-26DEC06JACCHI-41|No",
   "KA|KXNFLTOTAL-26DEC06JACCHI-44|No",
@@ -7030,6 +7041,7 @@
   "Omarion Hampton|Rush yds",
   "Patrick Mahomes|Pass yds",
   "Quinshon Judkins|Catches",
+  "RJ Harvey|Anytime TD",
   "RJ Harvey|Catches",
   "Rhamondre Stevenson|Carries",
   "Rome Odunze|Catches",
