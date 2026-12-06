@@ -5,7 +5,7 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 13,
-   "at": "2026-12-06T14:17:36Z",
+   "at": "2026-12-06T14:46:25Z",
    "champ_pct": 21.4,
    "todo": [
     {
@@ -30,7 +30,7 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-06T14:17:57Z",
+   "at": "2026-12-06T14:46:52Z",
    "champ_pct": 18.8,
    "todo": [
     {
@@ -44,7 +44,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Rashee Rice or Emmett Johnson",
-     "detail": "Rashee Rice 11.2 vs Emmett Johnson 11.0. Keeping Rashee Rice gives you a 62% chance to win vs 62% with Emmett Johnson.",
+     "detail": "Rashee Rice 11.2 vs Emmett Johnson 11.0. Keeping Rashee Rice gives you a 62% chance to win vs 61% with Emmett Johnson.",
      "tab": "home"
     }
    ]
@@ -54,7 +54,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-06T14:18:06Z",
+   "at": "2026-12-06T14:47:05Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -78,14 +78,14 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-06T14:17:46Z",
+   "at": "2026-12-06T14:46:38Z",
    "champ_pct": 23.8,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83e\ude79",
      "title": "DeVonta Smith might not play (69%)",
-     "detail": "If he's ruled out, start Luther Burden III (13.1).",
+     "detail": "If he's ruled out, start Luther Burden III (13.0).",
      "tab": "home"
     },
     {
@@ -99,14 +99,14 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Bills D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +1.7 pts a week in your lineup the rest of the way, title odds +2.3%.",
+     "detail": "Real upgrade: about +1.7 pts a week in your lineup the rest of the way, title odds +2.4%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Jaylen Warren or Luther Burden III",
-     "detail": "Jaylen Warren 13.8 vs Luther Burden III 13.1. Keeping Jaylen Warren gives you a 69% chance to win vs 68% with Luther Burden III.",
+     "detail": "Jaylen Warren 13.8 vs Luther Burden III 13.0. Keeping Jaylen Warren gives you a 69% chance to win vs 68% with Luther Burden III.",
      "tab": "home"
     }
    ]
