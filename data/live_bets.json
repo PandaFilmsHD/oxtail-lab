@@ -8375,5 +8375,40 @@
   "team": null,
   "posted": true,
   "msg": "1579218785427259538"
+ },
+ {
+  "ticker": "KXNFLREC-26DEC06LACTB-TBTHURST17-2",
+  "side": "Yes",
+  "label": "Ted Hurst III 2+ catches",
+  "stat": "rec",
+  "strike": 1.5,
+  "cost": 48,
+  "fee": 2.0,
+  "p": 66.5,
+  "edge": 18.5,
+  "ev": 32.9,
+  "at": "2026-12-06T19:34:16+00:00",
+  "date": "2026-12-06",
+  "q": 2,
+  "clock": "0:00",
+  "score": "LAC 3, TB 13",
+  "game": "LAC @ TB",
+  "home": "TB",
+  "away": "LAC",
+  "week": 13,
+  "how": "\ud83e\uddee Halftime re-sim: the rest of the game from LAC 3, TB 13 (model trained on 10 seasons of play-by-play)",
+  "player": "Ted Hurst III",
+  "team": "TB",
+  "had": 1.0,
+  "proj_full": 2.3,
+  "proj_left": 1.0,
+  "line": 2,
+  "need": 0.5,
+  "range": [
+   0.0,
+   0.8,
+   1.5
+  ],
+  "posted": false
  }
 ]
