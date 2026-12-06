@@ -5,8 +5,8 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 13,
-   "at": "2026-12-06T18:05:59Z",
-   "champ_pct": 20.9,
+   "at": "2026-12-06T18:16:12Z",
+   "champ_pct": 20.6,
    "todo": [
     {
      "urgent": false,
@@ -30,8 +30,8 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-06T18:06:22Z",
-   "champ_pct": 19.3,
+   "at": "2026-12-06T18:16:36Z",
+   "champ_pct": 18.6,
    "todo": [
     {
      "urgent": false,
@@ -43,8 +43,8 @@
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
-     "title": "Toss-up at FLEX: Rashee Rice or Emmett Johnson",
-     "detail": "Rashee Rice 11.2 vs Emmett Johnson 11.0. Keeping Rashee Rice gives you a 59% chance to win vs 59% with Emmett Johnson.",
+     "title": "Toss-up at FLEX: Emmett Johnson or Emeka Egbuka",
+     "detail": "Emmett Johnson 11.0 vs Emeka Egbuka 11.0. Matchups: Emmett Johnson vs #6, Emeka Egbuka vs #24 (32 = easiest).",
      "tab": "home"
     }
    ]
@@ -54,21 +54,21 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-06T18:06:32Z",
+   "at": "2026-12-06T18:16:46Z",
    "champ_pct": 0.0,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Caleb Douglas, drop DeMario Douglas",
-     "detail": "Breakout radar gives him 72% to become a weekly starter. Cheap lottery ticket for DeMario Douglas.",
+     "detail": "Breakout radar gives him 73% to become a weekly starter. Cheap lottery ticket for DeMario Douglas.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at WR: Rashee Rice or Ladd McConkey",
-     "detail": "Rashee Rice 11.2 vs Ladd McConkey 10.5. Keeping Rashee Rice gives you a 53% chance to win vs 52% with Ladd McConkey.",
+     "detail": "Rashee Rice 11.2 vs Ladd McConkey 10.2. Keeping Rashee Rice gives you a 54% chance to win vs 53% with Ladd McConkey.",
      "tab": "home"
     }
    ]
@@ -78,35 +78,35 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-06T18:06:10Z",
-   "champ_pct": 22.9,
+   "at": "2026-12-06T18:16:24Z",
+   "champ_pct": 23.7,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83e\ude79",
      "title": "DeVonta Smith might not play (69%)",
-     "detail": "If he's ruled out, start Luther Burden III (13.0).",
+     "detail": "If he's ruled out, start Luther Burden III (13.1).",
      "tab": "home"
     },
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Emmett Johnson, drop Jordyn Tyson",
-     "detail": "Real upgrade: about +2.9 pts a week in your lineup the rest of the way, title odds +1.9%.",
+     "detail": "Real upgrade: about +2.9 pts a week in your lineup the rest of the way, title odds +1.6%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Bills D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +1.7 pts a week in your lineup the rest of the way, title odds +2.2%.",
+     "detail": "Real upgrade: about +1.7 pts a week in your lineup the rest of the way, title odds +2.5%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Jaylen Warren or Luther Burden III",
-     "detail": "Jaylen Warren 13.9 vs Luther Burden III 13.0. Keeping Jaylen Warren gives you a 68% chance to win vs 68% with Luther Burden III.",
+     "detail": "Jaylen Warren 13.9 vs Luther Burden III 13.1. Keeping Jaylen Warren gives you a 68% chance to win vs 67% with Luther Burden III.",
      "tab": "home"
     }
    ]
