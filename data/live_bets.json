@@ -10044,5 +10044,31 @@
    2.5
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLTOTAL-26DEC06CARMIN-47",
+  "side": "No",
+  "label": "CAR @ MIN under 46.5",
+  "stat": "total",
+  "strike": 46.5,
+  "cost": 45,
+  "fee": 2.0,
+  "p": 62.6,
+  "edge": 17.6,
+  "ev": 33.2,
+  "at": "2026-12-06T22:08:26+00:00",
+  "date": "2026-12-06",
+  "q": 2,
+  "clock": "12:42",
+  "score": "CAR 0, MIN 10",
+  "game": "CAR @ MIN",
+  "home": "MIN",
+  "away": "CAR",
+  "week": 13,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": null,
+  "team": null,
+  "posted": true,
+  "msg": "1579258242326859901"
  }
 ]
