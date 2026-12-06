@@ -9372,5 +9372,31 @@
   "team": null,
   "posted": true,
   "msg": "1579244394773749902"
+ },
+ {
+  "ticker": "KXNFLSPREAD-26DEC06PHIARI-PHI3",
+  "side": "No",
+  "label": "PHI not by 3+",
+  "stat": "spread",
+  "strike": 2.5,
+  "cost": 55,
+  "fee": 2.0,
+  "p": 68.2,
+  "edge": 13.2,
+  "ev": 19.7,
+  "at": "2026-12-06T21:14:42+00:00",
+  "date": "2026-12-06",
+  "q": 1,
+  "clock": "8:05",
+  "score": "PHI 0, ARI 6",
+  "game": "PHI @ ARI",
+  "home": "ARI",
+  "away": "PHI",
+  "week": 13,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": null,
+  "team": "PHI",
+  "posted": true,
+  "msg": "1579244722587705416"
  }
 ]
