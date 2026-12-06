@@ -8410,5 +8410,40 @@
    1.5
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLRSHYDS-26DEC06DETATL-DETJGOFF16-10",
+  "side": "Yes",
+  "label": "Jared Goff 10+ rush yds",
+  "stat": "rush_yds",
+  "strike": 9.5,
+  "cost": 23,
+  "fee": 2.0,
+  "p": 49.5,
+  "edge": 26.5,
+  "ev": 98.0,
+  "at": "2026-12-06T19:36:50+00:00",
+  "date": "2026-12-06",
+  "q": 2,
+  "clock": "0:00",
+  "score": "DET 7, ATL 2",
+  "game": "DET @ ATL",
+  "home": "ATL",
+  "away": "DET",
+  "week": 13,
+  "how": "\ud83e\uddee Halftime re-sim: the rest of the game from DET 7, ATL 2 (model trained on 10 seasons of play-by-play)",
+  "player": "Jared Goff",
+  "team": "DET",
+  "had": 8.0,
+  "proj_full": 3.9,
+  "proj_left": 2.4,
+  "line": 10,
+  "need": 1.5,
+  "range": [
+   0.0,
+   1.4,
+   7.0
+  ],
+  "posted": false
  }
 ]
