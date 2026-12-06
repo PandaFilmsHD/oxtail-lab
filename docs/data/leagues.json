@@ -5,7 +5,7 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 13,
-   "at": "2026-12-06T18:26:25Z",
+   "at": "2026-12-06T18:36:24Z",
    "champ_pct": 20.7,
    "todo": [
     {
@@ -30,8 +30,8 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-06T18:26:51Z",
-   "champ_pct": 19.1,
+   "at": "2026-12-06T18:36:46Z",
+   "champ_pct": 19.3,
    "todo": [
     {
      "urgent": false,
@@ -44,7 +44,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Emmett Johnson or Emeka Egbuka",
-     "detail": "Emmett Johnson 11.0 vs Emeka Egbuka 11.0. Matchups: Emmett Johnson vs #6, Emeka Egbuka vs #24 (32 = easiest).",
+     "detail": "Emmett Johnson 11.0 vs Emeka Egbuka 10.8. Matchups: Emmett Johnson vs #6, Emeka Egbuka vs #24 (32 = easiest).",
      "tab": "home"
     }
    ]
@@ -54,7 +54,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-06T18:27:03Z",
+   "at": "2026-12-06T18:36:57Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -68,7 +68,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at WR: Rashee Rice or Ladd McConkey",
-     "detail": "Rashee Rice 11.2 vs Ladd McConkey 10.2. Keeping Rashee Rice gives you a 54% chance to win vs 53% with Ladd McConkey.",
+     "detail": "Rashee Rice 11.2 vs Ladd McConkey 11.1. Ladd McConkey has the higher ceiling (19.2 vs 13.2). Go with him if you need a big week.",
      "tab": "home"
     }
    ]
@@ -78,21 +78,21 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-06T18:26:38Z",
-   "champ_pct": 23.2,
+   "at": "2026-12-06T18:36:34Z",
+   "champ_pct": 23.1,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83e\ude79",
      "title": "DeVonta Smith might not play (69%)",
-     "detail": "If he's ruled out, start Luther Burden III (13.1).",
+     "detail": "If he's ruled out, start Luther Burden III (13.0).",
      "tab": "home"
     },
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Emmett Johnson, drop Jordyn Tyson",
-     "detail": "Real upgrade: about +2.9 pts a week in your lineup the rest of the way, title odds +1.5%.",
+     "detail": "Real upgrade: about +2.9 pts a week in your lineup the rest of the way, title odds +1.6%.",
      "tab": "waivers"
     },
     {
@@ -105,8 +105,8 @@
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
-     "title": "Toss-up at FLEX: Jaylen Warren or Luther Burden III",
-     "detail": "Jaylen Warren 13.9 vs Luther Burden III 13.1. Keeping Jaylen Warren gives you a 68% chance to win vs 67% with Luther Burden III.",
+     "title": "Toss-up at FLEX: Jaylen Warren or Jacory Croskey-Merritt",
+     "detail": "Jaylen Warren 13.9 vs Jacory Croskey-Merritt 13.1. Jaylen Warren is safer (floor 9.7 vs 7.0).",
      "tab": "home"
     }
    ]
