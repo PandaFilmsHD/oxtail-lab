@@ -5,8 +5,8 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 13,
-   "at": "2026-12-06T21:17:35Z",
-   "champ_pct": 20.3,
+   "at": "2026-12-06T21:27:26Z",
+   "champ_pct": 20.4,
    "todo": [
     {
      "urgent": false,
@@ -37,14 +37,21 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-06T21:18:01Z",
-   "champ_pct": 18.5,
+   "at": "2026-12-06T21:27:52Z",
+   "champ_pct": 17.6,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Caleb Douglas, drop DeMario Douglas",
      "detail": "Breakout radar gives him 73% to become a weekly starter. Cheap lottery ticket for DeMario Douglas.",
+     "tab": "waivers"
+    },
+    {
+     "urgent": false,
+     "icon": "\ud83c\udfc6",
+     "title": "Playoff stash: add Kyler Murray, drop Austin Ekeler",
+     "detail": "+3.2 lineup pts over weeks 15, 16, 17 (DET, WSH, @NYJ). Grab him before someone else does.",
      "tab": "waivers"
     },
     {
@@ -61,7 +68,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-06T21:18:14Z",
+   "at": "2026-12-06T21:28:03Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -92,7 +99,7 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-06T21:17:48Z",
+   "at": "2026-12-06T21:27:39Z",
    "champ_pct": 25.4,
    "todo": [
     {
@@ -106,21 +113,21 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Bills D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +1.7 pts a week in your lineup the rest of the way, title odds +2.7%.",
+     "detail": "Real upgrade: about +1.7 pts a week in your lineup the rest of the way, title odds +2.9%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Jaylen Warren or Luther Burden III",
-     "detail": "Jaylen Warren 13.8 vs Luther Burden III 12.6. Keeping Jaylen Warren gives you a 73% chance to win vs 72% with Luther Burden III.",
+     "detail": "Jaylen Warren 13.8 vs Luther Burden III 12.6. Keeping Jaylen Warren gives you a 72% chance to win vs 72% with Luther Burden III.",
      "tab": "home"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd1d",
      "title": "Offer Luther Burden III + Christian McCaffrey for Chuba Hubbard + Javonte Williams (Big Deal Neil)",
-     "detail": "Title odds +12.3%. Would you do Luther Burden III and Christian McCaffrey for Chuba Hubbard and Javonte Williams? I think Burden slides right into your WR spot over Bernard, and Williams is just sitting on your bench.",
+     "detail": "Title odds +12.2%. Would you do Luther Burden III and Christian McCaffrey for Chuba Hubbard and Javonte Williams? I think Burden slides right into your WR spot over Bernard, and Williams is just sitting on your bench.",
      "tab": "trades"
     }
    ]
