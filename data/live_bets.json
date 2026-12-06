@@ -8026,5 +8026,40 @@
    48.0
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLRSHYDS-26DEC06JACCHI-JACTLAWRENCE16-40",
+  "side": "Yes",
+  "label": "Trevor Lawrence 40+ rush yds",
+  "stat": "rush_yds",
+  "strike": 39.5,
+  "cost": 55,
+  "fee": 2.0,
+  "p": 76.3,
+  "edge": 21.3,
+  "ev": 33.9,
+  "at": "2026-12-06T18:53:40+00:00",
+  "date": "2026-12-06",
+  "q": 2,
+  "clock": "13:28",
+  "score": "JAX 6, CHI 0",
+  "game": "JAX @ CHI",
+  "home": "CHI",
+  "away": "JAX",
+  "week": 13,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": "Trevor Lawrence",
+  "team": "JAX",
+  "had": 35.0,
+  "proj_full": 14.2,
+  "proj_left": 15.1,
+  "line": 40,
+  "need": 4.5,
+  "range": [
+   4.9,
+   11.3,
+   20.3
+  ],
+  "posted": false
  }
 ]
