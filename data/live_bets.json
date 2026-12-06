@@ -8061,5 +8061,31 @@
    20.3
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLTOTAL-26DEC06GBNO-48",
+  "side": "No",
+  "label": "GB @ NO under 47.5",
+  "stat": "total",
+  "strike": 47.5,
+  "cost": 46,
+  "fee": 2.0,
+  "p": 55.2,
+  "edge": 9.2,
+  "ev": 15.1,
+  "at": "2026-12-06T18:56:20+00:00",
+  "date": "2026-12-06",
+  "q": 2,
+  "clock": "8:59",
+  "score": "GB 7, NO 7",
+  "game": "GB @ NO",
+  "home": "NO",
+  "away": "GB",
+  "week": 13,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": null,
+  "team": null,
+  "posted": true,
+  "msg": "1579209902616748153"
  }
 ]
