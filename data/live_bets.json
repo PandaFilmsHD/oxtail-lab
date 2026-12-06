@@ -9904,5 +9904,40 @@
    6.9
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLREC-26DEC06PHIARI-PHIDCOOPER80-2",
+  "side": "No",
+  "label": "Darius Cooper under 2 catches",
+  "stat": "rec",
+  "strike": 1.5,
+  "cost": 36,
+  "fee": 2.0,
+  "p": 51.3,
+  "edge": 15.3,
+  "ev": 35.0,
+  "at": "2026-12-06T22:03:19+00:00",
+  "date": "2026-12-06",
+  "q": 2,
+  "clock": "8:50",
+  "score": "PHI 14, ARI 14",
+  "game": "PHI @ ARI",
+  "home": "ARI",
+  "away": "PHI",
+  "week": 13,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": "Darius Cooper",
+  "team": "PHI",
+  "had": 0.0,
+  "proj_full": 2.6,
+  "proj_left": 1.6,
+  "line": 2,
+  "need": 1.5,
+  "range": [
+   0.6,
+   1.4,
+   2.7
+  ],
+  "posted": false
  }
 ]
