@@ -8087,5 +8087,40 @@
   "team": null,
   "posted": true,
   "msg": "1579209902616748153"
+ },
+ {
+  "ticker": "KXNFLPASSYDS-26DEC06JACCHI-CHICWILLIAMS18-175",
+  "side": "No",
+  "label": "Caleb Williams under 175 pass yds",
+  "stat": "pass_yds",
+  "strike": 174.5,
+  "cost": 31,
+  "fee": 2.0,
+  "p": 47.1,
+  "edge": 16.1,
+  "ev": 42.7,
+  "at": "2026-12-06T18:58:56+00:00",
+  "date": "2026-12-06",
+  "q": 2,
+  "clock": "10:26",
+  "score": "JAX 6, CHI 0",
+  "game": "JAX @ CHI",
+  "home": "CHI",
+  "away": "JAX",
+  "week": 13,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": "Caleb Williams",
+  "team": "CHI",
+  "had": 27.0,
+  "proj_full": 232.3,
+  "proj_left": 155.1,
+  "line": 175,
+  "need": 147.5,
+  "range": [
+   115.7,
+   151.8,
+   191.0
+  ],
+  "posted": false
  }
 ]
