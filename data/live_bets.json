@@ -8935,5 +8935,40 @@
    26.7
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLPASSTDS-26DEC06DETATL-DETJGOFF16-2",
+  "side": "Yes",
+  "label": "Jared Goff 2+ pass TDs",
+  "stat": "pass_tds",
+  "strike": 1.5,
+  "cost": 31,
+  "fee": 2.0,
+  "p": 43.8,
+  "edge": 12.8,
+  "ev": 32.6,
+  "at": "2026-12-06T20:20:39+00:00",
+  "date": "2026-12-06",
+  "q": 3,
+  "clock": "1:32",
+  "score": "DET 14, ATL 2",
+  "game": "DET @ ATL",
+  "home": "ATL",
+  "away": "DET",
+  "week": 13,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": "Jared Goff",
+  "team": "DET",
+  "had": 1.0,
+  "proj_full": 2.2,
+  "proj_left": 0.4,
+  "line": 2,
+  "need": 0.5,
+  "range": [
+   0.0,
+   0.0,
+   0.8
+  ],
+  "posted": false
  }
 ]
