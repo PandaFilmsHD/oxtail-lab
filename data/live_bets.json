@@ -8620,5 +8620,40 @@
    20.1
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLRSHYDS-26DEC06WASTEN-TENTPOLLARD20-80",
+  "side": "No",
+  "label": "Tony Pollard under 80 rush yds",
+  "stat": "rush_yds",
+  "strike": 79.5,
+  "cost": 39,
+  "fee": 2.0,
+  "p": 55.7,
+  "edge": 16.7,
+  "ev": 35.7,
+  "at": "2026-12-06T19:47:12+00:00",
+  "date": "2026-12-06",
+  "q": 3,
+  "clock": "10:38",
+  "score": "WAS 3, TEN 13",
+  "game": "WSH @ TEN",
+  "home": "TEN",
+  "away": "WAS",
+  "week": 13,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": "Tony Pollard",
+  "team": "TEN",
+  "had": 46.0,
+  "proj_full": 80.3,
+  "proj_left": 39.2,
+  "line": 80,
+  "need": 33.5,
+  "range": [
+   13.9,
+   29.5,
+   50.4
+  ],
+  "posted": false
  }
 ]
