@@ -19,8 +19,8 @@
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
-     "title": "Toss-up at D: 49ers D/ST or Steelers D/ST",
-     "detail": "49ers D/ST 6.9 vs Steelers D/ST 6.5. ",
+     "title": "Toss-up at WR: Konata Mumpfield or KC Concepcion",
+     "detail": "Konata Mumpfield 8.8 vs KC Concepcion 8.2. Keeping Konata Mumpfield gives you a 68% chance to win vs 67% with KC Concepcion.",
      "tab": "home"
     }
    ]
@@ -54,7 +54,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-06T17:36:08Z",
+   "at": "2026-12-06T17:46:00Z",
    "champ_pct": 0.0,
    "todo": [
     {
