@@ -930,6 +930,11 @@
    "at": "2026-12-06T20:38:26.883897+00:00",
    "n": 2,
    "sha256": "6172639959d22626b3226318e6647b3959b99a69b530a2c01ff0960fec2cf363"
+  },
+  {
+   "at": "2026-12-06T21:09:12.143685+00:00",
+   "n": 1,
+   "sha256": "deb2468d31cd18cce8fc7a3805db4ff45da960c1961b7420bd562d63c955d0f0"
   }
  ],
  "kal_best": [
@@ -1279,7 +1284,19 @@
   "12|KA|KXNFLTOTAL-26NOV27DENPIT-29|Yes",
   "12|KA|KXNFLTOTAL-26NOV29LVCLE-32|Yes",
   "12|KA|KXNFLTOTAL-26NOV29LVCLE-35|Yes",
-  "12|KA|KXNFLTOTAL-26NOV29LVCLE-47|Yes"
+  "12|KA|KXNFLTOTAL-26NOV29LVCLE-47|Yes",
+  "13|KA|KXNFLSPREAD-26DEC06LACTB-TB11|Yes",
+  "13|KA|KXNFLSPREAD-26DEC06LACTB-TB14|Yes",
+  "13|KA|KXNFLTOTAL-26DEC06LACTB-40|No",
+  "13|KA|KXNFLTOTAL-26DEC06WASTEN-37|No",
+  "13|KA|KXNFLTOTAL-26DEC06WASTEN-40|No",
+  "13|KA|KXNFLTOTAL-26DEC06WASTEN-43|No",
+  "13|KA|KXNFLTOTAL-26DEC06WASTEN-46|No",
+  "13|KA|KXNFLTOTAL-26DEC06WASTEN-47|No",
+  "13|KA|KXNFLTOTAL-26DEC06WASTEN-48|No",
+  "13|KA|KXNFLTOTAL-26DEC06WASTEN-49|No",
+  "13|KA|KXNFLTOTAL-26DEC06WASTEN-55|No",
+  "13|KA|KXNFLTOTAL-26DEC06WASTEN-58|No"
  ],
  "kal_shown": [
   "KA|KXNFLPASSTDS-26NOV19INDHOU-INDDJONES17-2|No",
@@ -1624,6 +1641,18 @@
    "actual": "17.0-10.0",
    "kind": "game",
    "u": 1.174,
+   "win": true
+  },
+  "KXNFLGAME-26DEC06LACTB-TB|No": {
+   "actual": "12.0-20.0",
+   "kind": "game",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLGAME-26DEC06WASTEN-WAS|No": {
+   "actual": "20.0-27.0",
+   "kind": "game",
+   "u": 0.961,
    "win": true
   },
   "KXNFLGAME-26NOV23CINWAS-WAS|Yes": {
@@ -2640,6 +2669,18 @@
    "u": 0.923,
    "win": true
   },
+  "KXNFLSPREAD-26DEC06LACTB-TB8|Yes": {
+   "actual": "12.0-20.0",
+   "kind": "game",
+   "u": 1.222,
+   "win": true
+  },
+  "KXNFLSPREAD-26DEC06WASTEN-TEN8|Yes": {
+   "actual": "20.0-27.0",
+   "kind": "game",
+   "u": -1,
+   "win": false
+  },
   "KXNFLSPREAD-26NOV22MINSF-SF8|Yes": {
    "actual": "10.0-35.0",
    "kind": "game",
@@ -2754,6 +2795,18 @@
    "u": 1.381,
    "win": true
   },
+  "KXNFLTOTAL-26DEC06LACTB-42|No": {
+   "actual": "12.0-20.0",
+   "kind": "game",
+   "u": 1.083,
+   "win": true
+  },
+  "KXNFLTOTAL-26DEC06WASTEN-40|Yes": {
+   "actual": "20.0-27.0",
+   "kind": "game",
+   "u": 1.439,
+   "win": true
+  },
   "KXNFLTOTAL-26NOV22MINSF-55|No": {
    "actual": "10.0-35.0",
    "kind": "game",
@@ -2864,9 +2917,9 @@
   }
  },
  "live_rec": {
-  "l": 131,
-  "u": 11.403,
-  "w": 76
+  "l": 133,
+  "u": 14.108,
+  "w": 80
  },
  "msgs": [
   {
@@ -4703,6 +4756,31 @@
    "at": "2026-12-06T20:38:28.117148+00:00",
    "ch": "KALSHI",
    "id": "1579235600798847038"
+  },
+  {
+   "at": "2026-12-06T21:09:12.721019+00:00",
+   "ch": "RECEIPTS",
+   "id": "1579243336513101885"
+  },
+  {
+   "at": "2026-12-06T21:09:13.573275+00:00",
+   "ch": "KALSHI",
+   "id": "1579243341042679939"
+  },
+  {
+   "at": "2026-12-06T21:09:14.481243+00:00",
+   "ch": "RESULTS",
+   "id": "1579243344821747723"
+  },
+  {
+   "at": "2026-12-06T21:09:15.458227+00:00",
+   "ch": "RESULTS",
+   "id": "1579243349259452638"
+  },
+  {
+   "at": "2026-12-06T21:09:16.330325+00:00",
+   "ch": "RESULTS",
+   "id": "1579243352954634372"
   }
  ],
  "parlay_days": {
@@ -5206,6 +5284,12 @@
    "week": "13",
    "who": "TEN-WAS"
   },
+  "KA|KXNFLTOTAL-26DEC07DALSEA-51|No": {
+   "at": "2026-12-06T21:09:12.143685+00:00",
+   "day": "2026-12-06",
+   "week": "13",
+   "who": "DAL-SEA"
+  },
   "KA|KXNFLTOTAL-26NOV26KCBUF-48|Yes": {
    "at": "2026-11-24T08:04:00.369804+00:00",
    "day": "2026-11-24",
@@ -5395,11 +5479,15 @@
    "week": "12"
   },
   "G|TEN|tot|Under": {
+   "actual": null,
    "at": "2026-12-06T16:25:03.586468+00:00",
    "ch": "best",
+   "graded_at": "2026-12-06T21:09:12.143685+00:00",
    "kick": "2026-12-06T18:00:00Z",
    "price": -111,
+   "result": "loss",
    "text": "WAS @ TEN: Under 41.5",
+   "u": -0.5,
    "units": 0.5,
    "week": "13"
   },
@@ -6253,6 +6341,16 @@
    "units": 1,
    "week": "13"
   },
+  "KA|KXNFLTOTAL-26DEC07DALSEA-51|No": {
+   "at": "2026-12-06T21:09:12.143685+00:00",
+   "ch": "kalshi",
+   "cost": 45,
+   "fee": 1.7,
+   "kick": "2026-12-08T01:15:00Z",
+   "text": "DAL @ SEA under 50.5",
+   "units": 1,
+   "week": "13"
+  },
   "KA|KXNFLTOTAL-26NOV22NOCHI-47|Yes": {
    "at": "2026-11-22T21:44:38.878462+00:00",
    "backfill": true,
@@ -6563,7 +6661,7 @@
   "2026-12-04": 0,
   "2026-12-05": 0
  },
- "receipt_at": "2026-12-06T20:38:26.883897+00:00",
+ "receipt_at": "2026-12-06T21:09:12.143685+00:00",
  "receipted": [
   "Aaron Jones|Carries",
   "Ameer Abdullah|Anytime TD",
@@ -6596,6 +6694,7 @@
   "Dalton Schultz|Catches",
   "Dalton Schultz|Rec yds",
   "Darius Cooper|Catches",
+  "Dawson Knox|Catches",
   "Deion Burks|Catches",
   "Deion Burks|Rec yds",
   "Denzel Boston|Catches",
@@ -7386,9 +7485,9 @@
   "Zonovan Knight|Catches"
  ],
  "record": {
-  "l": 18,
+  "l": 19,
   "p": 0,
-  "u": 1.823,
+  "u": 1.323,
   "w": 20
  },
  "record_by": {
