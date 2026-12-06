@@ -5,8 +5,8 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 13,
-   "at": "2026-12-06T17:55:22Z",
-   "champ_pct": 21.1,
+   "at": "2026-12-06T18:05:59Z",
+   "champ_pct": 20.9,
    "todo": [
     {
      "urgent": false,
@@ -19,8 +19,8 @@
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
-     "title": "Toss-up at WR: Konata Mumpfield or KC Concepcion",
-     "detail": "Konata Mumpfield 8.8 vs KC Concepcion 8.2. Keeping Konata Mumpfield gives you a 68% chance to win vs 67% with KC Concepcion.",
+     "title": "Toss-up at D: 49ers D/ST or Steelers D/ST",
+     "detail": "49ers D/ST 6.9 vs Steelers D/ST 6.7. ",
      "tab": "home"
     }
    ]
@@ -30,8 +30,8 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-06T17:55:45Z",
-   "champ_pct": 18.4,
+   "at": "2026-12-06T18:06:22Z",
+   "champ_pct": 19.3,
    "todo": [
     {
      "urgent": false,
@@ -44,7 +44,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Rashee Rice or Emmett Johnson",
-     "detail": "Rashee Rice 11.2 vs Emmett Johnson 11.0. Keeping Rashee Rice gives you a 60% chance to win vs 59% with Emmett Johnson.",
+     "detail": "Rashee Rice 11.2 vs Emmett Johnson 11.0. Keeping Rashee Rice gives you a 59% chance to win vs 59% with Emmett Johnson.",
      "tab": "home"
     }
    ]
@@ -54,7 +54,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-06T17:55:56Z",
+   "at": "2026-12-06T18:06:32Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -78,8 +78,8 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-06T17:55:34Z",
-   "champ_pct": 24.5,
+   "at": "2026-12-06T18:06:10Z",
+   "champ_pct": 22.9,
    "todo": [
     {
      "urgent": false,
@@ -92,21 +92,21 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Emmett Johnson, drop Jordyn Tyson",
-     "detail": "Real upgrade: about +2.9 pts a week in your lineup the rest of the way, title odds +1.5%.",
+     "detail": "Real upgrade: about +2.9 pts a week in your lineup the rest of the way, title odds +1.9%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Bills D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +1.7 pts a week in your lineup the rest of the way, title odds +2.6%.",
+     "detail": "Real upgrade: about +1.7 pts a week in your lineup the rest of the way, title odds +2.2%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Jaylen Warren or Luther Burden III",
-     "detail": "Jaylen Warren 13.8 vs Luther Burden III 13.0. Keeping Jaylen Warren gives you a 69% chance to win vs 68% with Luther Burden III.",
+     "detail": "Jaylen Warren 13.9 vs Luther Burden III 13.0. Keeping Jaylen Warren gives you a 68% chance to win vs 68% with Luther Burden III.",
      "tab": "home"
     }
    ]
