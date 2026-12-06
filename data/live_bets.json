@@ -9424,5 +9424,40 @@
   "team": "DEN",
   "posted": true,
   "msg": "1579245368095281194"
+ },
+ {
+  "ticker": "KXNFLPASSYDS-26DEC06BUFNE-BUFJALLEN17-275",
+  "side": "Yes",
+  "label": "Josh Allen 275+ pass yds",
+  "stat": "pass_yds",
+  "strike": 274.5,
+  "cost": 25,
+  "fee": 2.0,
+  "p": 37.5,
+  "edge": 12.5,
+  "ev": 39.0,
+  "at": "2026-12-06T21:26:11+00:00",
+  "date": "2026-12-06",
+  "q": 1,
+  "clock": "15:00",
+  "score": "BUF 0, NE 0",
+  "game": "BUF @ NE",
+  "home": "NE",
+  "away": "BUF",
+  "week": 13,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": "Josh Allen",
+  "team": "BUF",
+  "had": 0.0,
+  "proj_full": 235.0,
+  "proj_left": 250.1,
+  "line": 275,
+  "need": 274.5,
+  "range": [
+   186.6,
+   244.7,
+   308.1
+  ],
+  "posted": false
  }
 ]
