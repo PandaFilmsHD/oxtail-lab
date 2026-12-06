@@ -877,6 +877,11 @@
    "at": "2026-12-06T07:29:51.271014+00:00",
    "n": 1,
    "sha256": "822957da45acd3dba43145e619ad77214e618497a928274c34c9ca65c8890a54"
+  },
+  {
+   "at": "2026-12-06T11:16:54.080851+00:00",
+   "n": 1,
+   "sha256": "636fa6ed5600dd66684391482771480dc5280b49f348eb7c46ff3cc7982620b5"
   }
  ],
  "kal_best": [
@@ -4497,6 +4502,11 @@
    "at": "2026-12-06T07:29:52.227632+00:00",
    "ch": "RECEIPTS",
    "id": "1579037141575405638"
+  },
+  {
+   "at": "2026-12-06T11:16:54.457369+00:00",
+   "ch": "RECEIPTS",
+   "id": "1579094278683230220"
   }
  ],
  "parlay_days": {
@@ -6247,7 +6257,7 @@
   "2026-12-03": 1,
   "2026-12-04": 0
  },
- "receipt_at": "2026-12-06T07:29:51.271014+00:00",
+ "receipt_at": "2026-12-06T11:16:54.080851+00:00",
  "receipted": [
   "Aaron Jones|Carries",
   "Ameer Abdullah|Anytime TD",
@@ -6274,6 +6284,7 @@
   "Christian McCaffrey|Rec yds",
   "Chuba Hubbard|Carries",
   "Dalton Kincaid|Catches",
+  "Dalton Schultz|Catches",
   "Dalton Schultz|Rec yds",
   "Darius Cooper|Catches",
   "Deion Burks|Catches",
