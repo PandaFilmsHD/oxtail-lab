@@ -10140,5 +10140,31 @@
    79.8
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLGAME-26DEC06BUFNE-NE",
+  "side": "Yes",
+  "label": "NE to win",
+  "stat": "ml",
+  "strike": null,
+  "cost": 35,
+  "fee": 2.0,
+  "p": 48.5,
+  "edge": 13.5,
+  "ev": 31.0,
+  "at": "2026-12-06T22:18:38+00:00",
+  "date": "2026-12-06",
+  "q": 2,
+  "clock": "11:31",
+  "score": "BUF 7, NE 14",
+  "game": "BUF @ NE",
+  "home": "NE",
+  "away": "BUF",
+  "week": 13,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": null,
+  "team": "NE",
+  "posted": true,
+  "msg": "1579260809895215178"
  }
 ]
