@@ -1,0 +1,288 @@
+{
+ "rows": 13914,
+ "games": {
+  "ml": 448,
+  "total": 455
+ },
+ "seasons": [
+  2025,
+  2026
+ ],
+ "logloss_same_moments": {
+  "total": {
+   "n": 11016,
+   "games": 455,
+   "market": 0.4839,
+   "prod": 0.4957,
+   "pace": 0.4935,
+   "brier": {
+    "market": 0.159,
+    "prod": 0.1639,
+    "pace": 0.1628
+   }
+  },
+  "ml": {
+   "n": 1905,
+   "games": 444,
+   "market": 0.5533,
+   "prod": 0.5638,
+   "pace": 0.5664,
+   "brier": {
+    "market": 0.1854,
+    "prod": 0.1887,
+    "pace": 0.1898
+   }
+  }
+ },
+ "bets": {
+  "total|p_prod|game_hour|edge5": {
+   "n": 450,
+   "games": 318,
+   "win_rate": 32.2,
+   "avg_cost": 0.341,
+   "roi_pct": -10.3,
+   "units": -16.64,
+   "roi_95": [
+    -21.4,
+    1.6
+   ]
+  },
+  "total|p_prod|game_hour|edge5|max55c": {
+   "n": 420,
+   "games": 301,
+   "win_rate": 29.8,
+   "avg_cost": 0.308,
+   "roi_pct": -8.8,
+   "units": -12.01,
+   "roi_95": [
+    -22.2,
+    5.5
+   ]
+  },
+  "total|p_prod|game|edge5": {
+   "n": 318,
+   "games": 318,
+   "win_rate": 34.3,
+   "avg_cost": 0.359,
+   "roi_pct": -9.2,
+   "units": -11.0,
+   "roi_95": [
+    -21.5,
+    4.0
+   ]
+  },
+  "total|p_prod|game|edge5|max55c": {
+   "n": 301,
+   "games": 301,
+   "win_rate": 31.9,
+   "avg_cost": 0.325,
+   "roi_pct": -7.2,
+   "units": -7.4,
+   "roi_95": [
+    -21.5,
+    7.6
+   ]
+  },
+  "total|p_prod|game_hour|edge10": {
+   "n": 170,
+   "games": 147,
+   "win_rate": 35.3,
+   "avg_cost": 0.344,
+   "roi_pct": -2.5,
+   "units": -1.57,
+   "roi_95": [
+    -21.9,
+    17.3
+   ]
+  },
+  "total|p_pace|game_hour|edge5": {
+   "n": 456,
+   "games": 314,
+   "win_rate": 35.7,
+   "avg_cost": 0.357,
+   "roi_pct": -4.7,
+   "units": -8.02,
+   "roi_95": [
+    -16.1,
+    7.2
+   ]
+  },
+  "total|p_pace|game_hour|edge5|max55c": {
+   "n": 420,
+   "games": 296,
+   "win_rate": 32.1,
+   "avg_cost": 0.316,
+   "roi_pct": -3.8,
+   "units": -5.28,
+   "roi_95": [
+    -17.4,
+    10.1
+   ]
+  },
+  "total|p_pace|game|edge5": {
+   "n": 314,
+   "games": 314,
+   "win_rate": 38.9,
+   "avg_cost": 0.365,
+   "roi_pct": 1.4,
+   "units": 1.68,
+   "roi_95": [
+    -11.2,
+    14.4
+   ]
+  },
+  "total|p_pace|game|edge5|max55c": {
+   "n": 296,
+   "games": 296,
+   "win_rate": 34.8,
+   "avg_cost": 0.325,
+   "roi_pct": 1.3,
+   "units": 1.28,
+   "roi_95": [
+    -13.8,
+    16.4
+   ]
+  },
+  "total|p_pace|game_hour|edge10": {
+   "n": 185,
+   "games": 155,
+   "win_rate": 34.1,
+   "avg_cost": 0.354,
+   "roi_pct": -8.6,
+   "units": -5.91,
+   "roi_95": [
+    -27.2,
+    10.8
+   ]
+  },
+  "ml|p_prod|game_hour|edge5": {
+   "n": 249,
+   "games": 200,
+   "win_rate": 43.4,
+   "avg_cost": 0.42,
+   "roi_pct": -1.0,
+   "units": -1.07,
+   "roi_95": [
+    -14.3,
+    12.6
+   ]
+  },
+  "ml|p_prod|game_hour|edge5|max55c": {
+   "n": 179,
+   "games": 149,
+   "win_rate": 31.8,
+   "avg_cost": 0.311,
+   "roi_pct": -3.1,
+   "units": -1.82,
+   "roi_95": [
+    -25.6,
+    19.3
+   ]
+  },
+  "ml|p_prod|game|edge5": {
+   "n": 200,
+   "games": 200,
+   "win_rate": 43.5,
+   "avg_cost": 0.419,
+   "roi_pct": -0.4,
+   "units": -0.39,
+   "roi_95": [
+    -14.4,
+    14.0
+   ]
+  },
+  "ml|p_prod|game|edge5|max55c": {
+   "n": 149,
+   "games": 149,
+   "win_rate": 33.6,
+   "avg_cost": 0.312,
+   "roi_pct": 1.7,
+   "units": 0.84,
+   "roi_95": [
+    -20.9,
+    24.3
+   ]
+  },
+  "ml|p_prod|game_hour|edge10": {
+   "n": 83,
+   "games": 75,
+   "win_rate": 44.6,
+   "avg_cost": 0.39,
+   "roi_pct": 9.0,
+   "units": 3.06,
+   "roi_95": [
+    -15.8,
+    32.6
+   ]
+  },
+  "ml|p_pace|game_hour|edge5": {
+   "n": 246,
+   "games": 190,
+   "win_rate": 42.7,
+   "avg_cost": 0.43,
+   "roi_pct": -4.8,
+   "units": -5.29,
+   "roi_95": [
+    -18.7,
+    8.6
+   ]
+  },
+  "ml|p_pace|game_hour|edge5|max55c": {
+   "n": 175,
+   "games": 141,
+   "win_rate": 29.1,
+   "avg_cost": 0.321,
+   "roi_pct": -14.1,
+   "units": -8.35,
+   "roi_95": [
+    -35.1,
+    8.5
+   ]
+  },
+  "ml|p_pace|game|edge5": {
+   "n": 190,
+   "games": 190,
+   "win_rate": 41.6,
+   "avg_cost": 0.429,
+   "roi_pct": -7.1,
+   "units": -6.08,
+   "roi_95": [
+    -21.5,
+    7.0
+   ]
+  },
+  "ml|p_pace|game|edge5|max55c": {
+   "n": 141,
+   "games": 141,
+   "win_rate": 29.1,
+   "avg_cost": 0.324,
+   "roi_pct": -14.9,
+   "units": -7.19,
+   "roi_95": [
+    -35.2,
+    7.6
+   ]
+  },
+  "ml|p_pace|game_hour|edge10": {
+   "n": 85,
+   "games": 79,
+   "win_rate": 43.5,
+   "avg_cost": 0.397,
+   "roi_pct": 4.7,
+   "units": 1.65,
+   "roi_95": [
+    -20.0,
+    29.5
+   ]
+  }
+ },
+ "avg_abs_gap_vs_market": {
+  "prod": 0.045,
+  "pace": 0.047
+ },
+ "mult_summary": {
+  "mean": 0.984,
+  "p05": 0.87,
+  "p95": 1.066
+ }
+}

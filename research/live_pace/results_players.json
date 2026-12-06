@@ -1,0 +1,410 @@
+{
+ "rush_yds": {
+  "2700": {
+   "n": 13209,
+   "mae": {
+    "prod": 15.55,
+    "recal": 15.61,
+    "flow": 15.51
+   },
+   "dev": {
+    "prod": 18.628,
+    "recal": 18.638,
+    "flow": 18.461
+   },
+   "bias": {
+    "prod": 0.3,
+    "recal": -0.0,
+    "flow": -0.04
+   },
+   "ou_logloss": {
+    "prod": 0.5088,
+    "recal": 0.5087,
+    "flow": 0.5067
+   }
+  },
+  "1800": {
+   "n": 13209,
+   "mae": {
+    "prod": 12.09,
+    "recal": 12.13,
+    "flow": 12.04
+   },
+   "dev": {
+    "prod": 16.742,
+    "recal": 16.739,
+    "flow": 16.586
+   },
+   "bias": {
+    "prod": 0.41,
+    "recal": 0.18,
+    "flow": 0.18
+   },
+   "ou_logloss": {
+    "prod": 0.4511,
+    "recal": 0.4507,
+    "flow": 0.4495
+   }
+  },
+  "900": {
+   "n": 13209,
+   "mae": {
+    "prod": 7.84,
+    "recal": 7.8,
+    "flow": 7.78
+   },
+   "dev": {
+    "prod": 13.481,
+    "recal": 13.5,
+    "flow": 13.483
+   },
+   "bias": {
+    "prod": 0.1,
+    "recal": 0.21,
+    "flow": 0.22
+   },
+   "ou_logloss": {
+    "prod": 0.3537,
+    "recal": 0.3534,
+    "flow": 0.3536
+   }
+  },
+  "all": {
+   "n": 39627,
+   "mae": {
+    "prod": 11.83,
+    "recal": 11.85,
+    "flow": 11.78
+   },
+   "dev": {
+    "prod": 16.284,
+    "recal": 16.292,
+    "flow": 16.177
+   },
+   "bias": {
+    "prod": 0.27,
+    "recal": 0.13,
+    "flow": 0.12
+   },
+   "ou_logloss": {
+    "prod": 0.4379,
+    "recal": 0.4376,
+    "flow": 0.4366
+   }
+  },
+  "effects": {
+   "2700": {
+    "avg_rest_yds": 23.6,
+    "pct_per_1sd": {
+     "usage_vs_norm": 6.5,
+     "yds_per_use_vs_norm": -2.1,
+     "epa_per_use": -1.5,
+     "team_plays_pm": -5.2,
+     "team_ypp": 1.1,
+     "team_pass_rate": 4.7,
+     "team_implied": 1.7,
+     "is_QB": 1.3,
+     "is_WR": -0.8
+    }
+   },
+   "1800": {
+    "avg_rest_yds": 15.7,
+    "pct_per_1sd": {
+     "usage_vs_norm": 8.0,
+     "yds_per_use_vs_norm": -2.5,
+     "epa_per_use": -1.9,
+     "team_plays_pm": -5.1,
+     "team_ypp": 0.7,
+     "team_pass_rate": 5.8,
+     "team_implied": 2.0,
+     "is_QB": -1.7,
+     "is_WR": -1.7
+    }
+   },
+   "900": {
+    "avg_rest_yds": 8.0,
+    "pct_per_1sd": {
+     "usage_vs_norm": 2.8,
+     "yds_per_use_vs_norm": -2.5,
+     "epa_per_use": -3.2,
+     "team_plays_pm": -1.4,
+     "team_ypp": 0.8,
+     "team_pass_rate": 3.6,
+     "team_implied": 1.1,
+     "is_QB": 1.1,
+     "is_WR": -0.2
+    }
+   }
+  }
+ },
+ "rec_yds": {
+  "2700": {
+   "n": 27810,
+   "mae": {
+    "prod": 16.94,
+    "recal": 17.09,
+    "flow": 17.08
+   },
+   "dev": {
+    "prod": 21.332,
+    "recal": 21.33,
+    "flow": 21.277
+   },
+   "bias": {
+    "prod": 0.44,
+    "recal": -0.34,
+    "flow": -0.36
+   },
+   "ou_logloss": {
+    "prod": 0.5349,
+    "recal": 0.5348,
+    "flow": 0.5343
+   }
+  },
+  "1800": {
+   "n": 27810,
+   "mae": {
+    "prod": 13.37,
+    "recal": 13.2,
+    "flow": 13.19
+   },
+   "dev": {
+    "prod": 19.657,
+    "recal": 19.619,
+    "flow": 19.597
+   },
+   "bias": {
+    "prod": -0.86,
+    "recal": -0.23,
+    "flow": -0.23
+   },
+   "ou_logloss": {
+    "prod": 0.4617,
+    "recal": 0.4616,
+    "flow": 0.4614
+   }
+  },
+  "900": {
+   "n": 27810,
+   "mae": {
+    "prod": 9.12,
+    "recal": 9.15,
+    "flow": 9.15
+   },
+   "dev": {
+    "prod": 16.44,
+    "recal": 16.444,
+    "flow": 16.414
+   },
+   "bias": {
+    "prod": -0.03,
+    "recal": -0.12,
+    "flow": -0.14
+   },
+   "ou_logloss": {
+    "prod": 0.3627,
+    "recal": 0.3627,
+    "flow": 0.3623
+   }
+  },
+  "all": {
+   "n": 83430,
+   "mae": {
+    "prod": 13.14,
+    "recal": 13.15,
+    "flow": 13.14
+   },
+   "dev": {
+    "prod": 19.143,
+    "recal": 19.131,
+    "flow": 19.096
+   },
+   "bias": {
+    "prod": -0.15,
+    "recal": -0.23,
+    "flow": -0.24
+   },
+   "ou_logloss": {
+    "prod": 0.4531,
+    "recal": 0.4531,
+    "flow": 0.4527
+   }
+  },
+  "effects": {
+   "2700": {
+    "avg_rest_yds": 24.1,
+    "pct_per_1sd": {
+     "usage_vs_norm": 0.8,
+     "yds_per_use_vs_norm": 2.5,
+     "epa_per_use": -3.3,
+     "team_plays_pm": -3.0,
+     "team_ypp": -1.0,
+     "team_pass_rate": 0.1,
+     "team_implied": 2.4,
+     "is_TE": 0.2,
+     "is_RB": -0.2
+    }
+   },
+   "1800": {
+    "avg_rest_yds": 16.5,
+    "pct_per_1sd": {
+     "usage_vs_norm": 0.6,
+     "yds_per_use_vs_norm": 1.8,
+     "epa_per_use": -3.3,
+     "team_plays_pm": -2.6,
+     "team_ypp": 0.3,
+     "team_pass_rate": -0.5,
+     "team_implied": 3.2,
+     "is_TE": 0.2,
+     "is_RB": -0.7
+    }
+   },
+   "900": {
+    "avg_rest_yds": 8.6,
+    "pct_per_1sd": {
+     "usage_vs_norm": 0.1,
+     "yds_per_use_vs_norm": 1.8,
+     "epa_per_use": -4.4,
+     "team_plays_pm": -5.2,
+     "team_ypp": -0.6,
+     "team_pass_rate": -0.7,
+     "team_implied": 3.8,
+     "is_TE": -0.1,
+     "is_RB": -0.7
+    }
+   }
+  }
+ },
+ "pass_yds": {
+  "2700": {
+   "n": 4056,
+   "mae": {
+    "prod": 58.0,
+    "recal": 58.12,
+    "flow": 54.71
+   },
+   "dev": {
+    "prod": 41.081,
+    "recal": 40.929,
+    "flow": 35.783
+   },
+   "bias": {
+    "prod": 5.07,
+    "recal": 0.28,
+    "flow": -0.89
+   },
+   "ou_logloss": {
+    "prod": 0.6752,
+    "recal": 0.6752,
+    "flow": 0.6373
+   }
+  },
+  "1800": {
+   "n": 4056,
+   "mae": {
+    "prod": 44.38,
+    "recal": 43.54,
+    "flow": 42.79
+   },
+   "dev": {
+    "prod": 35.775,
+    "recal": 35.424,
+    "flow": 34.58
+   },
+   "bias": {
+    "prod": -6.25,
+    "recal": 0.43,
+    "flow": 0.01
+   },
+   "ou_logloss": {
+    "prod": 0.6356,
+    "recal": 0.6356,
+    "flow": 0.6279
+   }
+  },
+  "900": {
+   "n": 4056,
+   "mae": {
+    "prod": 32.65,
+    "recal": 32.7,
+    "flow": 32.38
+   },
+   "dev": {
+    "prod": 34.465,
+    "recal": 34.47,
+    "flow": 34.175
+   },
+   "bias": {
+    "prod": 0.52,
+    "recal": 0.14,
+    "flow": -0.23
+   },
+   "ou_logloss": {
+    "prod": 0.5833,
+    "recal": 0.5833,
+    "flow": 0.5788
+   }
+  },
+  "all": {
+   "n": 12168,
+   "mae": {
+    "prod": 45.01,
+    "recal": 44.78,
+    "flow": 43.29
+   },
+   "dev": {
+    "prod": 37.107,
+    "recal": 36.941,
+    "flow": 34.846
+   },
+   "bias": {
+    "prod": -0.22,
+    "recal": 0.28,
+    "flow": -0.37
+   },
+   "ou_logloss": {
+    "prod": 0.6314,
+    "recal": 0.6314,
+    "flow": 0.6147
+   }
+  },
+  "effects": {
+   "2700": {
+    "avg_rest_yds": 165.4,
+    "pct_per_1sd": {
+     "usage_vs_norm": 28.5,
+     "yds_per_use_vs_norm": 0.5,
+     "epa_per_use": 0.9,
+     "team_plays_pm": -15.8,
+     "team_ypp": -6.3,
+     "team_pass_rate": -7.7,
+     "team_implied": 2.4
+    }
+   },
+   "1800": {
+    "avg_rest_yds": 114.5,
+    "pct_per_1sd": {
+     "usage_vs_norm": 13.4,
+     "yds_per_use_vs_norm": 0.2,
+     "epa_per_use": 2.8,
+     "team_plays_pm": -8.0,
+     "team_ypp": -6.2,
+     "team_pass_rate": -4.4,
+     "team_implied": 3.5
+    }
+   },
+   "900": {
+    "avg_rest_yds": 58.5,
+    "pct_per_1sd": {
+     "usage_vs_norm": 2.8,
+     "yds_per_use_vs_norm": -0.0,
+     "epa_per_use": 2.5,
+     "team_plays_pm": -8.7,
+     "team_ypp": -7.3,
+     "team_pass_rate": -3.3,
+     "team_implied": 3.6
+    }
+   }
+  }
+ }
+}

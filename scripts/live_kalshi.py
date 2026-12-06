@@ -42,7 +42,9 @@ CV = {"pass_yds": 0.35, "rush_yds": 0.70, "rec_yds": 0.80}   # full-game spread 
 EDGE, MAX_GAME, IDLE_MIN = 0.10, 8, 12
 PER_PHASE = {"break": 3, "play": 2}   # each quarter break / halftime gets up to 3, live play up to 2 per quarter, 8 a game max
 MAX_PRICE = 0.55
-POST_PLAYERS = False   # player picks: tracked and graded quietly until their record earns posting; game lines post to #live
+POST_PLAYERS = False   # player picks: tracked and graded quietly until their record earns posting
+POST_GAMES = False     # game lines too: research/live_pace (2025-26 Kalshi) found live totals -9% and moneylines ~0 vs the market,
+                       # so they're tracked and graded quietly, no Discord pings, until a version beats the market
 PLAYER_EDGE = 0.12     # players need a bigger gap than game lines   # only post at -120 or better (a share costing 55¢ or less)
 EFIX = {"WSH": "WAS", "LAR": "LA", "JAC": "JAX"}            # ESPN / Kalshi -> one spelling
 NK = lambda n: re.sub(r"[^a-z]", "", re.sub(r"\b(jr|sr|ii|iii|iv|v)\b\.?", "", (n or "").lower()))
@@ -266,7 +268,7 @@ def scan(PL, seen, per_game, dry=False):
                         "cost": round(100 * c), "fee": round(100 * kfee(c), 1), "p": round(100 * pp, 1), "edge": round(100 * edge, 1), "ev": round(100 * ev, 1),
                         "at": stamp(), "date": today_pt(), **base_g, **extra}
                 picks.append(pick); seen.add(key); per_game[g["id"] + kind_] = per_game.get(g["id"] + kind_, 0) + 1; per_game[phase + kind_] = per_game.get(phase + kind_, 0) + 1
-                pick["posted"] = bool(POST_PLAYERS or not extra.get("player"))
+                pick["posted"] = bool(POST_PLAYERS if extra.get("player") else POST_GAMES)
                 if not dry and pick["posted"]:
                     pick["msg"] = post(pick)
                 return
