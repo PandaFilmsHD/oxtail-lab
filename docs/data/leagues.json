@@ -5,16 +5,23 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 13,
-   "at": "2026-12-06T18:56:35Z",
+   "at": "2026-12-06T19:06:29Z",
    "champ_pct": 20.7,
    "todo": [
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
-     "title": "Two healthy D/STs: drop Steelers D/ST",
-     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "title": "Two healthy D/STs: drop 49ers D/ST",
+     "detail": "Keep Steelers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
      "pos": "D"
+    },
+    {
+     "urgent": false,
+     "icon": "\ud83d\udce5",
+     "title": "Claim Chargers D/ST, drop 49ers D/ST",
+     "detail": "Real upgrade: about +1.0 pts a week in your lineup the rest of the way, title odds +1.1%.",
+     "tab": "waivers"
     },
     {
      "urgent": false,
@@ -30,14 +37,14 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-06T18:56:59Z",
-   "champ_pct": 19.2,
+   "at": "2026-12-06T19:06:47Z",
+   "champ_pct": 19.4,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Caleb Douglas, drop DeMario Douglas",
-     "detail": "Breakout radar gives him 72% to become a weekly starter. Cheap lottery ticket for DeMario Douglas.",
+     "detail": "Breakout radar gives him 71% to become a weekly starter. Cheap lottery ticket for DeMario Douglas.",
      "tab": "waivers"
     },
     {
@@ -54,14 +61,14 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-06T18:57:09Z",
+   "at": "2026-12-06T19:06:56Z",
    "champ_pct": 0.0,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Caleb Douglas, drop DeMario Douglas",
-     "detail": "Breakout radar gives him 73% to become a weekly starter. Cheap lottery ticket for DeMario Douglas.",
+     "detail": "Breakout radar gives him 72% to become a weekly starter. Cheap lottery ticket for DeMario Douglas.",
      "tab": "waivers"
     },
     {
@@ -78,8 +85,8 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-06T18:56:47Z",
-   "champ_pct": 23.6,
+   "at": "2026-12-06T19:06:38Z",
+   "champ_pct": 23.9,
    "todo": [
     {
      "urgent": false,
@@ -92,21 +99,21 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Emmett Johnson, drop Jordyn Tyson",
-     "detail": "Real upgrade: about +2.9 pts a week in your lineup the rest of the way, title odds +1.6%.",
+     "detail": "Real upgrade: about +2.8 pts a week in your lineup the rest of the way, title odds +1.9%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Bills D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +1.7 pts a week in your lineup the rest of the way, title odds +2.4%.",
+     "detail": "Real upgrade: about +1.7 pts a week in your lineup the rest of the way, title odds +2.2%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Jaylen Warren or Luther Burden III",
-     "detail": "Jaylen Warren 13.9 vs Luther Burden III 12.8. Keeping Jaylen Warren gives you a 70% chance to win vs 70% with Luther Burden III.",
+     "detail": "Jaylen Warren 13.8 vs Luther Burden III 12.8. Keeping Jaylen Warren gives you a 70% chance to win vs 70% with Luther Burden III.",
      "tab": "home"
     }
    ]
