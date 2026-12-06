@@ -9773,5 +9773,40 @@
    3.3
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLRECYDS-26DEC06PHIARI-PHIDSMITH6-60",
+  "side": "No",
+  "label": "DeVonta Smith under 60 rec yds",
+  "stat": "rec_yds",
+  "strike": 59.5,
+  "cost": 19,
+  "fee": 2.0,
+  "p": 31.8,
+  "edge": 12.8,
+  "ev": 51.3,
+  "at": "2026-12-06T21:54:21+00:00",
+  "date": "2026-12-06",
+  "q": 2,
+  "clock": "10:45",
+  "score": "PHI 14, ARI 14",
+  "game": "PHI @ ARI",
+  "home": "ARI",
+  "away": "PHI",
+  "week": 13,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": "DeVonta Smith",
+  "team": "PHI",
+  "had": 29.0,
+  "proj_full": 83.4,
+  "proj_left": 61.0,
+  "line": 60,
+  "need": 30.5,
+  "range": [
+   23.8,
+   49.9,
+   84.3
+  ],
+  "posted": false
  }
 ]
