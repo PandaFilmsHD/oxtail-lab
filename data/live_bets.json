@@ -8690,5 +8690,40 @@
    3.7
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLRECYDS-26DEC06WASTEN-WASJCROSKEYMERRITT22-5",
+  "side": "Yes",
+  "label": "Jacory Croskey-Merritt 5+ rec yds",
+  "stat": "rec_yds",
+  "strike": 4.5,
+  "cost": 39,
+  "fee": 2.0,
+  "p": 54.5,
+  "edge": 15.5,
+  "ev": 33.0,
+  "at": "2026-12-06T19:52:23+00:00",
+  "date": "2026-12-06",
+  "q": 3,
+  "clock": "8:36",
+  "score": "WAS 10, TEN 13",
+  "game": "WSH @ TEN",
+  "home": "TEN",
+  "away": "WAS",
+  "week": 13,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": "Jacory Croskey-Merritt",
+  "team": "WAS",
+  "had": 4.0,
+  "proj_full": 13.0,
+  "proj_left": 6.2,
+  "line": 5,
+  "need": 0.5,
+  "range": [
+   0.0,
+   2.1,
+   9.4
+  ],
+  "posted": false
  }
 ]
