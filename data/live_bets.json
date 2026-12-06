@@ -9101,5 +9101,40 @@
    30.5
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLRECYDS-26DEC06DETATL-DETJWILLIAMS1-30",
+  "side": "Yes",
+  "label": "Jameson Williams 30+ rec yds",
+  "stat": "rec_yds",
+  "strike": 29.5,
+  "cost": 42,
+  "fee": 2.0,
+  "p": 58.6,
+  "edge": 16.6,
+  "ev": 33.1,
+  "at": "2026-12-06T20:29:45+00:00",
+  "date": "2026-12-06",
+  "q": 4,
+  "clock": "14:20",
+  "score": "DET 14, ATL 2",
+  "game": "DET @ ATL",
+  "home": "ATL",
+  "away": "DET",
+  "week": 13,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": "Jameson Williams",
+  "team": "DET",
+  "had": 28.0,
+  "proj_full": 59.8,
+  "proj_left": 11.0,
+  "line": 30,
+  "need": 1.5,
+  "range": [
+   0.0,
+   5.2,
+   15.8
+  ],
+  "posted": false
  }
 ]
