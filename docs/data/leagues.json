@@ -5,7 +5,7 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 13,
-   "at": "2026-12-06T17:35:29Z",
+   "at": "2026-12-06T17:55:22Z",
    "champ_pct": 21.1,
    "todo": [
     {
@@ -30,8 +30,8 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-06T17:35:56Z",
-   "champ_pct": 18.5,
+   "at": "2026-12-06T17:55:45Z",
+   "champ_pct": 18.4,
    "todo": [
     {
      "urgent": false,
@@ -54,7 +54,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-06T17:46:00Z",
+   "at": "2026-12-06T17:55:56Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -68,7 +68,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at WR: Rashee Rice or Ladd McConkey",
-     "detail": "Rashee Rice 11.2 vs Ladd McConkey 10.5. Keeping Rashee Rice gives you a 53% chance to win vs 53% with Ladd McConkey.",
+     "detail": "Rashee Rice 11.2 vs Ladd McConkey 10.5. Keeping Rashee Rice gives you a 53% chance to win vs 52% with Ladd McConkey.",
      "tab": "home"
     }
    ]
@@ -78,8 +78,8 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-06T17:35:43Z",
-   "champ_pct": 24.7,
+   "at": "2026-12-06T17:55:34Z",
+   "champ_pct": 24.5,
    "todo": [
     {
      "urgent": false,
@@ -92,7 +92,7 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Emmett Johnson, drop Jordyn Tyson",
-     "detail": "Real upgrade: about +2.9 pts a week in your lineup the rest of the way, title odds +1.6%.",
+     "detail": "Real upgrade: about +2.9 pts a week in your lineup the rest of the way, title odds +1.5%.",
      "tab": "waivers"
     },
     {
