@@ -5,7 +5,7 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 13,
-   "at": "2026-12-06T17:04:47Z",
+   "at": "2026-12-06T17:15:14Z",
    "champ_pct": 21.1,
    "todo": [
     {
@@ -19,8 +19,8 @@
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
-     "title": "Toss-up at WR: Konata Mumpfield or KC Concepcion",
-     "detail": "Konata Mumpfield 8.8 vs KC Concepcion 8.2. Keeping Konata Mumpfield gives you a 68% chance to win vs 67% with KC Concepcion.",
+     "title": "Toss-up at D: 49ers D/ST or Steelers D/ST",
+     "detail": "49ers D/ST 6.9 vs Steelers D/ST 6.5. ",
      "tab": "home"
     }
    ]
@@ -30,7 +30,7 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-06T16:55:17Z",
+   "at": "2026-12-06T17:15:33Z",
    "champ_pct": 18.5,
    "todo": [
     {
@@ -54,7 +54,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-06T17:05:17Z",
+   "at": "2026-12-06T17:15:41Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -78,7 +78,7 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-06T17:04:57Z",
+   "at": "2026-12-06T17:15:24Z",
    "champ_pct": 24.6,
    "todo": [
     {
@@ -106,7 +106,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Jaylen Warren or Luther Burden III",
-     "detail": "Jaylen Warren 13.8 vs Luther Burden III 13.0. Keeping Jaylen Warren gives you a 69% chance to win vs 68% with Luther Burden III.",
+     "detail": "Jaylen Warren 13.8 vs Luther Burden III 13.0. Keeping Jaylen Warren gives you a 69% chance to win vs 69% with Luther Burden III.",
      "tab": "home"
     }
    ]
