@@ -10446,5 +10446,40 @@
    3.2
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLPASSTDS-26DEC06BUFNE-NETDEVITO16-3",
+  "side": "Yes",
+  "label": "Tommy DeVito 3+ pass TDs",
+  "stat": "pass_tds",
+  "strike": 2.5,
+  "cost": 33,
+  "fee": 2.0,
+  "p": 48.0,
+  "edge": 15.0,
+  "ev": 37.2,
+  "at": "2026-12-06T22:58:06+00:00",
+  "date": "2026-12-06",
+  "q": 2,
+  "clock": "0:00",
+  "score": "BUF 10, NE 20",
+  "game": "BUF @ NE",
+  "home": "NE",
+  "away": "BUF",
+  "week": 13,
+  "how": "\ud83e\uddee Halftime re-sim: the rest of the game from BUF 10, NE 20 (model trained on 10 seasons of play-by-play)",
+  "player": "Tommy DeVito",
+  "team": "NE",
+  "had": 2.0,
+  "proj_full": 0.9,
+  "proj_left": 0.5,
+  "line": 3,
+  "need": 0.5,
+  "range": [
+   0.0,
+   0.0,
+   0.8
+  ],
+  "posted": false
  }
 ]
