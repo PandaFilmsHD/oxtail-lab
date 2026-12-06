@@ -8445,5 +8445,40 @@
    7.0
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLREC-26DEC06JACCHI-CHISCARLSON88-2",
+  "side": "Yes",
+  "label": "Stephen Carlson 2+ catches",
+  "stat": "rec",
+  "strike": 1.5,
+  "cost": 45,
+  "fee": 2.0,
+  "p": 58.3,
+  "edge": 13.3,
+  "ev": 24.1,
+  "at": "2026-12-06T19:40:42+00:00",
+  "date": "2026-12-06",
+  "q": 2,
+  "clock": "0:00",
+  "score": "JAX 9, CHI 10",
+  "game": "JAX @ CHI",
+  "home": "CHI",
+  "away": "JAX",
+  "week": 13,
+  "how": "\ud83e\uddee Halftime re-sim: the rest of the game from JAX 9, CHI 10 (model trained on 10 seasons of play-by-play)",
+  "player": "Stephen Carlson",
+  "team": "CHI",
+  "had": 1.0,
+  "proj_full": 1.5,
+  "proj_left": 0.8,
+  "line": 2,
+  "need": 0.5,
+  "range": [
+   0.0,
+   0.7,
+   1.1
+  ],
+  "posted": false
  }
 ]
