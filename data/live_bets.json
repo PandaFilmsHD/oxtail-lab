@@ -9712,5 +9712,31 @@
    53.7
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLGAME-26DEC06PHIARI-PHI",
+  "side": "No",
+  "label": "PHI to lose",
+  "stat": "ml",
+  "strike": null,
+  "cost": 50,
+  "fee": 2.0,
+  "p": 62.9,
+  "edge": 12.9,
+  "ev": 20.9,
+  "at": "2026-12-06T21:45:24+00:00",
+  "date": "2026-12-06",
+  "q": 1,
+  "clock": "0:00",
+  "score": "PHI 7, ARI 14",
+  "game": "PHI @ ARI",
+  "home": "ARI",
+  "away": "PHI",
+  "week": 13,
+  "how": "\ud83e\uddee End of Q1 re-sim: the rest of the game from PHI 7, ARI 14 (model trained on 10 seasons of play-by-play)",
+  "player": null,
+  "team": "PHI",
+  "posted": true,
+  "msg": "1579252447627583603"
  }
 ]
