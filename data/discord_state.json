@@ -1310,11 +1310,14 @@
   "13|KA|KXNFLPASSYDS-26DEC06WASTEN-WASJDANIELS5-250|Yes",
   "13|KA|KXNFLREC-26DEC06CINCLE-CINJCHASE1-9|Yes",
   "13|KA|KXNFLREC-26DEC06DETATL-ATLDLONDON5-8|Yes",
+  "13|KA|KXNFLREC-26DEC06PHIARI-PHIDSMITH6-7|Yes",
+  "13|KA|KXNFLREC-26DEC06PHIARI-PHIDSMITH6-8|Yes",
   "13|KA|KXNFLRECYDS-26DEC06CINCLE-CINJCHASE1-110|Yes",
   "13|KA|KXNFLRECYDS-26DEC06DETATL-ATLDLONDON5-110|Yes",
   "13|KA|KXNFLRECYDS-26DEC06DETATL-ATLDLONDON5-120|Yes",
   "13|KA|KXNFLRECYDS-26DEC06SFNYG-NYGDMOONEY17-15|No",
   "13|KA|KXNFLRECYDS-26DEC06WASTEN-TENCTATE14-80|Yes",
+  "13|KA|KXNFLRSHYDS-26DEC06CARMIN-CARJBROOKS25-20|Yes",
   "13|KA|KXNFLSPREAD-26DEC06CARMIN-MIN15|Yes",
   "13|KA|KXNFLSPREAD-26DEC06CINCLE-CIN11|Yes",
   "13|KA|KXNFLSPREAD-26DEC06LACTB-TB11|Yes",
@@ -1860,6 +1863,12 @@
    "u": 0.754,
    "win": true
   },
+  "KXNFLPASSTDS-26DEC06BUFNE-NETDEVITO16-3|Yes": {
+   "actual": 2,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
   "KXNFLPASSTDS-26DEC06CINCLE-CLESSANDERS2-2|Yes": {
    "actual": 2,
    "kind": "player",
@@ -1877,6 +1886,12 @@
    "kind": "player",
    "u": -1,
    "win": false
+  },
+  "KXNFLPASSTDS-26DEC06PHIARI-PHIJMILTON10-2|Yes": {
+   "actual": 2,
+   "kind": "player",
+   "u": 1.632,
+   "win": true
   },
   "KXNFLPASSTDS-26DEC06SFNYG-NYGJMCCARTHY9-1|No": {
    "actual": 2,
@@ -1932,6 +1947,30 @@
    "u": 1.857,
    "win": true
   },
+  "KXNFLPASSYDS-26DEC06BUFNE-BUFJALLEN17-275|Yes": {
+   "actual": 217,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLPASSYDS-26DEC06BUFNE-NETDEVITO16-275|Yes": {
+   "actual": 265,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLPASSYDS-26DEC06CARMIN-CARBYOUNG9-200|No": {
+   "actual": 255,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLPASSYDS-26DEC06CARMIN-MINKCOUSINS8-350|Yes": {
+   "actual": 382,
+   "kind": "player",
+   "u": 1.128,
+   "win": true
+  },
   "KXNFLPASSYDS-26DEC06CINCLE-CINJBURROW9-300|Yes": {
    "actual": 306,
    "kind": "player",
@@ -1970,6 +2009,18 @@
   },
   "KXNFLPASSYDS-26DEC06LACTB-TBBMAYFIELD6-250|Yes": {
    "actual": 234,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLPASSYDS-26DEC06MIADEN-MIAKMCCORD14-175|Yes": {
+   "actual": 162,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLPASSYDS-26DEC06PHIARI-PHIJMILTON10-250|Yes": {
+   "actual": 155,
    "kind": "player",
    "u": -1,
    "win": false
@@ -2154,6 +2205,36 @@
    "u": -1,
    "win": false
   },
+  "KXNFLREC-26DEC06BUFNE-BUFJCOOK4-2|Yes": {
+   "actual": 2,
+   "kind": "player",
+   "u": 2.03,
+   "win": true
+  },
+  "KXNFLREC-26DEC06BUFNE-NEHHENRY85-3|No": {
+   "actual": 2,
+   "kind": "player",
+   "u": 0.754,
+   "win": true
+  },
+  "KXNFLREC-26DEC06BUFNE-NERSTEVENSON38-5|No": {
+   "actual": 4,
+   "kind": "player",
+   "u": 0.887,
+   "win": true
+  },
+  "KXNFLREC-26DEC06CARMIN-MINJJEFFERSON18-9|No": {
+   "actual": 13,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLREC-26DEC06CARMIN-MINJMASON27-1|Yes": {
+   "actual": 0,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
   "KXNFLREC-26DEC06CINCLE-CINJCHASE1-15|Yes": {
    "actual": 12,
    "kind": "player",
@@ -2213,6 +2294,54 @@
    "kind": "player",
    "u": 1.0,
    "win": true
+  },
+  "KXNFLREC-26DEC06MIADEN-DENJCOLEMAN20-5|Yes": {
+   "actual": 1,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLREC-26DEC06MIADEN-DENJWADDLE17-7|Yes": {
+   "actual": 5,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLREC-26DEC06MIADEN-DENRHARVEY12-4|Yes": {
+   "actual": 5,
+   "kind": "player",
+   "u": 0.852,
+   "win": true
+  },
+  "KXNFLREC-26DEC06MIADEN-MIACDOUGLAS7-5|Yes": {
+   "actual": 4,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLREC-26DEC06MIADEN-MIAOGORDON0-3|Yes": {
+   "actual": 2,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLREC-26DEC06PHIARI-PHIDCOOPER80-2|No": {
+   "actual": 2,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLREC-26DEC06PHIARI-PHIDSMITH6-9|Yes": {
+   "actual": 4,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLREC-26DEC06PHIARI-PHIMLEMON9-4|Yes": {
+   "actual": 3,
+   "kind": "player",
+   "u": -1,
+   "win": false
   },
   "KXNFLREC-26DEC06SFNYG-NYGILIKELY9-7|Yes": {
    "actual": 7,
@@ -2412,6 +2541,24 @@
    "u": -1,
    "win": false
   },
+  "KXNFLRECYDS-26DEC06BUFNE-BUFDKNOX88-10|Yes": {
+   "actual": 20,
+   "kind": "player",
+   "u": 1.222,
+   "win": true
+  },
+  "KXNFLRECYDS-26DEC06BUFNE-BUFJCOOK4-10|Yes": {
+   "actual": 10,
+   "kind": "player",
+   "u": 2.03,
+   "win": true
+  },
+  "KXNFLRECYDS-26DEC06CARMIN-MINJJEFFERSON18-50|No": {
+   "actual": 219,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
   "KXNFLRECYDS-26DEC06CINCLE-CLEQJUDKINS10-10|Yes": {
    "actual": 27,
    "kind": "player",
@@ -2477,6 +2624,24 @@
    "kind": "player",
    "u": 1.222,
    "win": true
+  },
+  "KXNFLRECYDS-26DEC06MIADEN-MIACDOUGLAS7-80|Yes": {
+   "actual": 70,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLRECYDS-26DEC06PHIARI-PHIDCOOPER80-15|Yes": {
+   "actual": 30,
+   "kind": "player",
+   "u": 1.326,
+   "win": true
+  },
+  "KXNFLRECYDS-26DEC06PHIARI-PHIDSMITH6-60|No": {
+   "actual": 60,
+   "kind": "player",
+   "u": -1,
+   "win": false
   },
   "KXNFLRECYDS-26DEC06SFNYG-NYGMFIELDS88-25|No": {
    "actual": 24,
@@ -2748,6 +2913,48 @@
    "u": -1,
    "win": false
   },
+  "KXNFLRSHYDS-26DEC06BUFNE-BUFJCOOK4-50|No": {
+   "actual": 53,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLRSHYDS-26DEC06BUFNE-NECKINER9-30|Yes": {
+   "actual": 16,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLRSHYDS-26DEC06CARMIN-CARBYOUNG9-15|Yes": {
+   "actual": 0,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLRSHYDS-26DEC06CARMIN-CARCHUBBARD30-70|Yes": {
+   "actual": 51,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLRSHYDS-26DEC06CARMIN-CARJBROOKS25-40|Yes": {
+   "actual": 4,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLRSHYDS-26DEC06CARMIN-MINJMASON27-50|No": {
+   "actual": 55,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLRSHYDS-26DEC06CARMIN-MINKCOUSINS8-5|Yes": {
+   "actual": 4,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
   "KXNFLRSHYDS-26DEC06CINCLE-CINJBURROW9-5|Yes": {
    "actual": 0,
    "kind": "player",
@@ -2789,6 +2996,12 @@
    "kind": "player",
    "u": -1,
    "win": false
+  },
+  "KXNFLRSHYDS-26DEC06MIADEN-MIAOGORDON0-25|Yes": {
+   "actual": 32,
+   "kind": "player",
+   "u": 0.754,
+   "win": true
   },
   "KXNFLRSHYDS-26DEC06SFNYG-SFCMCCAFFREY23-35|No": {
    "actual": 95,
@@ -3452,9 +3665,9 @@
   }
  },
  "live_rec": {
-  "l": 183,
-  "u": 26.199,
-  "w": 109
+  "l": 208,
+  "u": 13.814,
+  "w": 119
  },
  "msgs": [
   {
@@ -5386,6 +5599,36 @@
    "at": "2026-12-07T01:12:21.435323+00:00",
    "ch": "KALSHI",
    "id": "1579304527151112204"
+  },
+  {
+   "at": "2026-12-07T02:09:05.378106+00:00",
+   "ch": "RESULTS",
+   "id": "1579318804092162099"
+  },
+  {
+   "at": "2026-12-07T02:09:06.269277+00:00",
+   "ch": "RESULTS",
+   "id": "1579318807963635714"
+  },
+  {
+   "at": "2026-12-07T02:09:07.147360+00:00",
+   "ch": "RESULTS",
+   "id": "1579318811394580578"
+  },
+  {
+   "at": "2026-12-07T02:09:08.387993+00:00",
+   "ch": "RESULTS",
+   "id": "1579318815840411769"
+  },
+  {
+   "at": "2026-12-07T02:09:09.269394+00:00",
+   "ch": "RESULTS",
+   "id": "1579318820525318205"
+  },
+  {
+   "at": "2026-12-07T02:09:10.102103+00:00",
+   "ch": "RESULTS",
+   "id": "1579318824136736859"
   }
  ],
  "parlay_days": {
@@ -5400,8 +5643,8 @@
   "2026-12-06": "2026-12-06T16:25:03.586468+00:00"
  },
  "parlay_rec": {
-  "l": 5,
-  "u": -1.638,
+  "l": 6,
+  "u": -2.638,
   "w": 7
  },
  "parlays": [
@@ -5751,6 +5994,7 @@
    "at": "2026-12-06T16:25:03.586468+00:00",
    "day": "2026-12-06",
    "fair": -105,
+   "graded_at": "2026-12-07T02:09:05.055686+00:00",
    "legs": [
     {
      "kick": "2026-12-06T21:25:00Z",
@@ -5767,14 +6011,17 @@
      "type": "prop"
     },
     {
+     "actual": 5,
      "kick": "2026-12-06T21:05:00Z",
      "label": "RJ Harvey Under 4.5 catches",
      "p": 75.3,
-     "res": null,
+     "res": false,
      "type": "prop"
     }
    ],
    "p": 51.3,
+   "result": "loss",
+   "u": -1,
    "week": "13"
   }
  ],
@@ -5992,11 +6239,15 @@
    "week": "12"
   },
   "Chuba Hubbard|Carries": {
+   "actual": 11,
    "at": "2026-12-06T19:48:14.648562+00:00",
    "ch": "best",
+   "graded_at": "2026-12-07T02:09:05.055686+00:00",
    "kick": "2026-12-06T21:25:00Z",
    "price": -105,
+   "result": "loss",
    "text": "Chuba Hubbard Over 17.5 carries",
+   "u": -1,
    "units": 1,
    "week": "13"
   },
@@ -7125,20 +7376,28 @@
    "week": "11"
   },
   "RJ Harvey|Catches": {
+   "actual": 5,
    "at": "2026-12-06T19:27:57.980993+00:00",
    "ch": "best",
+   "graded_at": "2026-12-07T02:09:05.055686+00:00",
    "kick": "2026-12-06T21:05:00Z",
    "price": 140,
+   "result": "loss",
    "text": "RJ Harvey Under 2.5 catches",
+   "u": -0.5,
    "units": 0.5,
    "week": "13"
   },
   "Rhamondre Stevenson|Carries": {
+   "actual": 17,
    "at": "2026-12-06T19:48:14.648562+00:00",
    "ch": "best",
+   "graded_at": "2026-12-07T02:09:05.055686+00:00",
    "kick": "2026-12-06T21:25:00Z",
    "price": -128,
+   "result": "loss",
    "text": "Rhamondre Stevenson Under 13.5 carries",
+   "u": -0.5,
    "units": 0.5,
    "week": "13"
   },
@@ -8125,9 +8384,9 @@
   "Zonovan Knight|Catches"
  ],
  "record": {
-  "l": 20,
+  "l": 23,
   "p": 0,
-  "u": 4.436,
+  "u": 2.436,
   "w": 23
  },
  "record_by": {
@@ -8161,6 +8420,8 @@
   "2026-11-29T21:25:00Z": "2026-11-30T04:05:54.163054+00:00",
   "2026-11-30T01:20:00Z": "2026-11-30T06:09:06.178824+00:00",
   "2026-12-04T01:15:00Z": "2026-12-04T06:06:26.802609+00:00",
-  "2026-12-06T18:00:00Z": "2026-12-06T22:07:52.706498+00:00"
+  "2026-12-06T18:00:00Z": "2026-12-06T22:07:52.706498+00:00",
+  "2026-12-06T21:05:00Z": "2026-12-07T02:09:05.055686+00:00",
+  "2026-12-06T21:25:00Z": "2026-12-07T02:09:05.055686+00:00"
  }
 }
