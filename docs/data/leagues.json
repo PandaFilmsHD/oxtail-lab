@@ -5,8 +5,8 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 13,
-   "at": "2026-12-07T00:03:04Z",
-   "champ_pct": 20.1,
+   "at": "2026-12-07T00:12:53Z",
+   "champ_pct": 20.0,
    "todo": [
     {
      "urgent": false,
@@ -37,14 +37,21 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-07T00:03:29Z",
-   "champ_pct": 17.9,
+   "at": "2026-12-07T00:13:12Z",
+   "champ_pct": 16.8,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Caleb Douglas, drop DeMario Douglas",
      "detail": "Breakout radar gives him 73% to become a weekly starter. Cheap lottery ticket for DeMario Douglas.",
+     "tab": "waivers"
+    },
+    {
+     "urgent": false,
+     "icon": "\ud83c\udfc6",
+     "title": "Playoff stash: add Bo Nix, drop Austin Ekeler",
+     "detail": "+3.0 lineup pts over weeks 15, 16, 17 (@LV, BUF, @NE). Grab him before someone else does.",
      "tab": "waivers"
     },
     {
@@ -61,16 +68,9 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-07T00:03:40Z",
+   "at": "2026-12-07T00:13:21Z",
    "champ_pct": 0.0,
    "todo": [
-    {
-     "urgent": false,
-     "icon": "\ud83d\udce5",
-     "title": "Claim Kyle Pitts Sr., drop Darren Waller",
-     "detail": "Real upgrade: about +1.6 pts a week in your lineup the rest of the way.",
-     "tab": "waivers"
-    },
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
@@ -92,7 +92,7 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-07T00:03:17Z",
+   "at": "2026-12-07T00:13:02Z",
    "champ_pct": 26.9,
    "todo": [
     {
@@ -120,7 +120,7 @@
      "urgent": false,
      "icon": "\ud83e\udd1d",
      "title": "Offer Luther Burden III + Jaylen Warren for Javonte Williams (Big Deal Neil)",
-     "detail": "Title odds +6.3%. Would you do Luther Burden III and Jaylen Warren for Javonte Williams? I think it bumps your lineup about 4.8 pts a week, and Burden slides right into your WR spot over Bernard.",
+     "detail": "Title odds +6.4%. Would you do Luther Burden III and Jaylen Warren for Javonte Williams? I think it bumps your lineup about 4.8 pts a week, and Burden slides right into your WR spot over Bernard.",
      "tab": "trades"
     }
    ]
