@@ -5,7 +5,7 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 13,
-   "at": "2026-12-07T04:18:35Z",
+   "at": "2026-12-07T04:28:04Z",
    "champ_pct": 20.1,
    "todo": [
     {
@@ -26,8 +26,8 @@
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
-     "title": "Toss-up at WR: Jordan Addison or Xavier Hutchinson",
-     "detail": "Jordan Addison 9.7 vs Xavier Hutchinson 8.8. Keeping Jordan Addison gives you a 64% chance to win vs 64% with Xavier Hutchinson.",
+     "title": "Toss-up at WR: Jordan Addison or Konata Mumpfield",
+     "detail": "Jordan Addison 9.7 vs Konata Mumpfield 8.8. Keeping Jordan Addison gives you a 64% chance to win vs 63% with Konata Mumpfield.",
      "tab": "home"
     }
    ]
@@ -37,7 +37,7 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-07T04:18:59Z",
+   "at": "2026-12-07T04:28:29Z",
    "champ_pct": 18.1,
    "todo": [
     {
@@ -99,7 +99,7 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Emmett Johnson, drop Jordyn Tyson",
-     "detail": "Real upgrade: about +2.8 pts a week in your lineup the rest of the way, title odds +1.7%.",
+     "detail": "Real upgrade: about +2.8 pts a week in your lineup the rest of the way, title odds +1.8%.",
      "tab": "waivers"
     },
     {
@@ -113,7 +113,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Jaylen Warren or Luther Burden III",
-     "detail": "Jaylen Warren 14.2 vs Luther Burden III 13.2. Keeping Jaylen Warren gives you a 70% chance to win vs 69% with Luther Burden III.",
+     "detail": "Jaylen Warren 13.8 vs Luther Burden III 13.2. ",
      "tab": "home"
     },
     {
