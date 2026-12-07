@@ -5,7 +5,7 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 13,
-   "at": "2026-12-07T17:48:53Z",
+   "at": "2026-12-07T18:16:38Z",
    "champ_pct": 20.0,
    "todo": [
     {
@@ -15,13 +15,6 @@
      "detail": "Keep Steelers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
      "pos": "D"
-    },
-    {
-     "urgent": false,
-     "icon": "\ud83e\ude79",
-     "title": "Jahmyr Gibbs might not play (70%)",
-     "detail": "If he's ruled out, start Dylan Sampson (9.2).",
-     "tab": "home"
     },
     {
      "urgent": false,
@@ -37,8 +30,8 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-07T17:49:17Z",
-   "champ_pct": 18.1,
+   "at": "2026-12-07T18:17:07Z",
+   "champ_pct": 18.2,
    "todo": [
     {
      "urgent": false,
@@ -58,7 +51,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Rashee Rice or Emmett Johnson",
-     "detail": "Rashee Rice 11.2 vs Emmett Johnson 11.0. Keeping Rashee Rice gives you a 57% chance to win vs 56% with Emmett Johnson.",
+     "detail": "Rashee Rice 11.2 vs Emmett Johnson 11.0. Keeping Rashee Rice gives you a 57% chance to win vs 57% with Emmett Johnson.",
      "tab": "home"
     }
    ]
@@ -68,9 +61,23 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-07T17:49:29Z",
+   "at": "2026-12-07T18:17:20Z",
    "champ_pct": 0.0,
    "todo": [
+    {
+     "urgent": true,
+     "icon": "\ud83d\udce3",
+     "title": "Status change: Kyren Williams",
+     "detail": "ACTIVE \u2192 QUESTIONABLE. Recheck your lineup.",
+     "tab": "home"
+    },
+    {
+     "urgent": false,
+     "icon": "\ud83e\ude79",
+     "title": "Kyren Williams might not play (69%)",
+     "detail": "If he's ruled out, start Chris Rodriguez Jr. (11.3).",
+     "tab": "home"
+    },
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
@@ -82,7 +89,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at WR: Rashee Rice or Ladd McConkey",
-     "detail": "Rashee Rice 11.1 vs Ladd McConkey 10.6. Keeping Rashee Rice gives you a 53% chance to win vs 52% with Ladd McConkey.",
+     "detail": "Rashee Rice 11.1 vs Ladd McConkey 10.6. Keeping Rashee Rice gives you a 52% chance to win vs 51% with Ladd McConkey.",
      "tab": "home"
     }
    ]
@@ -92,21 +99,21 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-07T17:49:06Z",
-   "champ_pct": 24.8,
+   "at": "2026-12-07T18:16:53Z",
+   "champ_pct": 24.7,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Emmett Johnson, drop Jordyn Tyson",
-     "detail": "Real upgrade: about +2.9 pts a week in your lineup the rest of the way, title odds +2.5%.",
+     "detail": "Real upgrade: about +2.9 pts a week in your lineup the rest of the way, title odds +1.9%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Seahawks D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +2.3 pts a week in your lineup the rest of the way, title odds +2.7%.",
+     "detail": "Real upgrade: about +2.3 pts a week in your lineup the rest of the way, title odds +2.8%.",
      "tab": "waivers"
     },
     {
