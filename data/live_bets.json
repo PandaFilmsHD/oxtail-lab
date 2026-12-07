@@ -10906,5 +10906,40 @@
   "player": null,
   "team": "PIT",
   "posted": false
+ },
+ {
+  "ticker": "KXNFLREC-26DEC06HOUPIT-HOUNCOLLINS12-5",
+  "side": "No",
+  "label": "Nico Collins under 5 catches",
+  "stat": "rec",
+  "strike": 4.5,
+  "cost": 49,
+  "fee": 2.0,
+  "p": 60.4,
+  "edge": 11.4,
+  "ev": 18.4,
+  "at": "2026-12-07T02:14:46+00:00",
+  "date": "2026-12-06",
+  "q": 2,
+  "clock": "8:43",
+  "score": "HOU 0, PIT 0",
+  "game": "HOU @ PIT",
+  "home": "PIT",
+  "away": "HOU",
+  "week": 13,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": "Nico Collins",
+  "team": "HOU",
+  "had": 1.0,
+  "proj_full": 5.2,
+  "proj_left": 3.3,
+  "line": 5,
+  "need": 3.5,
+  "range": [
+   1.6,
+   3.0,
+   4.5
+  ],
+  "posted": false
  }
 ]
