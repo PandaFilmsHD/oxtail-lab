@@ -10821,5 +10821,40 @@
    22.2
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLRSHYDS-26DEC06HOUPIT-PITJWARREN30-50",
+  "side": "No",
+  "label": "Jaylen Warren under 50 rush yds",
+  "stat": "rush_yds",
+  "strike": 49.5,
+  "cost": 50,
+  "fee": 2.0,
+  "p": 71.9,
+  "edge": 21.9,
+  "ev": 38.2,
+  "at": "2026-12-07T02:08:23+00:00",
+  "date": "2026-12-06",
+  "q": 2,
+  "clock": "11:32",
+  "score": "HOU 0, PIT 0",
+  "game": "HOU @ PIT",
+  "home": "PIT",
+  "away": "HOU",
+  "week": 13,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": "Jaylen Warren",
+  "team": "PIT",
+  "had": 4.0,
+  "proj_full": 67.8,
+  "proj_left": 37.2,
+  "line": 50,
+  "need": 45.5,
+  "range": [
+   15.4,
+   29.6,
+   48.4
+  ],
+  "posted": false
  }
 ]
