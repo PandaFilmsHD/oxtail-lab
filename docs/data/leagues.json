@@ -5,9 +5,17 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 13,
-   "at": "2026-12-07T19:39:41Z",
-   "champ_pct": 20.0,
+   "at": "2026-12-07T20:07:25Z",
+   "champ_pct": 20.1,
    "todo": [
+    {
+     "urgent": false,
+     "icon": "\u2702\ufe0f",
+     "title": "Two healthy D/STs: drop Steelers D/ST",
+     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "tab": "waivers",
+     "pos": "D"
+    },
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
@@ -22,8 +30,8 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-07T19:40:08Z",
-   "champ_pct": 18.2,
+   "at": "2026-12-07T20:07:50Z",
+   "champ_pct": 18.1,
    "todo": [
     {
      "urgent": false,
@@ -43,7 +51,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Rashee Rice or Emmett Johnson",
-     "detail": "Rashee Rice 11.2 vs Emmett Johnson 11.0. Keeping Rashee Rice gives you a 57% chance to win vs 57% with Emmett Johnson.",
+     "detail": "Rashee Rice 11.2 vs Emmett Johnson 11.0. Keeping Rashee Rice gives you a 57% chance to win vs 56% with Emmett Johnson.",
      "tab": "home"
     }
    ]
@@ -53,7 +61,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-07T19:40:19Z",
+   "at": "2026-12-07T20:08:00Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -84,21 +92,21 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-07T19:39:54Z",
-   "champ_pct": 24.7,
+   "at": "2026-12-07T20:07:38Z",
+   "champ_pct": 24.9,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Emmett Johnson, drop Jordyn Tyson",
-     "detail": "Real upgrade: about +2.9 pts a week in your lineup the rest of the way, title odds +2.5%.",
+     "detail": "Real upgrade: about +2.9 pts a week in your lineup the rest of the way, title odds +1.8%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Seahawks D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +2.3 pts a week in your lineup the rest of the way, title odds +3.0%.",
+     "detail": "Real upgrade: about +2.3 pts a week in your lineup the rest of the way, title odds +2.4%.",
      "tab": "waivers"
     },
     {
@@ -112,7 +120,7 @@
      "urgent": false,
      "icon": "\ud83e\udd1d",
      "title": "Offer Luther Burden III + Jaylen Warren for Javonte Williams (Big Deal Neil)",
-     "detail": "Title odds +5.7%. Would you do Luther Burden III and Jaylen Warren for Javonte Williams? I think it bumps your lineup about 4.7 pts a week, and Burden slides right into your WR spot over Bernard.",
+     "detail": "Title odds +5.7%. Would you do Luther Burden III and Jaylen Warren for Javonte Williams? I think it bumps your lineup about 4.6 pts a week, and Burden slides right into your WR spot over Bernard.",
      "tab": "trades"
     }
    ]
