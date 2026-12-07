@@ -10786,5 +10786,40 @@
   "player": null,
   "team": "PIT",
   "posted": false
+ },
+ {
+  "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITPFREIERMUTH88-15",
+  "side": "Yes",
+  "label": "Pat Freiermuth 15+ rec yds",
+  "stat": "rec_yds",
+  "strike": 14.5,
+  "cost": 40,
+  "fee": 2.0,
+  "p": 63.5,
+  "edge": 23.5,
+  "ev": 51.2,
+  "at": "2026-12-07T01:58:15+00:00",
+  "date": "2026-12-06",
+  "q": 1,
+  "clock": "0:00",
+  "score": "HOU 0, PIT 0",
+  "game": "HOU @ PIT",
+  "home": "PIT",
+  "away": "HOU",
+  "week": 13,
+  "how": "\ud83e\uddee End of Q1 re-sim: the rest of the game from HOU 0, PIT 0 (model trained on 10 seasons of play-by-play)",
+  "player": "Pat Freiermuth",
+  "team": "PIT",
+  "had": 6.0,
+  "proj_full": 20.1,
+  "proj_left": 16.0,
+  "line": 15,
+  "need": 8.5,
+  "range": [
+   5.3,
+   12.5,
+   22.2
+  ],
+  "posted": false
  }
 ]
