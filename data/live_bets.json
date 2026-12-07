@@ -10881,5 +10881,30 @@
   "player": null,
   "team": null,
   "posted": false
+ },
+ {
+  "ticker": "KXNFLGAME-26DEC06HOUPIT-PIT",
+  "side": "No",
+  "label": "PIT to lose",
+  "stat": "ml",
+  "strike": null,
+  "cost": 43,
+  "fee": 2.0,
+  "p": 57.7,
+  "edge": 14.7,
+  "ev": 28.2,
+  "at": "2026-12-07T02:12:13+00:00",
+  "date": "2026-12-06",
+  "q": 2,
+  "clock": "10:42",
+  "score": "HOU 0, PIT 0",
+  "game": "HOU @ PIT",
+  "home": "PIT",
+  "away": "HOU",
+  "week": 13,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": null,
+  "team": "PIT",
+  "posted": false
  }
 ]
