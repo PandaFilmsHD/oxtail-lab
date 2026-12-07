@@ -5,14 +5,14 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 13,
-   "at": "2026-12-07T02:58:35Z",
+   "at": "2026-12-07T03:08:09Z",
    "champ_pct": 19.7,
    "todo": [
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
-     "title": "Two healthy D/STs: drop 49ers D/ST",
-     "detail": "Keep Steelers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "title": "Two healthy D/STs: drop Steelers D/ST",
+     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
      "pos": "D"
     },
@@ -27,7 +27,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at WR: Jordan Addison or Konata Mumpfield",
-     "detail": "Jordan Addison 9.7 vs Konata Mumpfield 8.8. Keeping Jordan Addison gives you a 64% chance to win vs 63% with Konata Mumpfield.",
+     "detail": "Jordan Addison 9.7 vs Konata Mumpfield 8.8. Keeping Jordan Addison gives you a 65% chance to win vs 64% with Konata Mumpfield.",
      "tab": "home"
     }
    ]
@@ -37,8 +37,8 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-07T02:59:00Z",
-   "champ_pct": 17.9,
+   "at": "2026-12-07T03:08:37Z",
+   "champ_pct": 17.3,
    "todo": [
     {
      "urgent": false,
@@ -68,7 +68,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-07T02:59:11Z",
+   "at": "2026-12-07T03:08:49Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -92,8 +92,8 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-07T02:58:47Z",
-   "champ_pct": 26.5,
+   "at": "2026-12-07T03:08:24Z",
+   "champ_pct": 26.3,
    "todo": [
     {
      "urgent": false,
@@ -106,7 +106,7 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Seahawks D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +2.2 pts a week in your lineup the rest of the way, title odds +2.8%.",
+     "detail": "Real upgrade: about +2.3 pts a week in your lineup the rest of the way, title odds +2.9%.",
      "tab": "waivers"
     },
     {
