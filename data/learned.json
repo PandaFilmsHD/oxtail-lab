@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07T06:00:33+00:00",
+ "at": "2026-12-07T06:28:01+00:00",
  "buckets": {
   "GL|tot": {
    "evidence": 0.057,
@@ -74,13 +74,13 @@
    "u": 0.62
   },
   "KA|Catches|Yes|<25c": {
-   "evidence": 0.071,
-   "hit_pct": 26.7,
-   "k": 1.013,
-   "n": 15,
-   "price_pct": 19.9,
+   "evidence": 0.072,
+   "hit_pct": 29.4,
+   "k": 1.051,
+   "n": 17,
+   "price_pct": 20.2,
    "said_pct": 25.6,
-   "u": 3.51
+   "u": 5.46
   },
   "KA|Pass TDs|No|25-50c": {
    "evidence": 0.003,
@@ -813,12 +813,12 @@
   },
   "PR|Carries|Under": {
    "evidence": 0.015,
-   "hit_pct": 45.5,
-   "k": 0.965,
-   "n": 11,
+   "hit_pct": 41.7,
+   "k": 0.947,
+   "n": 12,
    "price_pct": 50.6,
-   "said_pct": 54.3,
-   "u": -1.36
+   "said_pct": 54.2,
+   "u": -2.36
   },
   "PR|Catches|Over": {
    "evidence": 0.069,
@@ -831,12 +831,12 @@
   },
   "PR|Catches|Under": {
    "evidence": 0.017,
-   "hit_pct": 66.7,
-   "k": 1.068,
-   "n": 18,
-   "price_pct": 51.1,
-   "said_pct": 54.2,
-   "u": 4.35
+   "hit_pct": 63.2,
+   "k": 1.052,
+   "n": 19,
+   "price_pct": 50.9,
+   "said_pct": 54.0,
+   "u": 3.35
   },
   "PR|Pass TDs|Under": {
    "evidence": 0.002,
@@ -848,13 +848,13 @@
    "u": 0.99
   },
   "PR|Pass yds|Over": {
-   "evidence": 0.008,
-   "hit_pct": 75.0,
-   "k": 1.036,
-   "n": 4,
-   "price_pct": 50.0,
-   "said_pct": 54.5,
-   "u": 1.66
+   "evidence": 0.009,
+   "hit_pct": 80.0,
+   "k": 1.054,
+   "n": 5,
+   "price_pct": 50.1,
+   "said_pct": 54.3,
+   "u": 2.55
   },
   "PR|Pass yds|Under": {
    "evidence": 0.005,

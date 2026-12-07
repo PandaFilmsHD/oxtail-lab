@@ -1320,6 +1320,8 @@
   "13|KA|KXNFLPASSYDS-26DEC06WASTEN-WASJDANIELS5-250|Yes",
   "13|KA|KXNFLREC-26DEC06CINCLE-CINJCHASE1-9|Yes",
   "13|KA|KXNFLREC-26DEC06DETATL-ATLDLONDON5-8|Yes",
+  "13|KA|KXNFLREC-26DEC06HOUPIT-HOUNCOLLINS12-7|Yes",
+  "13|KA|KXNFLREC-26DEC06HOUPIT-HOUTDELL1-4|Yes",
   "13|KA|KXNFLREC-26DEC06PHIARI-PHIDSMITH6-7|Yes",
   "13|KA|KXNFLREC-26DEC06PHIARI-PHIDSMITH6-8|Yes",
   "13|KA|KXNFLRECYDS-26DEC06CINCLE-CINJCHASE1-110|Yes",
@@ -2290,6 +2292,30 @@
    "u": 1.083,
    "win": true
   },
+  "KXNFLREC-26DEC06HOUPIT-HOUMHARRISON18-5|No": {
+   "actual": 4,
+   "kind": "player",
+   "u": 3.545,
+   "win": true
+  },
+  "KXNFLREC-26DEC06HOUPIT-HOUNCOLLINS12-5|No": {
+   "actual": 3,
+   "kind": "player",
+   "u": 0.961,
+   "win": true
+  },
+  "KXNFLREC-26DEC06HOUPIT-HOUTDELL1-3|Yes": {
+   "actual": 4,
+   "kind": "player",
+   "u": 3.0,
+   "win": true
+  },
+  "KXNFLREC-26DEC06HOUPIT-PITJWARREN30-4|No": {
+   "actual": 3,
+   "kind": "player",
+   "u": 0.852,
+   "win": true
+  },
   "KXNFLREC-26DEC06JACCHI-CHIRODUNZE15-5|Yes": {
    "actual": 5,
    "kind": "player",
@@ -2624,6 +2650,24 @@
    "actual": 38,
    "kind": "player",
    "u": 3.762,
+   "win": true
+  },
+  "KXNFLRECYDS-26DEC06HOUPIT-HOUMHARRISON18-50|No": {
+   "actual": 48,
+   "kind": "player",
+   "u": 3.545,
+   "win": true
+  },
+  "KXNFLRECYDS-26DEC06HOUPIT-HOUTDELL1-25|Yes": {
+   "actual": 25,
+   "kind": "player",
+   "u": 2.704,
+   "win": true
+  },
+  "KXNFLRECYDS-26DEC06HOUPIT-PITPFREIERMUTH88-15|Yes": {
+   "actual": 28,
+   "kind": "player",
+   "u": 1.381,
    "win": true
   },
   "KXNFLRECYDS-26DEC06JACCHI-CHIRODUNZE15-90|Yes": {
@@ -3003,6 +3047,12 @@
    "kind": "player",
    "u": 4.0,
    "win": true
+  },
+  "KXNFLRSHYDS-26DEC06HOUPIT-PITJWARREN30-50|No": {
+   "actual": 63,
+   "kind": "player",
+   "u": -1,
+   "win": false
   },
   "KXNFLRSHYDS-26DEC06JACCHI-CHIDSWIFT4-20|No": {
    "actual": 35,
@@ -3702,9 +3752,9 @@
   }
  },
  "live_rec": {
-  "l": 211,
-  "u": 10.814,
-  "w": 119
+  "l": 212,
+  "u": 25.802,
+  "w": 126
  },
  "msgs": [
   {
@@ -5691,6 +5741,26 @@
    "at": "2026-12-07T05:06:38.506366+00:00",
    "ch": "RESULTS",
    "id": "1579363486792814704"
+  },
+  {
+   "at": "2026-12-07T06:28:01.427103+00:00",
+   "ch": "RESULTS",
+   "id": "1579383967092576349"
+  },
+  {
+   "at": "2026-12-07T06:28:02.196909+00:00",
+   "ch": "RESULTS",
+   "id": "1579383970540556349"
+  },
+  {
+   "at": "2026-12-07T06:28:03.112651+00:00",
+   "ch": "RESULTS",
+   "id": "1579383974369689622"
+  },
+  {
+   "at": "2026-12-07T06:28:03.889830+00:00",
+   "ch": "RESULTS",
+   "id": "1579383977649766431"
   }
  ],
  "parlay_days": {
@@ -7406,11 +7476,15 @@
    "week": "13"
   },
   "Mason Rudolph|Pass yds": {
+   "actual": 286,
    "at": "2026-12-06T23:44:59.850181+00:00",
    "ch": "best",
+   "graded_at": "2026-12-07T06:28:01.148914+00:00",
    "kick": "2026-12-07T01:20:00Z",
    "price": -113,
+   "result": "win",
    "text": "Mason Rudolph Over 163.5 pass yds",
+   "u": 0.442,
    "units": 0.5,
    "week": "13"
   },
@@ -8454,8 +8528,8 @@
  "record": {
   "l": 23,
   "p": 0,
-  "u": 2.908,
-  "w": 24
+  "u": 3.35,
+  "w": 25
  },
  "record_by": {
   "best": {
@@ -8490,6 +8564,7 @@
   "2026-12-04T01:15:00Z": "2026-12-04T06:06:26.802609+00:00",
   "2026-12-06T18:00:00Z": "2026-12-06T22:07:52.706498+00:00",
   "2026-12-06T21:05:00Z": "2026-12-07T02:09:05.055686+00:00",
-  "2026-12-06T21:25:00Z": "2026-12-07T02:09:05.055686+00:00"
+  "2026-12-06T21:25:00Z": "2026-12-07T02:09:05.055686+00:00",
+  "2026-12-07T01:20:00Z": "2026-12-07T06:28:01.148914+00:00"
  }
 }
