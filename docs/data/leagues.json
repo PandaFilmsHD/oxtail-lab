@@ -11,8 +11,8 @@
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
-     "title": "Two healthy D/STs: drop Steelers D/ST",
-     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "title": "Two healthy D/STs: drop 49ers D/ST",
+     "detail": "Keep Steelers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
      "pos": "D"
     },
@@ -58,7 +58,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Rashee Rice or Emmett Johnson",
-     "detail": "Rashee Rice 11.2 vs Emmett Johnson 11.0. Keeping Rashee Rice gives you a 57% chance to win vs 56% with Emmett Johnson.",
+     "detail": "Rashee Rice 11.2 vs Emmett Johnson 11.0. Emmett Johnson has the higher ceiling (24.3 vs 13.2). Go with him if you need a big week.",
      "tab": "home"
     }
    ]
@@ -92,14 +92,14 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 13,
-   "at": "2026-12-07T04:47:11Z",
+   "at": "2026-12-07T05:05:09Z",
    "champ_pct": 24.9,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Emmett Johnson, drop Jordyn Tyson",
-     "detail": "Real upgrade: about +2.8 pts a week in your lineup the rest of the way, title odds +1.7%.",
+     "detail": "Real upgrade: about +2.9 pts a week in your lineup the rest of the way, title odds +1.7%.",
      "tab": "waivers"
     },
     {
@@ -119,8 +119,8 @@
     {
      "urgent": false,
      "icon": "\ud83e\udd1d",
-     "title": "Offer Luther Burden III + Christian McCaffrey for Chuba Hubbard + Javonte Williams (Big Deal Neil)",
-     "detail": "Title odds +12.6%. Would you do Luther Burden III and Christian McCaffrey for Chuba Hubbard and Javonte Williams? I think Burden slides right into your WR spot over Bernard, and Williams is just sitting on your bench.",
+     "title": "Offer Luther Burden III + Jaylen Warren for Javonte Williams (Big Deal Neil)",
+     "detail": "Title odds +5.5%. Would you do Luther Burden III and Jaylen Warren for Javonte Williams? I think it bumps your lineup about 4.6 pts a week, and Burden slides right into your WR spot over Bernard.",
      "tab": "trades"
     }
    ]

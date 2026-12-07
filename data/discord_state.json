@@ -1340,6 +1340,15 @@
   "13|KA|KXNFLTOTAL-26DEC06CINCLE-45|No",
   "13|KA|KXNFLTOTAL-26DEC06CINCLE-46|No",
   "13|KA|KXNFLTOTAL-26DEC06CINCLE-52|No",
+  "13|KA|KXNFLTOTAL-26DEC06HOUPIT-30|No",
+  "13|KA|KXNFLTOTAL-26DEC06HOUPIT-33|No",
+  "13|KA|KXNFLTOTAL-26DEC06HOUPIT-36|No",
+  "13|KA|KXNFLTOTAL-26DEC06HOUPIT-39|No",
+  "13|KA|KXNFLTOTAL-26DEC06HOUPIT-40|No",
+  "13|KA|KXNFLTOTAL-26DEC06HOUPIT-41|No",
+  "13|KA|KXNFLTOTAL-26DEC06HOUPIT-43|No",
+  "13|KA|KXNFLTOTAL-26DEC06HOUPIT-48|No",
+  "13|KA|KXNFLTOTAL-26DEC06HOUPIT-51|No",
   "13|KA|KXNFLTOTAL-26DEC06JACCHI-35|No",
   "13|KA|KXNFLTOTAL-26DEC06JACCHI-38|No",
   "13|KA|KXNFLTOTAL-26DEC06JACCHI-41|No",
@@ -1737,6 +1746,12 @@
   },
   "KXNFLGAME-26DEC06GBNO-NO|Yes": {
    "actual": "33.0-20.0",
+   "kind": "game",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLGAME-26DEC06HOUPIT-PIT|No": {
+   "actual": "10.0-13.0",
    "kind": "game",
    "u": -1,
    "win": false
@@ -3349,6 +3364,12 @@
    "u": -1,
    "win": false
   },
+  "KXNFLSPREAD-26DEC06HOUPIT-PIT2|No": {
+   "actual": "10.0-13.0",
+   "kind": "game",
+   "u": -1,
+   "win": false
+  },
   "KXNFLSPREAD-26DEC06JACCHI-CHI2|No": {
    "actual": "9.0-27.0",
    "kind": "game",
@@ -3529,6 +3550,12 @@
    "u": -1,
    "win": false
   },
+  "KXNFLTOTAL-26DEC06HOUPIT-24|Yes": {
+   "actual": "10.0-13.0",
+   "kind": "game",
+   "u": -1,
+   "win": false
+  },
   "KXNFLTOTAL-26DEC06JACCHI-35|No": {
    "actual": "9.0-27.0",
    "kind": "game",
@@ -3675,8 +3702,8 @@
   }
  },
  "live_rec": {
-  "l": 208,
-  "u": 13.814,
+  "l": 211,
+  "u": 10.814,
   "w": 119
  },
  "msgs": [
@@ -5649,6 +5676,21 @@
    "at": "2026-12-07T04:29:23.638609+00:00",
    "ch": "RECEIPTS",
    "id": "1579354112557056233"
+  },
+  {
+   "at": "2026-12-07T05:06:36.702462+00:00",
+   "ch": "RESULTS",
+   "id": "1579363479217897576"
+  },
+  {
+   "at": "2026-12-07T05:06:37.535698+00:00",
+   "ch": "RESULTS",
+   "id": "1579363482711629936"
+  },
+  {
+   "at": "2026-12-07T05:06:38.506366+00:00",
+   "ch": "RESULTS",
+   "id": "1579363486792814704"
   }
  ],
  "parlay_days": {
@@ -6351,11 +6393,15 @@
    "week": "11"
   },
   "G|PIT|tot|Under": {
+   "actual": null,
    "at": "2026-12-06T23:44:59.850181+00:00",
    "ch": "best",
+   "graded_at": "2026-12-07T05:06:36.414964+00:00",
    "kick": "2026-12-07T01:20:00Z",
    "price": -106,
+   "result": "win",
    "text": "HOU @ PIT: Under 36.5",
+   "u": 0.472,
    "units": 0.5,
    "week": "13"
   },
@@ -8408,8 +8454,8 @@
  "record": {
   "l": 23,
   "p": 0,
-  "u": 2.436,
-  "w": 23
+  "u": 2.908,
+  "w": 24
  },
  "record_by": {
   "best": {
