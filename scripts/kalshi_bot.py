@@ -34,8 +34,10 @@ RULES = {
     "max_day_risk": 100.0,    # $ placed per day (Pacific) = 4 units
     "week_stop_pct": 15.0,    # stop for the week if bankroll drops this % from the week's start
     "max_per_player_game": 1,
-    "skip_markets": ["Catches"],   # Dec 1 2026: Kalshi catches props lost in the 2025 backtest (maker, one rung per player: -6.6% at open,
-                                   # -5.9% at kickoff) and again on 2026 real buys (35-67c: 7-12, -19%). Rec yds was ~0 in 2025, kept.
+    "skip_markets": ["Catches", "Rec yds"],   # Dec 1 2026: Kalshi catches props lost in the 2025 backtest (maker, one rung per player: -6.6% at open,
+                                   # -5.9% at kickoff) and again on 2026 real buys (35-67c: 7-12, -19%).
+                                   # Dec 8 2026: rec yds off too. 2025 backtest (maker at open, 35-67c, edge 3+): -3.1% on 1,927, -5.7% at edge 5+;
+                                   # held-out 2026 real buys (35-67c, edge 3+, first rung per player): 14-16, -17%. Rush/pass yds stay on.
     "max_per_game": 3,
     "max_spread": 3,          # cents between bid and ask; wider = thin market, skip
     "min_lead_min": 20,       # only pregame: kickoff at least this many minutes away

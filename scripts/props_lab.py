@@ -1665,6 +1665,23 @@ def main():
                 tally(k, x)
     (D / "props_picks.json").write_text(json.dumps(PK, separators=(",", ":"), sort_keys=True))
     rec["kalshi_open"] = sum(1 for k, x in wk.items() if k.startswith("KA|") and not x.get("graded"))
+    # honest Kalshi record: ONE bet per game market (or per player prop), the first rung we flagged. Counting every ladder rung
+    # of the same game inflates the record (week 13 2026: 41-14 on rungs vs 5-7 on one bet per game market).
+    first_ = {}
+    for w_, pk in PK.items():
+        for k, x in pk.items():
+            if not k.startswith("KA|"):
+                continue
+            ev_ = (k.split("|")[1].split("-") + ["", ""])[1]
+            g_ = (w_, ev_, x.get("kind") if x.get("type") == "game" else (x.get("player"), x.get("market")))
+            if g_ not in first_ or (x.get("at") or "") < (first_[g_].get("at") or ""):
+                first_[g_] = x
+    rec["kalshi_1g"] = [0, 0, 0.0]
+    for x in first_.values():
+        if x.get("graded") and x.get("result") is not None:
+            c_ = ((x.get("cost") or 0) + (x.get("fee") or 0)) / 100
+            rec["kalshi_1g"][0 if x["result"] else 1] += 1; rec["kalshi_1g"][2] += (1 / c_ - 1) if x["result"] and c_ > 0 else -1
+    rec["kalshi_1g"][2] = round(rec["kalshi_1g"][2], 2)
     for b_ in (rec["props"], rec["games"], rec["auto_games"], rec["auto_props"], rec["kalshi"]):
         b_[2] = round(b_[2], 2)
     for k in rec["weeks"]:

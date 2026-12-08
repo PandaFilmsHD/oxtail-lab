@@ -14,7 +14,7 @@ API = "https://api.the-odds-api.com/v4/sports/americanfootball_nfl"
 PROP_EVENTS = 2
 KEEP = 95   # pull_props.py refuses under 100 credits: never spend into next week's full pull
 MK = {"Pass yds": "player_pass_yds", "Pass TDs": "player_pass_tds", "Rush yds": "player_rush_yds", "Rec yds": "player_reception_yds",
-      "Catches": "player_receptions", "Anytime TD": "player_anytime_td"}
+      "Catches": "player_receptions", "Carries": "player_rush_attempts", "Anytime TD": "player_anytime_td"}
 
 
 def load(p, d=None):
@@ -38,7 +38,7 @@ def main():
         return
     cnt, mks = {}, {}
     for k, x in (PK.get(cur) or {}).items():
-        if k.startswith("PA|") and x.get("v") == 2 and not x.get("graded") and x.get("event") in soon and x.get("event") not in C["events_done"]:
+        if k.startswith("PA|") and x.get("v") == 2 and not x.get("graded") and x.get("event") in soon and x.get("event") not in C["events_done"] and x.get("market") in MK:
             cnt[x["event"]] = cnt.get(x["event"], 0) + 1; mks.setdefault(x["event"], set()).add(MK[x["market"]])
     if not cnt:
         return
