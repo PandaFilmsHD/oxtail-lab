@@ -11271,5 +11271,30 @@
    2.8
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLTOTAL-26DEC07DALSEA-64",
+  "side": "No",
+  "label": "DAL @ SEA under 63.5",
+  "stat": "total",
+  "strike": 63.5,
+  "cost": 40,
+  "fee": 2.0,
+  "p": 54.7,
+  "edge": 14.7,
+  "ev": 30.2,
+  "at": "2026-12-08T02:04:52+00:00",
+  "date": "2026-12-07",
+  "q": 2,
+  "clock": "11:30",
+  "score": "DAL 10, SEA 14",
+  "game": "DAL @ SEA",
+  "home": "SEA",
+  "away": "DAL",
+  "week": 13,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": null,
+  "team": null,
+  "posted": false
  }
 ]
