@@ -5,8 +5,8 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 14,
-   "at": "2026-12-08T20:16:16Z",
-   "champ_pct": 21.0,
+   "at": "2026-12-08T20:43:52Z",
+   "champ_pct": 20.9,
    "todo": [
     {
      "urgent": false,
@@ -18,18 +18,18 @@
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
-     "title": "Two healthy TEs: drop Cade Otton",
-     "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
-     "tab": "waivers",
-     "pos": "TE"
-    },
-    {
-     "urgent": false,
-     "icon": "\u2702\ufe0f",
      "title": "Two healthy D/STs: drop 49ers D/ST",
      "detail": "Keep Steelers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
      "pos": "D"
+    },
+    {
+     "urgent": false,
+     "icon": "\u2702\ufe0f",
+     "title": "Two healthy TEs: drop Cade Otton",
+     "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "tab": "waivers",
+     "pos": "TE"
     },
     {
      "urgent": false,
@@ -45,7 +45,7 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-08T20:16:40Z",
+   "at": "2026-12-08T20:44:18Z",
    "champ_pct": 15.0,
    "todo": [
     {
@@ -83,14 +83,14 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-08T20:16:51Z",
+   "at": "2026-12-08T20:44:30Z",
    "champ_pct": 0.0,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83e\ude79",
      "title": "Bhayshul Tuten might not play (70%)",
-     "detail": "If he's ruled out, start Rashee Rice (10.4).",
+     "detail": "If he's ruled out, start Rashee Rice (10.5).",
      "tab": "home"
     },
     {
@@ -114,14 +114,14 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-08T20:16:29Z",
+   "at": "2026-12-08T20:44:06Z",
    "champ_pct": 30.3,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Seahawks D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +3.1 pts a week in your lineup the rest of the way, title odds +3.9%.",
+     "detail": "Real upgrade: about +3.1 pts a week in your lineup the rest of the way, title odds +3.8%.",
      "tab": "waivers"
     },
     {
