@@ -997,6 +997,11 @@
    "at": "2026-12-08T13:53:03.291544+00:00",
    "n": 2,
    "sha256": "caa9171432806b6cb2c064640c8d85abf06b2085a7605209cee5557429ccf852"
+  },
+  {
+   "at": "2026-12-08T15:16:00.497805+00:00",
+   "n": 1,
+   "sha256": "c90b39e83b43a8455ef191d82d5347cc36aab9534cd9efd224afc6f7b9c8afc8"
   }
  ],
  "kal_best": [
@@ -5996,6 +6001,16 @@
    "at": "2026-12-08T13:53:03.719431+00:00",
    "ch": "RECEIPTS",
    "id": "1579858352190525502"
+  },
+  {
+   "at": "2026-12-08T15:16:01.036336+00:00",
+   "ch": "RECEIPTS",
+   "id": "1579879228030066791"
+  },
+  {
+   "at": "2026-12-08T15:16:01.936555+00:00",
+   "ch": "KALSHI",
+   "id": "1579879232622960804"
   }
  ],
  "parlay_days": {
@@ -6581,6 +6596,12 @@
    "day": "2026-12-08",
    "week": "14",
    "who": "ATL-CLE"
+  },
+  "KA|KXNFLTOTAL-26DEC13CHIMIA-40|No": {
+   "at": "2026-12-08T15:16:00.497805+00:00",
+   "day": "2026-12-08",
+   "week": "14",
+   "who": "CHI-MIA"
   },
   "KA|KXNFLTOTAL-26DEC14PITJAC-40|No": {
    "at": "2026-12-08T13:06:51.115961+00:00",
@@ -7688,6 +7709,16 @@
    "units": 1,
    "week": "14"
   },
+  "KA|KXNFLTOTAL-26DEC13CHIMIA-40|No": {
+   "at": "2026-12-08T15:16:00.497805+00:00",
+   "ch": "kalshi",
+   "cost": 39,
+   "fee": 1.7,
+   "kick": "2026-12-13T18:00:00Z",
+   "text": "CHI @ MIA under 39.5",
+   "units": 1,
+   "week": "14"
+  },
   "KA|KXNFLTOTAL-26DEC14PITJAC-40|No": {
    "at": "2026-12-08T13:06:51.115961+00:00",
    "ch": "kalshi",
@@ -8060,7 +8091,7 @@
   "2026-12-05": 0,
   "2026-12-06": 10
  },
- "receipt_at": "2026-12-08T13:53:03.291544+00:00",
+ "receipt_at": "2026-12-08T15:16:00.497805+00:00",
  "receipted": [
   "Aaron Jones|Carries",
   "Ameer Abdullah|Anytime TD",
@@ -8767,6 +8798,7 @@
   "KA|KXNFLTOTAL-26DEC07DALSEA-70|No",
   "KA|KXNFLTOTAL-26DEC10MINNE-46|Yes",
   "KA|KXNFLTOTAL-26DEC10MINNE-52|Yes",
+  "KA|KXNFLTOTAL-26DEC13ATLCLE-26|No",
   "KA|KXNFLTOTAL-26DEC13ATLCLE-29|No",
   "KA|KXNFLTOTAL-26DEC13ATLCLE-32|No",
   "KA|KXNFLTOTAL-26DEC13CHIMIA-40|No",
