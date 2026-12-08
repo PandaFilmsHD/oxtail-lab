@@ -1342,6 +1342,7 @@
   "13|KA|KXNFLREC-26DEC06HOUPIT-HOUTDELL1-4|Yes",
   "13|KA|KXNFLREC-26DEC06PHIARI-PHIDSMITH6-7|Yes",
   "13|KA|KXNFLREC-26DEC06PHIARI-PHIDSMITH6-8|Yes",
+  "13|KA|KXNFLREC-26DEC07DALSEA-SEAJSMITHNJIGBA11-11|Yes",
   "13|KA|KXNFLRECYDS-26DEC06CINCLE-CINJCHASE1-110|Yes",
   "13|KA|KXNFLRECYDS-26DEC06DETATL-ATLDLONDON5-110|Yes",
   "13|KA|KXNFLRECYDS-26DEC06DETATL-ATLDLONDON5-120|Yes",
@@ -2114,6 +2115,18 @@
    "u": -1,
    "win": false
   },
+  "KXNFLPASSYDS-26DEC07DALSEA-DALDPRESCOTT4-375|Yes": {
+   "actual": 193,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLPASSYDS-26DEC07DALSEA-SEASDARNOLD14-175|No": {
+   "actual": 137,
+   "kind": "player",
+   "u": 3.348,
+   "win": true
+  },
   "KXNFLPASSYDS-26NOV22MINSF-MINKCOUSINS8-250|No": {
    "actual": 235,
    "kind": "player",
@@ -2468,6 +2481,18 @@
    "u": -1,
    "win": false
   },
+  "KXNFLREC-26DEC07DALSEA-DALCLAMB88-7|No": {
+   "actual": 5,
+   "kind": "player",
+   "u": 4.0,
+   "win": true
+  },
+  "KXNFLREC-26DEC07DALSEA-SEARSHAHEED22-4|Yes": {
+   "actual": 2,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
   "KXNFLREC-26NOV22MINSF-MINJJEFFERSON18-7|No": {
    "actual": 7,
    "kind": "player",
@@ -2770,6 +2795,24 @@
   },
   "KXNFLRECYDS-26DEC06WASTEN-WASJCROSKEYMERRITT22-5|Yes": {
    "actual": 4,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLRECYDS-26DEC07DALSEA-SEACKUPP10-20|Yes": {
+   "actual": 12,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLRECYDS-26DEC07DALSEA-SEAJSMITHNJIGBA11-80|No": {
+   "actual": 32,
+   "kind": "player",
+   "u": 3.167,
+   "win": true
+  },
+  "KXNFLRECYDS-26DEC07DALSEA-SEARSHAHEED22-30|Yes": {
+   "actual": 22,
    "kind": "player",
    "u": -1,
    "win": false
@@ -3136,6 +3179,12 @@
   },
   "KXNFLRSHYDS-26DEC06WASTEN-TENTPOLLARD20-80|No": {
    "actual": 105,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLRSHYDS-26DEC07DALSEA-DALJWILLIAMS33-40|Yes": {
+   "actual": 32,
    "kind": "player",
    "u": -1,
    "win": false
@@ -3808,9 +3857,9 @@
   }
  },
  "live_rec": {
-  "l": 214,
-  "u": 25.183,
-  "w": 127
+  "l": 219,
+  "u": 30.698,
+  "w": 130
  },
  "msgs": [
   {
@@ -5867,6 +5916,36 @@
    "at": "2026-12-08T05:06:07.623423+00:00",
    "ch": "RESULTS",
    "id": "1579725744991633499"
+  },
+  {
+   "at": "2026-12-08T06:03:35.569155+00:00",
+   "ch": "RESULTS",
+   "id": "1579740206737784923"
+  },
+  {
+   "at": "2026-12-08T06:03:36.470204+00:00",
+   "ch": "RESULTS",
+   "id": "1579740210407809115"
+  },
+  {
+   "at": "2026-12-08T06:03:37.339852+00:00",
+   "ch": "RESULTS",
+   "id": "1579740214253846669"
+  },
+  {
+   "at": "2026-12-08T06:03:38.189711+00:00",
+   "ch": "RESULTS",
+   "id": "1579740217399836676"
+  },
+  {
+   "at": "2026-12-08T06:03:39.074812+00:00",
+   "ch": "RESULTS",
+   "id": "1579740221220585534"
+  },
+  {
+   "at": "2026-12-08T06:03:39.984064+00:00",
+   "ch": "RESULTS",
+   "id": "1579740225230471209"
   }
  ],
  "parlay_days": {
@@ -5883,8 +5962,8 @@
  },
  "parlay_rec": {
   "l": 6,
-  "u": -2.638,
-  "w": 7
+  "u": -1.822,
+  "w": 9
  },
  "parlays": [
   {
@@ -6267,46 +6346,56 @@
    "at": "2026-12-07T23:49:25.737509+00:00",
    "day": "2026-12-07",
    "fair": -239,
+   "graded_at": "2026-12-08T06:03:35.289767+00:00",
    "legs": [
     {
+     "actual": 111,
      "kick": "2026-12-08T01:15:00Z",
      "label": "Zach Charbonnet Over 41.5 rush yds",
      "p": 84.0,
-     "res": null,
+     "res": true,
      "type": "prop"
     },
     {
+     "actual": 21,
      "kick": "2026-12-08T01:15:00Z",
      "label": "Dak Prescott Over 0.5 rush yds",
      "p": 83.9,
-     "res": null,
+     "res": true,
      "type": "prop"
     }
    ],
    "p": 70.5,
+   "result": "win",
+   "u": 0.418,
    "week": "13"
   },
   {
    "at": "2026-12-07T23:49:25.737509+00:00",
    "day": "2026-12-07",
    "fair": -251,
+   "graded_at": "2026-12-08T06:03:35.289767+00:00",
    "legs": [
     {
+     "actual": 111,
      "kick": "2026-12-08T01:15:00Z",
      "label": "Zach Charbonnet Over 41.5 rush yds",
      "p": 84.0,
-     "res": null,
+     "res": true,
      "type": "prop"
     },
     {
+     "actual": 34,
      "kick": "2026-12-08T01:15:00Z",
      "label": "AJ Barner Over 5.5 rec yds",
      "p": 85.1,
-     "res": null,
+     "res": true,
      "type": "prop"
     }
    ],
    "p": 71.5,
+   "result": "win",
+   "u": 0.398,
    "week": "13"
   }
  ],
@@ -7832,29 +7921,41 @@
    "week": "11"
   },
   "Zach Charbonnet|Carries": {
+   "actual": 23,
    "at": "2026-12-07T23:49:25.737509+00:00",
    "ch": "best",
+   "graded_at": "2026-12-08T06:03:35.289767+00:00",
    "kick": "2026-12-08T01:15:00Z",
    "price": -102,
+   "result": "loss",
    "text": "Zach Charbonnet Under 16.5 carries",
+   "u": -1,
    "units": 1,
    "week": "13"
   },
   "Zach Charbonnet|Catches": {
+   "actual": 2,
    "at": "2026-12-07T23:49:25.737509+00:00",
    "ch": "best",
+   "graded_at": "2026-12-08T06:03:35.289767+00:00",
    "kick": "2026-12-08T01:15:00Z",
    "price": -150,
+   "result": "win",
    "text": "Zach Charbonnet Over 1.5 catches",
+   "u": 0.667,
    "units": 1,
    "week": "13"
   },
   "Zach Charbonnet|Rush yds": {
+   "actual": 111,
    "at": "2026-12-07T23:49:25.737509+00:00",
    "ch": "best",
+   "graded_at": "2026-12-08T06:03:35.289767+00:00",
    "kick": "2026-12-08T01:15:00Z",
    "price": -114,
+   "result": "win",
    "text": "Zach Charbonnet Over 68.5 rush yds",
+   "u": 0.877,
    "units": 1,
    "week": "13"
   }
@@ -8711,10 +8812,10 @@
   "Zonovan Knight|Catches"
  ],
  "record": {
-  "l": 23,
+  "l": 24,
   "p": 0,
-  "u": 3.817,
-  "w": 26
+  "u": 4.361,
+  "w": 28
  },
  "record_by": {
   "best": {
@@ -8750,6 +8851,7 @@
   "2026-12-06T18:00:00Z": "2026-12-06T22:07:52.706498+00:00",
   "2026-12-06T21:05:00Z": "2026-12-07T02:09:05.055686+00:00",
   "2026-12-06T21:25:00Z": "2026-12-07T02:09:05.055686+00:00",
-  "2026-12-07T01:20:00Z": "2026-12-07T06:28:01.148914+00:00"
+  "2026-12-07T01:20:00Z": "2026-12-07T06:28:01.148914+00:00",
+  "2026-12-08T01:15:00Z": "2026-12-08T06:03:35.289767+00:00"
  }
 }
