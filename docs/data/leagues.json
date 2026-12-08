@@ -6,7 +6,7 @@
    "team": "They Hit The Second Bower",
    "week": 13,
    "at": "2026-12-08T04:09:10Z",
-   "champ_pct": 20.4,
+   "champ_pct": 20.3,
    "todo": [
     {
      "urgent": false,
@@ -44,7 +44,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Rashee Rice or Emmett Johnson",
-     "detail": "Rashee Rice 11.2 vs Emmett Johnson 10.9. Emmett Johnson has the higher ceiling (24.3 vs 13.2). Go with him if you need a big week.",
+     "detail": "Rashee Rice 11.2 vs Emmett Johnson 10.9. Keeping Rashee Rice gives you a 57% chance to win vs 56% with Emmett Johnson.",
      "tab": "home"
     }
    ]
@@ -82,7 +82,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at WR: Rashee Rice or Ladd McConkey",
-     "detail": "Rashee Rice 11.1 vs Ladd McConkey 10.6. Keeping Rashee Rice gives you a 52% chance to win vs 51% with Ladd McConkey.",
+     "detail": "Rashee Rice 11.1 vs Ladd McConkey 10.6. Keeping Rashee Rice gives you a 52% chance to win vs 52% with Ladd McConkey.",
      "tab": "home"
     }
    ]
