@@ -11166,5 +11166,40 @@
    173.0
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLREC-26DEC07DALSEA-DALCLAMB88-7",
+  "side": "No",
+  "label": "CeeDee Lamb under 7 catches",
+  "stat": "rec",
+  "strike": 6.5,
+  "cost": 18,
+  "fee": 2.0,
+  "p": 29.1,
+  "edge": 11.1,
+  "ev": 45.3,
+  "at": "2026-12-08T01:53:25+00:00",
+  "date": "2026-12-07",
+  "q": 1,
+  "clock": "0:00",
+  "score": "DAL 10, SEA 14",
+  "game": "DAL @ SEA",
+  "home": "SEA",
+  "away": "DAL",
+  "week": 13,
+  "how": "\ud83e\uddee End of Q1 re-sim: the rest of the game from DAL 10, SEA 14 (model trained on 10 seasons of play-by-play)",
+  "player": "CeeDee Lamb",
+  "team": "DAL",
+  "had": 3.0,
+  "proj_full": 7.4,
+  "proj_left": 6.3,
+  "line": 7,
+  "need": 3.5,
+  "range": [
+   3.1,
+   5.7,
+   8.6
+  ],
+  "posted": false
  }
 ]
