@@ -5,8 +5,8 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 14,
-   "at": "2026-12-08T23:29:17Z",
-   "champ_pct": 21.0,
+   "at": "2026-12-08T23:56:51Z",
+   "champ_pct": 21.2,
    "todo": [
     {
      "urgent": false,
@@ -18,18 +18,18 @@
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
-     "title": "Two healthy TEs: drop Cade Otton",
-     "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
-     "tab": "waivers",
-     "pos": "TE"
-    },
-    {
-     "urgent": false,
-     "icon": "\u2702\ufe0f",
      "title": "Two healthy D/STs: drop 49ers D/ST",
      "detail": "Keep Steelers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
      "pos": "D"
+    },
+    {
+     "urgent": false,
+     "icon": "\u2702\ufe0f",
+     "title": "Two healthy TEs: drop Cade Otton",
+     "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "tab": "waivers",
+     "pos": "TE"
     },
     {
      "urgent": false,
@@ -45,7 +45,7 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-08T23:29:42Z",
+   "at": "2026-12-08T23:57:19Z",
    "champ_pct": 15.1,
    "todo": [
     {
@@ -59,7 +59,7 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Pat Bryant, drop Austin Ekeler",
-     "detail": "Real upgrade: about +1.6 pts a week in your lineup the rest of the way, title odds +1.0%.",
+     "detail": "Real upgrade: about +1.6 pts a week in your lineup the rest of the way, title odds +1.3%.",
      "tab": "waivers"
     },
     {
@@ -83,7 +83,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-08T23:29:51Z",
+   "at": "2026-12-08T23:57:31Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -114,7 +114,7 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-08T23:29:30Z",
+   "at": "2026-12-08T23:57:06Z",
    "champ_pct": 31.1,
    "todo": [
     {
@@ -135,7 +135,7 @@
      "urgent": false,
      "icon": "\ud83e\udd1d",
      "title": "Offer Jordyn Tyson + Luther Burden III for Tony Pollard (Melissa's Magnificent Team)",
-     "detail": "Title odds +7.8%. Would you do Jordyn Tyson and Luther Burden III for Tony Pollard? I think Burden slides right into your WR spot, and you get depth for injuries and byes down the stretch.",
+     "detail": "Title odds +7.7%. Would you do Jordyn Tyson and Luther Burden III for Tony Pollard? I think Burden slides right into your WR spot, and you get depth for injuries and byes down the stretch.",
      "tab": "trades"
     },
     {
