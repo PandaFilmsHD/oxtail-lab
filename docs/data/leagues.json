@@ -6,7 +6,7 @@
    "team": "They Hit The Second Bower",
    "week": 14,
    "at": "2026-12-08T11:42:42Z",
-   "champ_pct": 19.7,
+   "champ_pct": 20.0,
    "todo": [
     {
      "urgent": false,
@@ -27,14 +27,14 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Kedon Slovis, drop Emanuel Wilson",
-     "detail": "Real upgrade: about +3.0 pts a week in your lineup the rest of the way, title odds +3.3%.",
+     "detail": "Real upgrade: about +3.0 pts a week in your lineup the rest of the way, title odds +3.4%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
-     "title": "Toss-up at WR: KC Concepcion or Konata Mumpfield",
-     "detail": "KC Concepcion 9.9 vs Konata Mumpfield 9.2. Keeping KC Concepcion gives you a 50% chance to win vs 49% with Konata Mumpfield.",
+     "title": "Toss-up at D: 49ers D/ST or Steelers D/ST",
+     "detail": "49ers D/ST 6.2 vs Steelers D/ST 5.9. ",
      "tab": "home"
     }
    ]
@@ -45,13 +45,13 @@
    "team": "Alex's Astounding Team",
    "week": 14,
    "at": "2026-12-08T11:43:05Z",
-   "champ_pct": 13.6,
+   "champ_pct": 12.7,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Pat Bryant, drop Austin Ekeler",
-     "detail": "Real upgrade: about +1.6 pts a week in your lineup the rest of the way, title odds +1.0%.",
+     "detail": "Real upgrade: about +1.6 pts a week in your lineup the rest of the way, title odds +1.5%.",
      "tab": "waivers"
     },
     {
@@ -82,7 +82,7 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Ravens D/ST, drop Bills D/ST",
-     "detail": "Real upgrade: about +2.2 pts a week in your lineup the rest of the way.",
+     "detail": "Real upgrade: about +2.3 pts a week in your lineup the rest of the way.",
      "tab": "waivers"
     },
     {
@@ -113,7 +113,7 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Seahawks D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +2.6 pts a week in your lineup the rest of the way, title odds +3.6%.",
+     "detail": "Real upgrade: about +2.6 pts a week in your lineup the rest of the way, title odds +2.7%.",
      "tab": "waivers"
     },
     {
@@ -127,7 +127,7 @@
      "urgent": false,
      "icon": "\ud83e\udd1d",
      "title": "Offer Luther Burden III + Jaylen Warren for Javonte Williams (Big Deal Neil)",
-     "detail": "Title odds +7.1%. Would you do Luther Burden III and Jaylen Warren for Javonte Williams? I think Burden slides right into your WR spot over Hutchinson, and you get depth for injuries and byes down the stretch.",
+     "detail": "Title odds +5.5%. Would you do Luther Burden III and Jaylen Warren for Javonte Williams? I think Burden slides right into your WR spot over Hutchinson, and you get depth for injuries and byes down the stretch.",
      "tab": "trades"
     },
     {
