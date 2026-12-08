@@ -5,9 +5,16 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 14,
-   "at": "2026-12-08T11:42:42Z",
-   "champ_pct": 20.0,
+   "at": "2026-12-08T12:37:53Z",
+   "champ_pct": 20.4,
    "todo": [
+    {
+     "urgent": true,
+     "icon": "\ud83d\udce3",
+     "title": "Status change: Brock Bowers",
+     "detail": "OUT \u2192 QUESTIONABLE. Recheck your lineup.",
+     "tab": "home"
+    },
     {
      "urgent": false,
      "icon": "\ud83d\udd12",
@@ -25,17 +32,11 @@
     },
     {
      "urgent": false,
-     "icon": "\ud83d\udce5",
-     "title": "Claim Kedon Slovis, drop Emanuel Wilson",
-     "detail": "Real upgrade: about +3.0 pts a week in your lineup the rest of the way, title odds +3.4%.",
-     "tab": "waivers"
-    },
-    {
-     "urgent": false,
-     "icon": "\ud83e\udd14",
-     "title": "Toss-up at D: 49ers D/ST or Steelers D/ST",
-     "detail": "49ers D/ST 6.2 vs Steelers D/ST 5.9. ",
-     "tab": "home"
+     "icon": "\u2702\ufe0f",
+     "title": "Two healthy TEs: drop Cade Otton",
+     "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "tab": "waivers",
+     "pos": "TE"
     }
    ]
   },
@@ -44,14 +45,28 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-08T11:43:05Z",
-   "champ_pct": 12.7,
+   "at": "2026-12-08T12:38:17Z",
+   "champ_pct": 12.4,
    "todo": [
+    {
+     "urgent": true,
+     "icon": "\ud83d\udce3",
+     "title": "Status change: Bhayshul Tuten",
+     "detail": "OUT \u2192 QUESTIONABLE. Recheck your lineup.",
+     "tab": "home"
+    },
+    {
+     "urgent": false,
+     "icon": "\ud83e\ude79",
+     "title": "Bhayshul Tuten might not play (70%)",
+     "detail": "If he's ruled out, start Emmett Johnson (8.7).",
+     "tab": "home"
+    },
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Pat Bryant, drop Austin Ekeler",
-     "detail": "Real upgrade: about +1.6 pts a week in your lineup the rest of the way, title odds +1.5%.",
+     "detail": "Real upgrade: about +1.6 pts a week in your lineup the rest of the way.",
      "tab": "waivers"
     },
     {
@@ -68,13 +83,20 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-08T11:43:15Z",
+   "at": "2026-12-08T12:38:27Z",
    "champ_pct": 0.0,
    "todo": [
     {
+     "urgent": true,
+     "icon": "\ud83d\udce3",
+     "title": "Status change: Bhayshul Tuten",
+     "detail": "OUT \u2192 QUESTIONABLE. Recheck your lineup.",
+     "tab": "home"
+    },
+    {
      "urgent": false,
      "icon": "\ud83e\ude79",
-     "title": "Kyren Williams might not play (70%)",
+     "title": "Bhayshul Tuten might not play (70%)",
      "detail": "If he's ruled out, start Rashee Rice (11.5).",
      "tab": "home"
     },
@@ -91,13 +113,6 @@
      "title": "Claim Kyle Pitts Sr., drop Darren Waller",
      "detail": "Real upgrade: about +2.1 pts a week in your lineup the rest of the way.",
      "tab": "waivers"
-    },
-    {
-     "urgent": false,
-     "icon": "\ud83e\udd14",
-     "title": "Toss-up at WR: Ladd McConkey or Rashee Rice",
-     "detail": "Ladd McConkey 12.2 vs Rashee Rice 11.5. Matchups: Ladd McConkey vs #31, Rashee Rice vs #21 (32 = easiest).",
-     "tab": "home"
     }
    ]
   },
@@ -106,28 +121,28 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-08T11:42:53Z",
-   "champ_pct": 33.4,
+   "at": "2026-12-08T12:38:04Z",
+   "champ_pct": 31.5,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Seahawks D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +2.6 pts a week in your lineup the rest of the way, title odds +2.7%.",
+     "detail": "Real upgrade: about +2.6 pts a week in your lineup the rest of the way, title odds +3.3%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Luther Burden III or Jaylen Warren",
-     "detail": "Luther Burden III 13.5 vs Jaylen Warren 12.6. Keeping Luther Burden III gives you a 74% chance to win vs 73% with Jaylen Warren.",
+     "detail": "Luther Burden III 13.5 vs Jaylen Warren 12.6. Keeping Luther Burden III gives you a 71% chance to win vs 70% with Jaylen Warren.",
      "tab": "home"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd1d",
      "title": "Offer Luther Burden III + Jaylen Warren for Javonte Williams (Big Deal Neil)",
-     "detail": "Title odds +5.5%. Would you do Luther Burden III and Jaylen Warren for Javonte Williams? I think Burden slides right into your WR spot over Hutchinson, and you get depth for injuries and byes down the stretch.",
+     "detail": "Title odds +5.9%. Would you do Luther Burden III and Jaylen Warren for Javonte Williams? I think Burden slides right into your WR spot over Hutchinson, and you get depth for injuries and byes down the stretch.",
      "tab": "trades"
     },
     {
