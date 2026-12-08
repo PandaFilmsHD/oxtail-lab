@@ -1789,7 +1789,7 @@
   "KA|KXNFLTOTAL-26NOV29SEASF-32|Yes",
   "KA|KXNFLTOTAL-26NOV29SEASF-35|Yes"
  ],
- "learn_week": "2026-W49",
+ "learn_week": "2026-W50",
  "live_done": {
   "KXNFLGAME-26DEC03KCLAR-KC|Yes": {
    "actual": "17.0-10.0",
@@ -6026,6 +6026,11 @@
    "at": "2026-12-08T16:38:09.628478+00:00",
    "ch": "RECEIPTS",
    "id": "1579899900022362240"
+  },
+  {
+   "at": "2026-12-08T17:05:40.416217+00:00",
+   "ch": "RESULTS",
+   "id": "1579906824902287421"
   }
  ],
  "parlay_days": {
