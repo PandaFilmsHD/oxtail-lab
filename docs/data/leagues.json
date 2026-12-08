@@ -5,7 +5,7 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 14,
-   "at": "2026-12-08T19:49:04Z",
+   "at": "2026-12-08T20:16:16Z",
    "champ_pct": 21.0,
    "todo": [
     {
@@ -18,14 +18,6 @@
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
-     "title": "Two healthy D/STs: drop 49ers D/ST",
-     "detail": "Keep Steelers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
-     "tab": "waivers",
-     "pos": "D"
-    },
-    {
-     "urgent": false,
-     "icon": "\u2702\ufe0f",
      "title": "Two healthy TEs: drop Cade Otton",
      "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
@@ -33,10 +25,18 @@
     },
     {
      "urgent": false,
-     "icon": "\ud83d\udce5",
-     "title": "Claim Kedon Slovis, drop Emanuel Wilson",
-     "detail": "Real upgrade: about +3.0 pts a week in your lineup the rest of the way, title odds +2.6%.",
-     "tab": "waivers"
+     "icon": "\u2702\ufe0f",
+     "title": "Two healthy D/STs: drop 49ers D/ST",
+     "detail": "Keep Steelers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "tab": "waivers",
+     "pos": "D"
+    },
+    {
+     "urgent": false,
+     "icon": "\ud83e\ude79",
+     "title": "Brock Bowers might not play (70%)",
+     "detail": "If he's ruled out, start Cade Otton (7.2).",
+     "tab": "home"
     }
    ]
   },
@@ -45,7 +45,7 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-08T19:49:26Z",
+   "at": "2026-12-08T20:16:40Z",
    "champ_pct": 15.0,
    "todo": [
     {
@@ -83,7 +83,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-08T19:49:36Z",
+   "at": "2026-12-08T20:16:51Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -114,7 +114,7 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-08T19:49:16Z",
+   "at": "2026-12-08T20:16:29Z",
    "champ_pct": 30.3,
    "todo": [
     {
