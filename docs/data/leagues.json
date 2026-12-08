@@ -5,7 +5,7 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 14,
-   "at": "2026-12-08T21:11:08Z",
+   "at": "2026-12-08T21:38:56Z",
    "champ_pct": 21.0,
    "todo": [
     {
@@ -45,14 +45,14 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-08T20:44:18Z",
+   "at": "2026-12-08T21:39:21Z",
    "champ_pct": 15.1,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83e\ude79",
      "title": "Bhayshul Tuten might not play (70%)",
-     "detail": "If he's ruled out, start Emmett Johnson (8.7).",
+     "detail": "If he's ruled out, start Emmett Johnson (8.0).",
      "tab": "home"
     },
     {
@@ -73,7 +73,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at RB: Bhayshul Tuten or Emmett Johnson",
-     "detail": "Bhayshul Tuten 9.1 vs Emmett Johnson 8.7. Bhayshul Tuten is 70% to play, so if he's ruled out, Emmett Johnson is your guy.",
+     "detail": "Bhayshul Tuten 9.1 vs Emmett Johnson 8.0. Keeping Bhayshul Tuten gives you a 33% chance to win vs 32% with Emmett Johnson.",
      "tab": "home"
     }
    ]
@@ -83,7 +83,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-08T20:44:30Z",
+   "at": "2026-12-08T21:39:32Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -114,7 +114,7 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-08T20:44:06Z",
+   "at": "2026-12-08T21:39:08Z",
    "champ_pct": 30.6,
    "todo": [
     {
@@ -128,7 +128,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Luther Burden III or Jaylen Warren",
-     "detail": "Luther Burden III 13.0 vs Jaylen Warren 12.4. Keeping Luther Burden III gives you a 68% chance to win vs 67% with Jaylen Warren.",
+     "detail": "Luther Burden III 13.0 vs Jaylen Warren 12.4. Keeping Luther Burden III gives you a 68% chance to win vs 68% with Jaylen Warren.",
      "tab": "home"
     },
     {
