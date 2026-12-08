@@ -9,18 +9,19 @@
    "champ_pct": 20.4,
    "todo": [
     {
-     "urgent": true,
-     "icon": "\ud83d\udce3",
-     "title": "Status change: Brock Bowers",
-     "detail": "OUT \u2192 QUESTIONABLE. Recheck your lineup.",
-     "tab": "home"
-    },
-    {
      "urgent": false,
      "icon": "\ud83d\udd12",
      "title": "Set your lineup by Thu 5:15 PM PT",
      "detail": "Rhamondre Stevenson plays first. Players lock when their game starts.",
      "tab": "home"
+    },
+    {
+     "urgent": false,
+     "icon": "\u2702\ufe0f",
+     "title": "Two healthy TEs: drop Cade Otton",
+     "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "tab": "waivers",
+     "pos": "TE"
     },
     {
      "urgent": false,
@@ -32,11 +33,10 @@
     },
     {
      "urgent": false,
-     "icon": "\u2702\ufe0f",
-     "title": "Two healthy TEs: drop Cade Otton",
-     "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
-     "tab": "waivers",
-     "pos": "TE"
+     "icon": "\ud83d\udce5",
+     "title": "Claim Kedon Slovis, drop Emanuel Wilson",
+     "detail": "Real upgrade: about +3.0 pts a week in your lineup the rest of the way, title odds +2.8%.",
+     "tab": "waivers"
     }
    ]
   },
@@ -48,13 +48,6 @@
    "at": "2026-12-08T12:38:17Z",
    "champ_pct": 12.4,
    "todo": [
-    {
-     "urgent": true,
-     "icon": "\ud83d\udce3",
-     "title": "Status change: Bhayshul Tuten",
-     "detail": "OUT \u2192 QUESTIONABLE. Recheck your lineup.",
-     "tab": "home"
-    },
     {
      "urgent": false,
      "icon": "\ud83e\ude79",
@@ -75,6 +68,13 @@
      "title": "Claim Kedon Slovis, drop Joe Milton III",
      "detail": "Real upgrade: about +4.9 pts a week in your lineup the rest of the way.",
      "tab": "waivers"
+    },
+    {
+     "urgent": false,
+     "icon": "\ud83e\udd14",
+     "title": "Toss-up at WR: Rashee Rice or Emeka Egbuka",
+     "detail": "Rashee Rice 11.5 vs Emeka Egbuka 11.5. Emeka Egbuka has the higher ceiling (17.2 vs 13.2). Go with him if you need a big week.",
+     "tab": "home"
     }
    ]
   },
@@ -86,13 +86,6 @@
    "at": "2026-12-08T12:38:27Z",
    "champ_pct": 0.0,
    "todo": [
-    {
-     "urgent": true,
-     "icon": "\ud83d\udce3",
-     "title": "Status change: Bhayshul Tuten",
-     "detail": "OUT \u2192 QUESTIONABLE. Recheck your lineup.",
-     "tab": "home"
-    },
     {
      "urgent": false,
      "icon": "\ud83e\ude79",
@@ -113,6 +106,13 @@
      "title": "Claim Kyle Pitts Sr., drop Darren Waller",
      "detail": "Real upgrade: about +2.1 pts a week in your lineup the rest of the way.",
      "tab": "waivers"
+    },
+    {
+     "urgent": false,
+     "icon": "\ud83e\udd14",
+     "title": "Toss-up at WR: Ladd McConkey or Rashee Rice",
+     "detail": "Ladd McConkey 12.2 vs Rashee Rice 11.5. Matchups: Ladd McConkey vs #31, Rashee Rice vs #21 (32 = easiest).",
+     "tab": "home"
     }
    ]
   },
