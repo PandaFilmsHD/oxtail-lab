@@ -5,7 +5,7 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 14,
-   "at": "2026-12-08T21:38:56Z",
+   "at": "2026-12-08T22:34:09Z",
    "champ_pct": 21.0,
    "todo": [
     {
@@ -18,18 +18,18 @@
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
-     "title": "Two healthy TEs: drop Cade Otton",
-     "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
-     "tab": "waivers",
-     "pos": "TE"
-    },
-    {
-     "urgent": false,
-     "icon": "\u2702\ufe0f",
      "title": "Two healthy D/STs: drop 49ers D/ST",
      "detail": "Keep Steelers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
      "pos": "D"
+    },
+    {
+     "urgent": false,
+     "icon": "\u2702\ufe0f",
+     "title": "Two healthy TEs: drop Cade Otton",
+     "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "tab": "waivers",
+     "pos": "TE"
     },
     {
      "urgent": false,
@@ -45,7 +45,7 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-08T21:39:21Z",
+   "at": "2026-12-08T22:34:38Z",
    "champ_pct": 15.1,
    "todo": [
     {
@@ -73,7 +73,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at RB: Bhayshul Tuten or Emmett Johnson",
-     "detail": "Bhayshul Tuten 9.1 vs Emmett Johnson 8.0. Keeping Bhayshul Tuten gives you a 33% chance to win vs 32% with Emmett Johnson.",
+     "detail": "Bhayshul Tuten 9.1 vs Emmett Johnson 8.0. Keeping Bhayshul Tuten gives you a 33% chance to win vs 33% with Emmett Johnson.",
      "tab": "home"
     }
    ]
@@ -83,7 +83,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-08T21:39:32Z",
+   "at": "2026-12-08T22:34:51Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -114,7 +114,7 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-08T22:06:28Z",
+   "at": "2026-12-08T22:34:24Z",
    "champ_pct": 30.6,
    "todo": [
     {
@@ -128,7 +128,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Luther Burden III or Jaylen Warren",
-     "detail": "Luther Burden III 12.9 vs Jaylen Warren 12.4. Keeping Luther Burden III gives you a 68% chance to win vs 68% with Jaylen Warren.",
+     "detail": "Luther Burden III 12.9 vs Jaylen Warren 12.4. Keeping Luther Burden III gives you a 67% chance to win vs 66% with Jaylen Warren.",
      "tab": "home"
     },
     {
