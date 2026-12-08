@@ -5,7 +5,7 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 14,
-   "at": "2026-12-08T14:19:19Z",
+   "at": "2026-12-08T14:47:04Z",
    "champ_pct": 20.4,
    "todo": [
     {
@@ -18,18 +18,18 @@
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
-     "title": "Two healthy TEs: drop Cade Otton",
-     "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
-     "tab": "waivers",
-     "pos": "TE"
-    },
-    {
-     "urgent": false,
-     "icon": "\u2702\ufe0f",
      "title": "Two healthy D/STs: drop 49ers D/ST",
      "detail": "Keep Steelers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
      "pos": "D"
+    },
+    {
+     "urgent": false,
+     "icon": "\u2702\ufe0f",
+     "title": "Two healthy TEs: drop Cade Otton",
+     "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "tab": "waivers",
+     "pos": "TE"
     },
     {
      "urgent": false,
@@ -45,7 +45,7 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-08T13:52:16Z",
+   "at": "2026-12-08T14:47:30Z",
    "champ_pct": 12.4,
    "todo": [
     {
@@ -83,7 +83,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-08T13:52:26Z",
+   "at": "2026-12-08T14:47:42Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -121,7 +121,7 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-08T13:52:07Z",
+   "at": "2026-12-08T14:47:18Z",
    "champ_pct": 31.5,
    "todo": [
     {
