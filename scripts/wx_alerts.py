@@ -125,6 +125,43 @@ for key, x in NOW.items():
                 f"If you already bought it, just HOLD: once a forecast clears the bet is about a coin flip, and selling costs you the spread (about 7 to 9% in tests).")
         post(text, f"☀️ Forecast cleared: {x['away']} @ {x['home']}", f"Weather under no longer qualifies.{sell.replace('**', '')}", f"wx{key}", link(u[3]) if u else None)
 
+# ---------- early trend pings, 2 to 7 days out ----------
+# Alex buys some unders early (better prices before the public moves the line), so ping when a forecast crosses
+# a rain step (40/50/60/70%) or a wind step (12/15 mph) going up, and once if a game that was 40%+ fades below 40%.
+# First sighting just records the level (no ping), so a new week doesn't flood the channel.
+R_STEPS, W_STEPS = (40, 50, 60, 70), (12, 15)
+step = lambda v, steps: max([t for t in steps if (v or 0) >= t], default=0)
+for key, x in NOW.items():
+    kick = datetime.datetime.fromisoformat(x["kick"].replace("Z", "+00:00"))
+    hrs = (kick - now).total_seconds() / 3600
+    if not (48 < hrs <= 168) or x.get("roof") in ("dome", "closed") or x.get("rain") is None:
+        continue
+    s = ST.setdefault(key, {"kick": x["kick"]})
+    rain = 0 if x.get("snow") else (x.get("rain") or 0); wind = x.get("wind") or 0
+    rs, ws = step(rain, R_STEPS), step(wind, W_STEPS)
+    if "e_rain" not in s:
+        s["e_rain"], s["e_wind"], s["e_seen"] = rs, ws, [rain, wind]
+        continue
+    g = kal_game(x["home"], x["away"]); u = best_under(g, x.get("total"))
+    px = f" Main total {x.get('total')}." if x.get("total") else ""
+    lk = link(u[3]) if u else None
+    when = f"kickoff <t:{int(kick.timestamp())}:f>"
+    if rs > s["e_rain"] or ws > s["e_wind"]:
+        was = s.get("e_seen") or [None, None]
+        tier = strength({"rain": rain, "wind": wind})[0] or "WATCH"
+        text = (f"📈 **Forecast getting worse ({tier}): {x['away']} @ {x['home']}** ({when}). Rain **{was[0]}% → {rain}%**, wind **{was[1]} → {wind} mph**.{px} "
+                f"Still {round(hrs / 24, 1)} days out, so about 1 in 3 forecasts this early fade. Early buys get the best price; full alert comes at 48 hours if it holds.")
+        post(text, f"📈 Forecast worse: {x['away']} @ {x['home']}", f"Rain {rain}%, wind {wind} mph", f"wxe{key}", lk)
+        s["e_rain"], s["e_wind"] = max(rs, s["e_rain"]), max(ws, s["e_wind"])
+    elif s["e_rain"] >= 40 and rs < 40 and not s.get("e_faded"):
+        s["e_faded"] = now.isoformat(); s["e_rain"] = rs   # lower the bar so a comeback pings again
+        text = (f"📉 **Forecast fading: {x['away']} @ {x['home']}** ({when}). Rain down to **{rain}%** (wind {wind} mph). "
+                f"Don't add to an early under here. If you already bought it, hold; it can still come back before kickoff.")
+        post(text, f"📉 Forecast fading: {x['away']} @ {x['home']}", f"Rain {rain}%, wind {wind} mph", f"wxe{key}", lk)
+    if rs >= 40:
+        s.pop("e_faded", None)
+    s["e_seen"] = [rain, wind]
+
 # ---------- price moves on the game-total under after the alert ----------
 for key, x in NOW.items():
     s = ST.get(key) or {}
