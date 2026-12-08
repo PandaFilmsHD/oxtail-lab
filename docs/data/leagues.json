@@ -4,23 +4,37 @@
    "id": "787523197",
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
-   "week": 13,
-   "at": "2026-12-08T07:51:37Z",
-   "champ_pct": 20.4,
+   "week": 14,
+   "at": "2026-12-08T08:19:10Z",
+   "champ_pct": 19.7,
    "todo": [
     {
      "urgent": false,
+     "icon": "\ud83d\udd12",
+     "title": "Set your lineup by Thu 5:15 PM PT",
+     "detail": "Rhamondre Stevenson plays first. Players lock when their game starts.",
+     "tab": "home"
+    },
+    {
+     "urgent": false,
      "icon": "\u2702\ufe0f",
-     "title": "Two healthy D/STs: drop Steelers D/ST",
-     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "title": "Two healthy D/STs: drop 49ers D/ST",
+     "detail": "Keep Steelers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
      "pos": "D"
     },
     {
      "urgent": false,
+     "icon": "\ud83d\udce5",
+     "title": "Claim Kedon Slovis, drop Emanuel Wilson",
+     "detail": "Real upgrade: about +3.0 pts a week in your lineup the rest of the way, title odds +2.6%.",
+     "tab": "waivers"
+    },
+    {
+     "urgent": false,
      "icon": "\ud83e\udd14",
-     "title": "Toss-up at WR: Konata Mumpfield or KC Concepcion",
-     "detail": "Konata Mumpfield 8.8 vs KC Concepcion 8.3. Keeping Konata Mumpfield gives you a 66% chance to win vs 66% with KC Concepcion.",
+     "title": "Toss-up at WR: KC Concepcion or Konata Mumpfield",
+     "detail": "KC Concepcion 9.8 vs Konata Mumpfield 9.2. Keeping KC Concepcion gives you a 50% chance to win vs 50% with Konata Mumpfield.",
      "tab": "home"
     }
    ]
@@ -29,23 +43,23 @@
    "id": "512125845",
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
-   "week": 13,
-   "at": "2026-12-08T07:52:01Z",
-   "champ_pct": 15.3,
+   "week": 14,
+   "at": "2026-12-08T08:19:36Z",
+   "champ_pct": 13.5,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
-     "title": "Claim Caleb Douglas, drop Austin Ekeler",
-     "detail": "Breakout radar gives him 72% to become a weekly starter. Cheap lottery ticket for Austin Ekeler.",
+     "title": "Claim Pat Bryant, drop Austin Ekeler",
+     "detail": "Real upgrade: about +1.6 pts a week in your lineup the rest of the way, title odds +1.4%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
-     "icon": "\ud83e\udd14",
-     "title": "Toss-up at FLEX: Rashee Rice or Emmett Johnson",
-     "detail": "Rashee Rice 11.2 vs Emmett Johnson 10.9. Keeping Rashee Rice gives you a 57% chance to win vs 56% with Emmett Johnson.",
-     "tab": "home"
+     "icon": "\ud83d\udce5",
+     "title": "Claim Kedon Slovis, drop Joe Milton III",
+     "detail": "Real upgrade: about +4.9 pts a week in your lineup the rest of the way.",
+     "tab": "waivers"
     }
    ]
   },
@@ -53,36 +67,36 @@
    "id": "395789116",
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
-   "week": 13,
-   "at": "2026-12-08T07:52:13Z",
+   "week": 14,
+   "at": "2026-12-08T08:19:49Z",
    "champ_pct": 0.0,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83e\ude79",
-     "title": "Kyren Williams might not play (69%)",
-     "detail": "If he's ruled out, start Chris Rodriguez Jr. (11.3).",
+     "title": "Kyren Williams might not play (70%)",
+     "detail": "If he's ruled out, start Rashee Rice (11.5).",
      "tab": "home"
     },
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Ravens D/ST, drop Bills D/ST",
+     "detail": "Real upgrade: about +2.2 pts a week in your lineup the rest of the way.",
+     "tab": "waivers"
+    },
+    {
+     "urgent": false,
+     "icon": "\ud83d\udce5",
+     "title": "Claim Kyle Pitts Sr., drop Darren Waller",
      "detail": "Real upgrade: about +2.1 pts a week in your lineup the rest of the way.",
      "tab": "waivers"
     },
     {
      "urgent": false,
-     "icon": "\ud83c\udfc6",
-     "title": "Playoff stash: add Caleb Douglas, drop Chris Rodriguez Jr.",
-     "detail": "+3.3 lineup pts over weeks 15, 16 (@GB, LAC). Grab him before someone else does.",
-     "tab": "waivers"
-    },
-    {
-     "urgent": false,
      "icon": "\ud83e\udd14",
-     "title": "Toss-up at WR: Rashee Rice or Ladd McConkey",
-     "detail": "Rashee Rice 11.1 vs Ladd McConkey 10.6. Keeping Rashee Rice gives you a 52% chance to win vs 52% with Ladd McConkey.",
+     "title": "Toss-up at WR: Ladd McConkey or Rashee Rice",
+     "detail": "Ladd McConkey 12.2 vs Rashee Rice 11.5. Matchups: Ladd McConkey vs #31, Rashee Rice vs #21 (32 = easiest).",
      "tab": "home"
     }
    ]
@@ -91,36 +105,36 @@
    "id": "1389243593",
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
-   "week": 13,
-   "at": "2026-12-08T07:51:50Z",
-   "champ_pct": 29.1,
+   "week": 14,
+   "at": "2026-12-08T08:19:24Z",
+   "champ_pct": 33.4,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
-     "title": "Claim Emmett Johnson, drop Jordyn Tyson",
-     "detail": "Real upgrade: about +2.9 pts a week in your lineup the rest of the way, title odds +2.5%.",
-     "tab": "waivers"
-    },
-    {
-     "urgent": false,
-     "icon": "\ud83d\udce5",
      "title": "Claim Seahawks D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +2.5 pts a week in your lineup the rest of the way, title odds +2.8%.",
+     "detail": "Real upgrade: about +2.6 pts a week in your lineup the rest of the way, title odds +2.7%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
-     "title": "Toss-up at FLEX: Jaylen Warren or Luther Burden III",
-     "detail": "Jaylen Warren 13.8 vs Luther Burden III 13.2. ",
+     "title": "Toss-up at FLEX: Luther Burden III or Jaylen Warren",
+     "detail": "Luther Burden III 13.5 vs Jaylen Warren 12.6. Keeping Luther Burden III gives you a 74% chance to win vs 73% with Jaylen Warren.",
      "tab": "home"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd1d",
      "title": "Offer Luther Burden III + Jaylen Warren for Javonte Williams (Big Deal Neil)",
-     "detail": "Title odds +5.3%. Would you do Luther Burden III and Jaylen Warren for Javonte Williams? I think it bumps your lineup about 4.7 pts a week, and Burden slides right into your WR spot over Hutchinson.",
+     "detail": "Title odds +7.1%. Would you do Luther Burden III and Jaylen Warren for Javonte Williams? I think Burden slides right into your WR spot over Hutchinson, and you get depth for injuries and byes down the stretch.",
+     "tab": "trades"
+    },
+    {
+     "urgent": true,
+     "icon": "\u23f3",
+     "title": "Trade deadline in 1 day",
+     "detail": "After that, trades lock for the season. Send any offers you want before then.",
      "tab": "trades"
     }
    ]
