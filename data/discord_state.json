@@ -1353,6 +1353,9 @@
   "13|KA|KXNFLSPREAD-26DEC06LACTB-TB11|Yes",
   "13|KA|KXNFLSPREAD-26DEC06LACTB-TB14|Yes",
   "13|KA|KXNFLSPREAD-26DEC06SFNYG-SF15|Yes",
+  "13|KA|KXNFLSPREAD-26DEC07DALSEA-SEA11|Yes",
+  "13|KA|KXNFLSPREAD-26DEC07DALSEA-SEA14|Yes",
+  "13|KA|KXNFLSPREAD-26DEC07DALSEA-SEA15|Yes",
   "13|KA|KXNFLTOTAL-26DEC06CINCLE-37|No",
   "13|KA|KXNFLTOTAL-26DEC06CINCLE-40|No",
   "13|KA|KXNFLTOTAL-26DEC06CINCLE-43|No",
@@ -1391,7 +1394,15 @@
   "13|KA|KXNFLTOTAL-26DEC06WASTEN-48|No",
   "13|KA|KXNFLTOTAL-26DEC06WASTEN-49|No",
   "13|KA|KXNFLTOTAL-26DEC06WASTEN-55|No",
-  "13|KA|KXNFLTOTAL-26DEC06WASTEN-58|No"
+  "13|KA|KXNFLTOTAL-26DEC06WASTEN-58|No",
+  "13|KA|KXNFLTOTAL-26DEC07DALSEA-49|No",
+  "13|KA|KXNFLTOTAL-26DEC07DALSEA-50|No",
+  "13|KA|KXNFLTOTAL-26DEC07DALSEA-51|No",
+  "13|KA|KXNFLTOTAL-26DEC07DALSEA-53|No",
+  "13|KA|KXNFLTOTAL-26DEC07DALSEA-55|No",
+  "13|KA|KXNFLTOTAL-26DEC07DALSEA-58|No",
+  "13|KA|KXNFLTOTAL-26DEC07DALSEA-64|No",
+  "13|KA|KXNFLTOTAL-26DEC07DALSEA-70|No"
  ],
  "kal_shown": [
   "KA|KXNFLPASSTDS-26NOV19INDHOU-INDDJONES17-2|No",
@@ -1814,6 +1825,12 @@
    "kind": "game",
    "u": 0.961,
    "win": true
+  },
+  "KXNFLGAME-26DEC07DALSEA-SEA|No": {
+   "actual": "10.0-36.0",
+   "kind": "game",
+   "u": -1,
+   "win": false
   },
   "KXNFLGAME-26NOV23CINWAS-WAS|Yes": {
    "actual": "20.0-22.0",
@@ -3483,6 +3500,12 @@
    "u": -1,
    "win": false
   },
+  "KXNFLSPREAD-26DEC07DALSEA-SEA4|No": {
+   "actual": "10.0-36.0",
+   "kind": "game",
+   "u": -1,
+   "win": false
+  },
   "KXNFLSPREAD-26NOV22MINSF-SF8|Yes": {
    "actual": "10.0-35.0",
    "kind": "game",
@@ -3669,6 +3692,12 @@
    "u": 1.439,
    "win": true
   },
+  "KXNFLTOTAL-26DEC07DALSEA-64|No": {
+   "actual": "10.0-36.0",
+   "kind": "game",
+   "u": 1.381,
+   "win": true
+  },
   "KXNFLTOTAL-26NOV22MINSF-55|No": {
    "actual": "10.0-35.0",
    "kind": "game",
@@ -3779,9 +3808,9 @@
   }
  },
  "live_rec": {
-  "l": 212,
-  "u": 25.802,
-  "w": 126
+  "l": 214,
+  "u": 25.183,
+  "w": 127
  },
  "msgs": [
   {
@@ -5823,6 +5852,21 @@
    "at": "2026-12-08T01:13:08.258304+00:00",
    "ch": "RECEIPTS",
    "id": "1579667110823723110"
+  },
+  {
+   "at": "2026-12-08T05:06:04.996313+00:00",
+   "ch": "RESULTS",
+   "id": "1579725733876465745"
+  },
+  {
+   "at": "2026-12-08T05:06:06.579955+00:00",
+   "ch": "RESULTS",
+   "id": "1579725739220144190"
+  },
+  {
+   "at": "2026-12-08T05:06:07.623423+00:00",
+   "ch": "RESULTS",
+   "id": "1579725744991633499"
   }
  ],
  "parlay_days": {
@@ -6585,11 +6629,15 @@
    "week": "13"
   },
   "G|SEA|tot|Under": {
+   "actual": null,
    "at": "2026-12-07T23:49:25.737509+00:00",
    "ch": "best",
+   "graded_at": "2026-12-08T05:06:04.656749+00:00",
    "kick": "2026-12-08T01:15:00Z",
    "price": -107,
+   "result": "win",
    "text": "DAL @ SEA: Under 51.5",
+   "u": 0.467,
    "units": 0.5,
    "week": "13"
   },
@@ -8665,8 +8713,8 @@
  "record": {
   "l": 23,
   "p": 0,
-  "u": 3.35,
-  "w": 25
+  "u": 3.817,
+  "w": 26
  },
  "record_by": {
   "best": {
