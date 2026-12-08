@@ -18,18 +18,18 @@
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
-     "title": "Two healthy D/STs: drop 49ers D/ST",
-     "detail": "Keep Steelers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
-     "tab": "waivers",
-     "pos": "D"
-    },
-    {
-     "urgent": false,
-     "icon": "\u2702\ufe0f",
      "title": "Two healthy TEs: drop Cade Otton",
      "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
      "pos": "TE"
+    },
+    {
+     "urgent": false,
+     "icon": "\u2702\ufe0f",
+     "title": "Two healthy D/STs: drop 49ers D/ST",
+     "detail": "Keep Steelers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "tab": "waivers",
+     "pos": "D"
     },
     {
      "urgent": false,
@@ -73,7 +73,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at RB: Bhayshul Tuten or Emmett Johnson",
-     "detail": "Bhayshul Tuten 9.1 vs Emmett Johnson 8.0. Keeping Bhayshul Tuten gives you a 33% chance to win vs 33% with Emmett Johnson.",
+     "detail": "Bhayshul Tuten 9.1 vs Emmett Johnson 8.0. Keeping Bhayshul Tuten gives you a 33% chance to win vs 32% with Emmett Johnson.",
      "tab": "home"
     }
    ]
@@ -97,7 +97,7 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Buccaneers D/ST, drop Bills D/ST",
-     "detail": "Real upgrade: about +2.4 pts a week in your lineup the rest of the way.",
+     "detail": "Real upgrade: about +2.5 pts a week in your lineup the rest of the way.",
      "tab": "waivers"
     },
     {
@@ -114,8 +114,8 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-08T22:34:24Z",
-   "champ_pct": 30.6,
+   "at": "2026-12-08T23:02:02Z",
+   "champ_pct": 31.1,
    "todo": [
     {
      "urgent": false,
@@ -135,7 +135,7 @@
      "urgent": false,
      "icon": "\ud83e\udd1d",
      "title": "Offer Jordyn Tyson + Luther Burden III for Tony Pollard (Melissa's Magnificent Team)",
-     "detail": "Title odds +7.9%. Would you do Jordyn Tyson and Luther Burden III for Tony Pollard? I think Burden slides right into your WR spot, and you get depth for injuries and byes down the stretch.",
+     "detail": "Title odds +7.8%. Would you do Jordyn Tyson and Luther Burden III for Tony Pollard? I think Burden slides right into your WR spot, and you get depth for injuries and byes down the stretch.",
      "tab": "trades"
     },
     {
