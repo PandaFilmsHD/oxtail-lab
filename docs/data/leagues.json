@@ -18,18 +18,18 @@
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
-     "title": "Two healthy TEs: drop Cade Otton",
-     "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
-     "tab": "waivers",
-     "pos": "TE"
-    },
-    {
-     "urgent": false,
-     "icon": "\u2702\ufe0f",
      "title": "Two healthy D/STs: drop Steelers D/ST",
      "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
      "pos": "D"
+    },
+    {
+     "urgent": false,
+     "icon": "\u2702\ufe0f",
+     "title": "Two healthy TEs: drop Cade Otton",
+     "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "tab": "waivers",
+     "pos": "TE"
     },
     {
      "urgent": false,
@@ -103,7 +103,7 @@
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
-     "title": "Claim AJ Barner, drop Darren Waller",
+     "title": "Claim Cade Otton, drop Darren Waller",
      "detail": "Real upgrade: about +1.8 pts a week in your lineup the rest of the way.",
      "tab": "waivers"
     }
@@ -128,7 +128,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Luther Burden III or Jaylen Warren",
-     "detail": "Luther Burden III 12.9 vs Jaylen Warren 12.4. Keeping Luther Burden III gives you a 67% chance to win vs 66% with Jaylen Warren.",
+     "detail": "Luther Burden III 12.9 vs Jaylen Warren 12.4. Keeping Luther Burden III gives you a 68% chance to win vs 67% with Jaylen Warren.",
      "tab": "home"
     },
     {
