@@ -5,8 +5,8 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 14,
-   "at": "2026-12-09T15:59:35Z",
-   "champ_pct": 20.5,
+   "at": "2026-12-09T16:55:06Z",
+   "champ_pct": 20.7,
    "todo": [
     {
      "urgent": false,
@@ -18,18 +18,18 @@
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
-     "title": "Two healthy TEs: drop Cade Otton",
-     "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
-     "tab": "waivers",
-     "pos": "TE"
-    },
-    {
-     "urgent": false,
-     "icon": "\u2702\ufe0f",
      "title": "Two healthy D/STs: drop Steelers D/ST",
      "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
      "pos": "D"
+    },
+    {
+     "urgent": false,
+     "icon": "\u2702\ufe0f",
+     "title": "Two healthy TEs: drop Cade Otton",
+     "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "tab": "waivers",
+     "pos": "TE"
     },
     {
      "urgent": false,
@@ -45,14 +45,14 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-09T15:32:34Z",
+   "at": "2026-12-09T16:55:29Z",
    "champ_pct": 10.3,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83e\ude79",
      "title": "Bhayshul Tuten might not play (70%)",
-     "detail": "If he's ruled out, start Emmett Johnson (8.0).",
+     "detail": "If he's ruled out, start Emmett Johnson (8.7).",
      "tab": "home"
     },
     {
@@ -83,7 +83,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-09T15:32:44Z",
+   "at": "2026-12-09T16:55:38Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -121,21 +121,21 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-09T15:32:22Z",
-   "champ_pct": 35.8,
+   "at": "2026-12-09T16:55:17Z",
+   "champ_pct": 36.3,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Browns D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +2.6 pts a week in your lineup the rest of the way, title odds +3.2%.",
+     "detail": "Real upgrade: about +2.6 pts a week in your lineup the rest of the way, title odds +3.1%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Jaylen Warren or Luther Burden III",
-     "detail": "Jaylen Warren 12.4 vs Luther Burden III 11.6. Keeping Jaylen Warren gives you a 63% chance to win vs 62% with Luther Burden III.",
+     "detail": "Jaylen Warren 12.4 vs Luther Burden III 11.6. Keeping Jaylen Warren gives you a 66% chance to win vs 66% with Luther Burden III.",
      "tab": "home"
     },
     {

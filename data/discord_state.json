@@ -1042,6 +1042,11 @@
    "at": "2026-12-09T12:21:42.200105+00:00",
    "n": 1,
    "sha256": "ca5ab435e40414494e184468be1a355845d8a216c97f139efdb658c10b7bb1ea"
+  },
+  {
+   "at": "2026-12-09T16:56:25.008987+00:00",
+   "n": 1,
+   "sha256": "273ceb7dda7482e6df42742cf8538c213b21584eb99e606d6ed9fa7089f5e81e"
   }
  ],
  "kal_best": [
@@ -6106,6 +6111,11 @@
    "at": "2026-12-09T12:21:42.658513+00:00",
    "ch": "RECEIPTS",
    "id": "1580197750736424961"
+  },
+  {
+   "at": "2026-12-09T16:56:25.571778+00:00",
+   "ch": "RECEIPTS",
+   "id": "1580266884547477515"
   }
  ],
  "parlay_days": {
@@ -8204,7 +8214,7 @@
   "2026-12-07": 4,
   "2026-12-08": 0
  },
- "receipt_at": "2026-12-09T12:21:42.200105+00:00",
+ "receipt_at": "2026-12-09T16:56:25.008987+00:00",
  "receipted": [
   "Aaron Jones|Carries",
   "Ameer Abdullah|Anytime TD",
@@ -8842,6 +8852,7 @@
   "KA|KXNFLSPREAD-26DEC13NYGSEA-SEA15|Yes",
   "KA|KXNFLSPREAD-26DEC13NYGSEA-SEA17|Yes",
   "KA|KXNFLSPREAD-26DEC13NYGSEA-SEA8|Yes",
+  "KA|KXNFLSPREAD-26DEC13TENDET-DET8|No",
   "KA|KXNFLSPREAD-26NOV23CINWAS-CIN2|Yes",
   "KA|KXNFLSPREAD-26NOV23CINWAS-CIN3|Yes",
   "KA|KXNFLSPREAD-26NOV26CHIDET-CHI5|Yes",
