@@ -5,8 +5,8 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 14,
-   "at": "2026-12-09T16:55:06Z",
-   "champ_pct": 20.7,
+   "at": "2026-12-09T17:22:36Z",
+   "champ_pct": 20.6,
    "todo": [
     {
      "urgent": false,
@@ -45,7 +45,7 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-09T16:55:29Z",
+   "at": "2026-12-09T17:23:02Z",
    "champ_pct": 10.3,
    "todo": [
     {
@@ -59,7 +59,7 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Pat Bryant, drop Austin Ekeler",
-     "detail": "Real upgrade: about +1.6 pts a week in your lineup the rest of the way, title odds +1.4%.",
+     "detail": "Real upgrade: about +1.6 pts a week in your lineup the rest of the way, title odds +1.1%.",
      "tab": "waivers"
     },
     {
@@ -83,7 +83,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-09T16:55:38Z",
+   "at": "2026-12-09T17:23:14Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -96,8 +96,8 @@
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
-     "title": "Claim Buccaneers D/ST, drop Bills D/ST",
-     "detail": "Real upgrade: about +2.6 pts a week in your lineup the rest of the way.",
+     "title": "Claim 49ers D/ST, drop Bills D/ST",
+     "detail": "Real upgrade: about +2.5 pts a week in your lineup the rest of the way.",
      "tab": "waivers"
     },
     {
@@ -106,13 +106,6 @@
      "title": "Claim AJ Barner, drop Darren Waller",
      "detail": "Real upgrade: about +1.8 pts a week in your lineup the rest of the way.",
      "tab": "waivers"
-    },
-    {
-     "urgent": false,
-     "icon": "\ud83e\udd14",
-     "title": "Toss-up at WR: Ladd McConkey or Rashee Rice",
-     "detail": "Ladd McConkey 11.4 vs Rashee Rice 10.4. Matchups: Ladd McConkey vs #31, Rashee Rice vs #21 (32 = easiest).",
-     "tab": "home"
     }
    ]
   },
@@ -121,21 +114,21 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-09T16:55:17Z",
+   "at": "2026-12-09T17:22:50Z",
    "champ_pct": 36.3,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Browns D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +2.6 pts a week in your lineup the rest of the way, title odds +3.1%.",
+     "detail": "Real upgrade: about +2.6 pts a week in your lineup the rest of the way, title odds +3.7%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Jaylen Warren or Luther Burden III",
-     "detail": "Jaylen Warren 12.4 vs Luther Burden III 11.6. Keeping Jaylen Warren gives you a 66% chance to win vs 66% with Luther Burden III.",
+     "detail": "Jaylen Warren 12.3 vs Luther Burden III 11.6. Keeping Jaylen Warren gives you a 66% chance to win vs 65% with Luther Burden III.",
      "tab": "home"
     },
     {
