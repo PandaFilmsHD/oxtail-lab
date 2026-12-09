@@ -5,7 +5,7 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 14,
-   "at": "2026-12-09T04:36:24Z",
+   "at": "2026-12-09T05:03:58Z",
    "champ_pct": 21.1,
    "todo": [
     {
@@ -18,14 +18,6 @@
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
-     "title": "Two healthy D/STs: drop Steelers D/ST",
-     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
-     "tab": "waivers",
-     "pos": "D"
-    },
-    {
-     "urgent": false,
-     "icon": "\u2702\ufe0f",
      "title": "Two healthy TEs: drop Cade Otton",
      "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
@@ -33,9 +25,17 @@
     },
     {
      "urgent": false,
+     "icon": "\u2702\ufe0f",
+     "title": "Two healthy D/STs: drop Steelers D/ST",
+     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "tab": "waivers",
+     "pos": "D"
+    },
+    {
+     "urgent": false,
      "icon": "\ud83e\ude79",
      "title": "Brock Bowers might not play (70%)",
-     "detail": "If he's ruled out, start Cade Otton (7.8).",
+     "detail": "If he's ruled out, start Cade Otton (6.7).",
      "tab": "home"
     }
    ]
@@ -45,14 +45,14 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-09T04:36:50Z",
+   "at": "2026-12-09T05:04:22Z",
    "champ_pct": 15.2,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83e\ude79",
      "title": "Bhayshul Tuten might not play (70%)",
-     "detail": "If he's ruled out, start Emmett Johnson (8.0).",
+     "detail": "If he's ruled out, start Emmett Johnson (8.7).",
      "tab": "home"
     },
     {
@@ -72,8 +72,8 @@
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
-     "title": "Toss-up at FLEX: Travis Etienne Jr. or Rashee Rice",
-     "detail": "Travis Etienne Jr. 11.0 vs Rashee Rice 10.5. Keeping Travis Etienne Jr. gives you a 30% chance to win vs 30% with Rashee Rice.",
+     "title": "Toss-up at WR: Emeka Egbuka or Rashee Rice",
+     "detail": "Emeka Egbuka 10.7 vs Rashee Rice 10.5. Matchups: Emeka Egbuka vs #8, Rashee Rice vs #21 (32 = easiest).",
      "tab": "home"
     }
    ]
@@ -83,7 +83,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-09T04:37:02Z",
+   "at": "2026-12-09T05:04:32Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -103,7 +103,7 @@
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
-     "title": "Claim Cade Otton, drop Darren Waller",
+     "title": "Claim AJ Barner, drop Darren Waller",
      "detail": "Real upgrade: about +1.8 pts a week in your lineup the rest of the way.",
      "tab": "waivers"
     },
@@ -121,7 +121,7 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-09T04:36:37Z",
+   "at": "2026-12-09T05:04:10Z",
    "champ_pct": 29.3,
    "todo": [
     {
@@ -135,7 +135,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Luther Burden III or Jaylen Warren",
-     "detail": "Luther Burden III 12.9 vs Jaylen Warren 12.4. Keeping Luther Burden III gives you a 67% chance to win vs 66% with Jaylen Warren.",
+     "detail": "Luther Burden III 12.9 vs Jaylen Warren 12.4. Keeping Luther Burden III gives you a 68% chance to win vs 67% with Jaylen Warren.",
      "tab": "home"
     },
     {
