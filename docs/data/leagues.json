@@ -5,7 +5,7 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 14,
-   "at": "2026-12-09T03:41:36Z",
+   "at": "2026-12-09T04:36:24Z",
    "champ_pct": 21.1,
    "todo": [
     {
@@ -18,14 +18,6 @@
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
-     "title": "Two healthy TEs: drop Cade Otton",
-     "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
-     "tab": "waivers",
-     "pos": "TE"
-    },
-    {
-     "urgent": false,
-     "icon": "\u2702\ufe0f",
      "title": "Two healthy D/STs: drop Steelers D/ST",
      "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
@@ -33,9 +25,17 @@
     },
     {
      "urgent": false,
+     "icon": "\u2702\ufe0f",
+     "title": "Two healthy TEs: drop Cade Otton",
+     "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "tab": "waivers",
+     "pos": "TE"
+    },
+    {
+     "urgent": false,
      "icon": "\ud83e\ude79",
      "title": "Brock Bowers might not play (70%)",
-     "detail": "If he's ruled out, start Cade Otton (7.2).",
+     "detail": "If he's ruled out, start Cade Otton (7.8).",
      "tab": "home"
     }
    ]
@@ -45,21 +45,21 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-09T03:41:55Z",
+   "at": "2026-12-09T04:36:50Z",
    "champ_pct": 15.2,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83e\ude79",
      "title": "Bhayshul Tuten might not play (70%)",
-     "detail": "If he's ruled out, start Emmett Johnson (8.7).",
+     "detail": "If he's ruled out, start Emmett Johnson (8.0).",
      "tab": "home"
     },
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Pat Bryant, drop Austin Ekeler",
-     "detail": "Real upgrade: about +1.6 pts a week in your lineup the rest of the way, title odds +1.5%.",
+     "detail": "Real upgrade: about +1.6 pts a week in your lineup the rest of the way, title odds +1.4%.",
      "tab": "waivers"
     },
     {
@@ -72,8 +72,8 @@
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
-     "title": "Toss-up at RB: Bhayshul Tuten or Emmett Johnson",
-     "detail": "Bhayshul Tuten 9.0 vs Emmett Johnson 8.7. Bhayshul Tuten is 70% to play, so if he's ruled out, Emmett Johnson is your guy.",
+     "title": "Toss-up at FLEX: Travis Etienne Jr. or Rashee Rice",
+     "detail": "Travis Etienne Jr. 11.0 vs Rashee Rice 10.5. Keeping Travis Etienne Jr. gives you a 30% chance to win vs 30% with Rashee Rice.",
      "tab": "home"
     }
    ]
@@ -83,7 +83,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-09T03:42:04Z",
+   "at": "2026-12-09T04:37:02Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -121,14 +121,14 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-09T03:41:46Z",
+   "at": "2026-12-09T04:36:37Z",
    "champ_pct": 29.3,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Seahawks D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +3.1 pts a week in your lineup the rest of the way, title odds +4.2%.",
+     "detail": "Real upgrade: about +3.1 pts a week in your lineup the rest of the way, title odds +3.4%.",
      "tab": "waivers"
     },
     {
@@ -142,7 +142,7 @@
      "urgent": false,
      "icon": "\ud83e\udd1d",
      "title": "Offer Jordyn Tyson + Luther Burden III for Tony Pollard (Melissa's Magnificent Team)",
-     "detail": "Title odds +7.0%. Would you do Jordyn Tyson and Luther Burden III for Tony Pollard? I think Burden slides right into your WR spot, and you get depth for injuries and byes down the stretch.",
+     "detail": "Title odds +6.9%. Would you do Jordyn Tyson and Luther Burden III for Tony Pollard? I think Burden slides right into your WR spot, and you get depth for injuries and byes down the stretch.",
      "tab": "trades"
     },
     {
