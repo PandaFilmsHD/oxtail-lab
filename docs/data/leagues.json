@@ -5,8 +5,8 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 14,
-   "at": "2026-12-09T14:37:39Z",
-   "champ_pct": 20.5,
+   "at": "2026-12-09T15:32:09Z",
+   "champ_pct": 20.6,
    "todo": [
     {
      "urgent": false,
@@ -45,7 +45,7 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-09T14:38:01Z",
+   "at": "2026-12-09T15:32:34Z",
    "champ_pct": 10.3,
    "todo": [
     {
@@ -83,7 +83,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-09T15:05:05Z",
+   "at": "2026-12-09T15:32:44Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -106,6 +106,13 @@
      "title": "Claim AJ Barner, drop Darren Waller",
      "detail": "Real upgrade: about +1.8 pts a week in your lineup the rest of the way.",
      "tab": "waivers"
+    },
+    {
+     "urgent": false,
+     "icon": "\ud83e\udd14",
+     "title": "Toss-up at WR: Ladd McConkey or Rashee Rice",
+     "detail": "Ladd McConkey 11.4 vs Rashee Rice 10.4. Matchups: Ladd McConkey vs #31, Rashee Rice vs #21 (32 = easiest).",
+     "tab": "home"
     }
    ]
   },
@@ -114,8 +121,8 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-09T15:04:47Z",
-   "champ_pct": 35.7,
+   "at": "2026-12-09T15:32:22Z",
+   "champ_pct": 35.8,
    "todo": [
     {
      "urgent": false,
