@@ -5,7 +5,7 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 14,
-   "at": "2026-12-09T12:48:00Z",
+   "at": "2026-12-09T13:43:19Z",
    "champ_pct": 20.6,
    "todo": [
     {
@@ -45,14 +45,14 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-09T12:48:25Z",
+   "at": "2026-12-09T13:43:38Z",
    "champ_pct": 10.3,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83e\ude79",
      "title": "Bhayshul Tuten might not play (70%)",
-     "detail": "If he's ruled out, start Emmett Johnson (8.7).",
+     "detail": "If he's ruled out, start Emmett Johnson (8.0).",
      "tab": "home"
     },
     {
@@ -83,7 +83,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-09T12:48:35Z",
+   "at": "2026-12-09T13:43:47Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -114,14 +114,14 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-09T12:48:13Z",
-   "champ_pct": 34.9,
+   "at": "2026-12-09T13:43:29Z",
+   "champ_pct": 35.7,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
-     "title": "Claim Seahawks D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +3.1 pts a week in your lineup the rest of the way, title odds +3.3%.",
+     "title": "Claim Browns D/ST, drop Eagles D/ST",
+     "detail": "Real upgrade: about +2.6 pts a week in your lineup the rest of the way, title odds +3.5%.",
      "tab": "waivers"
     },
     {
@@ -134,8 +134,8 @@
     {
      "urgent": false,
      "icon": "\ud83e\udd1d",
-     "title": "Offer Luther Burden III for Blake Corum (Tyler's Talented Team)",
-     "detail": "Title odds +6.8%. Would you do Luther Burden III for Blake Corum? I think Burden slides right into your WR spot over Hollins, and you're deep at RB so you can cover Corum's spot.",
+     "title": "Offer Luther Burden III + AJ Barner for Travis Kelce (Big Deal Neil)",
+     "detail": "Title odds +4.5%. Would you do Luther Burden III and AJ Barner for Travis Kelce? I think Burden slides right into your WR spot over Hutchinson, and you get depth for injuries and byes down the stretch.",
      "tab": "trades"
     },
     {
