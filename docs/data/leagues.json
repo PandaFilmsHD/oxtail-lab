@@ -5,22 +5,23 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 14,
-   "at": "2026-12-09T22:54:41Z",
+   "at": "2026-12-09T23:23:04Z",
    "champ_pct": 21.6,
    "todo": [
-    {
-     "urgent": true,
-     "icon": "\ud83d\udce3",
-     "title": "Status change: D'Andre Swift",
-     "detail": "ACTIVE \u2192 QUESTIONABLE. Recheck your lineup.",
-     "tab": "home"
-    },
     {
      "urgent": false,
      "icon": "\ud83d\udd12",
      "title": "Set your lineup by Thu 5:15 PM PT",
      "detail": "Rhamondre Stevenson plays first. Players lock when their game starts.",
      "tab": "home"
+    },
+    {
+     "urgent": false,
+     "icon": "\u2702\ufe0f",
+     "title": "Two healthy D/STs: drop Chargers D/ST",
+     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "tab": "waivers",
+     "pos": "D"
     },
     {
      "urgent": false,
@@ -32,11 +33,10 @@
     },
     {
      "urgent": false,
-     "icon": "\u2702\ufe0f",
-     "title": "Two healthy D/STs: drop Chargers D/ST",
-     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
-     "tab": "waivers",
-     "pos": "D"
+     "icon": "\ud83e\ude79",
+     "title": "Brock Bowers might not play (70%)",
+     "detail": "If he's ruled out, start Cade Otton (7.2).",
+     "tab": "home"
     }
    ]
   },
@@ -45,8 +45,8 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-09T22:55:09Z",
-   "champ_pct": 10.8,
+   "at": "2026-12-09T23:23:28Z",
+   "champ_pct": 10.7,
    "todo": [
     {
      "urgent": false,
@@ -59,7 +59,7 @@
      "urgent": false,
      "icon": "\ud83e\ude79",
      "title": "Bhayshul Tuten might not play (70%)",
-     "detail": "If he's ruled out, start Emmett Johnson (8.0).",
+     "detail": "If he's ruled out, start Emmett Johnson (8.3).",
      "tab": "home"
     },
     {
@@ -83,7 +83,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-09T22:55:21Z",
+   "at": "2026-12-09T23:23:38Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -104,7 +104,7 @@
      "urgent": false,
      "icon": "\ud83e\ude79",
      "title": "Bhayshul Tuten might not play (70%)",
-     "detail": "If he's ruled out, start Rashee Rice (10.4).",
+     "detail": "If he's ruled out, start Rashee Rice (11.1).",
      "tab": "home"
     },
     {
@@ -121,35 +121,35 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-09T22:54:54Z",
-   "champ_pct": 34.5,
+   "at": "2026-12-09T23:23:16Z",
+   "champ_pct": 35.3,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udd12",
      "title": "Set your lineup by Sun 10:00 AM PT",
-     "detail": "DeVonta Smith, Eagles D/ST, Ja'Marr Chase, Kenneth Walker III play first. Players lock when their game starts.",
+     "detail": "DeVonta Smith, Eagles D/ST, Ja'Marr Chase, Kenneth Walker III, Luther Burden III play first. Players lock when their game starts.",
      "tab": "home"
     },
     {
      "urgent": false,
      "icon": "\ud83e\ude79",
      "title": "DeVonta Smith might not play (70%)",
-     "detail": "If he's ruled out, start Luther Burden III (11.9).",
+     "detail": "If he's ruled out, start DK Metcalf (9.5).",
      "tab": "home"
     },
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
-     "title": "Claim Seahawks D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +3.1 pts a week in your lineup the rest of the way, title odds +3.7%.",
+     "title": "Claim Browns D/ST, drop Eagles D/ST",
+     "detail": "Real upgrade: about +2.6 pts a week in your lineup the rest of the way, title odds +2.8%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
-     "title": "Toss-up at FLEX: Jaylen Warren or Luther Burden III",
-     "detail": "Jaylen Warren 12.3 vs Luther Burden III 11.9. Matchups: Jaylen Warren vs #1, Luther Burden III vs #16 (32 = easiest).",
+     "title": "Toss-up at WR: DeVonta Smith or DK Metcalf",
+     "detail": "DeVonta Smith 9.5 vs DK Metcalf 9.5. Starting DK Metcalf raises your chance to beat Ethan from 65% to 66%.",
      "tab": "home"
     }
    ]
