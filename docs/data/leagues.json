@@ -5,23 +5,22 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 14,
-   "at": "2026-12-09T22:26:44Z",
-   "champ_pct": 21.8,
+   "at": "2026-12-09T22:54:41Z",
+   "champ_pct": 21.6,
    "todo": [
+    {
+     "urgent": true,
+     "icon": "\ud83d\udce3",
+     "title": "Status change: D'Andre Swift",
+     "detail": "ACTIVE \u2192 QUESTIONABLE. Recheck your lineup.",
+     "tab": "home"
+    },
     {
      "urgent": false,
      "icon": "\ud83d\udd12",
      "title": "Set your lineup by Thu 5:15 PM PT",
      "detail": "Rhamondre Stevenson plays first. Players lock when their game starts.",
      "tab": "home"
-    },
-    {
-     "urgent": false,
-     "icon": "\u2702\ufe0f",
-     "title": "Two healthy D/STs: drop Chargers D/ST",
-     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
-     "tab": "waivers",
-     "pos": "D"
     },
     {
      "urgent": false,
@@ -33,10 +32,11 @@
     },
     {
      "urgent": false,
-     "icon": "\ud83e\ude79",
-     "title": "Brock Bowers might not play (70%)",
-     "detail": "If he's ruled out, start Cade Otton (6.7).",
-     "tab": "home"
+     "icon": "\u2702\ufe0f",
+     "title": "Two healthy D/STs: drop Chargers D/ST",
+     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "tab": "waivers",
+     "pos": "D"
     }
    ]
   },
@@ -45,7 +45,7 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-09T22:27:06Z",
+   "at": "2026-12-09T22:55:09Z",
    "champ_pct": 10.8,
    "todo": [
     {
@@ -83,7 +83,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-09T22:27:16Z",
+   "at": "2026-12-09T22:55:21Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -121,7 +121,7 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-09T22:26:54Z",
+   "at": "2026-12-09T22:54:54Z",
    "champ_pct": 34.5,
    "todo": [
     {
@@ -135,7 +135,7 @@
      "urgent": false,
      "icon": "\ud83e\ude79",
      "title": "DeVonta Smith might not play (70%)",
-     "detail": "If he's ruled out, start Luther Burden III (11.6).",
+     "detail": "If he's ruled out, start Luther Burden III (11.9).",
      "tab": "home"
     },
     {
@@ -149,7 +149,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Jaylen Warren or Luther Burden III",
-     "detail": "Jaylen Warren 12.3 vs Luther Burden III 11.6. Keeping Jaylen Warren gives you a 62% chance to win vs 62% with Luther Burden III.",
+     "detail": "Jaylen Warren 12.3 vs Luther Burden III 11.9. Matchups: Jaylen Warren vs #1, Luther Burden III vs #16 (32 = easiest).",
      "tab": "home"
     }
    ]
