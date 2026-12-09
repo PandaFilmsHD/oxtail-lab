@@ -18,18 +18,18 @@
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
-     "title": "Two healthy D/STs: drop Steelers D/ST",
-     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
-     "tab": "waivers",
-     "pos": "D"
-    },
-    {
-     "urgent": false,
-     "icon": "\u2702\ufe0f",
      "title": "Two healthy TEs: drop Cade Otton",
      "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
      "pos": "TE"
+    },
+    {
+     "urgent": false,
+     "icon": "\u2702\ufe0f",
+     "title": "Two healthy D/STs: drop Steelers D/ST",
+     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "tab": "waivers",
+     "pos": "D"
     },
     {
      "urgent": false,
@@ -52,7 +52,7 @@
      "urgent": false,
      "icon": "\ud83e\ude79",
      "title": "Bhayshul Tuten might not play (70%)",
-     "detail": "If he's ruled out, start Emmett Johnson (8.7).",
+     "detail": "If he's ruled out, start Emmett Johnson (8.0).",
      "tab": "home"
     },
     {
@@ -73,7 +73,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at WR: Emeka Egbuka or Rashee Rice",
-     "detail": "Emeka Egbuka 10.7 vs Rashee Rice 10.5. Matchups: Emeka Egbuka vs #8, Rashee Rice vs #21 (32 = easiest).",
+     "detail": "Emeka Egbuka 10.5 vs Rashee Rice 10.4. Matchups: Emeka Egbuka vs #8, Rashee Rice vs #21 (32 = easiest).",
      "tab": "home"
     }
    ]
@@ -96,8 +96,8 @@
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
-     "title": "Claim 49ers D/ST, drop Bills D/ST",
-     "detail": "Real upgrade: about +2.5 pts a week in your lineup the rest of the way.",
+     "title": "Claim Buccaneers D/ST, drop Bills D/ST",
+     "detail": "Real upgrade: about +2.6 pts a week in your lineup the rest of the way.",
      "tab": "waivers"
     },
     {
@@ -128,14 +128,14 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Browns D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +2.6 pts a week in your lineup the rest of the way, title odds +3.5%.",
+     "detail": "Real upgrade: about +2.6 pts a week in your lineup the rest of the way, title odds +3.2%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Jaylen Warren or Luther Burden III",
-     "detail": "Jaylen Warren 12.4 vs Luther Burden III 11.8. Keeping Jaylen Warren gives you a 63% chance to win vs 62% with Luther Burden III.",
+     "detail": "Jaylen Warren 12.4 vs Luther Burden III 11.6. Keeping Jaylen Warren gives you a 63% chance to win vs 62% with Luther Burden III.",
      "tab": "home"
     },
     {
