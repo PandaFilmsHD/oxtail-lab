@@ -5,8 +5,8 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 14,
-   "at": "2026-12-09T21:31:27Z",
-   "champ_pct": 21.7,
+   "at": "2026-12-09T21:59:17Z",
+   "champ_pct": 21.8,
    "todo": [
     {
      "urgent": false,
@@ -18,18 +18,18 @@
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
-     "title": "Two healthy TEs: drop Cade Otton",
-     "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
-     "tab": "waivers",
-     "pos": "TE"
-    },
-    {
-     "urgent": false,
-     "icon": "\u2702\ufe0f",
      "title": "Two healthy D/STs: drop Chargers D/ST",
      "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
      "pos": "D"
+    },
+    {
+     "urgent": false,
+     "icon": "\u2702\ufe0f",
+     "title": "Two healthy TEs: drop Cade Otton",
+     "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "tab": "waivers",
+     "pos": "TE"
     },
     {
      "urgent": false,
@@ -45,8 +45,8 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-09T21:31:52Z",
-   "champ_pct": 10.6,
+   "at": "2026-12-09T21:59:40Z",
+   "champ_pct": 10.7,
    "todo": [
     {
      "urgent": false,
@@ -66,7 +66,7 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Pat Bryant, drop DeMario Douglas",
-     "detail": "Real upgrade: about +1.6 pts a week in your lineup the rest of the way, title odds +1.5%.",
+     "detail": "Real upgrade: about +1.6 pts a week in your lineup the rest of the way, title odds +1.1%.",
      "tab": "waivers"
     },
     {
@@ -83,7 +83,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-09T21:32:03Z",
+   "at": "2026-12-09T21:59:50Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -121,9 +121,16 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-09T21:31:39Z",
-   "champ_pct": 35.8,
+   "at": "2026-12-09T21:59:28Z",
+   "champ_pct": 35.1,
    "todo": [
+    {
+     "urgent": true,
+     "icon": "\ud83d\udce3",
+     "title": "Status change: DeVonta Smith",
+     "detail": "ACTIVE \u2192 QUESTIONABLE. Recheck your lineup.",
+     "tab": "home"
+    },
     {
      "urgent": false,
      "icon": "\ud83d\udd12",
@@ -133,17 +140,17 @@
     },
     {
      "urgent": false,
-     "icon": "\ud83d\udce5",
-     "title": "Claim Browns D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +2.6 pts a week in your lineup the rest of the way, title odds +3.0%.",
-     "tab": "waivers"
+     "icon": "\ud83e\ude79",
+     "title": "DeVonta Smith might not play (70%)",
+     "detail": "If he's ruled out, start Luther Burden III (11.5).",
+     "tab": "home"
     },
     {
      "urgent": false,
-     "icon": "\ud83e\udd14",
-     "title": "Toss-up at FLEX: Jaylen Warren or Luther Burden III",
-     "detail": "Jaylen Warren 12.3 vs Luther Burden III 11.5. Keeping Jaylen Warren gives you a 66% chance to win vs 65% with Luther Burden III.",
-     "tab": "home"
+     "icon": "\ud83d\udce5",
+     "title": "Claim Seahawks D/ST, drop Eagles D/ST",
+     "detail": "Real upgrade: about +3.1 pts a week in your lineup the rest of the way, title odds +3.7%.",
+     "tab": "waivers"
     }
    ]
   }
