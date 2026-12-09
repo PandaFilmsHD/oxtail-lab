@@ -6,7 +6,7 @@
    "team": "They Hit The Second Bower",
    "week": 14,
    "at": "2026-12-08T23:56:51Z",
-   "champ_pct": 21.2,
+   "champ_pct": 21.1,
    "todo": [
     {
      "urgent": false,
@@ -18,18 +18,18 @@
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
-     "title": "Two healthy D/STs: drop 49ers D/ST",
-     "detail": "Keep Steelers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
-     "tab": "waivers",
-     "pos": "D"
-    },
-    {
-     "urgent": false,
-     "icon": "\u2702\ufe0f",
      "title": "Two healthy TEs: drop Cade Otton",
      "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
      "pos": "TE"
+    },
+    {
+     "urgent": false,
+     "icon": "\u2702\ufe0f",
+     "title": "Two healthy D/STs: drop Steelers D/ST",
+     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "tab": "waivers",
+     "pos": "D"
     },
     {
      "urgent": false,
@@ -46,7 +46,7 @@
    "team": "Alex's Astounding Team",
    "week": 14,
    "at": "2026-12-08T23:57:19Z",
-   "champ_pct": 15.1,
+   "champ_pct": 15.2,
    "todo": [
     {
      "urgent": false,
@@ -73,7 +73,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at RB: Bhayshul Tuten or Emmett Johnson",
-     "detail": "Bhayshul Tuten 9.1 vs Emmett Johnson 8.0. Keeping Bhayshul Tuten gives you a 33% chance to win vs 32% with Emmett Johnson.",
+     "detail": "Bhayshul Tuten 9.0 vs Emmett Johnson 8.0. Keeping Bhayshul Tuten gives you a 33% chance to win vs 32% with Emmett Johnson.",
      "tab": "home"
     }
    ]
@@ -83,7 +83,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-08T23:57:31Z",
+   "at": "2026-12-09T00:24:56Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -96,7 +96,7 @@
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
-     "title": "Claim Buccaneers D/ST, drop Bills D/ST",
+     "title": "Claim 49ers D/ST, drop Bills D/ST",
      "detail": "Real upgrade: about +2.5 pts a week in your lineup the rest of the way.",
      "tab": "waivers"
     },
@@ -115,7 +115,7 @@
    "team": "Alex's Astounding Team",
    "week": 14,
    "at": "2026-12-08T23:57:06Z",
-   "champ_pct": 31.1,
+   "champ_pct": 31.0,
    "todo": [
     {
      "urgent": false,
