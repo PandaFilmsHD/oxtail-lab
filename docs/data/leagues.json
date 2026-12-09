@@ -5,7 +5,7 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 14,
-   "at": "2026-12-09T01:50:59Z",
+   "at": "2026-12-09T02:46:22Z",
    "champ_pct": 21.1,
    "todo": [
     {
@@ -45,7 +45,7 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-09T01:51:23Z",
+   "at": "2026-12-09T02:46:50Z",
    "champ_pct": 15.2,
    "todo": [
     {
@@ -83,7 +83,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-09T01:51:35Z",
+   "at": "2026-12-09T02:47:03Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -106,6 +106,13 @@
      "title": "Claim Cade Otton, drop Darren Waller",
      "detail": "Real upgrade: about +1.8 pts a week in your lineup the rest of the way.",
      "tab": "waivers"
+    },
+    {
+     "urgent": false,
+     "icon": "\ud83e\udd14",
+     "title": "Toss-up at WR: Ladd McConkey or Rashee Rice",
+     "detail": "Ladd McConkey 10.8 vs Rashee Rice 10.5. Matchups: Ladd McConkey vs #31, Rashee Rice vs #21 (32 = easiest).",
+     "tab": "home"
     }
    ]
   },
@@ -114,7 +121,7 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-09T01:51:11Z",
+   "at": "2026-12-09T02:46:36Z",
    "champ_pct": 29.2,
    "todo": [
     {
@@ -128,7 +135,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Luther Burden III or Jaylen Warren",
-     "detail": "Luther Burden III 12.9 vs Jaylen Warren 12.4. Keeping Luther Burden III gives you a 68% chance to win vs 67% with Jaylen Warren.",
+     "detail": "Luther Burden III 12.9 vs Jaylen Warren 12.4. Keeping Luther Burden III gives you a 67% chance to win vs 66% with Jaylen Warren.",
      "tab": "home"
     },
     {
