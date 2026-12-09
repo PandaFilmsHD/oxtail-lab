@@ -1057,6 +1057,11 @@
    "at": "2026-12-09T19:42:18.619544+00:00",
    "n": 1,
    "sha256": "fe34a8f4a58698718f04cf0eb6e720d3b96e1b68e2dfab5979ede329e4bb37e7"
+  },
+  {
+   "at": "2026-12-09T21:05:10.799511+00:00",
+   "n": 2,
+   "sha256": "33ce43c1e182c2b23b2512795fb220d59a0a3e8b533382a3193078b7cd510d63"
   }
  ],
  "kal_best": [
@@ -6136,6 +6141,11 @@
    "at": "2026-12-09T19:42:19.876086+00:00",
    "ch": "RECEIPTS",
    "id": "1580308634729058306"
+  },
+  {
+   "at": "2026-12-09T21:05:11.211074+00:00",
+   "ch": "RECEIPTS",
+   "id": "1580329487545933877"
   }
  ],
  "parlay_days": {
@@ -8234,7 +8244,7 @@
   "2026-12-07": 4,
   "2026-12-08": 0
  },
- "receipt_at": "2026-12-09T19:42:18.619544+00:00",
+ "receipt_at": "2026-12-09T21:05:10.799511+00:00",
  "receipted": [
   "Aaron Jones|Carries",
   "Ameer Abdullah|Anytime TD",
@@ -8285,6 +8295,7 @@
   "Germie Bernard|Catches",
   "Gunnar Helm|Rec yds",
   "G|BUF|tot|Under",
+  "G|CAR|tot|Under",
   "G|CHI|tot|Under",
   "G|CIN|tot|Under",
   "G|CLE|tot|Under",
@@ -8962,6 +8973,7 @@
   "KA|KXNFLTOTAL-26DEC13CHIMIA-42|No",
   "KA|KXNFLTOTAL-26DEC13CHIMIA-43|No",
   "KA|KXNFLTOTAL-26DEC13CHIMIA-52|No",
+  "KA|KXNFLTOTAL-26DEC13KCCIN-39|No",
   "KA|KXNFLTOTAL-26DEC13KCCIN-42|No",
   "KA|KXNFLTOTAL-26DEC13KCCIN-45|No",
   "KA|KXNFLTOTAL-26DEC13KCCIN-46|No",
