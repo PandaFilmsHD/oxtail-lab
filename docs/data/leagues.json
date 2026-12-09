@@ -45,21 +45,21 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-09T10:35:08Z",
-   "champ_pct": 10.4,
+   "at": "2026-12-09T11:30:36Z",
+   "champ_pct": 10.3,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83e\ude79",
      "title": "Bhayshul Tuten might not play (70%)",
-     "detail": "If he's ruled out, start Emmett Johnson (8.0).",
+     "detail": "If he's ruled out, start Emmett Johnson (8.7).",
      "tab": "home"
     },
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Pat Bryant, drop Austin Ekeler",
-     "detail": "Real upgrade: about +1.6 pts a week in your lineup the rest of the way, title odds +1.2%.",
+     "detail": "Real upgrade: about +1.6 pts a week in your lineup the rest of the way, title odds +1.3%.",
      "tab": "waivers"
     },
     {
@@ -72,8 +72,8 @@
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
-     "title": "Toss-up at WR: Emeka Egbuka or Rashee Rice",
-     "detail": "Emeka Egbuka 10.6 vs Rashee Rice 10.4. Matchups: Emeka Egbuka vs #8, Rashee Rice vs #21 (32 = easiest).",
+     "title": "Toss-up at RB: Bhayshul Tuten or Emmett Johnson",
+     "detail": "Bhayshul Tuten 9.0 vs Emmett Johnson 8.7. Bhayshul Tuten is 70% to play, so if he's ruled out, Emmett Johnson is your guy.",
      "tab": "home"
     }
    ]
@@ -83,7 +83,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-09T10:35:18Z",
+   "at": "2026-12-09T11:30:47Z",
    "champ_pct": 0.0,
    "todo": [
     {
