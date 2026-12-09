@@ -18,18 +18,18 @@
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
-     "title": "Two healthy D/STs: drop Steelers D/ST",
-     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
-     "tab": "waivers",
-     "pos": "D"
-    },
-    {
-     "urgent": false,
-     "icon": "\u2702\ufe0f",
      "title": "Two healthy TEs: drop Cade Otton",
      "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
      "pos": "TE"
+    },
+    {
+     "urgent": false,
+     "icon": "\u2702\ufe0f",
+     "title": "Two healthy D/STs: drop Steelers D/ST",
+     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "tab": "waivers",
+     "pos": "D"
     },
     {
      "urgent": false,
@@ -59,7 +59,7 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Pat Bryant, drop Austin Ekeler",
-     "detail": "Real upgrade: about +1.6 pts a week in your lineup the rest of the way, title odds +1.2%.",
+     "detail": "Real upgrade: about +1.6 pts a week in your lineup the rest of the way, title odds +1.1%.",
      "tab": "waivers"
     },
     {
@@ -122,20 +122,20 @@
    "team": "Alex's Astounding Team",
    "week": 14,
    "at": "2026-12-09T05:31:54Z",
-   "champ_pct": 35.2,
+   "champ_pct": 35.1,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Browns D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +2.6 pts a week in your lineup the rest of the way, title odds +3.1%.",
+     "detail": "Real upgrade: about +2.6 pts a week in your lineup the rest of the way, title odds +2.9%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Luther Burden III or Jaylen Warren",
-     "detail": "Luther Burden III 12.9 vs Jaylen Warren 12.4. Keeping Luther Burden III gives you a 68% chance to win vs 67% with Jaylen Warren.",
+     "detail": "Luther Burden III 13.2 vs Jaylen Warren 12.4. Keeping Luther Burden III gives you a 68% chance to win vs 67% with Jaylen Warren.",
      "tab": "home"
     },
     {
