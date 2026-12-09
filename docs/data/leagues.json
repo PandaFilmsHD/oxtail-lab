@@ -5,8 +5,8 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 14,
-   "at": "2026-12-09T08:44:18Z",
-   "champ_pct": 20.7,
+   "at": "2026-12-09T09:11:58Z",
+   "champ_pct": 20.6,
    "todo": [
     {
      "urgent": false,
@@ -18,18 +18,18 @@
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
-     "title": "Two healthy D/STs: drop Steelers D/ST",
-     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
-     "tab": "waivers",
-     "pos": "D"
-    },
-    {
-     "urgent": false,
-     "icon": "\u2702\ufe0f",
      "title": "Two healthy TEs: drop Cade Otton",
      "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
      "pos": "TE"
+    },
+    {
+     "urgent": false,
+     "icon": "\u2702\ufe0f",
+     "title": "Two healthy D/STs: drop Steelers D/ST",
+     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "tab": "waivers",
+     "pos": "D"
     },
     {
      "urgent": false,
