@@ -5,8 +5,8 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 14,
-   "at": "2026-12-09T13:43:19Z",
-   "champ_pct": 20.5,
+   "at": "2026-12-09T14:37:39Z",
+   "champ_pct": 20.6,
    "todo": [
     {
      "urgent": false,
@@ -18,18 +18,18 @@
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
-     "title": "Two healthy D/STs: drop Steelers D/ST",
-     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
-     "tab": "waivers",
-     "pos": "D"
-    },
-    {
-     "urgent": false,
-     "icon": "\u2702\ufe0f",
      "title": "Two healthy TEs: drop Cade Otton",
      "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
      "pos": "TE"
+    },
+    {
+     "urgent": false,
+     "icon": "\u2702\ufe0f",
+     "title": "Two healthy D/STs: drop Steelers D/ST",
+     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "tab": "waivers",
+     "pos": "D"
     },
     {
      "urgent": false,
@@ -45,7 +45,7 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-09T13:43:38Z",
+   "at": "2026-12-09T14:38:01Z",
    "champ_pct": 10.3,
    "todo": [
     {
@@ -72,8 +72,8 @@
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
-     "title": "Toss-up at RB: Bhayshul Tuten or Emmett Johnson",
-     "detail": "Bhayshul Tuten 9.0 vs Emmett Johnson 8.7. Bhayshul Tuten is 70% to play, so if he's ruled out, Emmett Johnson is your guy.",
+     "title": "Toss-up at WR: Emeka Egbuka or Rashee Rice",
+     "detail": "Emeka Egbuka 10.7 vs Rashee Rice 10.5. Matchups: Emeka Egbuka vs #8, Rashee Rice vs #21 (32 = easiest).",
      "tab": "home"
     }
    ]
@@ -83,7 +83,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-09T13:43:47Z",
+   "at": "2026-12-09T14:38:10Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -114,7 +114,7 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-09T13:43:29Z",
+   "at": "2026-12-09T14:37:50Z",
    "champ_pct": 35.7,
    "todo": [
     {
