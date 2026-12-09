@@ -18,14 +18,6 @@
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
-     "title": "Two healthy TEs: drop Cade Otton",
-     "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
-     "tab": "waivers",
-     "pos": "TE"
-    },
-    {
-     "urgent": false,
-     "icon": "\u2702\ufe0f",
      "title": "Two healthy D/STs: drop Steelers D/ST",
      "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
@@ -33,9 +25,17 @@
     },
     {
      "urgent": false,
+     "icon": "\u2702\ufe0f",
+     "title": "Two healthy TEs: drop Cade Otton",
+     "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "tab": "waivers",
+     "pos": "TE"
+    },
+    {
+     "urgent": false,
      "icon": "\ud83e\ude79",
      "title": "Brock Bowers might not play (70%)",
-     "detail": "If he's ruled out, start Cade Otton (6.7).",
+     "detail": "If he's ruled out, start Cade Otton (6.6).",
      "tab": "home"
     }
    ]
@@ -46,20 +46,20 @@
    "team": "Alex's Astounding Team",
    "week": 14,
    "at": "2026-12-09T10:35:08Z",
-   "champ_pct": 10.3,
+   "champ_pct": 10.4,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83e\ude79",
      "title": "Bhayshul Tuten might not play (70%)",
-     "detail": "If he's ruled out, start Emmett Johnson (8.7).",
+     "detail": "If he's ruled out, start Emmett Johnson (8.0).",
      "tab": "home"
     },
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Pat Bryant, drop Austin Ekeler",
-     "detail": "Real upgrade: about +1.6 pts a week in your lineup the rest of the way, title odds +1.3%.",
+     "detail": "Real upgrade: about +1.6 pts a week in your lineup the rest of the way, title odds +1.2%.",
      "tab": "waivers"
     },
     {
@@ -73,7 +73,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at WR: Emeka Egbuka or Rashee Rice",
-     "detail": "Emeka Egbuka 10.7 vs Rashee Rice 10.5. Matchups: Emeka Egbuka vs #8, Rashee Rice vs #21 (32 = easiest).",
+     "detail": "Emeka Egbuka 10.6 vs Rashee Rice 10.4. Matchups: Emeka Egbuka vs #8, Rashee Rice vs #21 (32 = easiest).",
      "tab": "home"
     }
    ]
@@ -90,7 +90,7 @@
      "urgent": false,
      "icon": "\ud83e\ude79",
      "title": "Bhayshul Tuten might not play (70%)",
-     "detail": "If he's ruled out, start Rashee Rice (10.5).",
+     "detail": "If he's ruled out, start Rashee Rice (10.4).",
      "tab": "home"
     },
     {
@@ -111,7 +111,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at WR: Ladd McConkey or Rashee Rice",
-     "detail": "Ladd McConkey 11.4 vs Rashee Rice 10.5. Matchups: Ladd McConkey vs #31, Rashee Rice vs #21 (32 = easiest).",
+     "detail": "Ladd McConkey 11.4 vs Rashee Rice 10.4. Matchups: Ladd McConkey vs #31, Rashee Rice vs #21 (32 = easiest).",
      "tab": "home"
     }
    ]
@@ -122,7 +122,7 @@
    "team": "Alex's Astounding Team",
    "week": 14,
    "at": "2026-12-09T10:34:59Z",
-   "champ_pct": 35.0,
+   "champ_pct": 34.9,
    "todo": [
     {
      "urgent": false,
