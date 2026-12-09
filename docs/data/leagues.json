@@ -5,7 +5,7 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 14,
-   "at": "2026-12-09T17:50:13Z",
+   "at": "2026-12-09T18:17:44Z",
    "champ_pct": 20.6,
    "todo": [
     {
@@ -18,18 +18,18 @@
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
-     "title": "Two healthy D/STs: drop Steelers D/ST",
-     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
-     "tab": "waivers",
-     "pos": "D"
-    },
-    {
-     "urgent": false,
-     "icon": "\u2702\ufe0f",
      "title": "Two healthy TEs: drop Cade Otton",
      "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
      "pos": "TE"
+    },
+    {
+     "urgent": false,
+     "icon": "\u2702\ufe0f",
+     "title": "Two healthy D/STs: drop Steelers D/ST",
+     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "tab": "waivers",
+     "pos": "D"
     },
     {
      "urgent": false,
@@ -45,14 +45,21 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-09T17:50:33Z",
-   "champ_pct": 10.4,
+   "at": "2026-12-09T18:18:10Z",
+   "champ_pct": 10.5,
    "todo": [
+    {
+     "urgent": false,
+     "icon": "\ud83d\udd12",
+     "title": "Set your lineup by Sun 10:00 AM PT",
+     "detail": "Bijan Robinson, Emeka Egbuka, Joe Milton III, Travis Etienne Jr. play first. Players lock when their game starts.",
+     "tab": "home"
+    },
     {
      "urgent": false,
      "icon": "\ud83e\ude79",
      "title": "Bhayshul Tuten might not play (70%)",
-     "detail": "If he's ruled out, start Emmett Johnson (8.7).",
+     "detail": "If he's ruled out, start Emmett Johnson (8.0).",
      "tab": "home"
     },
     {
@@ -68,13 +75,6 @@
      "title": "Claim Kedon Slovis, drop Joe Milton III",
      "detail": "Real upgrade: about +4.9 pts a week in your lineup the rest of the way.",
      "tab": "waivers"
-    },
-    {
-     "urgent": false,
-     "icon": "\ud83e\udd14",
-     "title": "Toss-up at WR: Emeka Egbuka or Rashee Rice",
-     "detail": "Emeka Egbuka 10.4 vs Rashee Rice 10.4. Matchups: Emeka Egbuka vs #8, Rashee Rice vs #21 (32 = easiest).",
-     "tab": "home"
     }
    ]
   },
@@ -83,9 +83,16 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-09T17:50:41Z",
+   "at": "2026-12-09T18:18:22Z",
    "champ_pct": 0.0,
    "todo": [
+    {
+     "urgent": false,
+     "icon": "\ud83d\udd12",
+     "title": "Set your lineup by Sun 10:00 AM PT",
+     "detail": "Bijan Robinson, Carnell Tate, Darren Waller, Tony Pollard play first. Players lock when their game starts.",
+     "tab": "home"
+    },
     {
      "urgent": false,
      "icon": "\ud83e\ude79",
@@ -96,8 +103,8 @@
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
-     "title": "Claim 49ers D/ST, drop Bills D/ST",
-     "detail": "Real upgrade: about +2.5 pts a week in your lineup the rest of the way.",
+     "title": "Claim Buccaneers D/ST, drop Bills D/ST",
+     "detail": "Real upgrade: about +2.6 pts a week in your lineup the rest of the way.",
      "tab": "waivers"
     },
     {
@@ -114,9 +121,16 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-09T17:50:23Z",
-   "champ_pct": 35.9,
+   "at": "2026-12-09T18:17:57Z",
+   "champ_pct": 36.0,
    "todo": [
+    {
+     "urgent": false,
+     "icon": "\ud83d\udd12",
+     "title": "Set your lineup by Sun 10:00 AM PT",
+     "detail": "DeVonta Smith, Eagles D/ST, Ja'Marr Chase, Kenneth Walker III play first. Players lock when their game starts.",
+     "tab": "home"
+    },
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
@@ -135,14 +149,7 @@
      "urgent": false,
      "icon": "\ud83e\udd1d",
      "title": "Offer Luther Burden III + AJ Barner for Travis Kelce (Big Deal Neil)",
-     "detail": "Title odds +4.7%. Would you do Luther Burden III and AJ Barner for Travis Kelce? I think Burden slides right into your WR spot over Hutchinson, and you get depth for injuries and byes down the stretch.",
-     "tab": "trades"
-    },
-    {
-     "urgent": true,
-     "icon": "\u23f3",
-     "title": "Trade deadline in 1 days",
-     "detail": "After that, trades lock for the season. Send any offers you want before then.",
+     "detail": "Title odds +4.6%. Would you do Luther Burden III and AJ Barner for Travis Kelce? I think Burden slides right into your WR spot over Hutchinson, and you get depth for injuries and byes down the stretch.",
      "tab": "trades"
     }
    ]
