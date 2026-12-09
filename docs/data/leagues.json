@@ -5,7 +5,7 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 14,
-   "at": "2026-12-09T07:49:03Z",
+   "at": "2026-12-09T08:44:18Z",
    "champ_pct": 20.7,
    "todo": [
     {
@@ -45,14 +45,14 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-09T08:17:14Z",
+   "at": "2026-12-09T08:44:44Z",
    "champ_pct": 10.4,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83e\ude79",
      "title": "Bhayshul Tuten might not play (70%)",
-     "detail": "If he's ruled out, start Emmett Johnson (8.0).",
+     "detail": "If he's ruled out, start Emmett Johnson (8.7).",
      "tab": "home"
     },
     {
@@ -83,7 +83,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-09T07:49:39Z",
+   "at": "2026-12-09T08:44:56Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -121,21 +121,21 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-09T08:17:00Z",
+   "at": "2026-12-09T08:44:30Z",
    "champ_pct": 34.9,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Seahawks D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +3.2 pts a week in your lineup the rest of the way, title odds +3.3%.",
+     "detail": "Real upgrade: about +3.2 pts a week in your lineup the rest of the way, title odds +3.8%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Jaylen Warren or Luther Burden III",
-     "detail": "Jaylen Warren 12.4 vs Luther Burden III 11.8. Keeping Jaylen Warren gives you a 63% chance to win vs 62% with Luther Burden III.",
+     "detail": "Jaylen Warren 12.4 vs Luther Burden III 11.8. Matchups: Jaylen Warren vs #1, Luther Burden III vs #16 (32 = easiest).",
      "tab": "home"
     },
     {
