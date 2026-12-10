@@ -5,7 +5,7 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 14,
-   "at": "2026-12-10T07:48:23Z",
+   "at": "2026-12-10T08:17:34Z",
    "champ_pct": 21.6,
    "todo": [
     {
@@ -18,18 +18,18 @@
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
-     "title": "Two healthy TEs: drop Cade Otton",
-     "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
-     "tab": "waivers",
-     "pos": "TE"
-    },
-    {
-     "urgent": false,
-     "icon": "\u2702\ufe0f",
      "title": "Two healthy D/STs: drop Chargers D/ST",
      "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
      "pos": "D"
+    },
+    {
+     "urgent": false,
+     "icon": "\u2702\ufe0f",
+     "title": "Two healthy TEs: drop Cade Otton",
+     "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "tab": "waivers",
+     "pos": "TE"
     },
     {
      "urgent": false,
@@ -45,7 +45,7 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-10T07:48:46Z",
+   "at": "2026-12-10T08:17:59Z",
    "champ_pct": 10.8,
    "todo": [
     {
@@ -83,7 +83,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-10T07:48:56Z",
+   "at": "2026-12-10T08:18:10Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -104,7 +104,7 @@
      "urgent": false,
      "icon": "\ud83e\ude79",
      "title": "Bhayshul Tuten might not play (70%)",
-     "detail": "If he's ruled out, start Rashee Rice (11.1).",
+     "detail": "If he's ruled out, start Rashee Rice (11.2).",
      "tab": "home"
     },
     {
@@ -121,7 +121,7 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-10T07:48:34Z",
+   "at": "2026-12-10T08:17:47Z",
    "champ_pct": 33.3,
    "todo": [
     {
@@ -135,21 +135,21 @@
      "urgent": false,
      "icon": "\ud83e\ude79",
      "title": "DeVonta Smith might not play (69%)",
-     "detail": "If he's ruled out, start DK Metcalf (9.4).",
+     "detail": "If he's ruled out, start DK Metcalf (9.1).",
      "tab": "home"
     },
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Seahawks D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +3.2 pts a week in your lineup the rest of the way, title odds +4.0%.",
+     "detail": "Real upgrade: about +3.2 pts a week in your lineup the rest of the way, title odds +3.9%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at WR: DeVonta Smith or DK Metcalf",
-     "detail": "DeVonta Smith 9.4 vs DK Metcalf 9.4. Starting DK Metcalf raises your chance to beat Ethan from 67% to 68%.",
+     "detail": "DeVonta Smith 9.4 vs DK Metcalf 9.1. DeVonta Smith is 69% to play, so if he's ruled out, DK Metcalf is your guy.",
      "tab": "home"
     }
    ]
