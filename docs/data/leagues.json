@@ -18,18 +18,18 @@
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
-     "title": "Two healthy D/STs: drop Chargers D/ST",
-     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
-     "tab": "waivers",
-     "pos": "D"
-    },
-    {
-     "urgent": false,
-     "icon": "\u2702\ufe0f",
      "title": "Two healthy TEs: drop Cade Otton",
      "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
      "pos": "TE"
+    },
+    {
+     "urgent": false,
+     "icon": "\u2702\ufe0f",
+     "title": "Two healthy D/STs: drop Chargers D/ST",
+     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "tab": "waivers",
+     "pos": "D"
     },
     {
      "urgent": false,
@@ -66,7 +66,7 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Pat Bryant, drop DeMario Douglas",
-     "detail": "Real upgrade: about +1.6 pts a week in your lineup the rest of the way, title odds +1.5%.",
+     "detail": "Real upgrade: about +1.6 pts a week in your lineup the rest of the way, title odds +1.4%.",
      "tab": "waivers"
     },
     {
@@ -149,7 +149,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at WR: DeVonta Smith or DK Metcalf",
-     "detail": "DeVonta Smith 9.4 vs DK Metcalf 9.4. Starting DK Metcalf raises your chance to beat Ethan from 68% to 69%.",
+     "detail": "DeVonta Smith 9.5 vs DK Metcalf 9.4. Starting DK Metcalf raises your chance to beat Ethan from 68% to 69%.",
      "tab": "home"
     }
    ]
