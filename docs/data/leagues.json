@@ -18,18 +18,18 @@
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
-     "title": "Two healthy TEs: drop Cade Otton",
-     "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
-     "tab": "waivers",
-     "pos": "TE"
-    },
-    {
-     "urgent": false,
-     "icon": "\u2702\ufe0f",
      "title": "Two healthy D/STs: drop Chargers D/ST",
      "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
      "pos": "D"
+    },
+    {
+     "urgent": false,
+     "icon": "\u2702\ufe0f",
+     "title": "Two healthy TEs: drop Cade Otton",
+     "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "tab": "waivers",
+     "pos": "TE"
     },
     {
      "urgent": false,
@@ -121,8 +121,8 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-10T02:32:35Z",
-   "champ_pct": 35.3,
+   "at": "2026-12-10T03:01:10Z",
+   "champ_pct": 33.3,
    "todo": [
     {
      "urgent": false,
@@ -141,8 +141,8 @@
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
-     "title": "Claim Browns D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +2.6 pts a week in your lineup the rest of the way, title odds +3.8%.",
+     "title": "Claim Seahawks D/ST, drop Eagles D/ST",
+     "detail": "Real upgrade: about +3.2 pts a week in your lineup the rest of the way, title odds +3.4%.",
      "tab": "waivers"
     },
     {
