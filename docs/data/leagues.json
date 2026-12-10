@@ -5,11 +5,11 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 14,
-   "at": "2026-12-10T00:49:22Z",
+   "at": "2026-12-10T01:18:08Z",
    "champ_pct": 21.6,
    "todo": [
     {
-     "urgent": false,
+     "urgent": true,
      "icon": "\ud83d\udd12",
      "title": "Set your lineup by Thu 5:15 PM PT",
      "detail": "Rhamondre Stevenson plays first. Players lock when their game starts.",
@@ -45,7 +45,7 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-10T00:49:49Z",
+   "at": "2026-12-10T01:18:34Z",
    "champ_pct": 10.8,
    "todo": [
     {
@@ -66,7 +66,7 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Pat Bryant, drop DeMario Douglas",
-     "detail": "Real upgrade: about +1.6 pts a week in your lineup the rest of the way, title odds +1.2%.",
+     "detail": "Real upgrade: about +1.6 pts a week in your lineup the rest of the way, title odds +1.1%.",
      "tab": "waivers"
     },
     {
@@ -83,7 +83,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-10T00:50:00Z",
+   "at": "2026-12-10T01:18:45Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -121,7 +121,7 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-10T00:49:36Z",
+   "at": "2026-12-10T01:18:21Z",
    "champ_pct": 35.3,
    "todo": [
     {
@@ -142,7 +142,7 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Browns D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +2.6 pts a week in your lineup the rest of the way, title odds +2.8%.",
+     "detail": "Real upgrade: about +2.6 pts a week in your lineup the rest of the way, title odds +3.8%.",
      "tab": "waivers"
     },
     {
