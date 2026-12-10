@@ -5,7 +5,7 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 14,
-   "at": "2026-12-10T02:03:41Z",
+   "at": "2026-12-10T02:32:23Z",
    "champ_pct": 21.6,
    "todo": [
     {
@@ -45,8 +45,8 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-10T02:04:01Z",
-   "champ_pct": 10.8,
+   "at": "2026-12-10T02:32:47Z",
+   "champ_pct": 10.7,
    "todo": [
     {
      "urgent": false,
@@ -83,7 +83,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-10T02:04:10Z",
+   "at": "2026-12-10T02:32:58Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -121,7 +121,7 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-10T02:03:51Z",
+   "at": "2026-12-10T02:32:35Z",
    "champ_pct": 35.3,
    "todo": [
     {
@@ -135,7 +135,7 @@
      "urgent": false,
      "icon": "\ud83e\ude79",
      "title": "DeVonta Smith might not play (70%)",
-     "detail": "If he's ruled out, start DK Metcalf (9.5).",
+     "detail": "If he's ruled out, start DK Metcalf (9.4).",
      "tab": "home"
     },
     {
@@ -149,7 +149,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at WR: DeVonta Smith or DK Metcalf",
-     "detail": "DeVonta Smith 9.5 vs DK Metcalf 9.5. Starting DK Metcalf raises your chance to beat Ethan from 65% to 66%.",
+     "detail": "DeVonta Smith 9.5 vs DK Metcalf 9.4. Starting DK Metcalf raises your chance to beat Ethan from 65% to 66%.",
      "tab": "home"
     }
    ]
