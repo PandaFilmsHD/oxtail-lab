@@ -1082,6 +1082,11 @@
    "at": "2026-12-10T03:32:42.830984+00:00",
    "n": 2,
    "sha256": "e956691b0850819fe874ea3b9c08ea0af95e8c975766d06f1ac2eee1c72fbe70"
+  },
+  {
+   "at": "2026-12-10T04:59:02.381638+00:00",
+   "n": 2,
+   "sha256": "5974472c997b00793b5a078fc7b7cf62034cb5386f3919571aeb1d62faf960e3"
   }
  ],
  "kal_best": [
@@ -6186,6 +6191,11 @@
    "at": "2026-12-10T03:32:43.176095+00:00",
    "ch": "RECEIPTS",
    "id": "1580427013704122480"
+  },
+  {
+   "at": "2026-12-10T04:59:02.685732+00:00",
+   "ch": "RECEIPTS",
+   "id": "1580448738273534014"
   }
  ],
  "parlay_days": {
@@ -8284,7 +8294,7 @@
   "2026-12-07": 4,
   "2026-12-08": 0
  },
- "receipt_at": "2026-12-10T03:32:42.830984+00:00",
+ "receipt_at": "2026-12-10T04:59:02.381638+00:00",
  "receipted": [
   "Aaron Jones|Carries",
   "Ameer Abdullah|Anytime TD",
@@ -9045,6 +9055,7 @@
   "KA|KXNFLTOTAL-26DEC13KCCIN-48|No",
   "KA|KXNFLTOTAL-26DEC13KCCIN-60|No",
   "KA|KXNFLTOTAL-26DEC13LARSF-54|Yes",
+  "KA|KXNFLTOTAL-26DEC13NYGSEA-38|No",
   "KA|KXNFLTOTAL-26DEC13NYGSEA-41|No",
   "KA|KXNFLTOTAL-26DEC13NYGSEA-42|No",
   "KA|KXNFLTOTAL-26DEC14PITJAC-32|No",
@@ -9125,6 +9136,7 @@
   "Kaleb Johnson|Rush yds",
   "Kayshon Boutte|Rec yds",
   "Kenneth Walker III|Carries",
+  "Kenneth Walker III|Catches",
   "Kenny Gainwell|Carries",
   "Khalil Shakir|Catches",
   "Khalil Shakir|Rec yds",
