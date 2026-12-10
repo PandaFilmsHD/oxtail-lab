@@ -1067,6 +1067,11 @@
    "at": "2026-12-09T23:25:27.797349+00:00",
    "n": 24,
    "sha256": "8a9a09e70147c9b36a245f96ca5d828ae6e8dd88c96b83e3b9e0b8fd16435d69"
+  },
+  {
+   "at": "2026-12-10T00:51:49.358404+00:00",
+   "n": 6,
+   "sha256": "347a324364d0c0f7c2781799393f0d43ee105c4762d0980e11ad0fff12e273d3"
   }
  ],
  "kal_best": [
@@ -6156,6 +6161,11 @@
    "at": "2026-12-09T23:25:28.142188+00:00",
    "ch": "RECEIPTS",
    "id": "1580364790906486888"
+  },
+  {
+   "at": "2026-12-10T00:51:49.996657+00:00",
+   "ch": "RECEIPTS",
+   "id": "1580386525412065310"
   }
  ],
  "parlay_days": {
@@ -8254,7 +8264,7 @@
   "2026-12-07": 4,
   "2026-12-08": 0
  },
- "receipt_at": "2026-12-09T23:25:27.797349+00:00",
+ "receipt_at": "2026-12-10T00:51:49.358404+00:00",
  "receipted": [
   "Aaron Jones|Carries",
   "Ameer Abdullah|Anytime TD",
@@ -8327,6 +8337,7 @@
   "G|JAX|tot|Under",
   "G|MIA|tot|Under",
   "G|NYG|tot|Under",
+  "G|PHI|tot|Under",
   "G|PIT|tot|Under",
   "G|SEA|tot|Under",
   "G|SF|tot|Under",
@@ -8349,6 +8360,7 @@
   "Jakobi Meyers|Catches",
   "Jakobi Meyers|Rec yds",
   "Jalen Nailor|Catches",
+  "James Cook|Rush yds",
   "Jauan Jennings|Catches",
   "Jaylen Warren|Carries",
   "Jaylen Warren|Catches",
@@ -8906,6 +8918,7 @@
   "KA|KXNFLSPREAD-26DEC07DALSEA-SEA15|Yes",
   "KA|KXNFLSPREAD-26DEC13ATLCLE-ATL2|Yes",
   "KA|KXNFLSPREAD-26DEC13CHIMIA-CHI10|No",
+  "KA|KXNFLSPREAD-26DEC13CHIMIA-CHI6|No",
   "KA|KXNFLSPREAD-26DEC13DENNYJ-DEN4|Yes",
   "KA|KXNFLSPREAD-26DEC13DENNYJ-DEN5|Yes",
   "KA|KXNFLSPREAD-26DEC13LARSF-SF3|No",
@@ -8998,7 +9011,10 @@
   "KA|KXNFLTOTAL-26DEC13CHIMIA-41|No",
   "KA|KXNFLTOTAL-26DEC13CHIMIA-42|No",
   "KA|KXNFLTOTAL-26DEC13CHIMIA-43|No",
+  "KA|KXNFLTOTAL-26DEC13CHIMIA-44|No",
   "KA|KXNFLTOTAL-26DEC13CHIMIA-52|No",
+  "KA|KXNFLTOTAL-26DEC13INDPHI-37|No",
+  "KA|KXNFLTOTAL-26DEC13INDPHI-40|No",
   "KA|KXNFLTOTAL-26DEC13KCCIN-39|No",
   "KA|KXNFLTOTAL-26DEC13KCCIN-42|No",
   "KA|KXNFLTOTAL-26DEC13KCCIN-45|No",
