@@ -11686,5 +11686,40 @@
    26.4
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLPASSTDS-26DEC10MINNE-MINKCOUSINS8-1",
+  "side": "No",
+  "label": "Kirk Cousins under 1 pass TDs",
+  "stat": "pass_tds",
+  "strike": 0.5,
+  "cost": 36,
+  "fee": 2.0,
+  "p": 51.2,
+  "edge": 15.2,
+  "ev": 34.8,
+  "at": "2026-12-11T02:51:37+00:00",
+  "date": "2026-12-10",
+  "q": 3,
+  "clock": "13:25",
+  "score": "MIN 0, NE 3",
+  "game": "MIN @ NE",
+  "home": "NE",
+  "away": "MIN",
+  "week": 14,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": "Kirk Cousins",
+  "team": "MIN",
+  "had": 0.0,
+  "proj_full": 1.5,
+  "proj_left": 0.7,
+  "line": 1,
+  "need": 0.5,
+  "range": [
+   0.0,
+   0.0,
+   1.2
+  ],
+  "posted": false
  }
 ]
