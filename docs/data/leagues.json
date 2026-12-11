@@ -5,8 +5,8 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 14,
-   "at": "2026-12-11T21:05:26Z",
-   "champ_pct": 21.6,
+   "at": "2026-12-11T21:34:17Z",
+   "champ_pct": 21.5,
    "todo": [
     {
      "urgent": false,
@@ -35,7 +35,7 @@
      "urgent": false,
      "icon": "\ud83e\ude79",
      "title": "D'Andre Swift might not play (69%)",
-     "detail": "If he's ruled out, start Dylan Sampson (12.2).",
+     "detail": "If he's ruled out, start Dylan Sampson (12.3).",
      "tab": "home"
     }
    ]
@@ -45,7 +45,7 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-11T21:05:51Z",
+   "at": "2026-12-11T21:34:37Z",
    "champ_pct": 10.9,
    "todo": [
     {
@@ -83,7 +83,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-11T21:06:03Z",
+   "at": "2026-12-11T21:34:45Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -121,16 +121,9 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-11T21:05:39Z",
-   "champ_pct": 29.6,
+   "at": "2026-12-11T21:34:27Z",
+   "champ_pct": 30.3,
    "todo": [
-    {
-     "urgent": true,
-     "icon": "\ud83d\udce3",
-     "title": "Status change: DeVonta Smith",
-     "detail": "QUESTIONABLE \u2192 ACTIVE. Recheck your lineup.",
-     "tab": "home"
-    },
     {
      "urgent": false,
      "icon": "\ud83d\udd12",
@@ -142,7 +135,7 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Seahawks D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +3.1 pts a week in your lineup the rest of the way, title odds +3.8%.",
+     "detail": "Real upgrade: about +3.1 pts a week in your lineup the rest of the way, title odds +3.5%.",
      "tab": "waivers"
     },
     {

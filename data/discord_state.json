@@ -1183,6 +1183,11 @@
    "at": "2026-12-11T20:11:07.831480+00:00",
    "n": 1,
    "sha256": "43929f585e5cd2b67da47944c97a36249365da33da45f443b058b69ab6531327"
+  },
+  {
+   "at": "2026-12-11T21:36:27.068739+00:00",
+   "n": 3,
+   "sha256": "85c58bc8abbeab0cf2027f0129efa22a5f8059918e0d58a759cdbd9835fd22e6"
   }
  ],
  "kal_best": [
@@ -6497,6 +6502,11 @@
    "at": "2026-12-11T20:11:08.242447+00:00",
    "ch": "RECEIPTS",
    "id": "1581040661207982082"
+  },
+  {
+   "at": "2026-12-11T21:36:27.667537+00:00",
+   "ch": "RECEIPTS",
+   "id": "1581062134014414950"
   }
  ],
  "parlay_days": {
@@ -8614,7 +8624,7 @@
   "2026-12-09": 0,
   "2026-12-10": 0
  },
- "receipt_at": "2026-12-11T20:11:07.831480+00:00",
+ "receipt_at": "2026-12-11T21:36:27.068739+00:00",
  "receipted": [
   "Aaron Jones|Carries",
   "Ameer Abdullah|Anytime TD",
@@ -8794,6 +8804,7 @@
   "KA|KXNFLREC-26DEC06PHIARI-PHIDSMITH6-7|Yes",
   "KA|KXNFLREC-26DEC06PHIARI-PHIDSMITH6-8|Yes",
   "KA|KXNFLREC-26DEC07DALSEA-SEAJSMITHNJIGBA11-11|Yes",
+  "KA|KXNFLREC-26DEC13TBBAL-BALJLANE6-2|No",
   "KA|KXNFLREC-26NOV22MINSF-MINJJEFFERSON18-5|No",
   "KA|KXNFLREC-26NOV22MINSF-MINJJEFFERSON18-7|No",
   "KA|KXNFLREC-26NOV22MINSF-SFCMCCAFFREY23-5|Yes",
@@ -9503,6 +9514,7 @@
   "Mason Rudolph|Pass yds",
   "Mason Taylor|Catches",
   "Mason Taylor|Rec yds",
+  "Matthew Hibner|Catches",
   "Michael Mayer|Catches",
   "Michael Mayer|Rec yds",
   "Michael Pittman Jr.|Catches",
@@ -9554,6 +9566,7 @@
   "Zach Charbonnet|Catches",
   "Zach Charbonnet|Rec yds",
   "Zach Charbonnet|Rush yds",
+  "Zay Flowers|Catches",
   "Zonovan Knight|Carries",
   "Zonovan Knight|Catches"
  ],
