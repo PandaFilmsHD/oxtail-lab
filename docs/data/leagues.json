@@ -5,16 +5,9 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 14,
-   "at": "2026-12-11T01:10:57Z",
-   "champ_pct": 21.3,
+   "at": "2026-12-11T01:21:31Z",
+   "champ_pct": 21.4,
    "todo": [
-    {
-     "urgent": true,
-     "icon": "\ud83d\udd12",
-     "title": "Set your lineup by Thu 5:15 PM PT",
-     "detail": "Rhamondre Stevenson plays first. Players lock when their game starts.",
-     "tab": "home"
-    },
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
@@ -37,6 +30,13 @@
      "title": "Brock Bowers might not play (70%)",
      "detail": "If he's ruled out, start Cade Otton (7.0).",
      "tab": "home"
+    },
+    {
+     "urgent": false,
+     "icon": "\ud83e\ude79",
+     "title": "D'Andre Swift might not play (69%)",
+     "detail": "If he's ruled out, start Dylan Sampson (8.7).",
+     "tab": "home"
     }
    ]
   },
@@ -45,8 +45,8 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-11T00:39:18Z",
-   "champ_pct": 10.4,
+   "at": "2026-12-11T01:21:55Z",
+   "champ_pct": 11.1,
    "todo": [
     {
      "urgent": false,
@@ -83,7 +83,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-11T01:11:30Z",
+   "at": "2026-12-11T01:22:05Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -121,8 +121,8 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-11T00:39:05Z",
-   "champ_pct": 32.5,
+   "at": "2026-12-11T01:21:43Z",
+   "champ_pct": 30.9,
    "todo": [
     {
      "urgent": false,
@@ -142,7 +142,7 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Seahawks D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +3.2 pts a week in your lineup the rest of the way, title odds +3.2%.",
+     "detail": "Real upgrade: about +3.2 pts a week in your lineup the rest of the way, title odds +3.5%.",
      "tab": "waivers"
     },
     {
