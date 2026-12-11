@@ -11591,5 +11591,40 @@
   "player": null,
   "team": "MIN",
   "posted": false
+ },
+ {
+  "ticker": "KXNFLREC-26DEC10MINNE-MINJJEFFERSON18-6",
+  "side": "No",
+  "label": "Justin Jefferson under 6 catches",
+  "stat": "rec",
+  "strike": 5.5,
+  "cost": 29,
+  "fee": 2.0,
+  "p": 40.9,
+  "edge": 11.9,
+  "ev": 32.0,
+  "at": "2026-12-11T02:31:17+00:00",
+  "date": "2026-12-10",
+  "q": 2,
+  "clock": "0:00",
+  "score": "MIN 0, NE 3",
+  "game": "MIN @ NE",
+  "home": "NE",
+  "away": "MIN",
+  "week": 14,
+  "how": "\ud83e\uddee Halftime re-sim: the rest of the game from MIN 0, NE 3 (model trained on 10 seasons of play-by-play)",
+  "player": "Justin Jefferson",
+  "team": "MIN",
+  "had": 3.0,
+  "proj_full": 7.2,
+  "proj_left": 3.9,
+  "line": 6,
+  "need": 2.5,
+  "range": [
+   1.6,
+   3.2,
+   5.0
+  ],
+  "posted": false
  }
 ]
