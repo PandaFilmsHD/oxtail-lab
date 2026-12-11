@@ -11651,5 +11651,40 @@
   "player": null,
   "team": "NE",
   "posted": false
+ },
+ {
+  "ticker": "KXNFLRECYDS-26DEC10MINNE-NEDDOUGLAS3-40",
+  "side": "Yes",
+  "label": "DeMario Douglas 40+ rec yds",
+  "stat": "rec_yds",
+  "strike": 39.5,
+  "cost": 32,
+  "fee": 2.0,
+  "p": 45.9,
+  "edge": 13.9,
+  "ev": 35.0,
+  "at": "2026-12-11T02:49:04+00:00",
+  "date": "2026-12-10",
+  "q": 3,
+  "clock": "13:43",
+  "score": "MIN 0, NE 3",
+  "game": "MIN @ NE",
+  "home": "NE",
+  "away": "MIN",
+  "week": 14,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": "DeMario Douglas",
+  "team": "NE",
+  "had": 27.0,
+  "proj_full": 34.5,
+  "proj_left": 17.7,
+  "line": 40,
+  "need": 12.5,
+  "range": [
+   0.0,
+   10.3,
+   26.4
+  ],
+  "posted": false
  }
 ]
