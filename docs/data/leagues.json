@@ -5,7 +5,7 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 14,
-   "at": "2026-12-11T19:40:23Z",
+   "at": "2026-12-11T20:09:10Z",
    "champ_pct": 21.5,
    "todo": [
     {
@@ -45,7 +45,7 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-11T19:40:45Z",
+   "at": "2026-12-11T20:09:31Z",
    "champ_pct": 11.7,
    "todo": [
     {
@@ -65,16 +65,16 @@
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
-     "title": "Claim Kedon Slovis, drop Joe Milton III",
-     "detail": "Real upgrade: about +5.0 pts a week in your lineup the rest of the way.",
+     "title": "Claim Seahawks D/ST, drop 49ers D/ST",
+     "detail": "Fills a hole this week (+3.0 pts). You can drop him again after.",
      "tab": "waivers"
     },
     {
      "urgent": false,
-     "icon": "\ud83e\udd14",
-     "title": "Toss-up at FLEX: Rashee Rice or Josh Downs",
-     "detail": "Rashee Rice 11.3 vs Josh Downs 10.8. Keeping Rashee Rice gives you a 37% chance to win vs 36% with Josh Downs.",
-     "tab": "home"
+     "icon": "\ud83c\udfc6",
+     "title": "Playoff stash: add Kedon Slovis, drop Austin Ekeler",
+     "detail": "+16.2 lineup pts over weeks 15, 16, 17 (NYJ, @NO, LV). Grab him before someone else does.",
+     "tab": "waivers"
     }
    ]
   },
@@ -83,7 +83,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-11T19:40:55Z",
+   "at": "2026-12-11T20:09:39Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -121,7 +121,7 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-11T19:40:34Z",
+   "at": "2026-12-11T20:09:20Z",
    "champ_pct": 29.4,
    "todo": [
     {
