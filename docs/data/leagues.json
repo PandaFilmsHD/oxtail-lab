@@ -5,17 +5,9 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 14,
-   "at": "2026-12-11T15:50:34Z",
+   "at": "2026-12-11T16:19:24Z",
    "champ_pct": 21.5,
    "todo": [
-    {
-     "urgent": false,
-     "icon": "\u2702\ufe0f",
-     "title": "Two healthy TEs: drop Cade Otton",
-     "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
-     "tab": "waivers",
-     "pos": "TE"
-    },
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
@@ -23,6 +15,14 @@
      "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
      "pos": "D"
+    },
+    {
+     "urgent": false,
+     "icon": "\u2702\ufe0f",
+     "title": "Two healthy TEs: drop Cade Otton",
+     "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "tab": "waivers",
+     "pos": "TE"
     },
     {
      "urgent": false,
@@ -35,7 +35,7 @@
      "urgent": false,
      "icon": "\ud83e\ude79",
      "title": "D'Andre Swift might not play (69%)",
-     "detail": "If he's ruled out, start Dylan Sampson (8.7).",
+     "detail": "If he's ruled out, start Dylan Sampson (8.8).",
      "tab": "home"
     }
    ]
@@ -45,7 +45,7 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-11T15:50:59Z",
+   "at": "2026-12-11T16:19:48Z",
    "champ_pct": 11.7,
    "todo": [
     {
@@ -59,7 +59,7 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Pat Bryant, drop DeMario Douglas",
-     "detail": "Real upgrade: about +1.6 pts a week in your lineup the rest of the way, title odds +1.5%.",
+     "detail": "Real upgrade: about +1.6 pts a week in your lineup the rest of the way, title odds +1.3%.",
      "tab": "waivers"
     },
     {
@@ -73,7 +73,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Rashee Rice or Josh Downs",
-     "detail": "Rashee Rice 11.2 vs Josh Downs 10.8. Keeping Rashee Rice gives you a 37% chance to win vs 36% with Josh Downs.",
+     "detail": "Rashee Rice 11.3 vs Josh Downs 10.8. Keeping Rashee Rice gives you a 37% chance to win vs 36% with Josh Downs.",
      "tab": "home"
     }
    ]
@@ -83,7 +83,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-11T15:51:12Z",
+   "at": "2026-12-11T16:19:56Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -110,8 +110,8 @@
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
-     "title": "Claim Buccaneers D/ST, drop Bills D/ST",
-     "detail": "Real upgrade: about +2.5 pts a week in your lineup the rest of the way.",
+     "title": "Claim 49ers D/ST, drop Bills D/ST",
+     "detail": "Real upgrade: about +2.4 pts a week in your lineup the rest of the way.",
      "tab": "waivers"
     }
    ]
@@ -121,7 +121,7 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-11T15:50:45Z",
+   "at": "2026-12-11T16:19:37Z",
    "champ_pct": 30.1,
    "todo": [
     {
