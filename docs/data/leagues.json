@@ -5,7 +5,7 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 14,
-   "at": "2026-12-11T03:22:09Z",
+   "at": "2026-12-11T03:33:11Z",
    "champ_pct": 21.5,
    "todo": [
     {
@@ -27,15 +27,15 @@
     {
      "urgent": false,
      "icon": "\ud83e\ude79",
-     "title": "D'Andre Swift might not play (69%)",
-     "detail": "If he's ruled out, start Dylan Sampson (8.7).",
+     "title": "Brock Bowers might not play (70%)",
+     "detail": "If he's ruled out, start Cade Otton (7.0).",
      "tab": "home"
     },
     {
      "urgent": false,
      "icon": "\ud83e\ude79",
-     "title": "Brock Bowers might not play (70%)",
-     "detail": "If he's ruled out, start Cade Otton (7.0).",
+     "title": "D'Andre Swift might not play (69%)",
+     "detail": "If he's ruled out, start Dylan Sampson (8.7).",
      "tab": "home"
     }
    ]
@@ -45,7 +45,7 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-11T03:22:32Z",
+   "at": "2026-12-11T03:33:35Z",
    "champ_pct": 11.3,
    "todo": [
     {
@@ -59,7 +59,7 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Pat Bryant, drop DeMario Douglas",
-     "detail": "Real upgrade: about +1.6 pts a week in your lineup the rest of the way, title odds +1.3%.",
+     "detail": "Real upgrade: about +1.6 pts a week in your lineup the rest of the way, title odds +1.4%.",
      "tab": "waivers"
     },
     {
@@ -83,7 +83,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-11T03:22:42Z",
+   "at": "2026-12-11T03:33:44Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -114,8 +114,8 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-11T03:22:21Z",
-   "champ_pct": 30.5,
+   "at": "2026-12-11T03:33:23Z",
+   "champ_pct": 30.6,
    "todo": [
     {
      "urgent": false,
