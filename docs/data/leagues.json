@@ -5,7 +5,7 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 14,
-   "at": "2026-12-11T04:04:51Z",
+   "at": "2026-12-11T04:15:57Z",
    "champ_pct": 21.5,
    "todo": [
     {
@@ -45,8 +45,8 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-11T04:05:17Z",
-   "champ_pct": 11.5,
+   "at": "2026-12-11T04:16:16Z",
+   "champ_pct": 11.7,
    "todo": [
     {
      "urgent": false,
@@ -83,7 +83,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-11T04:05:27Z",
+   "at": "2026-12-11T04:16:25Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -97,15 +97,8 @@
      "urgent": false,
      "icon": "\ud83e\ude79",
      "title": "Darren Waller might not play (56%)",
-     "detail": "If he's ruled out, Dalton Kincaid is the best pickup.",
+     "detail": "If he's ruled out, AJ Barner is the best pickup.",
      "tab": "home"
-    },
-    {
-     "urgent": false,
-     "icon": "\ud83d\udce5",
-     "title": "Claim AJ Barner, drop Chris Rodriguez Jr.",
-     "detail": "Real upgrade: about +2.2 pts a week in your lineup the rest of the way. Fill-in only: keep Darren Waller, and drop AJ Barner once he's back.",
-     "tab": "waivers"
     },
     {
      "urgent": false,
@@ -121,8 +114,8 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-11T04:05:05Z",
-   "champ_pct": 30.5,
+   "at": "2026-12-11T04:16:07Z",
+   "champ_pct": 30.6,
    "todo": [
     {
      "urgent": false,
@@ -142,7 +135,7 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Seahawks D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +3.2 pts a week in your lineup the rest of the way, title odds +3.8%.",
+     "detail": "Real upgrade: about +3.2 pts a week in your lineup the rest of the way, title odds +3.2%.",
      "tab": "waivers"
     },
     {
