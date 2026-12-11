@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T04:59:49+00:00",
+ "at": "2026-12-11T05:10:52+00:00",
  "buckets": {
   "GL|tot": {
    "evidence": 0.059,
@@ -335,13 +335,13 @@
    "u": -2.0
   },
   "KA|total_no|No|25-50c": {
-   "evidence": 0.1,
-   "hit_pct": 64.5,
+   "evidence": 0.101,
+   "hit_pct": 65.6,
    "k": 1.3,
-   "n": 31,
-   "price_pct": 37.5,
-   "said_pct": 43.3,
-   "u": 19.89
+   "n": 32,
+   "price_pct": 37.3,
+   "said_pct": 43.0,
+   "u": 22.07
   },
   "KA|total_no|No|50-75c": {
    "evidence": 0.064,
@@ -371,12 +371,21 @@
    "u": -2.0
   },
   "KA|total|Yes|25-50c": {
+   "evidence": 0.005,
+   "hit_pct": 0.0,
+   "k": 0.953,
+   "n": 3,
+   "price_pct": 32.7,
+   "said_pct": 36.5,
+   "u": -3.0
+  },
+  "KA|total|Yes|<25c": {
    "evidence": 0.002,
    "hit_pct": 0.0,
-   "k": 0.979,
+   "k": 0.989,
    "n": 1,
-   "price_pct": 41.0,
-   "said_pct": 45.5,
+   "price_pct": 17.0,
+   "said_pct": 20.2,
    "u": -1.0
   },
   "LV|ml|No|25-50c": {

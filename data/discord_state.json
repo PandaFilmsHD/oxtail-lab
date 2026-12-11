@@ -1575,7 +1575,11 @@
   "13|KA|KXNFLTOTAL-26DEC07DALSEA-55|No",
   "13|KA|KXNFLTOTAL-26DEC07DALSEA-58|No",
   "13|KA|KXNFLTOTAL-26DEC07DALSEA-64|No",
-  "13|KA|KXNFLTOTAL-26DEC07DALSEA-70|No"
+  "13|KA|KXNFLTOTAL-26DEC07DALSEA-70|No",
+  "14|KA|KXNFLTOTAL-26DEC10MINNE-34|No",
+  "14|KA|KXNFLTOTAL-26DEC10MINNE-46|Yes",
+  "14|KA|KXNFLTOTAL-26DEC10MINNE-49|Yes",
+  "14|KA|KXNFLTOTAL-26DEC10MINNE-52|Yes"
  ],
  "kal_shown": [
   "KA|KXNFLPASSTDS-26NOV19INDHOU-INDDJONES17-2|No",
@@ -2005,6 +2009,12 @@
   },
   "KXNFLGAME-26DEC07DALSEA-SEA|No": {
    "actual": "10.0-36.0",
+   "kind": "game",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLGAME-26DEC10MINNE-NE|Yes": {
+   "actual": "10.0-9.0",
    "kind": "game",
    "u": -1,
    "win": false
@@ -3731,6 +3741,12 @@
    "u": -1,
    "win": false
   },
+  "KXNFLSPREAD-26DEC10MINNE-MIN5|Yes": {
+   "actual": "10.0-9.0",
+   "kind": "game",
+   "u": -1,
+   "win": false
+  },
   "KXNFLSPREAD-26NOV22MINSF-SF8|Yes": {
    "actual": "10.0-35.0",
    "kind": "game",
@@ -3923,6 +3939,12 @@
    "u": 1.381,
    "win": true
   },
+  "KXNFLTOTAL-26DEC10MINNE-28|Yes": {
+   "actual": "10.0-9.0",
+   "kind": "game",
+   "u": -1,
+   "win": false
+  },
   "KXNFLTOTAL-26NOV22MINSF-55|No": {
    "actual": "10.0-35.0",
    "kind": "game",
@@ -4033,8 +4055,8 @@
   }
  },
  "live_rec": {
-  "l": 219,
-  "u": 30.698,
+  "l": 222,
+  "u": 27.698,
   "w": 130
  },
  "msgs": [
@@ -6337,6 +6359,21 @@
    "at": "2026-12-11T04:18:22.526180+00:00",
    "ch": "RECEIPTS",
    "id": "1580800891391316099"
+  },
+  {
+   "at": "2026-12-11T05:10:52.989584+00:00",
+   "ch": "RESULTS",
+   "id": "1580814105617506315"
+  },
+  {
+   "at": "2026-12-11T05:10:54.129245+00:00",
+   "ch": "RESULTS",
+   "id": "1580814109614542921"
+  },
+  {
+   "at": "2026-12-11T05:10:54.969758+00:00",
+   "ch": "RESULTS",
+   "id": "1580814113922355221"
   }
  ],
  "parlay_days": {
@@ -9422,6 +9459,7 @@
   "2026-12-06T21:05:00Z": "2026-12-07T02:09:05.055686+00:00",
   "2026-12-06T21:25:00Z": "2026-12-07T02:09:05.055686+00:00",
   "2026-12-07T01:20:00Z": "2026-12-07T06:28:01.148914+00:00",
-  "2026-12-08T01:15:00Z": "2026-12-08T06:03:35.289767+00:00"
+  "2026-12-08T01:15:00Z": "2026-12-08T06:03:35.289767+00:00",
+  "2026-12-11T01:15:00Z": "2026-12-11T05:10:52.728965+00:00"
  }
 }
