@@ -1138,6 +1138,11 @@
    "at": "2026-12-11T01:13:12.987861+00:00",
    "n": 1,
    "sha256": "5209e85f6d008f7eb4d1de8fa1aa5af7989cf724200c0145c71bdaa3273c6beb"
+  },
+  {
+   "at": "2026-12-11T03:13:55.974294+00:00",
+   "n": 1,
+   "sha256": "0ded64d71a868faa98d68b04505a8e10c2d73e55e92a6ffaeb5e2f45ae6c84f0"
   }
  ],
  "kal_best": [
@@ -6317,6 +6322,11 @@
    "at": "2026-12-11T01:13:13.536430+00:00",
    "ch": "RECEIPTS",
    "id": "1580754296612593674"
+  },
+  {
+   "at": "2026-12-11T03:13:56.291798+00:00",
+   "ch": "RECEIPTS",
+   "id": "1580784675159547906"
   }
  ],
  "parlay_days": {
@@ -8433,7 +8443,7 @@
   "2026-12-08": 0,
   "2026-12-09": 0
  },
- "receipt_at": "2026-12-11T01:13:12.987861+00:00",
+ "receipt_at": "2026-12-11T03:13:55.974294+00:00",
  "receipted": [
   "Aaron Jones|Carries",
   "Ameer Abdullah|Anytime TD",
@@ -8532,6 +8542,7 @@
   "Jalen Nailor|Catches",
   "James Cook|Rush yds",
   "Jauan Jennings|Catches",
+  "Jaxon Smith-Njigba|Rec yds",
   "Jaylen Warren|Carries",
   "Jaylen Warren|Catches",
   "Jaylen Warren|Rush yds",
