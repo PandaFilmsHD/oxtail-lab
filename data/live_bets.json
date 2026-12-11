@@ -11541,5 +11541,30 @@
    1.6
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLTOTAL-26DEC10MINNE-28",
+  "side": "Yes",
+  "label": "MIN @ NE over 27.5",
+  "stat": "total",
+  "strike": 27.5,
+  "cost": 51,
+  "fee": 2.0,
+  "p": 61.6,
+  "edge": 10.6,
+  "ev": 16.3,
+  "at": "2026-12-11T01:54:21+00:00",
+  "date": "2026-12-10",
+  "q": 2,
+  "clock": "12:09",
+  "score": "MIN 0, NE 0",
+  "game": "MIN @ NE",
+  "home": "NE",
+  "away": "MIN",
+  "week": 14,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": null,
+  "team": null,
+  "posted": false
  }
 ]
