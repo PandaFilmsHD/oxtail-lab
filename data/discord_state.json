@@ -2163,6 +2163,12 @@
    "u": 0.887,
    "win": true
   },
+  "KXNFLPASSTDS-26DEC10MINNE-MINKCOUSINS8-1|No": {
+   "actual": 0,
+   "kind": "player",
+   "u": 1.632,
+   "win": true
+  },
   "KXNFLPASSTDS-26NOV29BALHOU-BALJBRISSETT7-1|No": {
    "actual": 1,
    "kind": "player",
@@ -2312,6 +2318,18 @@
    "kind": "player",
    "u": 3.348,
    "win": true
+  },
+  "KXNFLPASSYDS-26DEC10MINNE-MINKCOUSINS8-300|Yes": {
+   "actual": 266,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLPASSYDS-26DEC10MINNE-NETDEVITO16-125|No": {
+   "actual": 163,
+   "kind": "player",
+   "u": -1,
+   "win": false
   },
   "KXNFLPASSYDS-26NOV22MINSF-MINKCOUSINS8-250|No": {
    "actual": 235,
@@ -2679,6 +2697,24 @@
    "u": -1,
    "win": false
   },
+  "KXNFLREC-26DEC10MINNE-MINJADDISON3-4|No": {
+   "actual": 4,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLREC-26DEC10MINNE-MINJJEFFERSON18-6|No": {
+   "actual": 7,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLREC-26DEC10MINNE-MINJMASON27-1|Yes": {
+   "actual": 1,
+   "kind": "player",
+   "u": 0.887,
+   "win": true
+  },
   "KXNFLREC-26NOV22MINSF-MINJJEFFERSON18-7|No": {
    "actual": 7,
    "kind": "player",
@@ -3002,6 +3038,18 @@
    "kind": "player",
    "u": -1,
    "win": false
+  },
+  "KXNFLRECYDS-26DEC10MINNE-MINJJEFFERSON18-60|No": {
+   "actual": 83,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLRECYDS-26DEC10MINNE-NEDDOUGLAS3-40|Yes": {
+   "actual": 51,
+   "kind": "player",
+   "u": 1.941,
+   "win": true
   },
   "KXNFLRECYDS-26NOV22MINSF-MINJJEFFERSON18-60|No": {
    "actual": 86,
@@ -4055,9 +4103,9 @@
   }
  },
  "live_rec": {
-  "l": 222,
-  "u": 27.698,
-  "w": 130
+  "l": 227,
+  "u": 27.158,
+  "w": 133
  },
  "msgs": [
   {
@@ -6374,6 +6422,11 @@
    "at": "2026-12-11T05:10:54.969758+00:00",
    "ch": "RESULTS",
    "id": "1580814113922355221"
+  },
+  {
+   "at": "2026-12-11T06:29:27.732197+00:00",
+   "ch": "RESULTS",
+   "id": "1580833880825536603"
   }
  ],
  "parlay_days": {

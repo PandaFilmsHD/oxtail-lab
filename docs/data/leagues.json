@@ -59,22 +59,22 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Pat Bryant, drop DeMario Douglas",
-     "detail": "Real upgrade: about +1.6 pts a week in your lineup the rest of the way, title odds +1.5%.",
+     "detail": "Real upgrade: about +1.6 pts a week in your lineup the rest of the way, title odds +1.4%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
-     "title": "Claim Seahawks D/ST, drop 49ers D/ST",
-     "detail": "Fills a hole this week (+3.0 pts). You can drop him again after.",
+     "title": "Claim Kedon Slovis, drop Joe Milton III",
+     "detail": "Real upgrade: about +5.0 pts a week in your lineup the rest of the way.",
      "tab": "waivers"
     },
     {
      "urgent": false,
-     "icon": "\ud83c\udfc6",
-     "title": "Playoff stash: add Kedon Slovis, drop Austin Ekeler",
-     "detail": "+16.2 lineup pts over weeks 15, 16, 17 (NYJ, @NO, LV). Grab him before someone else does.",
-     "tab": "waivers"
+     "icon": "\ud83e\udd14",
+     "title": "Toss-up at FLEX: Rashee Rice or Josh Downs",
+     "detail": "Rashee Rice 11.2 vs Josh Downs 10.8. Keeping Rashee Rice gives you a 37% chance to win vs 37% with Josh Downs.",
+     "tab": "home"
     }
    ]
   },
@@ -97,8 +97,15 @@
      "urgent": false,
      "icon": "\ud83e\ude79",
      "title": "Darren Waller might not play (56%)",
-     "detail": "If he's ruled out, AJ Barner is the best pickup.",
+     "detail": "If he's ruled out, Dalton Kincaid is the best pickup.",
      "tab": "home"
+    },
+    {
+     "urgent": false,
+     "icon": "\ud83d\udce5",
+     "title": "Claim AJ Barner, drop Chris Rodriguez Jr.",
+     "detail": "Real upgrade: about +2.2 pts a week in your lineup the rest of the way. Fill-in only: keep Darren Waller, and drop AJ Barner once he's back.",
+     "tab": "waivers"
     },
     {
      "urgent": false,
@@ -115,7 +122,7 @@
    "team": "Alex's Astounding Team",
    "week": 14,
    "at": "2026-12-11T05:39:10Z",
-   "champ_pct": 30.3,
+   "champ_pct": 30.2,
    "todo": [
     {
      "urgent": false,
@@ -135,7 +142,7 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Seahawks D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +3.2 pts a week in your lineup the rest of the way, title odds +3.2%.",
+     "detail": "Real upgrade: about +3.2 pts a week in your lineup the rest of the way, title odds +3.9%.",
      "tab": "waivers"
     },
     {
