@@ -11,14 +11,6 @@
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
-     "title": "Two healthy TEs: drop Cade Otton",
-     "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
-     "tab": "waivers",
-     "pos": "TE"
-    },
-    {
-     "urgent": false,
-     "icon": "\u2702\ufe0f",
      "title": "Two healthy D/STs: drop Chargers D/ST",
      "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
@@ -26,8 +18,16 @@
     },
     {
      "urgent": false,
+     "icon": "\u2702\ufe0f",
+     "title": "Two healthy TEs: drop Cade Otton",
+     "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "tab": "waivers",
+     "pos": "TE"
+    },
+    {
+     "urgent": false,
      "icon": "\ud83e\ude79",
-     "title": "Brock Bowers might not play (70%)",
+     "title": "Brock Bowers might not play (69%)",
      "detail": "If he's ruled out, start Cade Otton (7.0).",
      "tab": "home"
     },
@@ -45,8 +45,8 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-11T06:55:49Z",
-   "champ_pct": 11.7,
+   "at": "2026-12-11T07:23:55Z",
+   "champ_pct": 11.8,
    "todo": [
     {
      "urgent": false,
@@ -59,7 +59,7 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Pat Bryant, drop DeMario Douglas",
-     "detail": "Real upgrade: about +1.6 pts a week in your lineup the rest of the way, title odds +1.5%.",
+     "detail": "Real upgrade: about +1.6 pts a week in your lineup the rest of the way, title odds +1.7%.",
      "tab": "waivers"
     },
     {
@@ -96,7 +96,7 @@
     {
      "urgent": false,
      "icon": "\ud83e\ude79",
-     "title": "Darren Waller might not play (56%)",
+     "title": "Darren Waller might not play (69%)",
      "detail": "If he's ruled out, Dalton Kincaid is the best pickup.",
      "tab": "home"
     },
@@ -122,7 +122,7 @@
    "team": "Alex's Astounding Team",
    "week": 14,
    "at": "2026-12-11T06:55:39Z",
-   "champ_pct": 30.2,
+   "champ_pct": 30.1,
    "todo": [
     {
      "urgent": false,
@@ -142,14 +142,14 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Seahawks D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +3.2 pts a week in your lineup the rest of the way, title odds +3.2%.",
+     "detail": "Real upgrade: about +3.2 pts a week in your lineup the rest of the way, title odds +3.3%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at WR: DeVonta Smith or DK Metcalf",
-     "detail": "DeVonta Smith 9.5 vs DK Metcalf 9.4. Starting DK Metcalf raises your chance to beat Ethan from 68% to 69%.",
+     "detail": "DeVonta Smith 9.5 vs DK Metcalf 9.4. Starting DK Metcalf raises your chance to beat Ethan from 67% to 67%.",
      "tab": "home"
     }
    ]
