@@ -1148,6 +1148,11 @@
    "at": "2026-12-11T04:18:22.202023+00:00",
    "n": 1,
    "sha256": "e5cc2a1a27071b1deb8df809eab4c5a7404e8d72bb042402f77791ed3ba692a8"
+  },
+  {
+   "at": "2026-12-11T11:30:07.074158+00:00",
+   "n": 3,
+   "sha256": "6b496cd5635f316943ba26ff925cbef99ce965fa42e2f6c887f6f0f503f8d713"
   }
  ],
  "kal_best": [
@@ -6427,6 +6432,11 @@
    "at": "2026-12-11T06:29:27.732197+00:00",
    "ch": "RESULTS",
    "id": "1580833880825536603"
+  },
+  {
+   "at": "2026-12-11T11:30:07.862598+00:00",
+   "ch": "RECEIPTS",
+   "id": "1580909544916262973"
   }
  ],
  "parlay_days": {
@@ -8543,7 +8553,7 @@
   "2026-12-08": 0,
   "2026-12-09": 0
  },
- "receipt_at": "2026-12-11T04:18:22.202023+00:00",
+ "receipt_at": "2026-12-11T11:30:07.074158+00:00",
  "receipted": [
   "Aaron Jones|Carries",
   "Ameer Abdullah|Anytime TD",
@@ -8587,6 +8597,7 @@
   "Dalton Schultz|Catches",
   "Dalton Schultz|Rec yds",
   "Darius Cooper|Catches",
+  "Darnell Washington|Catches",
   "Dawson Knox|Catches",
   "Deion Burks|Catches",
   "Deion Burks|Rec yds",
@@ -8606,6 +8617,7 @@
   "Germie Bernard|Catches",
   "Germie Bernard|Rec yds",
   "Gunnar Helm|Rec yds",
+  "G|BAL|tot|Under",
   "G|BUF|tot|Under",
   "G|CAR|tot|Under",
   "G|CHI|tot|Under",
@@ -8616,6 +8628,7 @@
   "G|JAX|tot|Under",
   "G|MIA|tot|Under",
   "G|NYG|tot|Under",
+  "G|NYJ|tot|Under",
   "G|PHI|tot|Under",
   "G|PIT|tot|Under",
   "G|SEA|tot|Under",
