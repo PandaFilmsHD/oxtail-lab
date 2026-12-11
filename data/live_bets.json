@@ -11566,5 +11566,30 @@
   "player": null,
   "team": null,
   "posted": false
+ },
+ {
+  "ticker": "KXNFLSPREAD-26DEC10MINNE-MIN5",
+  "side": "Yes",
+  "label": "MIN by 5+",
+  "stat": "spread",
+  "strike": 4.5,
+  "cost": 34,
+  "fee": 2.0,
+  "p": 45.7,
+  "edge": 11.7,
+  "ev": 26.9,
+  "at": "2026-12-11T02:07:09+00:00",
+  "date": "2026-12-10",
+  "q": 2,
+  "clock": "4:23",
+  "score": "MIN 0, NE 0",
+  "game": "MIN @ NE",
+  "home": "NE",
+  "away": "MIN",
+  "week": 14,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": null,
+  "team": "MIN",
+  "posted": false
  }
 ]
