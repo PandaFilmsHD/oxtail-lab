@@ -5,8 +5,8 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 14,
-   "at": "2026-12-11T20:37:23Z",
-   "champ_pct": 21.5,
+   "at": "2026-12-11T21:05:26Z",
+   "champ_pct": 21.6,
    "todo": [
     {
      "urgent": false,
@@ -45,8 +45,8 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-11T20:37:47Z",
-   "champ_pct": 11.4,
+   "at": "2026-12-11T21:05:51Z",
+   "champ_pct": 10.9,
    "todo": [
     {
      "urgent": false,
@@ -83,7 +83,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-11T20:37:57Z",
+   "at": "2026-12-11T21:06:03Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -121,9 +121,16 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-11T20:37:35Z",
-   "champ_pct": 29.2,
+   "at": "2026-12-11T21:05:39Z",
+   "champ_pct": 29.6,
    "todo": [
+    {
+     "urgent": true,
+     "icon": "\ud83d\udce3",
+     "title": "Status change: DeVonta Smith",
+     "detail": "QUESTIONABLE \u2192 ACTIVE. Recheck your lineup.",
+     "tab": "home"
+    },
     {
      "urgent": false,
      "icon": "\ud83d\udd12",
@@ -133,23 +140,16 @@
     },
     {
      "urgent": false,
-     "icon": "\ud83e\ude79",
-     "title": "DeVonta Smith might not play (69%)",
-     "detail": "If he's ruled out, start KC Concepcion (9.8).",
-     "tab": "home"
-    },
-    {
-     "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Seahawks D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +3.1 pts a week in your lineup the rest of the way, title odds +3.7%.",
+     "detail": "Real upgrade: about +3.1 pts a week in your lineup the rest of the way, title odds +3.8%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
-     "title": "Toss-up at WR: DeVonta Smith or KC Concepcion",
-     "detail": "DeVonta Smith 9.5 vs KC Concepcion 9.8. Starting KC Concepcion raises your chance to beat Ethan from 66% to 67%.",
+     "title": "Toss-up at FLEX: Luther Burden III or Jaylen Warren",
+     "detail": "Luther Burden III 12.8 vs Jaylen Warren 12.1. Keeping Luther Burden III gives you a 69% chance to win vs 68% with Jaylen Warren.",
      "tab": "home"
     }
    ]
