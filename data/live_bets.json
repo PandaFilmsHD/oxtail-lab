@@ -11626,5 +11626,30 @@
    5.0
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLGAME-26DEC10MINNE-NE",
+  "side": "Yes",
+  "label": "NE to win",
+  "stat": "ml",
+  "strike": null,
+  "cost": 41,
+  "fee": 2.0,
+  "p": 50.0,
+  "edge": 9.0,
+  "ev": 16.3,
+  "at": "2026-12-11T02:47:46+00:00",
+  "date": "2026-12-10",
+  "q": 3,
+  "clock": "13:43",
+  "score": "MIN 0, NE 3",
+  "game": "MIN @ NE",
+  "home": "NE",
+  "away": "MIN",
+  "week": 14,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": null,
+  "team": "NE",
+  "posted": false
  }
 ]
