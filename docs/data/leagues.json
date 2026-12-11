@@ -5,7 +5,7 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 14,
-   "at": "2026-12-11T22:32:04Z",
+   "at": "2026-12-11T23:00:24Z",
    "champ_pct": 21.9,
    "todo": [
     {
@@ -45,7 +45,7 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-11T22:32:33Z",
+   "at": "2026-12-11T23:00:50Z",
    "champ_pct": 10.9,
    "todo": [
     {
@@ -83,14 +83,14 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-11T22:32:47Z",
+   "at": "2026-12-11T23:01:00Z",
    "champ_pct": 0.0,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udd12",
      "title": "Set your lineup by Sun 10:00 AM PT",
-     "detail": "Bijan Robinson, Carnell Tate, Darren Waller, Rashee Rice, Tony Pollard play first. Players lock when their game starts.",
+     "detail": "Bijan Robinson, Carnell Tate, Darren Waller, Tony Pollard play first. Players lock when their game starts.",
      "tab": "home"
     },
     {
@@ -121,7 +121,7 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-11T22:32:19Z",
+   "at": "2026-12-11T23:00:37Z",
    "champ_pct": 29.9,
    "todo": [
     {
@@ -135,14 +135,14 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Seahawks D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +3.2 pts a week in your lineup the rest of the way, title odds +3.5%.",
+     "detail": "Real upgrade: about +3.2 pts a week in your lineup the rest of the way, title odds +3.6%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Luther Burden III or Jaylen Warren",
-     "detail": "Luther Burden III 12.8 vs Jaylen Warren 12.1. Keeping Luther Burden III gives you a 65% chance to win vs 65% with Jaylen Warren.",
+     "detail": "Luther Burden III 12.8 vs Jaylen Warren 12.1. Keeping Luther Burden III gives you a 65% chance to win vs 64% with Jaylen Warren.",
      "tab": "home"
     }
    ]
