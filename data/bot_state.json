@@ -167,6 +167,24 @@
    "order_id": "01a268e9-de58-78a3-983e-99badc8a3972",
    "at": "2026-12-12T06:21:24+00:00",
    "done": true
+  },
+  {
+   "ticker": "KXNFLTOTAL-26DEC13NYGSEA-38",
+   "side": "No",
+   "label": "NYG @ SEA under 37.5",
+   "game": "NYG-SEA",
+   "player": null,
+   "kick": "2026-12-13T21:25:00+00:00",
+   "count": 54,
+   "price": 43,
+   "p": 48.9,
+   "risk": 23.22,
+   "quote": "live",
+   "day": "2026-12-12",
+   "fee_c": 93.0,
+   "taker": true,
+   "order_id": "01a26b0c-b2a0-7e2d-b9c9-b9f4595e2136",
+   "at": "2026-12-12T16:18:44+00:00"
   }
  ],
  "week": "2026-W50",
