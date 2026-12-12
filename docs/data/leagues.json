@@ -11,18 +11,18 @@
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
-     "title": "Two healthy D/STs: drop Chargers D/ST",
-     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
-     "tab": "waivers",
-     "pos": "D"
-    },
-    {
-     "urgent": false,
-     "icon": "\u2702\ufe0f",
      "title": "Two healthy TEs: drop Cade Otton",
      "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
      "pos": "TE"
+    },
+    {
+     "urgent": false,
+     "icon": "\u2702\ufe0f",
+     "title": "Two healthy D/STs: drop Chargers D/ST",
+     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "tab": "waivers",
+     "pos": "D"
     },
     {
      "urgent": false,
@@ -65,16 +65,16 @@
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
-     "title": "Claim Kedon Slovis, drop Joe Milton III",
-     "detail": "Real upgrade: about +4.9 pts a week in your lineup the rest of the way.",
+     "title": "Claim Seahawks D/ST, drop 49ers D/ST",
+     "detail": "Fills a hole this week (+3.0 pts). You can drop him again after.",
      "tab": "waivers"
     },
     {
      "urgent": false,
-     "icon": "\ud83e\udd14",
-     "title": "Toss-up at FLEX: Rashee Rice or Josh Downs",
-     "detail": "Rashee Rice 11.3 vs Josh Downs 10.8. Keeping Rashee Rice gives you a 33% chance to win vs 33% with Josh Downs.",
-     "tab": "home"
+     "icon": "\ud83c\udfc6",
+     "title": "Playoff stash: add Kedon Slovis, drop Austin Ekeler",
+     "detail": "+16.2 lineup pts over weeks 15, 16, 17 (NYJ, @NO, LV). Grab him before someone else does.",
+     "tab": "waivers"
     }
    ]
   },
@@ -121,8 +121,8 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-12T19:58:56Z",
-   "champ_pct": 30.0,
+   "at": "2026-12-12T20:27:20Z",
+   "champ_pct": 30.1,
    "todo": [
     {
      "urgent": true,
