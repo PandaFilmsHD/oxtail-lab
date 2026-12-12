@@ -1203,6 +1203,11 @@
    "at": "2026-12-12T16:18:16.511853+00:00",
    "n": 1,
    "sha256": "abce88ca39f6c8e90887b7d87d356ba070a74d50df3306bb5763a399164601c7"
+  },
+  {
+   "at": "2026-12-12T17:38:35.211733+00:00",
+   "n": 1,
+   "sha256": "b528b8cdbaf7b7640a0516edd22ce68cdb802d9501315c398c5a574f0cf8b83a"
   }
  ],
  "kal_best": [
@@ -6537,6 +6542,11 @@
    "at": "2026-12-12T16:18:16.979428+00:00",
    "ch": "RECEIPTS",
    "id": "1581344449550885026"
+  },
+  {
+   "at": "2026-12-12T17:38:35.591635+00:00",
+   "ch": "RECEIPTS",
+   "id": "1581364660157022272"
   }
  ],
  "parlay_days": {
@@ -8655,7 +8665,7 @@
   "2026-12-10": 0,
   "2026-12-11": 0
  },
- "receipt_at": "2026-12-12T16:18:16.511853+00:00",
+ "receipt_at": "2026-12-12T17:38:35.211733+00:00",
  "receipted": [
   "Aaron Jones|Carries",
   "Ameer Abdullah|Anytime TD",
@@ -8771,6 +8781,7 @@
   "Jonah Coleman|Carries",
   "Jonah Coleman|Rush yds",
   "Jonathan Taylor|Carries",
+  "Jonathan Taylor|Rush yds",
   "Jordan Mason|Carries",
   "Jordan Watkins|Catches",
   "Jordyn Tyson|Catches",
