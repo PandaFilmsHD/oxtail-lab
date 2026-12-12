@@ -11,18 +11,18 @@
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
-     "title": "Two healthy D/STs: drop Chargers D/ST",
-     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
-     "tab": "waivers",
-     "pos": "D"
-    },
-    {
-     "urgent": false,
-     "icon": "\u2702\ufe0f",
      "title": "Two healthy TEs: drop Cade Otton",
      "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
      "pos": "TE"
+    },
+    {
+     "urgent": false,
+     "icon": "\u2702\ufe0f",
+     "title": "Two healthy D/STs: drop Chargers D/ST",
+     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "tab": "waivers",
+     "pos": "D"
     },
     {
      "urgent": false,
@@ -97,15 +97,8 @@
      "urgent": false,
      "icon": "\ud83e\ude79",
      "title": "Darren Waller might not play (56%)",
-     "detail": "If he's ruled out, Dalton Kincaid is the best pickup.",
+     "detail": "If he's ruled out, AJ Barner is the best pickup.",
      "tab": "home"
-    },
-    {
-     "urgent": false,
-     "icon": "\ud83d\udce5",
-     "title": "Claim AJ Barner, drop Chris Rodriguez Jr.",
-     "detail": "Real upgrade: about +2.2 pts a week in your lineup the rest of the way. Fill-in only: keep Darren Waller, and drop AJ Barner once he's back.",
-     "tab": "waivers"
     },
     {
      "urgent": false,
@@ -113,6 +106,13 @@
      "title": "Claim 49ers D/ST, drop Bills D/ST",
      "detail": "Real upgrade: about +2.5 pts a week in your lineup the rest of the way.",
      "tab": "waivers"
+    },
+    {
+     "urgent": false,
+     "icon": "\ud83e\udd14",
+     "title": "Toss-up at FLEX: Rashee Rice or Kyren Williams",
+     "detail": "Rashee Rice 11.3 vs Kyren Williams 11.3. Kyren Williams has the higher ceiling (18.1 vs 13.2). Go with him if you need a big week.",
+     "tab": "home"
     }
    ]
   },
