@@ -11,18 +11,18 @@
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
-     "title": "Two healthy TEs: drop Cade Otton",
-     "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
-     "tab": "waivers",
-     "pos": "TE"
-    },
-    {
-     "urgent": false,
-     "icon": "\u2702\ufe0f",
      "title": "Two healthy D/STs: drop Chargers D/ST",
      "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
      "pos": "D"
+    },
+    {
+     "urgent": false,
+     "icon": "\u2702\ufe0f",
+     "title": "Two healthy TEs: drop Cade Otton",
+     "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "tab": "waivers",
+     "pos": "TE"
     },
     {
      "urgent": false,
@@ -35,7 +35,7 @@
      "urgent": false,
      "icon": "\ud83e\ude79",
      "title": "D'Andre Swift might not play (69%)",
-     "detail": "If he's ruled out, start Dylan Sampson (12.3).",
+     "detail": "If he's ruled out, start Dylan Sampson (12.4).",
      "tab": "home"
     }
    ]
@@ -73,7 +73,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Rashee Rice or Josh Downs",
-     "detail": "Rashee Rice 11.3 vs Josh Downs 10.8. Keeping Rashee Rice gives you a 33% chance to win vs 33% with Josh Downs.",
+     "detail": "Rashee Rice 11.3 vs Josh Downs 10.8. Keeping Rashee Rice gives you a 34% chance to win vs 33% with Josh Downs.",
      "tab": "home"
     }
    ]
