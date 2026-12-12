@@ -5,17 +5,9 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 14,
-   "at": "2026-12-12T16:16:09Z",
+   "at": "2026-12-12T16:44:21Z",
    "champ_pct": 21.9,
    "todo": [
-    {
-     "urgent": false,
-     "icon": "\u2702\ufe0f",
-     "title": "Two healthy D/STs: drop Chargers D/ST",
-     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
-     "tab": "waivers",
-     "pos": "D"
-    },
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
@@ -23,6 +15,14 @@
      "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
      "pos": "TE"
+    },
+    {
+     "urgent": false,
+     "icon": "\u2702\ufe0f",
+     "title": "Two healthy D/STs: drop Chargers D/ST",
+     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "tab": "waivers",
+     "pos": "D"
     },
     {
      "urgent": false,
@@ -35,7 +35,7 @@
      "urgent": false,
      "icon": "\ud83e\ude79",
      "title": "D'Andre Swift might not play (69%)",
-     "detail": "If he's ruled out, start Dylan Sampson (12.4).",
+     "detail": "If he's ruled out, start Dylan Sampson (12.3).",
      "tab": "home"
     }
    ]
@@ -45,7 +45,7 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-12T16:16:33Z",
+   "at": "2026-12-12T16:44:43Z",
    "champ_pct": 10.9,
    "todo": [
     {
@@ -73,7 +73,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Rashee Rice or Josh Downs",
-     "detail": "Rashee Rice 11.3 vs Josh Downs 10.8. Keeping Rashee Rice gives you a 33% chance to win vs 33% with Josh Downs.",
+     "detail": "Rashee Rice 11.3 vs Josh Downs 10.8. Keeping Rashee Rice gives you a 34% chance to win vs 33% with Josh Downs.",
      "tab": "home"
     }
    ]
@@ -83,7 +83,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-12T16:16:42Z",
+   "at": "2026-12-12T16:44:53Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -121,7 +121,7 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-12T16:16:21Z",
+   "at": "2026-12-12T16:44:32Z",
    "champ_pct": 30.0,
    "todo": [
     {
