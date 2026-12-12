@@ -11,18 +11,18 @@
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
-     "title": "Two healthy D/STs: drop Chargers D/ST",
-     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
-     "tab": "waivers",
-     "pos": "D"
-    },
-    {
-     "urgent": false,
-     "icon": "\u2702\ufe0f",
      "title": "Two healthy TEs: drop Cade Otton",
      "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
      "pos": "TE"
+    },
+    {
+     "urgent": false,
+     "icon": "\u2702\ufe0f",
+     "title": "Two healthy D/STs: drop Chargers D/ST",
+     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "tab": "waivers",
+     "pos": "D"
     },
     {
      "urgent": false,
@@ -73,7 +73,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Rashee Rice or Josh Downs",
-     "detail": "Rashee Rice 11.3 vs Josh Downs 10.8. Keeping Rashee Rice gives you a 33% chance to win vs 33% with Josh Downs.",
+     "detail": "Rashee Rice 11.3 vs Josh Downs 10.8. Keeping Rashee Rice gives you a 34% chance to win vs 33% with Josh Downs.",
      "tab": "home"
     }
    ]
@@ -142,7 +142,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Luther Burden III or Jaylen Warren",
-     "detail": "Luther Burden III 12.8 vs Jaylen Warren 12.7. Matchups: Luther Burden III vs #16, Jaylen Warren vs #1 (32 = easiest).",
+     "detail": "Luther Burden III 13.1 vs Jaylen Warren 12.7. Keeping Luther Burden III gives you a 66% chance to win vs 65% with Jaylen Warren.",
      "tab": "home"
     }
    ]
