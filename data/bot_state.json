@@ -108,7 +108,8 @@
    "fee_c": 97.0,
    "taker": true,
    "order_id": "01a268e9-d688-79e6-9223-0e0931e1b2d5",
-   "at": "2026-12-12T06:21:24+00:00"
+   "at": "2026-12-12T06:21:24+00:00",
+   "done": true
   },
   {
    "ticker": "KXNFLTOTAL-26DEC13CHIMIA-37",
@@ -126,7 +127,8 @@
    "fee_c": 112.0,
    "taker": true,
    "order_id": "01a268e9-da70-76fb-a075-973510d6bae5",
-   "at": "2026-12-12T06:21:24+00:00"
+   "at": "2026-12-12T06:21:24+00:00",
+   "done": true
   },
   {
    "ticker": "KXNFLTOTAL-26DEC13ATLCLE-36",
@@ -144,7 +146,8 @@
    "fee_c": 90.0,
    "taker": true,
    "order_id": "01a268e9-da70-7717-bf30-f57fae24c967",
-   "at": "2026-12-12T06:21:24+00:00"
+   "at": "2026-12-12T06:21:24+00:00",
+   "done": true
   },
   {
    "ticker": "KXNFLTOTAL-26DEC13NOCAR-44",
@@ -162,7 +165,8 @@
    "fee_c": 97.0,
    "taker": true,
    "order_id": "01a268e9-de58-78a3-983e-99badc8a3972",
-   "at": "2026-12-12T06:21:24+00:00"
+   "at": "2026-12-12T06:21:24+00:00",
+   "done": true
   }
  ],
  "week": "2026-W50",
