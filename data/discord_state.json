@@ -1193,6 +1193,11 @@
    "at": "2026-12-12T04:27:09.955016+00:00",
    "n": 1,
    "sha256": "496bf49379debe5434f51bcdc37848202738988b7385a91f2efcb31449a2a176"
+  },
+  {
+   "at": "2026-12-12T08:15:37.117167+00:00",
+   "n": 1,
+   "sha256": "13f4ff2afd796a775c349c68744067023f40696368f0af138d5f6d4fa2f9d9c6"
   }
  ],
  "kal_best": [
@@ -6517,6 +6522,11 @@
    "at": "2026-12-12T04:27:10.382122+00:00",
    "ch": "RECEIPTS",
    "id": "1581165493153308727"
+  },
+  {
+   "at": "2026-12-12T08:15:38.060057+00:00",
+   "ch": "RECEIPTS",
+   "id": "1581222987179229184"
   }
  ],
  "parlay_days": {
@@ -8634,7 +8644,7 @@
   "2026-12-09": 0,
   "2026-12-10": 0
  },
- "receipt_at": "2026-12-12T04:27:09.955016+00:00",
+ "receipt_at": "2026-12-12T08:15:37.117167+00:00",
  "receipted": [
   "Aaron Jones|Carries",
   "Ameer Abdullah|Anytime TD",
@@ -8671,6 +8681,7 @@
   "Christian McCaffrey|Rec yds",
   "Chuba Hubbard|Carries",
   "Corey Kiner|Rush yds",
+  "Courtland Sutton|Catches",
   "DJ Moore|Anytime TD",
   "DJ Moore|Catches",
   "DJ Moore|Rec yds",
