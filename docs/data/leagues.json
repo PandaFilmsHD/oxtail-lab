@@ -73,7 +73,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Rashee Rice or Josh Downs",
-     "detail": "Rashee Rice 11.3 vs Josh Downs 10.8. Keeping Rashee Rice gives you a 34% chance to win vs 33% with Josh Downs.",
+     "detail": "Rashee Rice 11.3 vs Josh Downs 10.8. Keeping Rashee Rice gives you a 33% chance to win vs 33% with Josh Downs.",
      "tab": "home"
     }
    ]
@@ -97,7 +97,7 @@
      "urgent": false,
      "icon": "\ud83e\ude79",
      "title": "Darren Waller might not play (56%)",
-     "detail": "If he's ruled out, Dalton Kincaid is the best pickup.",
+     "detail": "If he's ruled out, Brenton Strange is the best pickup.",
      "tab": "home"
     },
     {
@@ -122,7 +122,7 @@
    "team": "Alex's Astounding Team",
    "week": 14,
    "at": "2026-12-12T22:49:58Z",
-   "champ_pct": 30.3,
+   "champ_pct": 30.2,
    "todo": [
     {
      "urgent": true,
@@ -142,7 +142,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Luther Burden III or Jaylen Warren",
-     "detail": "Luther Burden III 13.1 vs Jaylen Warren 12.6. Keeping Luther Burden III gives you a 64% chance to win vs 63% with Jaylen Warren.",
+     "detail": "Luther Burden III 13.1 vs Jaylen Warren 12.6. Keeping Luther Burden III gives you a 63% chance to win vs 63% with Jaylen Warren.",
      "tab": "home"
     }
    ]
