@@ -15661,5 +15661,40 @@
    2.3
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLPASSYDS-26DEC13LARSF-SFBPURDY13-300",
+  "side": "Yes",
+  "label": "Brock Purdy 300+ pass yds",
+  "stat": "pass_yds",
+  "strike": 299.5,
+  "cost": 26,
+  "fee": 2.0,
+  "p": 47.5,
+  "edge": 21.5,
+  "ev": 69.7,
+  "at": "2026-12-13T22:59:45+00:00",
+  "date": "2026-12-13",
+  "q": 3,
+  "clock": "13:27",
+  "score": "LA 6, SF 17",
+  "game": "LAR @ SF",
+  "home": "SF",
+  "away": "LA",
+  "week": 14,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": "Brock Purdy",
+  "team": "SF",
+  "had": 191.0,
+  "proj_full": 260.4,
+  "proj_left": 113.9,
+  "line": 300,
+  "need": 108.5,
+  "range": [
+   70.8,
+   104.9,
+   144.2
+  ],
+  "posted": false
  }
 ]
