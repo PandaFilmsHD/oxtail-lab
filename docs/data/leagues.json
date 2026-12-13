@@ -5,7 +5,7 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 14,
-   "at": "2026-12-13T23:12:02Z",
+   "at": "2026-12-13T23:21:31Z",
    "champ_pct": 19.4,
    "todo": [
     {
@@ -35,7 +35,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Konata Mumpfield or Xavier Hutchinson",
-     "detail": "Konata Mumpfield 9.2 vs Xavier Hutchinson 8.8. Keeping Konata Mumpfield gives you a 29% chance to win vs 28% with Xavier Hutchinson.",
+     "detail": "Konata Mumpfield 9.2 vs Xavier Hutchinson 8.8. ",
      "tab": "home"
     }
    ]
@@ -45,8 +45,8 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-13T23:12:26Z",
-   "champ_pct": 11.9,
+   "at": "2026-12-13T23:21:56Z",
+   "champ_pct": 13.5,
    "todo": [
     {
      "urgent": false,
@@ -59,14 +59,14 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Pat Bryant, drop DeMario Douglas",
-     "detail": "Real upgrade: about +1.8 pts a week in your lineup the rest of the way, title odds +1.6%.",
+     "detail": "Real upgrade: about +1.8 pts a week in your lineup the rest of the way, title odds +1.4%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Bo Nix, drop Joe Milton III",
-     "detail": "Real upgrade: about +1.1 pts a week in your lineup the rest of the way, title odds +1.2%.",
+     "detail": "Real upgrade: about +1.1 pts a week in your lineup the rest of the way.",
      "tab": "waivers"
     },
     {
@@ -83,7 +83,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-13T23:12:37Z",
+   "at": "2026-12-13T23:22:08Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -97,14 +97,7 @@
      "urgent": false,
      "icon": "\ud83e\ude79",
      "title": "Bhayshul Tuten might not play (69%)",
-     "detail": "If he's ruled out, start Kyren Williams (11.3).",
-     "tab": "home"
-    },
-    {
-     "urgent": false,
-     "icon": "\ud83e\udd14",
-     "title": "Toss-up at WR: Ladd McConkey or Rashee Rice",
-     "detail": "Ladd McConkey 12.3 vs Rashee Rice 11.3. Matchups: Ladd McConkey vs #31, Rashee Rice vs #21 (32 = easiest).",
+     "detail": "If he's ruled out, start Rashee Rice (11.3).",
      "tab": "home"
     }
    ]
@@ -114,8 +107,8 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-13T23:12:15Z",
-   "champ_pct": 26.3,
+   "at": "2026-12-13T23:21:44Z",
+   "champ_pct": 26.0,
    "todo": [
     {
      "urgent": false,
