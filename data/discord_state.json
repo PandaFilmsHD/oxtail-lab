@@ -1722,10 +1722,16 @@
   "13|KA|KXNFLTOTAL-26DEC07DALSEA-58|No",
   "13|KA|KXNFLTOTAL-26DEC07DALSEA-64|No",
   "13|KA|KXNFLTOTAL-26DEC07DALSEA-70|No",
+  "14|KA|KXNFLSPREAD-26DEC13INDPHI-IND4|Yes",
   "14|KA|KXNFLTOTAL-26DEC10MINNE-34|No",
   "14|KA|KXNFLTOTAL-26DEC10MINNE-46|Yes",
   "14|KA|KXNFLTOTAL-26DEC10MINNE-49|Yes",
-  "14|KA|KXNFLTOTAL-26DEC10MINNE-52|Yes"
+  "14|KA|KXNFLTOTAL-26DEC10MINNE-52|Yes",
+  "14|KA|KXNFLTOTAL-26DEC13INDPHI-34|No",
+  "14|KA|KXNFLTOTAL-26DEC13INDPHI-37|No",
+  "14|KA|KXNFLTOTAL-26DEC13INDPHI-40|No",
+  "14|KA|KXNFLTOTAL-26DEC13INDPHI-41|No",
+  "14|KA|KXNFLTOTAL-26DEC13INDPHI-45|Yes"
  ],
  "kal_shown": [
   "KA|KXNFLGAME-26DEC13ATLCLE-ATL|Yes",
@@ -2236,6 +2242,12 @@
   },
   "KXNFLGAME-26DEC10MINNE-NE|Yes": {
    "actual": "10.0-9.0",
+   "kind": "game",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLGAME-26DEC13INDPHI-PHI|Yes": {
+   "actual": "27.0-0.0",
    "kind": "game",
    "u": -1,
    "win": false
@@ -4016,6 +4028,12 @@
    "u": -1,
    "win": false
   },
+  "KXNFLSPREAD-26DEC13INDPHI-PHI5|Yes": {
+   "actual": "27.0-0.0",
+   "kind": "game",
+   "u": -1,
+   "win": false
+  },
   "KXNFLSPREAD-26NOV22MINSF-SF8|Yes": {
    "actual": "10.0-35.0",
    "kind": "game",
@@ -4214,6 +4232,12 @@
    "u": -1,
    "win": false
   },
+  "KXNFLTOTAL-26DEC13INDPHI-37|No": {
+   "actual": "27.0-0.0",
+   "kind": "game",
+   "u": 0.818,
+   "win": true
+  },
   "KXNFLTOTAL-26NOV22MINSF-55|No": {
    "actual": "10.0-35.0",
    "kind": "game",
@@ -4324,9 +4348,9 @@
   }
  },
  "live_rec": {
-  "l": 227,
-  "u": 27.158,
-  "w": 133
+  "l": 229,
+  "u": 25.976,
+  "w": 134
  },
  "msgs": [
   {
@@ -6833,6 +6857,16 @@
    "at": "2026-12-13T19:54:38.675845+00:00",
    "ch": "KALSHI",
    "id": "1581761287350779985"
+  },
+  {
+   "at": "2026-12-13T21:04:20.643544+00:00",
+   "ch": "RESULTS",
+   "id": "1581778827292446883"
+  },
+  {
+   "at": "2026-12-13T21:04:21.563922+00:00",
+   "ch": "RESULTS",
+   "id": "1581778831512174684"
   }
  ],
  "parlay_days": {
