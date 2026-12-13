@@ -14116,5 +14116,40 @@
    1.1
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLRSHYDS-26DEC13HOUWAS-WASAEKELER30-30",
+  "side": "Yes",
+  "label": "Austin Ekeler 30+ rush yds",
+  "stat": "rush_yds",
+  "strike": 29.5,
+  "cost": 23,
+  "fee": 2.0,
+  "p": 37.9,
+  "edge": 14.9,
+  "ev": 51.5,
+  "at": "2026-12-13T19:42:23+00:00",
+  "date": "2026-12-13",
+  "q": 3,
+  "clock": "9:31",
+  "score": "HOU 13, WAS 13",
+  "game": "HOU @ WSH",
+  "home": "WAS",
+  "away": "HOU",
+  "week": 14,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": "Austin Ekeler",
+  "team": "WAS",
+  "had": 20.0,
+  "proj_full": 19.7,
+  "proj_left": 9.5,
+  "line": 30,
+  "need": 9.5,
+  "range": [
+   1.2,
+   6.2,
+   14.2
+  ],
+  "posted": false
  }
 ]
