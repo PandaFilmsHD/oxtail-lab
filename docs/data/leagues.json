@@ -5,7 +5,7 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 14,
-   "at": "2026-12-13T22:41:11Z",
+   "at": "2026-12-13T22:43:22Z",
    "champ_pct": 19.2,
    "todo": [
     {
@@ -45,8 +45,8 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-13T22:41:35Z",
-   "champ_pct": 11.2,
+   "at": "2026-12-13T22:43:45Z",
+   "champ_pct": 11.1,
    "todo": [
     {
      "urgent": false,
@@ -59,14 +59,14 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Pat Bryant, drop DeMario Douglas",
-     "detail": "Real upgrade: about +1.8 pts a week in your lineup the rest of the way, title odds +1.7%.",
+     "detail": "Real upgrade: about +1.9 pts a week in your lineup the rest of the way, title odds +1.5%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Bo Nix, drop Joe Milton III",
-     "detail": "Real upgrade: about +1.1 pts a week in your lineup the rest of the way.",
+     "detail": "Real upgrade: about +1.7 pts a week in your lineup the rest of the way.",
      "tab": "waivers"
     },
     {
@@ -83,7 +83,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-13T22:41:45Z",
+   "at": "2026-12-13T22:43:55Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -97,7 +97,14 @@
      "urgent": false,
      "icon": "\ud83e\ude79",
      "title": "Bhayshul Tuten might not play (69%)",
-     "detail": "If he's ruled out, start Rashee Rice (11.3).",
+     "detail": "If he's ruled out, start Kyren Williams (11.4).",
+     "tab": "home"
+    },
+    {
+     "urgent": false,
+     "icon": "\ud83e\udd14",
+     "title": "Toss-up at WR: Ladd McConkey or Rashee Rice",
+     "detail": "Ladd McConkey 12.2 vs Rashee Rice 11.3. Matchups: Ladd McConkey vs #31, Rashee Rice vs #21 (32 = easiest).",
      "tab": "home"
     },
     {
@@ -114,14 +121,14 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-13T22:41:23Z",
-   "champ_pct": 26.2,
+   "at": "2026-12-13T22:43:33Z",
+   "champ_pct": 26.1,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Seahawks D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +2.6 pts a week in your lineup the rest of the way, title odds +2.8%.",
+     "detail": "Real upgrade: about +2.6 pts a week in your lineup the rest of the way, title odds +3.0%.",
      "tab": "waivers"
     },
     {
