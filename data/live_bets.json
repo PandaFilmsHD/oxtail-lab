@@ -12551,5 +12551,30 @@
   "player": null,
   "team": "CHI",
   "posted": false
+ },
+ {
+  "ticker": "KXNFLSPREAD-26DEC13INDPHI-PHI5",
+  "side": "Yes",
+  "label": "PHI by 5+",
+  "stat": "spread",
+  "strike": 4.5,
+  "cost": 32,
+  "fee": 2.0,
+  "p": 43.2,
+  "edge": 11.2,
+  "ev": 27.1,
+  "at": "2026-12-13T18:16:42+00:00",
+  "date": "2026-12-13",
+  "q": 1,
+  "clock": "9:13",
+  "score": "IND 0, PHI 0",
+  "game": "IND @ PHI",
+  "home": "PHI",
+  "away": "IND",
+  "week": 14,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": null,
+  "team": "PHI",
+  "posted": false
  }
 ]
