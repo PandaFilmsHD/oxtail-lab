@@ -13536,5 +13536,30 @@
    40.8
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLTOTAL-26DEC13ATLCLE-37",
+  "side": "No",
+  "label": "ATL @ CLE under 36.5",
+  "stat": "total",
+  "strike": 36.5,
+  "cost": 53,
+  "fee": 2.0,
+  "p": 74.4,
+  "edge": 21.4,
+  "ev": 35.2,
+  "at": "2026-12-13T18:55:41+00:00",
+  "date": "2026-12-13",
+  "q": 2,
+  "clock": "3:33",
+  "score": "ATL 0, CLE 10",
+  "game": "ATL @ CLE",
+  "home": "CLE",
+  "away": "ATL",
+  "week": 14,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": null,
+  "team": null,
+  "posted": false
  }
 ]
