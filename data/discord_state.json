@@ -6597,6 +6597,11 @@
    "at": "2026-12-13T11:17:02.928441+00:00",
    "ch": "RECEIPTS",
    "id": "1581631029037375553"
+  },
+  {
+   "at": "2026-12-13T11:45:13.561028+00:00",
+   "ch": "KALSHI",
+   "id": "1581638120347140249"
   }
  ],
  "parlay_days": {
@@ -7117,6 +7122,12 @@
    "day": "2026-11-28",
    "week": "12",
    "who": "Tez Johnson"
+  },
+  "KA|KXNFLRSHYDS-26DEC13CHIMIA-CHIKMONANGAI25-50|No": {
+   "at": "2026-12-13T11:45:13.218080+00:00",
+   "day": "2026-12-13",
+   "week": "14",
+   "who": "Kyle Monangai"
   },
   "KA|KXNFLRSHYDS-26NOV22MINSF-MINJMASON27-60|Yes": {
    "at": "2026-11-22T22:02:31.122926+00:00",
@@ -8035,6 +8046,16 @@
    "text": "Tez Johnson 10+ rec yds",
    "units": 1,
    "week": "12"
+  },
+  "KA|KXNFLRSHYDS-26DEC13CHIMIA-CHIKMONANGAI25-50|No": {
+   "at": "2026-12-13T11:45:13.218080+00:00",
+   "ch": "kalshi",
+   "cost": 22,
+   "fee": 1.2,
+   "kick": "2026-12-13T18:00:00Z",
+   "text": "Kyle Monangai under 50 rush yds",
+   "units": 1,
+   "week": "14"
   },
   "KA|KXNFLRSHYDS-26NOV19INDHOU-HOUCSTROUD7-15|Yes": {
    "actual": 27,
