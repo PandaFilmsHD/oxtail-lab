@@ -13976,5 +13976,40 @@
    1.4
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLREC-26DEC13INDPHI-INDJTAYLOR28-4",
+  "side": "Yes",
+  "label": "Jonathan Taylor 4+ catches",
+  "stat": "rec",
+  "strike": 3.5,
+  "cost": 20,
+  "fee": 2.0,
+  "p": 35.8,
+  "edge": 15.8,
+  "ev": 62.5,
+  "at": "2026-12-13T19:32:00+00:00",
+  "date": "2026-12-13",
+  "q": 2,
+  "clock": "0:00",
+  "score": "IND 17, PHI 0",
+  "game": "IND @ PHI",
+  "home": "PHI",
+  "away": "IND",
+  "week": 14,
+  "how": "\ud83e\uddee Halftime re-sim: the rest of the game from IND 17, PHI 0 (model trained on 10 seasons of play-by-play)",
+  "player": "Jonathan Taylor",
+  "team": "IND",
+  "had": 2.0,
+  "proj_full": 3.2,
+  "proj_left": 1.3,
+  "line": 4,
+  "need": 1.5,
+  "range": [
+   0.0,
+   1.1,
+   1.9
+  ],
+  "posted": false
  }
 ]
