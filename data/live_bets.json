@@ -14796,5 +14796,40 @@
    24.8
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLRECYDS-26DEC13TENDET-TENXRESTREPO87-15",
+  "side": "No",
+  "label": "Xavier Restrepo under 15 rec yds",
+  "stat": "rec_yds",
+  "strike": 14.5,
+  "cost": 49,
+  "fee": 2.0,
+  "p": 67.2,
+  "edge": 18.2,
+  "ev": 31.7,
+  "at": "2026-12-13T20:39:23+00:00",
+  "date": "2026-12-13",
+  "q": 4,
+  "clock": "9:33",
+  "score": "TEN 17, DET 31",
+  "game": "TEN @ DET",
+  "home": "DET",
+  "away": "TEN",
+  "week": 14,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": "Xavier Restrepo",
+  "team": "TEN",
+  "had": 13.0,
+  "proj_full": 39.9,
+  "proj_left": 9.2,
+  "line": 15,
+  "need": 1.5,
+  "range": [
+   0.0,
+   0.0,
+   11.8
+  ],
+  "posted": false
  }
 ]
