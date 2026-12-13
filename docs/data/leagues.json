@@ -5,8 +5,8 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 14,
-   "at": "2026-12-13T20:22:32Z",
-   "champ_pct": 19.5,
+   "at": "2026-12-13T20:32:29Z",
+   "champ_pct": 19.8,
    "todo": [
     {
      "urgent": false,
@@ -28,7 +28,7 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Kedon Slovis, drop Chargers D/ST",
-     "detail": "Real upgrade: about +1.7 pts a week in your lineup the rest of the way, title odds +1.7%.",
+     "detail": "Real upgrade: about +1.7 pts a week in your lineup the rest of the way, title odds +1.2%.",
      "tab": "waivers"
     },
     {
@@ -45,14 +45,21 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-13T20:22:54Z",
-   "champ_pct": 8.0,
+   "at": "2026-12-13T20:32:51Z",
+   "champ_pct": 7.2,
    "todo": [
+    {
+     "urgent": false,
+     "icon": "\ud83e\ude79",
+     "title": "Bhayshul Tuten might not play (69%)",
+     "detail": "If he's ruled out, start Emmett Johnson (8.4).",
+     "tab": "home"
+    },
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Pat Bryant, drop DeMario Douglas",
-     "detail": "Real upgrade: about +1.5 pts a week in your lineup the rest of the way, title odds +1.2%.",
+     "detail": "Real upgrade: about +1.7 pts a week in your lineup the rest of the way.",
      "tab": "waivers"
     },
     {
@@ -68,13 +75,6 @@
      "title": "Playoff stash: add Kedon Slovis, drop Austin Ekeler",
      "detail": "+18.4 lineup pts over weeks 15, 16, 17 (NYJ, @NO, LV). Grab him before someone else does.",
      "tab": "waivers"
-    },
-    {
-     "urgent": false,
-     "icon": "\ud83e\udd14",
-     "title": "Toss-up at FLEX: Emeka Egbuka or Josh Downs",
-     "detail": "Emeka Egbuka 11.1 vs Josh Downs 11.0. Matchups: Emeka Egbuka vs #8, Josh Downs vs #21 (32 = easiest).",
-     "tab": "home"
     }
    ]
   },
@@ -83,7 +83,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-13T20:23:04Z",
+   "at": "2026-12-13T20:33:00Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -95,9 +95,9 @@
     },
     {
      "urgent": false,
-     "icon": "\ud83e\udd14",
-     "title": "Toss-up at FLEX: Kyren Williams or Chris Rodriguez Jr.",
-     "detail": "Kyren Williams 11.3 vs Chris Rodriguez Jr. 11.2. Kyren Williams is safer (floor 9.7 vs 2.3).",
+     "icon": "\ud83e\ude79",
+     "title": "Bhayshul Tuten might not play (69%)",
+     "detail": "If he's ruled out, start Kyren Williams (11.3).",
      "tab": "home"
     }
    ]
@@ -107,21 +107,21 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-13T20:22:43Z",
-   "champ_pct": 26.5,
+   "at": "2026-12-13T20:32:40Z",
+   "champ_pct": 27.7,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Seahawks D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +2.7 pts a week in your lineup the rest of the way, title odds +2.9%.",
+     "detail": "Real upgrade: about +2.7 pts a week in your lineup the rest of the way, title odds +3.0%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Kyle Monangai, drop Jordyn Tyson",
-     "detail": "Fills a hole this week (+3.0 pts). You can drop him again after.",
+     "detail": "Fills a hole this week (+3.1 pts). You can drop him again after.",
      "tab": "waivers"
     },
     {
