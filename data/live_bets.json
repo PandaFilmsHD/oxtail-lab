@@ -15731,5 +15731,40 @@
    107.5
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLREC-26DEC13NYGSEA-SEARSHAHEED22-3",
+  "side": "Yes",
+  "label": "Rashid Shaheed 3+ catches",
+  "stat": "rec",
+  "strike": 2.5,
+  "cost": 14,
+  "fee": 1.0,
+  "p": 28.5,
+  "edge": 14.5,
+  "ev": 89.7,
+  "at": "2026-12-13T23:11:12+00:00",
+  "date": "2026-12-13",
+  "q": 3,
+  "clock": "11:20",
+  "score": "NYG 10, SEA 17",
+  "game": "NYG @ SEA",
+  "home": "SEA",
+  "away": "NYG",
+  "week": 14,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": "Rashid Shaheed",
+  "team": "SEA",
+  "had": 1.0,
+  "proj_full": 2.0,
+  "proj_left": 0.8,
+  "line": 3,
+  "need": 1.5,
+  "range": [
+   0.0,
+   0.0,
+   1.7
+  ],
+  "posted": false
  }
 ]
