@@ -13561,5 +13561,30 @@
   "player": null,
   "team": null,
   "posted": false
+ },
+ {
+  "ticker": "KXNFLTOTAL-26DEC13DENNYJ-45",
+  "side": "Yes",
+  "label": "DEN @ NYJ over 44.5",
+  "stat": "total",
+  "strike": 44.5,
+  "cost": 46,
+  "fee": 2.0,
+  "p": 56.0,
+  "edge": 10.0,
+  "ev": 16.7,
+  "at": "2026-12-13T18:58:17+00:00",
+  "date": "2026-12-13",
+  "q": 2,
+  "clock": "11:30",
+  "score": "DEN 7, NYJ 6",
+  "game": "DEN @ NYJ",
+  "home": "NYJ",
+  "away": "DEN",
+  "week": 14,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": null,
+  "team": null,
+  "posted": false
  }
 ]
