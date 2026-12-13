@@ -6,7 +6,7 @@
    "team": "They Hit The Second Bower",
    "week": 14,
    "at": "2026-12-12T23:46:35Z",
-   "champ_pct": 22.4,
+   "champ_pct": 22.5,
    "todo": [
     {
      "urgent": false,
@@ -72,8 +72,8 @@
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
-     "title": "Toss-up at FLEX: Rashee Rice or Josh Downs",
-     "detail": "Rashee Rice 11.3 vs Josh Downs 10.8. Keeping Rashee Rice gives you a 33% chance to win vs 33% with Josh Downs.",
+     "title": "Toss-up at FLEX: Emeka Egbuka or Josh Downs",
+     "detail": "Emeka Egbuka 11.4 vs Josh Downs 10.8. Keeping Emeka Egbuka gives you a 33% chance to win vs 33% with Josh Downs.",
      "tab": "home"
     }
    ]
@@ -142,7 +142,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Luther Burden III or Jaylen Warren",
-     "detail": "Luther Burden III 13.1 vs Jaylen Warren 12.6. Keeping Luther Burden III gives you a 63% chance to win vs 63% with Jaylen Warren.",
+     "detail": "Luther Burden III 13.2 vs Jaylen Warren 12.6. Keeping Luther Burden III gives you a 63% chance to win vs 62% with Jaylen Warren.",
      "tab": "home"
     }
    ]
