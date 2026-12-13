@@ -13466,5 +13466,40 @@
    30.7
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLRECYDS-26DEC13INDPHI-INDJTAYLOR28-20",
+  "side": "Yes",
+  "label": "Jonathan Taylor 20+ rec yds",
+  "stat": "rec_yds",
+  "strike": 19.5,
+  "cost": 28,
+  "fee": 2.0,
+  "p": 49.7,
+  "edge": 21.7,
+  "ev": 65.6,
+  "at": "2026-12-13T18:53:04+00:00",
+  "date": "2026-12-13",
+  "q": 2,
+  "clock": "8:42",
+  "score": "IND 3, PHI 0",
+  "game": "IND @ PHI",
+  "home": "PHI",
+  "away": "IND",
+  "week": 14,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": "Jonathan Taylor",
+  "team": "IND",
+  "had": 8.0,
+  "proj_full": 23.4,
+  "proj_left": 17.0,
+  "line": 20,
+  "need": 11.5,
+  "range": [
+   3.7,
+   11.4,
+   22.6
+  ],
+  "posted": false
  }
 ]
