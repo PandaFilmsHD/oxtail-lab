@@ -14561,5 +14561,30 @@
    4.0
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLGAME-26DEC13TENDET-TEN",
+  "side": "Yes",
+  "label": "TEN to win",
+  "stat": "ml",
+  "strike": null,
+  "cost": 7,
+  "fee": 1.0,
+  "p": 19.2,
+  "edge": 12.2,
+  "ev": 139.4,
+  "at": "2026-12-13T19:56:46+00:00",
+  "date": "2026-12-13",
+  "q": 3,
+  "clock": "10:55",
+  "score": "TEN 10, DET 17",
+  "game": "TEN @ DET",
+  "home": "DET",
+  "away": "TEN",
+  "week": 14,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": null,
+  "team": "TEN",
+  "posted": false
  }
 ]
