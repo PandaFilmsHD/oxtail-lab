@@ -14491,5 +14491,40 @@
    35.2
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLPASSYDS-26DEC13INDPHI-PHIJMILTON10-150",
+  "side": "No",
+  "label": "Joe Milton III under 150 pass yds",
+  "stat": "pass_yds",
+  "strike": 149.5,
+  "cost": 50,
+  "fee": 2.0,
+  "p": 64.6,
+  "edge": 14.6,
+  "ev": 24.3,
+  "at": "2026-12-13T19:54:10+00:00",
+  "date": "2026-12-13",
+  "q": 3,
+  "clock": "9:57",
+  "score": "IND 17, PHI 0",
+  "game": "IND @ PHI",
+  "home": "PHI",
+  "away": "IND",
+  "week": 14,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": "Joe Milton III",
+  "team": "PHI",
+  "had": 38.0,
+  "proj_full": 208.1,
+  "proj_left": 100.8,
+  "line": 150,
+  "need": 111.5,
+  "range": [
+   62.6,
+   92.9,
+   127.6
+  ],
+  "posted": false
  }
 ]
