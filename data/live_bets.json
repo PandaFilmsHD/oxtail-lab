@@ -15091,5 +15091,30 @@
    277.6
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLSPREAD-26DEC13NYGSEA-SEA14",
+  "side": "No",
+  "label": "SEA not by 14+",
+  "stat": "spread",
+  "strike": 13.5,
+  "cost": 52,
+  "fee": 2.0,
+  "p": 66.5,
+  "edge": 14.4,
+  "ev": 23.1,
+  "at": "2026-12-13T21:34:28+00:00",
+  "date": "2026-12-13",
+  "q": 1,
+  "clock": "10:07",
+  "score": "NYG 0, SEA 0",
+  "game": "NYG @ SEA",
+  "home": "SEA",
+  "away": "NYG",
+  "week": 14,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": null,
+  "team": "SEA",
+  "posted": false
  }
 ]
