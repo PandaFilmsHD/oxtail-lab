@@ -15261,5 +15261,30 @@
   "player": null,
   "team": null,
   "posted": false
+ },
+ {
+  "ticker": "KXNFLTOTAL-26DEC13NYGSEA-46",
+  "side": "No",
+  "label": "NYG @ SEA under 45.5",
+  "stat": "total",
+  "strike": 45.5,
+  "cost": 55,
+  "fee": 2.0,
+  "p": 69.7,
+  "edge": 14.7,
+  "ev": 22.2,
+  "at": "2026-12-13T21:53:38+00:00",
+  "date": "2026-12-13",
+  "q": 1,
+  "clock": "1:45",
+  "score": "NYG 0, SEA 7",
+  "game": "NYG @ SEA",
+  "home": "SEA",
+  "away": "NYG",
+  "week": 14,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": null,
+  "team": null,
+  "posted": false
  }
 ]
