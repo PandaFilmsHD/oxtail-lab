@@ -15591,5 +15591,40 @@
    3.4
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLREC-26DEC13NYGSEA-NYGMNABERS1-10",
+  "side": "Yes",
+  "label": "Malik Nabers 10+ catches",
+  "stat": "rec",
+  "strike": 9.5,
+  "cost": 12,
+  "fee": 1.0,
+  "p": 24.5,
+  "edge": 12.5,
+  "ev": 88.2,
+  "at": "2026-12-13T22:53:22+00:00",
+  "date": "2026-12-13",
+  "q": 2,
+  "clock": "0:00",
+  "score": "NYG 10, SEA 17",
+  "game": "NYG @ SEA",
+  "home": "SEA",
+  "away": "NYG",
+  "week": 14,
+  "how": "\ud83e\uddee Halftime re-sim: the rest of the game from NYG 10, SEA 17 (model trained on 10 seasons of play-by-play)",
+  "player": "Malik Nabers",
+  "team": "NYG",
+  "had": 5.0,
+  "proj_full": 5.2,
+  "proj_left": 3.4,
+  "line": 10,
+  "need": 4.5,
+  "range": [
+   1.4,
+   2.8,
+   4.5
+  ],
+  "posted": false
  }
 ]
