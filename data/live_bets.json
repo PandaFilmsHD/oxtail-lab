@@ -12526,5 +12526,30 @@
   "player": null,
   "team": "HOU",
   "posted": false
+ },
+ {
+  "ticker": "KXNFLSPREAD-26DEC13CHIMIA-CHI18",
+  "side": "Yes",
+  "label": "CHI by 18+",
+  "stat": "spread",
+  "strike": 17.5,
+  "cost": 45,
+  "fee": 2.0,
+  "p": 56.9,
+  "edge": 11.8,
+  "ev": 21.0,
+  "at": "2026-12-13T18:14:07+00:00",
+  "date": "2026-12-13",
+  "q": 1,
+  "clock": "11:08",
+  "score": "CHI 3, MIA 0",
+  "game": "CHI @ MIA",
+  "home": "MIA",
+  "away": "CHI",
+  "week": 14,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": null,
+  "team": "CHI",
+  "posted": false
  }
 ]
