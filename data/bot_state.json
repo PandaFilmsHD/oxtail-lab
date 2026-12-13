@@ -203,7 +203,8 @@
    "fee_c": 97.0,
    "taker": true,
    "order_id": "01a26fa2-53d8-75a3-b38f-79c77f1fa337",
-   "at": "2026-12-13T13:40:38+00:00"
+   "at": "2026-12-13T13:40:38+00:00",
+   "done": true
   },
   {
    "ticker": "KXNFLTOTAL-26DEC13BUFGB-50",
@@ -221,7 +222,8 @@
    "fee_c": 90.0,
    "taker": true,
    "order_id": "01a26fa2-53d8-7cf7-bb13-f16eb5c0afaa",
-   "at": "2026-12-13T13:40:38+00:00"
+   "at": "2026-12-13T13:40:38+00:00",
+   "done": true
   }
  ],
  "week": "2026-W50",
