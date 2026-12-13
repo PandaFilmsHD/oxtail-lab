@@ -14586,5 +14586,40 @@
   "player": null,
   "team": "TEN",
   "posted": false
+ },
+ {
+  "ticker": "KXNFLRECYDS-26DEC13HOUWAS-HOUTDELL1-30",
+  "side": "No",
+  "label": "Tank Dell under 30 rec yds",
+  "stat": "rec_yds",
+  "strike": 29.5,
+  "cost": 51,
+  "fee": 2.0,
+  "p": 67.6,
+  "edge": 16.6,
+  "ev": 27.6,
+  "at": "2026-12-13T20:00:40+00:00",
+  "date": "2026-12-13",
+  "q": 4,
+  "clock": "15:00",
+  "score": "HOU 16, WAS 13",
+  "game": "HOU @ WSH",
+  "home": "WAS",
+  "away": "HOU",
+  "week": 14,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": "Tank Dell",
+  "team": "HOU",
+  "had": 27.0,
+  "proj_full": 39.4,
+  "proj_left": 10.1,
+  "line": 30,
+  "need": 2.5,
+  "range": [
+   0.0,
+   0.0,
+   12.9
+  ],
+  "posted": false
  }
 ]
