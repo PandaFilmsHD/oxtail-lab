@@ -13586,5 +13586,30 @@
   "player": null,
   "team": null,
   "posted": false
+ },
+ {
+  "ticker": "KXNFLGAME-26DEC13TBBAL-TB",
+  "side": "No",
+  "label": "TB to lose",
+  "stat": "ml",
+  "strike": null,
+  "cost": 49,
+  "fee": 2.0,
+  "p": 61.4,
+  "edge": 12.4,
+  "ev": 20.3,
+  "at": "2026-12-13T19:03:26+00:00",
+  "date": "2026-12-13",
+  "q": 2,
+  "clock": "7:36",
+  "score": "TB 7, BAL 9",
+  "game": "TB @ BAL",
+  "home": "BAL",
+  "away": "TB",
+  "week": 14,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": null,
+  "team": "TB",
+  "posted": false
  }
 ]
