@@ -15531,5 +15531,30 @@
    26.1
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLTOTAL-26DEC13LARSF-42",
+  "side": "No",
+  "label": "LA @ SF under 41.5",
+  "stat": "total",
+  "strike": 41.5,
+  "cost": 32,
+  "fee": 2.0,
+  "p": 43.7,
+  "edge": 11.7,
+  "ev": 28.7,
+  "at": "2026-12-13T22:35:34+00:00",
+  "date": "2026-12-13",
+  "q": 2,
+  "clock": "1:15",
+  "score": "LA 6, SF 14",
+  "game": "LAR @ SF",
+  "home": "SF",
+  "away": "LA",
+  "week": 14,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": null,
+  "team": null,
+  "posted": false
  }
 ]
