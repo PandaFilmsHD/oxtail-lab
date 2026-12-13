@@ -5,7 +5,7 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 14,
-   "at": "2026-12-13T16:51:13Z",
+   "at": "2026-12-13T17:01:13Z",
    "champ_pct": 18.8,
    "todo": [
     {
@@ -45,8 +45,8 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-13T16:51:38Z",
-   "champ_pct": 13.0,
+   "at": "2026-12-13T17:01:38Z",
+   "champ_pct": 13.1,
    "todo": [
     {
      "urgent": true,
@@ -59,7 +59,7 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Pat Bryant, drop DeMario Douglas",
-     "detail": "Real upgrade: about +1.6 pts a week in your lineup the rest of the way, title odds +1.9%.",
+     "detail": "Real upgrade: about +1.6 pts a week in your lineup the rest of the way, title odds +1.8%.",
      "tab": "waivers"
     },
     {
@@ -83,16 +83,9 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-13T16:51:48Z",
+   "at": "2026-12-13T17:01:49Z",
    "champ_pct": 0.0,
    "todo": [
-    {
-     "urgent": true,
-     "icon": "\ud83d\udce3",
-     "title": "Status change: Darren Waller",
-     "detail": "QUESTIONABLE \u2192 OUT. Recheck your lineup.",
-     "tab": "home"
-    },
     {
      "urgent": true,
      "icon": "\ud83d\udd12",
@@ -121,7 +114,7 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-13T16:51:26Z",
+   "at": "2026-12-13T17:01:26Z",
    "champ_pct": 30.3,
    "todo": [
     {
@@ -135,7 +128,7 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Seahawks D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +3.1 pts a week in your lineup the rest of the way, title odds +3.5%.",
+     "detail": "Real upgrade: about +3.1 pts a week in your lineup the rest of the way, title odds +3.8%.",
      "tab": "waivers"
     },
     {
