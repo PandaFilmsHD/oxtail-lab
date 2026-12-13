@@ -15056,5 +15056,40 @@
    156.1
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLPASSYDS-26DEC13NYGSEA-NYGJMCCARTHY9-200",
+  "side": "Yes",
+  "label": "J.J. McCarthy 200+ pass yds",
+  "stat": "pass_yds",
+  "strike": 199.5,
+  "cost": 40,
+  "fee": 2.0,
+  "p": 60.2,
+  "edge": 20.2,
+  "ev": 43.4,
+  "at": "2026-12-13T21:28:04+00:00",
+  "date": "2026-12-13",
+  "q": 1,
+  "clock": "15:00",
+  "score": "NYG 0, SEA 0",
+  "game": "NYG @ SEA",
+  "home": "SEA",
+  "away": "NYG",
+  "week": 14,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": "J.J. McCarthy",
+  "team": "NYG",
+  "had": 0.0,
+  "proj_full": 211.7,
+  "proj_left": 225.4,
+  "line": 200,
+  "need": 199.5,
+  "range": [
+   167.9,
+   220.7,
+   277.6
+  ],
+  "posted": false
  }
 ]
