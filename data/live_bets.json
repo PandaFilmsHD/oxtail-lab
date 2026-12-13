@@ -13291,5 +13291,40 @@
    5.3
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLRSHYDS-26DEC13DENNYJ-NYJGSMITH7-5",
+  "side": "Yes",
+  "label": "Geno Smith 5+ rush yds",
+  "stat": "rush_yds",
+  "strike": 4.5,
+  "cost": 34,
+  "fee": 2.0,
+  "p": 54.9,
+  "edge": 20.9,
+  "ev": 52.4,
+  "at": "2026-12-13T18:49:08+00:00",
+  "date": "2026-12-13",
+  "q": 2,
+  "clock": "14:44",
+  "score": "DEN 7, NYJ 6",
+  "game": "DEN @ NYJ",
+  "home": "NYJ",
+  "away": "DEN",
+  "week": 14,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": "Geno Smith",
+  "team": "NYJ",
+  "had": 0.0,
+  "proj_full": 6.9,
+  "proj_left": 5.9,
+  "line": 5,
+  "need": 4.5,
+  "range": [
+   1.4,
+   5.4,
+   11.5
+  ],
+  "posted": false
  }
 ]
