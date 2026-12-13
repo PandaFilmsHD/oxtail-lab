@@ -13326,5 +13326,40 @@
    11.5
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLRECYDS-26DEC13DENNYJ-DENJWADDLE17-70",
+  "side": "Yes",
+  "label": "Jaylen Waddle 70+ rec yds",
+  "stat": "rec_yds",
+  "strike": 69.5,
+  "cost": 31,
+  "fee": 2.0,
+  "p": 44.7,
+  "edge": 13.7,
+  "ev": 35.4,
+  "at": "2026-12-13T18:50:26+00:00",
+  "date": "2026-12-13",
+  "q": 2,
+  "clock": "13:57",
+  "score": "DEN 7, NYJ 6",
+  "game": "DEN @ NYJ",
+  "home": "NYJ",
+  "away": "DEN",
+  "week": 14,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": "Jaylen Waddle",
+  "team": "DEN",
+  "had": 34.0,
+  "proj_full": 46.5,
+  "proj_left": 38.8,
+  "line": 70,
+  "need": 35.5,
+  "range": [
+   15.1,
+   31.7,
+   53.6
+  ],
+  "posted": false
  }
 ]
