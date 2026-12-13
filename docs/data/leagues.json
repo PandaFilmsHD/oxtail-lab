@@ -5,7 +5,7 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 14,
-   "at": "2026-12-13T11:43:13Z",
+   "at": "2026-12-13T12:11:39Z",
    "champ_pct": 22.4,
    "todo": [
     {
@@ -33,10 +33,10 @@
     },
     {
      "urgent": false,
-     "icon": "\ud83e\ude79",
-     "title": "D'Andre Swift might not play (69%)",
-     "detail": "If he's ruled out, start Dylan Sampson (12.3).",
-     "tab": "home"
+     "icon": "\ud83d\udce5",
+     "title": "Claim Kedon Slovis, drop Chargers D/ST",
+     "detail": "Real upgrade: about +1.4 pts a week in your lineup the rest of the way, title odds +1.8%.",
+     "tab": "waivers"
     }
    ]
   },
@@ -45,7 +45,7 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-13T11:43:42Z",
+   "at": "2026-12-13T12:12:09Z",
    "champ_pct": 11.1,
    "todo": [
     {
@@ -73,7 +73,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at WR: Emeka Egbuka or Josh Downs",
-     "detail": "Emeka Egbuka 11.4 vs Josh Downs 10.8. Keeping Emeka Egbuka gives you a 33% chance to win vs 33% with Josh Downs.",
+     "detail": "Emeka Egbuka 11.4 vs Josh Downs 10.8. Keeping Emeka Egbuka gives you a 33% chance to win vs 32% with Josh Downs.",
      "tab": "home"
     }
    ]
@@ -83,7 +83,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-13T11:43:53Z",
+   "at": "2026-12-13T12:12:21Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -121,8 +121,8 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-13T11:43:28Z",
-   "champ_pct": 30.3,
+   "at": "2026-12-13T12:11:54Z",
+   "champ_pct": 30.4,
    "todo": [
     {
      "urgent": true,
@@ -135,7 +135,7 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Seahawks D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +3.1 pts a week in your lineup the rest of the way, title odds +3.7%.",
+     "detail": "Real upgrade: about +3.1 pts a week in your lineup the rest of the way, title odds +3.6%.",
      "tab": "waivers"
     },
     {
