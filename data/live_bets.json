@@ -12761,5 +12761,40 @@
   "player": null,
   "team": null,
   "posted": false
+ },
+ {
+  "ticker": "KXNFLREC-26DEC13ATLCLE-CLEKCONCEPCION1-8",
+  "side": "Yes",
+  "label": "KC Concepcion Jr. 8+ catches",
+  "stat": "rec",
+  "strike": 7.5,
+  "cost": 24,
+  "fee": 2.0,
+  "p": 39.6,
+  "edge": 15.6,
+  "ev": 52.3,
+  "at": "2026-12-13T18:33:30+00:00",
+  "date": "2026-12-13",
+  "q": 2,
+  "clock": "15:00",
+  "score": "ATL 0, CLE 7",
+  "game": "ATL @ CLE",
+  "home": "CLE",
+  "away": "ATL",
+  "week": 14,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": "KC Concepcion Jr.",
+  "team": "CLE",
+  "had": 4.0,
+  "proj_full": 4.1,
+  "proj_left": 3.3,
+  "line": 8,
+  "need": 3.5,
+  "range": [
+   1.6,
+   3.0,
+   4.5
+  ],
+  "posted": false
  }
 ]
