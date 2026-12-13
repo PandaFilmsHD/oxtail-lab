@@ -14621,5 +14621,40 @@
    12.9
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLRSHYDS-26DEC13TENDET-TENCWARD1-40",
+  "side": "Yes",
+  "label": "Cam Ward 40+ rush yds",
+  "stat": "rush_yds",
+  "strike": 39.5,
+  "cost": 16,
+  "fee": 1.0,
+  "p": 31.6,
+  "edge": 15.6,
+  "ev": 85.7,
+  "at": "2026-12-13T20:04:32+00:00",
+  "date": "2026-12-13",
+  "q": 3,
+  "clock": "8:53",
+  "score": "TEN 10, DET 24",
+  "game": "TEN @ DET",
+  "home": "DET",
+  "away": "TEN",
+  "week": 14,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": "Cam Ward",
+  "team": "TEN",
+  "had": 24.0,
+  "proj_full": 22.0,
+  "proj_left": 14.9,
+  "line": 40,
+  "need": 15.5,
+  "range": [
+   1.9,
+   8.7,
+   18.8
+  ],
+  "posted": false
  }
 ]
