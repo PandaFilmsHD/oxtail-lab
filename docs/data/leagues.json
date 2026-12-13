@@ -5,8 +5,8 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 14,
-   "at": "2026-12-13T19:12:42Z",
-   "champ_pct": 19.4,
+   "at": "2026-12-13T19:22:29Z",
+   "champ_pct": 19.3,
    "todo": [
     {
      "urgent": false,
@@ -28,7 +28,7 @@
      "urgent": false,
      "icon": "\ud83e\ude79",
      "title": "Brock Bowers might not play (69%)",
-     "detail": "If he's ruled out, start Cade Otton (7.8).",
+     "detail": "If he's ruled out, start Cade Otton (8.1).",
      "tab": "home"
     },
     {
@@ -45,28 +45,35 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-13T19:13:06Z",
-   "champ_pct": 12.2,
+   "at": "2026-12-13T19:22:46Z",
+   "champ_pct": 11.4,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Pat Bryant, drop DeMario Douglas",
-     "detail": "Real upgrade: about +1.5 pts a week in your lineup the rest of the way, title odds +1.3%.",
+     "detail": "Real upgrade: about +1.5 pts a week in your lineup the rest of the way, title odds +1.4%.",
+     "tab": "waivers"
+    },
+    {
+     "urgent": false,
+     "icon": "\ud83d\udce5",
+     "title": "Claim Bo Nix, drop Joe Milton III",
+     "detail": "Real upgrade: about +1.0 pts a week in your lineup the rest of the way, title odds +1.0%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83c\udfc6",
      "title": "Playoff stash: add Kedon Slovis, drop Austin Ekeler",
-     "detail": "+18.4 lineup pts over weeks 15, 16, 17 (NYJ, @NO, LV). Grab him before someone else does.",
+     "detail": "+18.6 lineup pts over weeks 15, 16, 17 (NYJ, @NO, LV). Grab him before someone else does.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
-     "title": "Toss-up at FLEX: KC Concepcion or Rashee Rice",
-     "detail": "KC Concepcion 11.5 vs Rashee Rice 11.2. ",
+     "title": "Toss-up at FLEX: Emeka Egbuka or Rashee Rice",
+     "detail": "Emeka Egbuka 11.6 vs Rashee Rice 11.1. Keeping Emeka Egbuka gives you a 50% chance to win vs 50% with Rashee Rice.",
      "tab": "home"
     }
    ]
@@ -76,14 +83,14 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-13T19:13:16Z",
+   "at": "2026-12-13T19:22:54Z",
    "champ_pct": 0.0,
    "todo": [
     {
      "urgent": true,
      "icon": "\ud83e\ude79",
      "title": "Darren Waller might not play (0%)",
-     "detail": "Add Brenton Strange and drop David Montgomery (+8.1 pts).",
+     "detail": "Add Cade Otton and drop David Montgomery (+8.2 pts).",
      "tab": "home"
     },
     {
@@ -100,28 +107,28 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-13T19:12:54Z",
-   "champ_pct": 29.1,
+   "at": "2026-12-13T19:22:38Z",
+   "champ_pct": 28.5,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Seahawks D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +2.7 pts a week in your lineup the rest of the way, title odds +2.8%.",
+     "detail": "Real upgrade: about +2.7 pts a week in your lineup the rest of the way, title odds +3.2%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Kyle Monangai, drop Jordyn Tyson",
-     "detail": "Fills a hole this week (+3.7 pts). You can drop him again after.",
+     "detail": "Fills a hole this week (+3.8 pts). You can drop him again after.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Jaylen Warren or Luther Burden III",
-     "detail": "Jaylen Warren 12.5 vs Luther Burden III 12.5. Matchups: Jaylen Warren vs #1, Luther Burden III vs #16 (32 = easiest).",
+     "detail": "Jaylen Warren 12.5 vs Luther Burden III 12.2. Matchups: Jaylen Warren vs #1, Luther Burden III vs #16 (32 = easiest).",
      "tab": "home"
     }
    ]
