@@ -13501,5 +13501,40 @@
    22.6
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLRECYDS-26DEC13TBBAL-TBTHURST17-15",
+  "side": "No",
+  "label": "Ted Hurst III under 15 rec yds",
+  "stat": "rec_yds",
+  "strike": 14.5,
+  "cost": 23,
+  "fee": 2.0,
+  "p": 32.6,
+  "edge": 9.6,
+  "ev": 30.5,
+  "at": "2026-12-13T18:54:23+00:00",
+  "date": "2026-12-13",
+  "q": 2,
+  "clock": "11:22",
+  "score": "TB 7, BAL 9",
+  "game": "TB @ BAL",
+  "home": "BAL",
+  "away": "TB",
+  "week": 14,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": "Ted Hurst III",
+  "team": "TB",
+  "had": 7.0,
+  "proj_full": 32.2,
+  "proj_left": 23.9,
+  "line": 15,
+  "need": 7.5,
+  "range": [
+   0.9,
+   17.5,
+   40.8
+  ],
+  "posted": false
  }
 ]
