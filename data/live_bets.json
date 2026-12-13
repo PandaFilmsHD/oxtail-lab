@@ -12796,5 +12796,40 @@
    4.5
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLPASSYDS-26DEC13ATLCLE-CLESSANDERS2-250",
+  "side": "Yes",
+  "label": "Shedeur Sanders 250+ pass yds",
+  "stat": "pass_yds",
+  "strike": 249.5,
+  "cost": 26,
+  "fee": 2.0,
+  "p": 45.8,
+  "edge": 19.8,
+  "ev": 63.4,
+  "at": "2026-12-13T18:34:48+00:00",
+  "date": "2026-12-13",
+  "q": 2,
+  "clock": "13:34",
+  "score": "ATL 0, CLE 10",
+  "game": "ATL @ CLE",
+  "home": "CLE",
+  "away": "ATL",
+  "week": 14,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": "Shedeur Sanders",
+  "team": "CLE",
+  "had": 90.0,
+  "proj_full": 185.5,
+  "proj_left": 134.9,
+  "line": 250,
+  "need": 159.5,
+  "range": [
+   88.6,
+   151.1,
+   207.6
+  ],
+  "posted": false
  }
 ]
