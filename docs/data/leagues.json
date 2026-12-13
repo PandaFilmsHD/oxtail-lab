@@ -5,8 +5,8 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 14,
-   "at": "2026-12-13T18:52:31Z",
-   "champ_pct": 19.2,
+   "at": "2026-12-13T19:02:41Z",
+   "champ_pct": 19.4,
    "todo": [
     {
      "urgent": false,
@@ -28,14 +28,14 @@
      "urgent": false,
      "icon": "\ud83e\ude79",
      "title": "Brock Bowers might not play (69%)",
-     "detail": "If he's ruled out, start Cade Otton (7.7).",
+     "detail": "If he's ruled out, start Cade Otton (7.8).",
      "tab": "home"
     },
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Kedon Slovis, drop Chargers D/ST",
-     "detail": "Real upgrade: about +1.8 pts a week in your lineup the rest of the way, title odds +1.5%.",
+     "detail": "Real upgrade: about +1.8 pts a week in your lineup the rest of the way, title odds +1.6%.",
      "tab": "waivers"
     }
    ]
@@ -45,28 +45,28 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-13T18:52:49Z",
+   "at": "2026-12-13T19:03:03Z",
    "champ_pct": 12.2,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Pat Bryant, drop DeMario Douglas",
-     "detail": "Real upgrade: about +1.5 pts a week in your lineup the rest of the way, title odds +1.2%.",
+     "detail": "Real upgrade: about +1.5 pts a week in your lineup the rest of the way, title odds +1.0%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
-     "icon": "\ud83d\udce5",
-     "title": "Claim Kedon Slovis, drop Joe Milton III",
-     "detail": "Real upgrade: about +5.7 pts a week in your lineup the rest of the way.",
+     "icon": "\ud83c\udfc6",
+     "title": "Playoff stash: add Kedon Slovis, drop Austin Ekeler",
+     "detail": "+18.4 lineup pts over weeks 15, 16, 17 (NYJ, @NO, LV). Grab him before someone else does.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
-     "title": "Toss-up at FLEX: Rashee Rice or KC Concepcion",
-     "detail": "Rashee Rice 11.3 vs KC Concepcion 10.8. Keeping Rashee Rice gives you a 50% chance to win vs 50% with KC Concepcion.",
+     "title": "Toss-up at FLEX: KC Concepcion or Rashee Rice",
+     "detail": "KC Concepcion 11.5 vs Rashee Rice 11.2. ",
      "tab": "home"
     }
    ]
@@ -76,7 +76,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-13T18:52:57Z",
+   "at": "2026-12-13T19:03:12Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -89,8 +89,8 @@
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
-     "title": "Toss-up at FLEX: Kyren Williams or Rashee Rice",
-     "detail": "Kyren Williams 11.3 vs Rashee Rice 11.2. ",
+     "title": "Toss-up at FLEX: Kyren Williams or Chris Rodriguez Jr.",
+     "detail": "Kyren Williams 11.3 vs Chris Rodriguez Jr. 11.2. Kyren Williams is safer (floor 9.7 vs 2.3).",
      "tab": "home"
     }
    ]
@@ -100,28 +100,28 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-13T18:52:40Z",
-   "champ_pct": 28.0,
+   "at": "2026-12-13T19:02:53Z",
+   "champ_pct": 28.8,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Seahawks D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +3.2 pts a week in your lineup the rest of the way, title odds +3.4%.",
+     "detail": "Real upgrade: about +2.7 pts a week in your lineup the rest of the way, title odds +2.7%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Kyle Monangai, drop Jordyn Tyson",
-     "detail": "Fills a hole this week (+3.2 pts). You can drop him again after.",
+     "detail": "Fills a hole this week (+3.7 pts). You can drop him again after.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
-     "title": "Toss-up at FLEX: Luther Burden III or Jaylen Warren",
-     "detail": "Luther Burden III 12.8 vs Jaylen Warren 12.5. Matchups: Luther Burden III vs #16, Jaylen Warren vs #1 (32 = easiest).",
+     "title": "Toss-up at FLEX: Jaylen Warren or Luther Burden III",
+     "detail": "Jaylen Warren 12.5 vs Luther Burden III 12.5. Matchups: Jaylen Warren vs #1, Luther Burden III vs #16 (32 = easiest).",
      "tab": "home"
     }
    ]
