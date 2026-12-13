@@ -14081,5 +14081,40 @@
    2.9
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLPASSTDS-26DEC13ATLCLE-CLESSANDERS2-1",
+  "side": "No",
+  "label": "Shedeur Sanders under 1 pass TDs",
+  "stat": "pass_tds",
+  "strike": 0.5,
+  "cost": 51,
+  "fee": 2.0,
+  "p": 69.4,
+  "edge": 18.4,
+  "ev": 31.0,
+  "at": "2026-12-13T19:39:47+00:00",
+  "date": "2026-12-13",
+  "q": 3,
+  "clock": "14:23",
+  "score": "ATL 6, CLE 17",
+  "game": "ATL @ CLE",
+  "home": "CLE",
+  "away": "ATL",
+  "week": 14,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": "Shedeur Sanders",
+  "team": "CLE",
+  "had": 0.0,
+  "proj_full": 1.1,
+  "proj_left": 0.4,
+  "line": 1,
+  "need": 0.5,
+  "range": [
+   0.0,
+   0.0,
+   1.1
+  ],
+  "posted": false
  }
 ]
