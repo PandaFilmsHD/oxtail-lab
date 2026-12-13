@@ -14351,5 +14351,40 @@
    50.8
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLREC-26DEC13TENDET-DETJWILLIAMS1-3",
+  "side": "No",
+  "label": "Jameson Williams under 3 catches",
+  "stat": "rec",
+  "strike": 2.5,
+  "cost": 17,
+  "fee": 1.0,
+  "p": 32.6,
+  "edge": 15.6,
+  "ev": 81.2,
+  "at": "2026-12-13T19:50:13+00:00",
+  "date": "2026-12-13",
+  "q": 3,
+  "clock": "13:43",
+  "score": "TEN 10, DET 17",
+  "game": "TEN @ DET",
+  "home": "DET",
+  "away": "TEN",
+  "week": 14,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": "Jameson Williams",
+  "team": "DET",
+  "had": 2.0,
+  "proj_full": 4.4,
+  "proj_left": 1.9,
+  "line": 3,
+  "need": 0.5,
+  "range": [
+   0.0,
+   1.5,
+   2.9
+  ],
+  "posted": false
  }
 ]
