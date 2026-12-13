@@ -15556,5 +15556,40 @@
   "player": null,
   "team": null,
   "posted": false
+ },
+ {
+  "ticker": "KXNFLREC-26DEC13LACLV-LVAJEANTY2-4",
+  "side": "No",
+  "label": "Ashton Jeanty under 4 catches",
+  "stat": "rec",
+  "strike": 3.5,
+  "cost": 37,
+  "fee": 2.0,
+  "p": 60.8,
+  "edge": 23.8,
+  "ev": 55.9,
+  "at": "2026-12-13T22:45:44+00:00",
+  "date": "2026-12-13",
+  "q": 3,
+  "clock": "14:53",
+  "score": "LAC 21, LV 6",
+  "game": "LAC @ LV",
+  "home": "LV",
+  "away": "LAC",
+  "week": 14,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": "Ashton Jeanty",
+  "team": "LV",
+  "had": 1.0,
+  "proj_full": 3.7,
+  "proj_left": 2.8,
+  "line": 4,
+  "need": 2.5,
+  "range": [
+   0.6,
+   1.8,
+   3.4
+  ],
+  "posted": false
  }
 ]
