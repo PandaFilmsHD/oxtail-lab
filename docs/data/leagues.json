@@ -6,7 +6,7 @@
    "team": "They Hit The Second Bower",
    "week": 14,
    "at": "2026-12-13T14:34:46Z",
-   "champ_pct": 20.3,
+   "champ_pct": 20.4,
    "todo": [
     {
      "urgent": false,
@@ -46,7 +46,7 @@
    "team": "Alex's Astounding Team",
    "week": 14,
    "at": "2026-12-13T14:35:13Z",
-   "champ_pct": 12.7,
+   "champ_pct": 12.8,
    "todo": [
     {
      "urgent": true,
@@ -73,7 +73,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Emeka Egbuka or Josh Downs",
-     "detail": "Emeka Egbuka 11.4 vs Josh Downs 10.9. Keeping Emeka Egbuka gives you a 51% chance to win vs 51% with Josh Downs.",
+     "detail": "Emeka Egbuka 11.4 vs Josh Downs 10.9. Keeping Emeka Egbuka gives you a 52% chance to win vs 51% with Josh Downs.",
      "tab": "home"
     }
    ]
@@ -135,14 +135,14 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Seahawks D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +3.1 pts a week in your lineup the rest of the way, title odds +3.5%.",
+     "detail": "Real upgrade: about +3.1 pts a week in your lineup the rest of the way, title odds +3.4%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Luther Burden III or Jaylen Warren",
-     "detail": "Luther Burden III 13.6 vs Jaylen Warren 12.6. Keeping Luther Burden III gives you a 63% chance to win vs 62% with Jaylen Warren.",
+     "detail": "Luther Burden III 13.2 vs Jaylen Warren 12.6. Keeping Luther Burden III gives you a 63% chance to win vs 62% with Jaylen Warren.",
      "tab": "home"
     }
    ]
