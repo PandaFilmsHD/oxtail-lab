@@ -14691,5 +14691,40 @@
    8.6
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLRECYDS-26DEC13CHIMIA-CHIRODUNZE15-80",
+  "side": "Yes",
+  "label": "Rome Odunze 80+ rec yds",
+  "stat": "rec_yds",
+  "strike": 79.5,
+  "cost": 25,
+  "fee": 2.0,
+  "p": 42.2,
+  "edge": 17.2,
+  "ev": 56.1,
+  "at": "2026-12-13T20:23:53+00:00",
+  "date": "2026-12-13",
+  "q": 3,
+  "clock": "4:19",
+  "score": "CHI 26, MIA 20",
+  "game": "CHI @ MIA",
+  "home": "MIA",
+  "away": "CHI",
+  "week": 14,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": "Rome Odunze",
+  "team": "CHI",
+  "had": 63.0,
+  "proj_full": 60.3,
+  "proj_left": 20.0,
+  "line": 80,
+  "need": 16.5,
+  "range": [
+   0.0,
+   11.6,
+   29.8
+  ],
+  "posted": false
  }
 ]
