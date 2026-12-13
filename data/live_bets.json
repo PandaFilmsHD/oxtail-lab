@@ -13196,5 +13196,40 @@
   "player": null,
   "team": null,
   "posted": false
+ },
+ {
+  "ticker": "KXNFLREC-26DEC13TENDET-TENCTATE14-4",
+  "side": "No",
+  "label": "Carnell Tate under 4 catches",
+  "stat": "rec",
+  "strike": 3.5,
+  "cost": 15,
+  "fee": 1.0,
+  "p": 24.9,
+  "edge": 9.9,
+  "ev": 55.7,
+  "at": "2026-12-13T18:46:31+00:00",
+  "date": "2026-12-13",
+  "q": 2,
+  "clock": "15:00",
+  "score": "TEN 0, DET 7",
+  "game": "TEN @ DET",
+  "home": "DET",
+  "away": "TEN",
+  "week": 14,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": "Carnell Tate",
+  "team": "TEN",
+  "had": 1.0,
+  "proj_full": 6.3,
+  "proj_left": 5.1,
+  "line": 4,
+  "need": 2.5,
+  "range": [
+   2.5,
+   4.6,
+   7.0
+  ],
+  "posted": false
  }
 ]
