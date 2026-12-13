@@ -13706,5 +13706,30 @@
    3.0
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLTOTAL-26DEC13INDPHI-37",
+  "side": "No",
+  "label": "IND @ PHI under 36.5",
+  "stat": "total",
+  "strike": 36.5,
+  "cost": 53,
+  "fee": 2.0,
+  "p": 68.0,
+  "edge": 15.0,
+  "ev": 23.6,
+  "at": "2026-12-13T19:09:56+00:00",
+  "date": "2026-12-13",
+  "q": 2,
+  "clock": "2:17",
+  "score": "IND 10, PHI 0",
+  "game": "IND @ PHI",
+  "home": "PHI",
+  "away": "IND",
+  "week": 14,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": null,
+  "team": null,
+  "posted": false
  }
 ]
