@@ -1259,6 +1259,11 @@
    "at": "2026-12-13T16:42:58.867917+00:00",
    "n": 4,
    "sha256": "f766f0c952b9aa20550570b8d6ae724fcbba4a23a7a7779ab5c6414851de25de"
+  },
+  {
+   "at": "2026-12-13T16:53:04.574843+00:00",
+   "n": 2,
+   "sha256": "35f3d7fde9e92705b418b0327eb1681aee15aeba019798f25219e227b84927c5"
   }
  ],
  "kal_best": [
@@ -6737,6 +6742,11 @@
    "at": "2026-12-13T16:42:59.397764+00:00",
    "ch": "RECEIPTS",
    "id": "1581713055103062178"
+  },
+  {
+   "at": "2026-12-13T16:53:04.970518+00:00",
+   "ch": "RECEIPTS",
+   "id": "1581715595492200488"
   }
  ],
  "parlay_days": {
@@ -8981,7 +8991,7 @@
   "2026-12-11": 0,
   "2026-12-12": 0
  },
- "receipt_at": "2026-12-13T16:42:58.867917+00:00",
+ "receipt_at": "2026-12-13T16:53:04.574843+00:00",
  "receipted": [
   "Aaron Jones|Carries",
   "Ameer Abdullah|Anytime TD",
@@ -9040,6 +9050,7 @@
   "Drake London|Catches",
   "Dylan Sampson|Anytime TD",
   "Dylan Sampson|Catches",
+  "Emeka Egbuka|Anytime TD",
   "Emeka Egbuka|Catches",
   "Emeka Egbuka|Rec yds",
   "Emmett Johnson|Catches",
@@ -9925,6 +9936,7 @@
   "Ted Hurst III|Rec yds",
   "Tommy DeVito|Pass yds",
   "Tommy DeVito|Rush yds",
+  "Tommy Tremble|Catches",
   "Tommy Tremble|Rec yds",
   "Tony Pollard|Carries",
   "Tony Pollard|Rush yds",
