@@ -12831,5 +12831,30 @@
    207.6
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLGAME-26DEC13DENNYJ-NYJ",
+  "side": "Yes",
+  "label": "NYJ to win",
+  "stat": "ml",
+  "strike": null,
+  "cost": 31,
+  "fee": 2.0,
+  "p": 47.9,
+  "edge": 16.9,
+  "ev": 45.0,
+  "at": "2026-12-13T18:36:08+00:00",
+  "date": "2026-12-13",
+  "q": 1,
+  "clock": "3:00",
+  "score": "DEN 0, NYJ 3",
+  "game": "DEN @ NYJ",
+  "home": "NYJ",
+  "away": "DEN",
+  "week": 14,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": null,
+  "team": "NYJ",
+  "posted": false
  }
 ]
