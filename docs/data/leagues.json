@@ -5,17 +5,9 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 14,
-   "at": "2026-12-14T00:28:24Z",
-   "champ_pct": 19.2,
+   "at": "2026-12-14T00:38:10Z",
+   "champ_pct": 19.3,
    "todo": [
-    {
-     "urgent": false,
-     "icon": "\u2702\ufe0f",
-     "title": "Two healthy D/STs: drop Chargers D/ST",
-     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
-     "tab": "waivers",
-     "pos": "D"
-    },
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
@@ -26,16 +18,24 @@
     },
     {
      "urgent": false,
+     "icon": "\u2702\ufe0f",
+     "title": "Two healthy D/STs: drop Chargers D/ST",
+     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "tab": "waivers",
+     "pos": "D"
+    },
+    {
+     "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Kedon Slovis, drop Chargers D/ST",
-     "detail": "Real upgrade: about +1.6 pts a week in your lineup the rest of the way, title odds +1.7%.",
+     "detail": "Real upgrade: about +1.6 pts a week in your lineup the rest of the way, title odds +1.6%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
-     "title": "Toss-up at FLEX: KC Concepcion or Emanuel Wilson",
-     "detail": "KC Concepcion 9.8 vs Emanuel Wilson 9.0. Keeping KC Concepcion gives you a 30% chance to win vs 29% with Emanuel Wilson.",
+     "title": "Toss-up at FLEX: Konata Mumpfield or Emanuel Wilson",
+     "detail": "Konata Mumpfield 9.8 vs Emanuel Wilson 9.0. ",
      "tab": "home"
     }
    ]
@@ -45,7 +45,7 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-14T00:28:50Z",
+   "at": "2026-12-14T00:38:40Z",
    "champ_pct": 15.9,
    "todo": [
     {
@@ -66,7 +66,7 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Bo Nix, drop Joe Milton III",
-     "detail": "Real upgrade: about +1.1 pts a week in your lineup the rest of the way, title odds +1.1%.",
+     "detail": "Real upgrade: about +1.1 pts a week in your lineup the rest of the way, title odds +1.2%.",
      "tab": "waivers"
     },
     {
@@ -83,7 +83,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-14T00:28:59Z",
+   "at": "2026-12-14T00:38:50Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -107,7 +107,7 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-14T00:28:37Z",
+   "at": "2026-12-14T00:38:23Z",
    "champ_pct": 24.9,
    "todo": [
     {
