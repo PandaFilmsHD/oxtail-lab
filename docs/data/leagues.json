@@ -5,17 +5,9 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 14,
-   "at": "2026-12-14T14:45:47Z",
-   "champ_pct": 19.9,
+   "at": "2026-12-14T15:13:07Z",
+   "champ_pct": 20.0,
    "todo": [
-    {
-     "urgent": false,
-     "icon": "\u2702\ufe0f",
-     "title": "Two healthy D/STs: drop Chargers D/ST",
-     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
-     "tab": "waivers",
-     "pos": "D"
-    },
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
@@ -26,9 +18,17 @@
     },
     {
      "urgent": false,
+     "icon": "\u2702\ufe0f",
+     "title": "Two healthy D/STs: drop Chargers D/ST",
+     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "tab": "waivers",
+     "pos": "D"
+    },
+    {
+     "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Kedon Slovis, drop Chargers D/ST",
-     "detail": "Real upgrade: about +3.0 pts a week in your lineup the rest of the way, title odds +3.4%.",
+     "detail": "Real upgrade: about +3.0 pts a week in your lineup the rest of the way, title odds +3.3%.",
      "tab": "waivers"
     },
     {
@@ -45,8 +45,8 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-14T14:46:12Z",
-   "champ_pct": 16.1,
+   "at": "2026-12-14T15:13:35Z",
+   "champ_pct": 16.2,
    "todo": [
     {
      "urgent": false,
@@ -59,14 +59,14 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Pat Bryant, drop DeMario Douglas",
-     "detail": "Real upgrade: about +2.3 pts a week in your lineup the rest of the way, title odds +1.9%.",
+     "detail": "Real upgrade: about +2.2 pts a week in your lineup the rest of the way, title odds +2.2%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Bo Nix, drop Joe Milton III",
-     "detail": "Real upgrade: about +1.4 pts a week in your lineup the rest of the way, title odds +1.0%.",
+     "detail": "Real upgrade: about +1.4 pts a week in your lineup the rest of the way.",
      "tab": "waivers"
     },
     {
@@ -83,7 +83,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-14T14:46:23Z",
+   "at": "2026-12-14T15:13:46Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -107,14 +107,14 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-14T14:45:59Z",
+   "at": "2026-12-14T15:13:21Z",
    "champ_pct": 20.3,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Seahawks D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +3.5 pts a week in your lineup the rest of the way, title odds +3.9%.",
+     "detail": "Real upgrade: about +3.5 pts a week in your lineup the rest of the way, title odds +3.6%.",
      "tab": "waivers"
     },
     {
