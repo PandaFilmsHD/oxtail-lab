@@ -5,17 +5,9 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 14,
-   "at": "2026-12-14T23:26:17Z",
+   "at": "2026-12-14T23:53:37Z",
    "champ_pct": 20.2,
    "todo": [
-    {
-     "urgent": false,
-     "icon": "\u2702\ufe0f",
-     "title": "Two healthy TEs: drop Cade Otton",
-     "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
-     "tab": "waivers",
-     "pos": "TE"
-    },
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
@@ -26,16 +18,24 @@
     },
     {
      "urgent": false,
+     "icon": "\u2702\ufe0f",
+     "title": "Two healthy TEs: drop Cade Otton",
+     "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "tab": "waivers",
+     "pos": "TE"
+    },
+    {
+     "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Puka Nacua, drop Konata Mumpfield",
-     "detail": "Real upgrade: about +8.6 pts a week in your lineup the rest of the way, title odds +11.3%.",
+     "detail": "Real upgrade: about +8.6 pts a week in your lineup the rest of the way, title odds +10.5%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Kedon Slovis, drop Chargers D/ST",
-     "detail": "Real upgrade: about +3.0 pts a week in your lineup the rest of the way, title odds +2.5%.",
+     "detail": "Real upgrade: about +3.0 pts a week in your lineup the rest of the way, title odds +3.1%.",
      "tab": "waivers"
     }
    ]
@@ -45,28 +45,28 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-14T23:26:37Z",
+   "at": "2026-12-14T23:54:02Z",
    "champ_pct": 15.3,
    "todo": [
     {
-     "urgent": false,
-     "icon": "\ud83e\ude79",
-     "title": "Bhayshul Tuten might not play (69%)",
-     "detail": "If he's ruled out, start Emmett Johnson (8.3).",
+     "urgent": true,
+     "icon": "\ud83d\udce3",
+     "title": "Status change: Bhayshul Tuten",
+     "detail": "QUESTIONABLE \u2192 ACTIVE. Recheck your lineup.",
      "tab": "home"
     },
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Pat Bryant, drop DeMario Douglas",
-     "detail": "Real upgrade: about +2.2 pts a week in your lineup the rest of the way, title odds +2.0%.",
+     "detail": "Real upgrade: about +2.2 pts a week in your lineup the rest of the way, title odds +2.1%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Bo Nix, drop Joe Milton III",
-     "detail": "Real upgrade: about +1.4 pts a week in your lineup the rest of the way, title odds +1.1%.",
+     "detail": "Real upgrade: about +1.4 pts a week in your lineup the rest of the way, title odds +1.2%.",
      "tab": "waivers"
     },
     {
@@ -83,21 +83,21 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-14T23:26:46Z",
+   "at": "2026-12-14T23:54:12Z",
    "champ_pct": 0.0,
    "todo": [
+    {
+     "urgent": true,
+     "icon": "\ud83d\udce3",
+     "title": "Status change: Bhayshul Tuten",
+     "detail": "QUESTIONABLE \u2192 ACTIVE. Recheck your lineup.",
+     "tab": "home"
+    },
     {
      "urgent": true,
      "icon": "\ud83e\ude79",
      "title": "Darren Waller might not play (0%)",
      "detail": "Add Dalton Kincaid and drop David Montgomery (+8.0 pts).",
-     "tab": "home"
-    },
-    {
-     "urgent": false,
-     "icon": "\ud83e\ude79",
-     "title": "Bhayshul Tuten might not play (69%)",
-     "detail": "If he's ruled out, start Rashee Rice (11.3).",
      "tab": "home"
     },
     {
@@ -114,21 +114,21 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-14T23:26:27Z",
-   "champ_pct": 19.9,
+   "at": "2026-12-14T23:53:50Z",
+   "champ_pct": 19.8,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Seahawks D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +3.7 pts a week in your lineup the rest of the way, title odds +3.8%.",
+     "detail": "Real upgrade: about +3.7 pts a week in your lineup the rest of the way, title odds +3.7%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Puka Nacua, drop Jordyn Tyson",
-     "detail": "Real upgrade: about +3.7 pts a week in your lineup the rest of the way, title odds +7.9%.",
+     "detail": "Real upgrade: about +3.7 pts a week in your lineup the rest of the way, title odds +8.1%.",
      "tab": "waivers"
     },
     {
