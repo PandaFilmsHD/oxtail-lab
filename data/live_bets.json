@@ -16121,5 +16121,40 @@
    9.1
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLREC-26DEC13BUFGB-GBCWATSON9-3",
+  "side": "No",
+  "label": "Christian Watson under 3 catches",
+  "stat": "rec",
+  "strike": 2.5,
+  "cost": 16,
+  "fee": 1.0,
+  "p": 32.6,
+  "edge": 16.6,
+  "ev": 91.7,
+  "at": "2026-12-14T03:19:42+00:00",
+  "date": "2026-12-13",
+  "q": 3,
+  "clock": "14:22",
+  "score": "BUF 13, GB 23",
+  "game": "BUF @ GB",
+  "home": "GB",
+  "away": "BUF",
+  "week": 14,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": "Christian Watson",
+  "team": "GB",
+  "had": 2.0,
+  "proj_full": 4.7,
+  "proj_left": 1.9,
+  "line": 3,
+  "need": 0.5,
+  "range": [
+   0.0,
+   1.6,
+   2.9
+  ],
+  "posted": false
  }
 ]
