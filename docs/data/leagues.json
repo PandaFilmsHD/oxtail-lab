@@ -5,8 +5,8 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 14,
-   "at": "2026-12-14T00:09:27Z",
-   "champ_pct": 19.3,
+   "at": "2026-12-14T00:18:53Z",
+   "champ_pct": 19.2,
    "todo": [
     {
      "urgent": false,
@@ -28,14 +28,14 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Kedon Slovis, drop Chargers D/ST",
-     "detail": "Real upgrade: about +1.6 pts a week in your lineup the rest of the way, title odds +1.6%.",
+     "detail": "Real upgrade: about +1.6 pts a week in your lineup the rest of the way, title odds +1.7%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
-     "title": "Toss-up at FLEX: Konata Mumpfield or Xavier Hutchinson",
-     "detail": "Konata Mumpfield 9.2 vs Xavier Hutchinson 8.8. Keeping Konata Mumpfield gives you a 29% chance to win vs 28% with Xavier Hutchinson.",
+     "title": "Toss-up at FLEX: KC Concepcion or Emanuel Wilson",
+     "detail": "KC Concepcion 9.8 vs Emanuel Wilson 9.0. Keeping KC Concepcion gives you a 30% chance to win vs 29% with Emanuel Wilson.",
      "tab": "home"
     }
    ]
@@ -45,7 +45,7 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-14T00:09:49Z",
+   "at": "2026-12-14T00:19:13Z",
    "champ_pct": 15.9,
    "todo": [
     {
@@ -59,14 +59,14 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Pat Bryant, drop DeMario Douglas",
-     "detail": "Real upgrade: about +1.8 pts a week in your lineup the rest of the way, title odds +1.6%.",
+     "detail": "Real upgrade: about +1.8 pts a week in your lineup the rest of the way, title odds +1.7%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Bo Nix, drop Joe Milton III",
-     "detail": "Real upgrade: about +1.1 pts a week in your lineup the rest of the way, title odds +1.0%.",
+     "detail": "Real upgrade: about +1.1 pts a week in your lineup the rest of the way, title odds +1.1%.",
      "tab": "waivers"
     },
     {
@@ -83,7 +83,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-14T00:09:59Z",
+   "at": "2026-12-14T00:19:21Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -107,8 +107,8 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-14T00:09:38Z",
-   "champ_pct": 25.0,
+   "at": "2026-12-14T00:19:04Z",
+   "champ_pct": 24.7,
    "todo": [
     {
      "urgent": false,
@@ -121,7 +121,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Luther Burden III or Jaylen Warren",
-     "detail": "Luther Burden III 13.2 vs Jaylen Warren 12.5. Keeping Luther Burden III gives you a 61% chance to win vs 60% with Jaylen Warren.",
+     "detail": "Luther Burden III 13.2 vs Jaylen Warren 12.5. Keeping Luther Burden III gives you a 60% chance to win vs 59% with Jaylen Warren.",
      "tab": "home"
     }
    ]
