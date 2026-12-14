@@ -16016,5 +16016,40 @@
    20.0
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLREC-26DEC13BUFGB-BUFJCOOK4-4",
+  "side": "Yes",
+  "label": "James Cook III 4+ catches",
+  "stat": "rec",
+  "strike": 3.5,
+  "cost": 13,
+  "fee": 1.0,
+  "p": 26.8,
+  "edge": 13.8,
+  "ev": 91.4,
+  "at": "2026-12-14T02:10:51+00:00",
+  "date": "2026-12-13",
+  "q": 2,
+  "clock": "14:57",
+  "score": "BUF 7, GB 10",
+  "game": "BUF @ GB",
+  "home": "GB",
+  "away": "BUF",
+  "week": 14,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": "James Cook III",
+  "team": "BUF",
+  "had": 1.0,
+  "proj_full": 1.5,
+  "proj_left": 1.4,
+  "line": 4,
+  "need": 2.5,
+  "range": [
+   0.9,
+   1.5,
+   2.6
+  ],
+  "posted": false
  }
 ]
