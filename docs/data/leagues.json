@@ -5,7 +5,7 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 14,
-   "at": "2026-12-14T15:13:07Z",
+   "at": "2026-12-14T15:40:40Z",
    "champ_pct": 20.0,
    "todo": [
     {
@@ -45,8 +45,8 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-14T15:13:35Z",
-   "champ_pct": 16.2,
+   "at": "2026-12-14T15:41:05Z",
+   "champ_pct": 16.1,
    "todo": [
     {
      "urgent": false,
@@ -83,7 +83,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-14T15:13:46Z",
+   "at": "2026-12-14T15:41:17Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -107,14 +107,14 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-14T15:13:21Z",
+   "at": "2026-12-14T15:40:52Z",
    "champ_pct": 20.3,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Seahawks D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +3.5 pts a week in your lineup the rest of the way, title odds +3.6%.",
+     "detail": "Real upgrade: about +3.5 pts a week in your lineup the rest of the way, title odds +3.5%.",
      "tab": "waivers"
     },
     {
