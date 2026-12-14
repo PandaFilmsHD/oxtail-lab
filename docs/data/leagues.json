@@ -5,17 +5,9 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 14,
-   "at": "2026-12-14T03:18:47Z",
-   "champ_pct": 19.9,
+   "at": "2026-12-14T03:28:09Z",
+   "champ_pct": 20.1,
    "todo": [
-    {
-     "urgent": false,
-     "icon": "\u2702\ufe0f",
-     "title": "Two healthy TEs: drop Cade Otton",
-     "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
-     "tab": "waivers",
-     "pos": "TE"
-    },
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
@@ -23,6 +15,14 @@
      "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
      "pos": "D"
+    },
+    {
+     "urgent": false,
+     "icon": "\u2702\ufe0f",
+     "title": "Two healthy TEs: drop Cade Otton",
+     "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "tab": "waivers",
+     "pos": "TE"
     },
     {
      "urgent": false,
@@ -45,8 +45,8 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-14T03:19:12Z",
-   "champ_pct": 15.4,
+   "at": "2026-12-14T03:28:34Z",
+   "champ_pct": 15.3,
    "todo": [
     {
      "urgent": false,
@@ -59,14 +59,14 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Pat Bryant, drop DeMario Douglas",
-     "detail": "Real upgrade: about +2.3 pts a week in your lineup the rest of the way, title odds +2.3%.",
+     "detail": "Real upgrade: about +2.3 pts a week in your lineup the rest of the way, title odds +2.1%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Bo Nix, drop Joe Milton III",
-     "detail": "Real upgrade: about +1.4 pts a week in your lineup the rest of the way, title odds +1.5%.",
+     "detail": "Real upgrade: about +1.4 pts a week in your lineup the rest of the way, title odds +1.1%.",
      "tab": "waivers"
     },
     {
@@ -83,14 +83,14 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-14T03:19:22Z",
+   "at": "2026-12-14T03:28:44Z",
    "champ_pct": 0.0,
    "todo": [
     {
      "urgent": true,
      "icon": "\ud83e\ude79",
      "title": "Darren Waller might not play (0%)",
-     "detail": "Add Dalton Kincaid and drop David Montgomery (+8.0 pts).",
+     "detail": "Add Dalton Kincaid and drop David Montgomery (+8.1 pts).",
      "tab": "home"
     },
     {
@@ -107,8 +107,8 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-14T03:19:00Z",
-   "champ_pct": 22.3,
+   "at": "2026-12-14T03:28:22Z",
+   "champ_pct": 22.2,
    "todo": [
     {
      "urgent": false,
