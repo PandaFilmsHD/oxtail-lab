@@ -15931,5 +15931,30 @@
    18.0
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLGAME-26DEC13BUFGB-BUF",
+  "side": "Yes",
+  "label": "BUF to win",
+  "stat": "ml",
+  "strike": null,
+  "cost": 46,
+  "fee": 2.0,
+  "p": 57.7,
+  "edge": 11.7,
+  "ev": 20.2,
+  "at": "2026-12-14T01:29:59+00:00",
+  "date": "2026-12-13",
+  "q": 1,
+  "clock": "14:17",
+  "score": "BUF 0, GB 0",
+  "game": "BUF @ GB",
+  "home": "GB",
+  "away": "BUF",
+  "week": 14,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": null,
+  "team": "BUF",
+  "posted": false
  }
 ]
