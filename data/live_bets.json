@@ -16156,5 +16156,40 @@
    2.9
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLRSHYDS-26DEC13BUFGB-BUFJCOOK4-95",
+  "side": "No",
+  "label": "James Cook III under 95 rush yds",
+  "stat": "rush_yds",
+  "strike": 94.5,
+  "cost": 28,
+  "fee": 2.0,
+  "p": 90.6,
+  "edge": 62.6,
+  "ev": 202.1,
+  "at": "2026-12-14T03:47:57+00:00",
+  "date": "2026-12-13",
+  "q": 3,
+  "clock": "2:10",
+  "score": "BUF 20, GB 30",
+  "game": "BUF @ GB",
+  "home": "GB",
+  "away": "BUF",
+  "week": 14,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": "James Cook III",
+  "team": "BUF",
+  "had": 56.0,
+  "proj_full": 99.5,
+  "proj_left": 23.0,
+  "line": 95,
+  "need": 38.5,
+  "range": [
+   3.1,
+   11.8,
+   24.8
+  ],
+  "posted": false
  }
 ]
