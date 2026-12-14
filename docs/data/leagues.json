@@ -5,17 +5,9 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 14,
-   "at": "2026-12-13T23:49:52Z",
+   "at": "2026-12-13T23:59:42Z",
    "champ_pct": 19.6,
    "todo": [
-    {
-     "urgent": false,
-     "icon": "\u2702\ufe0f",
-     "title": "Two healthy TEs: drop Cade Otton",
-     "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
-     "tab": "waivers",
-     "pos": "TE"
-    },
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
@@ -26,16 +18,24 @@
     },
     {
      "urgent": false,
+     "icon": "\u2702\ufe0f",
+     "title": "Two healthy TEs: drop Cade Otton",
+     "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "tab": "waivers",
+     "pos": "TE"
+    },
+    {
+     "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Kedon Slovis, drop Chargers D/ST",
-     "detail": "Real upgrade: about +1.6 pts a week in your lineup the rest of the way, title odds +1.7%.",
+     "detail": "Real upgrade: about +1.6 pts a week in your lineup the rest of the way, title odds +1.6%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
-     "title": "Toss-up at FLEX: Xavier Hutchinson or Konata Mumpfield",
-     "detail": "Xavier Hutchinson 8.8 vs Konata Mumpfield 8.8. Xavier Hutchinson is safer (floor 6.2 vs 2.5).",
+     "title": "Toss-up at FLEX: Konata Mumpfield or Xavier Hutchinson",
+     "detail": "Konata Mumpfield 9.2 vs Xavier Hutchinson 8.8. Keeping Konata Mumpfield gives you a 29% chance to win vs 28% with Xavier Hutchinson.",
      "tab": "home"
     }
    ]
@@ -45,8 +45,8 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-13T23:50:20Z",
-   "champ_pct": 15.2,
+   "at": "2026-12-14T00:00:07Z",
+   "champ_pct": 15.9,
    "todo": [
     {
      "urgent": false,
@@ -59,7 +59,7 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Pat Bryant, drop DeMario Douglas",
-     "detail": "Real upgrade: about +1.8 pts a week in your lineup the rest of the way, title odds +1.3%.",
+     "detail": "Real upgrade: about +1.8 pts a week in your lineup the rest of the way, title odds +1.5%.",
      "tab": "waivers"
     },
     {
@@ -83,7 +83,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-13T23:50:31Z",
+   "at": "2026-12-14T00:00:17Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -107,21 +107,21 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-13T23:50:06Z",
-   "champ_pct": 25.8,
+   "at": "2026-12-13T23:59:55Z",
+   "champ_pct": 25.7,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Seahawks D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +3.2 pts a week in your lineup the rest of the way, title odds +3.4%.",
+     "detail": "Real upgrade: about +3.2 pts a week in your lineup the rest of the way, title odds +3.5%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Luther Burden III or Jaylen Warren",
-     "detail": "Luther Burden III 13.2 vs Jaylen Warren 12.5. Keeping Luther Burden III gives you a 60% chance to win vs 59% with Jaylen Warren.",
+     "detail": "Luther Burden III 13.2 vs Jaylen Warren 12.5. Keeping Luther Burden III gives you a 61% chance to win vs 60% with Jaylen Warren.",
      "tab": "home"
     }
    ]

@@ -1297,6 +1297,11 @@
    "at": "2026-12-13T21:24:53.837582+00:00",
    "n": 1,
    "sha256": "decd9cac1d987715071d7abeb24c8552ec82174446e79e252f429dbd8e9b36f7"
+  },
+  {
+   "at": "2026-12-14T00:01:14.886735+00:00",
+   "n": 1,
+   "sha256": "9d774d63f4cbcdb24e535099d0abbe85e3453361e5468a0d5c2501e2bf2fa5eb"
   }
  ],
  "kal_best": [
@@ -7536,6 +7541,11 @@
    "at": "2026-12-13T23:41:39.208088+00:00",
    "ch": "KALSHI",
    "id": "1581818416019415041"
+  },
+  {
+   "at": "2026-12-14T00:01:15.380438+00:00",
+   "ch": "RECEIPTS",
+   "id": "1581823348885950614"
   }
  ],
  "parlay_days": {
@@ -9816,7 +9826,7 @@
   "2026-12-11": 0,
   "2026-12-12": 0
  },
- "receipt_at": "2026-12-13T21:24:53.837582+00:00",
+ "receipt_at": "2026-12-14T00:01:14.886735+00:00",
  "receipted": [
   "Aaron Jones|Carries",
   "Ameer Abdullah|Anytime TD",
@@ -9944,6 +9954,7 @@
   "Josh Cameron|Catches",
   "Josh Cameron|Rec yds",
   "Josh Jacobs|Carries",
+  "Josh Jacobs|Catches",
   "Josh Jacobs|Rush yds",
   "Josh Johnson|Pass yds",
   "Justin Jefferson|Catches",
