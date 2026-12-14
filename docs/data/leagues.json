@@ -5,7 +5,7 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 14,
-   "at": "2026-12-14T04:44:25Z",
+   "at": "2026-12-14T05:02:28Z",
    "champ_pct": 20.0,
    "todo": [
     {
@@ -45,7 +45,7 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-14T04:44:43Z",
+   "at": "2026-12-14T05:02:50Z",
    "champ_pct": 16.1,
    "todo": [
     {
@@ -59,7 +59,7 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Pat Bryant, drop DeMario Douglas",
-     "detail": "Real upgrade: about +2.3 pts a week in your lineup the rest of the way, title odds +2.3%.",
+     "detail": "Real upgrade: about +2.3 pts a week in your lineup the rest of the way, title odds +2.2%.",
      "tab": "waivers"
     },
     {
@@ -83,14 +83,14 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-14T04:44:51Z",
+   "at": "2026-12-14T05:03:01Z",
    "champ_pct": 0.0,
    "todo": [
     {
      "urgent": true,
      "icon": "\ud83e\ude79",
      "title": "Darren Waller might not play (0%)",
-     "detail": "Add Dalton Kincaid and drop David Montgomery (+8.1 pts).",
+     "detail": "Add Dalton Kincaid and drop David Montgomery (+8.0 pts).",
      "tab": "home"
     },
     {
@@ -107,21 +107,21 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-14T04:44:34Z",
-   "champ_pct": 20.8,
+   "at": "2026-12-14T05:02:38Z",
+   "champ_pct": 21.0,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Seahawks D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +3.4 pts a week in your lineup the rest of the way, title odds +3.4%.",
+     "detail": "Real upgrade: about +3.5 pts a week in your lineup the rest of the way, title odds +3.9%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Luther Burden III or Jaylen Warren",
-     "detail": "Luther Burden III 13.1 vs Jaylen Warren 12.5. Keeping Luther Burden III gives you a 58% chance to win vs 58% with Jaylen Warren.",
+     "detail": "Luther Burden III 13.1 vs Jaylen Warren 12.5. Keeping Luther Burden III gives you a 60% chance to win vs 59% with Jaylen Warren.",
      "tab": "home"
     }
    ]
