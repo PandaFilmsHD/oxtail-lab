@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T05:58:08+00:00",
+ "at": "2026-12-14T06:07:33+00:00",
  "buckets": {
   "GL|tot": {
    "evidence": 0.065,
@@ -74,13 +74,13 @@
    "u": 0.62
   },
   "KA|Catches|Yes|<25c": {
-   "evidence": 0.074,
-   "hit_pct": 31.6,
-   "k": 1.093,
-   "n": 19,
+   "evidence": 0.075,
+   "hit_pct": 30.0,
+   "k": 1.073,
+   "n": 20,
    "price_pct": 19.9,
-   "said_pct": 25.1,
-   "u": 9.01
+   "said_pct": 25.0,
+   "u": 8.01
   },
   "KA|Pass TDs|No|25-50c": {
    "evidence": 0.003,
@@ -875,22 +875,22 @@
    "u": -4.35
   },
   "PR|Carries|Under": {
-   "evidence": 0.024,
-   "hit_pct": 44.4,
-   "k": 0.934,
-   "n": 18,
+   "evidence": 0.025,
+   "hit_pct": 42.1,
+   "k": 0.915,
+   "n": 19,
    "price_pct": 51.0,
-   "said_pct": 54.6,
-   "u": -3.03
+   "said_pct": 54.7,
+   "u": -4.03
   },
   "PR|Catches|Over": {
-   "evidence": 0.084,
-   "hit_pct": 65.1,
-   "k": 1.224,
-   "n": 43,
-   "price_pct": 48.2,
-   "said_pct": 52.8,
-   "u": 13.05
+   "evidence": 0.085,
+   "hit_pct": 63.6,
+   "k": 1.204,
+   "n": 44,
+   "price_pct": 48.0,
+   "said_pct": 52.6,
+   "u": 12.05
   },
   "PR|Catches|Under": {
    "evidence": 0.024,
@@ -957,12 +957,12 @@
   },
   "PR|Rush yds|Under": {
    "evidence": 0.012,
-   "hit_pct": 46.2,
-   "k": 0.974,
-   "n": 13,
+   "hit_pct": 42.9,
+   "k": 0.959,
+   "n": 14,
    "price_pct": 50.0,
    "said_pct": 53.0,
-   "u": -1.66
+   "u": -2.66
   }
  },
  "prior_bets": 40

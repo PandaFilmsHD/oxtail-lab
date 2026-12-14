@@ -1758,6 +1758,7 @@
   "14|KA|KXNFLGAME-26DEC13ATLCLE-ATL|Yes",
   "14|KA|KXNFLPASSYDS-26DEC13NYGSEA-NYGJMCCARTHY9-250|Yes",
   "14|KA|KXNFLREC-26DEC13ATLCLE-CLEKCONCEPCION1-6|Yes",
+  "14|KA|KXNFLREC-26DEC13BUFGB-BUFKCOLEMAN0-3|Yes",
   "14|KA|KXNFLREC-26DEC13TBBAL-BALJLANE6-2|No",
   "14|KA|KXNFLRSHYDS-26DEC13CHIMIA-CHICWILLIAMS18-25|Yes",
   "14|KA|KXNFLRSHYDS-26DEC13CHIMIA-CHIKMONANGAI25-30|No",
@@ -3230,6 +3231,18 @@
    "u": 2.846,
    "win": true
   },
+  "KXNFLREC-26DEC13BUFGB-BUFJCOOK4-4|Yes": {
+   "actual": 3,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLREC-26DEC13BUFGB-GBCWATSON9-3|No": {
+   "actual": 6,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
   "KXNFLREC-26DEC13CHIMIA-CHILBURDEN10-4|No": {
    "actual": 2,
    "kind": "player",
@@ -3726,6 +3739,18 @@
    "actual": 79,
    "kind": "player",
    "u": 1.778,
+   "win": true
+  },
+  "KXNFLRECYDS-26DEC13BUFGB-BUFJCOOK4-25|Yes": {
+   "actual": 21,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLRECYDS-26DEC13BUFGB-GBCWATSON9-50|No": {
+   "actual": 48,
+   "kind": "player",
+   "u": 3.0,
    "win": true
   },
   "KXNFLRECYDS-26DEC13CHIMIA-CHILBURDEN10-30|No": {
@@ -4312,6 +4337,24 @@
   },
   "KXNFLRSHYDS-26DEC07DALSEA-DALJWILLIAMS33-40|Yes": {
    "actual": 32,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLRSHYDS-26DEC13BUFGB-BUFJCOOK4-95|No": {
+   "actual": 96,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLRSHYDS-26DEC13BUFGB-BUFRDAVIS7-5|Yes": {
+   "actual": 6,
+   "kind": "player",
+   "u": 4.0,
+   "win": true
+  },
+  "KXNFLRSHYDS-26DEC13BUFGB-BUFTJOHNSON26-15|Yes": {
+   "actual": 1,
    "kind": "player",
    "u": -1,
    "win": false
@@ -5224,9 +5267,9 @@
   }
  },
  "live_rec": {
-  "l": 325,
-  "u": -12.618,
-  "w": 164
+  "l": 330,
+  "u": -10.618,
+  "w": 166
  },
  "msgs": [
   {
@@ -7843,6 +7886,21 @@
    "at": "2026-12-14T05:03:47.016526+00:00",
    "ch": "RESULTS",
    "id": "1581899482390601749"
+  },
+  {
+   "at": "2026-12-14T06:07:33.987604+00:00",
+   "ch": "RESULTS",
+   "id": "1581915533454872587"
+  },
+  {
+   "at": "2026-12-14T06:07:34.903465+00:00",
+   "ch": "RESULTS",
+   "id": "1581915537913421997"
+  },
+  {
+   "at": "2026-12-14T06:07:35.748506+00:00",
+   "ch": "RESULTS",
+   "id": "1581915541390758030"
   }
  ],
  "parlay_days": {
@@ -11169,6 +11227,7 @@
   "2026-12-11T01:15:00Z": "2026-12-11T05:10:52.728965+00:00",
   "2026-12-13T18:00:00Z": "2026-12-13T22:04:13.089886+00:00",
   "2026-12-13T21:05:00Z": "2026-12-14T01:08:21.933801+00:00",
-  "2026-12-13T21:25:00Z": "2026-12-14T01:08:21.933801+00:00"
+  "2026-12-13T21:25:00Z": "2026-12-14T01:08:21.933801+00:00",
+  "2026-12-14T01:20:00Z": "2026-12-14T06:07:33.594718+00:00"
  }
 }
