@@ -16086,5 +16086,40 @@
    72.5
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLRSHYDS-26DEC13BUFGB-BUFRDAVIS7-5",
+  "side": "Yes",
+  "label": "Ray Davis 5+ rush yds",
+  "stat": "rush_yds",
+  "strike": 4.5,
+  "cost": 18,
+  "fee": 2.0,
+  "p": 39.8,
+  "edge": 21.8,
+  "ev": 99.2,
+  "at": "2026-12-14T03:03:07+00:00",
+  "date": "2026-12-13",
+  "q": 2,
+  "clock": "0:00",
+  "score": "BUF 13, GB 23",
+  "game": "BUF @ GB",
+  "home": "GB",
+  "away": "BUF",
+  "week": 14,
+  "how": "\ud83e\uddee Halftime re-sim: the rest of the game from BUF 13, GB 23 (model trained on 10 seasons of play-by-play)",
+  "player": "Ray Davis",
+  "team": "BUF",
+  "had": 0.0,
+  "proj_full": 9.2,
+  "proj_left": 3.7,
+  "line": 5,
+  "need": 4.5,
+  "range": [
+   0.0,
+   2.5,
+   9.1
+  ],
+  "posted": false
  }
 ]
