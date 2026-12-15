@@ -5,23 +5,9 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 15,
-   "at": "2026-12-15T12:29:00Z",
+   "at": "2026-12-15T12:56:32Z",
    "champ_pct": 26.3,
    "todo": [
-    {
-     "urgent": true,
-     "icon": "\ud83d\udce3",
-     "title": "Status change: Jahmyr Gibbs",
-     "detail": "OUT \u2192 QUESTIONABLE. Recheck your lineup.",
-     "tab": "home"
-    },
-    {
-     "urgent": true,
-     "icon": "\ud83d\udce3",
-     "title": "Status change: D'Andre Swift",
-     "detail": "OUT \u2192 QUESTIONABLE. Recheck your lineup.",
-     "tab": "home"
-    },
     {
      "urgent": false,
      "icon": "\ud83d\udd12",
@@ -36,6 +22,21 @@
      "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
      "pos": "D"
+    },
+    {
+     "urgent": false,
+     "icon": "\u2702\ufe0f",
+     "title": "Two healthy TEs: drop Cade Otton",
+     "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "tab": "waivers",
+     "pos": "TE"
+    },
+    {
+     "urgent": false,
+     "icon": "\ud83e\ude79",
+     "title": "D'Andre Swift might not play (70%)",
+     "detail": "If he's ruled out, start Dylan Sampson (8.9).",
+     "tab": "home"
     }
    ]
   },
@@ -44,7 +45,7 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-15T12:29:27Z",
+   "at": "2026-12-15T12:56:56Z",
    "champ_pct": 14.5,
    "todo": [
     {
@@ -75,16 +76,9 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-15T12:29:40Z",
+   "at": "2026-12-15T12:57:06Z",
    "champ_pct": 0.0,
    "todo": [
-    {
-     "urgent": true,
-     "icon": "\ud83d\udce3",
-     "title": "Status change: Darren Waller",
-     "detail": "OUT \u2192 QUESTIONABLE. Recheck your lineup.",
-     "tab": "home"
-    },
     {
      "urgent": false,
      "icon": "\ud83d\udd12",
@@ -105,6 +99,13 @@
      "title": "Darren Waller might not play (70%)",
      "detail": "If he's ruled out, Tyler Higbee is the best pickup.",
      "tab": "home"
+    },
+    {
+     "urgent": false,
+     "icon": "\ud83d\udce5",
+     "title": "Claim Cade Otton, drop David Montgomery",
+     "detail": "Real upgrade: about +4.0 pts a week in your lineup the rest of the way. Fill-in only: keep Darren Waller, and drop Cade Otton once he's back.",
+     "tab": "waivers"
     }
    ]
   },
@@ -113,7 +114,7 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-15T12:29:13Z",
+   "at": "2026-12-15T12:56:44Z",
    "champ_pct": 0.0,
    "todo": [
     {
