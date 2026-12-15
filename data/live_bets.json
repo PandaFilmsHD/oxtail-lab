@@ -16336,5 +16336,40 @@
   "player": null,
   "team": null,
   "posted": false
+ },
+ {
+  "ticker": "KXNFLPASSTDS-26DEC14PITJAC-JACTLAWRENCE16-2",
+  "side": "Yes",
+  "label": "Trevor Lawrence 2+ pass TDs",
+  "stat": "pass_tds",
+  "strike": 1.5,
+  "cost": 13,
+  "fee": 1.0,
+  "p": 27.5,
+  "edge": 14.5,
+  "ev": 96.6,
+  "at": "2026-12-15T02:16:30+00:00",
+  "date": "2026-12-14",
+  "q": 2,
+  "clock": "6:53",
+  "score": "PIT 6, JAX 10",
+  "game": "PIT @ JAX",
+  "home": "JAX",
+  "away": "PIT",
+  "week": 14,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": "Trevor Lawrence",
+  "team": "JAX",
+  "had": 0.0,
+  "proj_full": 1.5,
+  "proj_left": 0.9,
+  "line": 2,
+  "need": 1.5,
+  "range": [
+   0.0,
+   1.0,
+   1.6
+  ],
+  "posted": false
  }
 ]
