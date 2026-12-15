@@ -5,17 +5,9 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 14,
-   "at": "2026-12-14T23:53:37Z",
+   "at": "2026-12-15T00:21:06Z",
    "champ_pct": 20.2,
    "todo": [
-    {
-     "urgent": false,
-     "icon": "\u2702\ufe0f",
-     "title": "Two healthy D/STs: drop Chargers D/ST",
-     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
-     "tab": "waivers",
-     "pos": "D"
-    },
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
@@ -26,16 +18,24 @@
     },
     {
      "urgent": false,
+     "icon": "\u2702\ufe0f",
+     "title": "Two healthy D/STs: drop Chargers D/ST",
+     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "tab": "waivers",
+     "pos": "D"
+    },
+    {
+     "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Puka Nacua, drop Konata Mumpfield",
-     "detail": "Real upgrade: about +8.6 pts a week in your lineup the rest of the way, title odds +10.5%.",
+     "detail": "Real upgrade: about +8.6 pts a week in your lineup the rest of the way, title odds +10.9%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Kedon Slovis, drop Chargers D/ST",
-     "detail": "Real upgrade: about +3.0 pts a week in your lineup the rest of the way, title odds +3.1%.",
+     "detail": "Real upgrade: about +3.0 pts a week in your lineup the rest of the way, title odds +2.7%.",
      "tab": "waivers"
     }
    ]
@@ -45,28 +45,21 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-14T23:54:02Z",
-   "champ_pct": 15.3,
+   "at": "2026-12-15T00:21:32Z",
+   "champ_pct": 15.2,
    "todo": [
-    {
-     "urgent": true,
-     "icon": "\ud83d\udce3",
-     "title": "Status change: Bhayshul Tuten",
-     "detail": "QUESTIONABLE \u2192 ACTIVE. Recheck your lineup.",
-     "tab": "home"
-    },
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Pat Bryant, drop DeMario Douglas",
-     "detail": "Real upgrade: about +2.2 pts a week in your lineup the rest of the way, title odds +2.1%.",
+     "detail": "Real upgrade: about +2.2 pts a week in your lineup the rest of the way, title odds +2.0%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Bo Nix, drop Joe Milton III",
-     "detail": "Real upgrade: about +1.4 pts a week in your lineup the rest of the way, title odds +1.2%.",
+     "detail": "Real upgrade: about +1.4 pts a week in your lineup the rest of the way.",
      "tab": "waivers"
     },
     {
@@ -75,6 +68,13 @@
      "title": "Playoff stash: add Kedon Slovis, drop Austin Ekeler",
      "detail": "+21.9 lineup pts over weeks 15, 16, 17 (NYJ, @NO, LV). Grab him before someone else does.",
      "tab": "waivers"
+    },
+    {
+     "urgent": false,
+     "icon": "\ud83e\udd14",
+     "title": "Toss-up at WR: Emeka Egbuka or Rashee Rice",
+     "detail": "Emeka Egbuka 11.6 vs Rashee Rice 11.3. Matchups: Emeka Egbuka vs #8, Rashee Rice vs #21 (32 = easiest).",
+     "tab": "home"
     }
    ]
   },
@@ -83,16 +83,9 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-14T23:54:12Z",
+   "at": "2026-12-15T00:21:43Z",
    "champ_pct": 0.0,
    "todo": [
-    {
-     "urgent": true,
-     "icon": "\ud83d\udce3",
-     "title": "Status change: Bhayshul Tuten",
-     "detail": "QUESTIONABLE \u2192 ACTIVE. Recheck your lineup.",
-     "tab": "home"
-    },
     {
      "urgent": true,
      "icon": "\ud83e\ude79",
@@ -114,8 +107,8 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-14T23:53:50Z",
-   "champ_pct": 19.8,
+   "at": "2026-12-15T00:21:20Z",
+   "champ_pct": 19.9,
    "todo": [
     {
      "urgent": false,
@@ -128,7 +121,7 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Puka Nacua, drop Jordyn Tyson",
-     "detail": "Real upgrade: about +3.7 pts a week in your lineup the rest of the way, title odds +8.1%.",
+     "detail": "Real upgrade: about +3.7 pts a week in your lineup the rest of the way, title odds +8.0%.",
      "tab": "waivers"
     },
     {
