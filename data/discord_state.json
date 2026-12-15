@@ -2618,6 +2618,12 @@
    "u": -1,
    "win": false
   },
+  "KXNFLPASSTDS-26DEC14PITJAC-JACTLAWRENCE16-2|Yes": {
+   "actual": 1,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
   "KXNFLPASSTDS-26NOV29BALHOU-BALJBRISSETT7-1|No": {
    "actual": 1,
    "kind": "player",
@@ -2863,6 +2869,18 @@
    "kind": "player",
    "u": -1,
    "win": false
+  },
+  "KXNFLPASSYDS-26DEC14PITJAC-JACTLAWRENCE16-175|Yes": {
+   "actual": 175,
+   "kind": "player",
+   "u": 0.754,
+   "win": true
+  },
+  "KXNFLPASSYDS-26DEC14PITJAC-PITMRUDOLPH2-175|Yes": {
+   "actual": 231,
+   "kind": "player",
+   "u": 0.923,
+   "win": true
   },
   "KXNFLPASSYDS-26NOV22MINSF-MINKCOUSINS8-250|No": {
    "actual": 235,
@@ -3415,6 +3433,18 @@
    "kind": "player",
    "u": -1,
    "win": false
+  },
+  "KXNFLREC-26DEC14PITJAC-PITGBERNARD17-2|No": {
+   "actual": 3,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLREC-26DEC14PITJAC-PITPFREIERMUTH88-5|No": {
+   "actual": 4,
+   "kind": "player",
+   "u": 2.571,
+   "win": true
   },
   "KXNFLREC-26NOV22MINSF-MINJJEFFERSON18-7|No": {
    "actual": 7,
@@ -3994,6 +4024,12 @@
   },
   "KXNFLRECYDS-26DEC13TENDET-TENXRESTREPO87-15|No": {
    "actual": 19,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLRECYDS-26DEC14PITJAC-PITGBERNARD17-5|No": {
+   "actual": 26,
    "kind": "player",
    "u": -1,
    "win": false
@@ -5308,9 +5344,9 @@
   }
  },
  "live_rec": {
-  "l": 333,
-  "u": -13.618,
-  "w": 166
+  "l": 336,
+  "u": -12.37,
+  "w": 169
  },
  "msgs": [
   {
@@ -7987,6 +8023,21 @@
    "at": "2026-12-15T05:08:24.713676+00:00",
    "ch": "RESULTS",
    "id": "1582263035223867433"
+  },
+  {
+   "at": "2026-12-15T06:02:15.036155+00:00",
+   "ch": "RESULTS",
+   "id": "1582276583752867916"
+  },
+  {
+   "at": "2026-12-15T06:02:16.222686+00:00",
+   "ch": "RESULTS",
+   "id": "1582276587489992736"
+  },
+  {
+   "at": "2026-12-15T06:02:17.818841+00:00",
+   "ch": "RESULTS",
+   "id": "1582276595945840693"
   }
  ],
  "parlay_days": {
@@ -8006,8 +8057,8 @@
  },
  "parlay_rec": {
   "l": 6,
-  "u": -1.822,
-  "w": 9
+  "u": -0.893,
+  "w": 11
  },
  "parlays": [
   {
@@ -8524,46 +8575,56 @@
    "at": "2026-12-14T23:54:48.243554+00:00",
    "day": "2026-12-14",
    "fair": -233,
+   "graded_at": "2026-12-15T06:02:14.716395+00:00",
    "legs": [
     {
+     "actual": 26,
      "kick": "2026-12-15T01:15:00Z",
      "label": "Germie Bernard Over 7.5 rec yds",
      "p": 80.5,
-     "res": null,
+     "res": true,
      "type": "prop"
     },
     {
+     "actual": 231,
      "kick": "2026-12-15T01:15:00Z",
      "label": "Mason Rudolph Over 119.5 pass yds",
      "p": 83.3,
-     "res": null,
+     "res": true,
      "type": "prop"
     }
    ],
    "p": 70.0,
+   "result": "win",
+   "u": 0.429,
    "week": "14"
   },
   {
    "at": "2026-12-14T23:54:48.243554+00:00",
    "day": "2026-12-14",
    "fair": -200,
+   "graded_at": "2026-12-15T06:02:14.716395+00:00",
    "legs": [
     {
+     "actual": 26,
      "kick": "2026-12-15T01:15:00Z",
      "label": "Germie Bernard Over 7.5 rec yds",
      "p": 80.5,
-     "res": null,
+     "res": true,
      "type": "prop"
     },
     {
+     "actual": 231,
      "kick": "2026-12-15T01:15:00Z",
      "label": "Mason Rudolph Over 130.5 pass yds",
      "p": 78.6,
-     "res": null,
+     "res": true,
      "type": "prop"
     }
    ],
    "p": 66.7,
+   "result": "win",
+   "u": 0.5,
    "week": "14"
   }
  ],
