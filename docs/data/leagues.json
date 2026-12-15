@@ -5,7 +5,7 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 15,
-   "at": "2026-12-15T15:43:07Z",
+   "at": "2026-12-15T16:10:20Z",
    "champ_pct": 26.5,
    "todo": [
     {
@@ -18,18 +18,18 @@
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
-     "title": "Two healthy TEs: drop Cade Otton",
-     "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
-     "tab": "waivers",
-     "pos": "TE"
-    },
-    {
-     "urgent": false,
-     "icon": "\u2702\ufe0f",
      "title": "Two healthy D/STs: drop Chargers D/ST",
      "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
      "pos": "D"
+    },
+    {
+     "urgent": false,
+     "icon": "\u2702\ufe0f",
+     "title": "Two healthy TEs: drop Cade Otton",
+     "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "tab": "waivers",
+     "pos": "TE"
     },
     {
      "urgent": false,
@@ -45,7 +45,7 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-15T15:43:29Z",
+   "at": "2026-12-15T16:10:40Z",
    "champ_pct": 15.4,
    "todo": [
     {
@@ -59,7 +59,7 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Anthony Richardson Sr., drop Joe Milton III",
-     "detail": "Real upgrade: about +5.2 pts a week in your lineup the rest of the way, title odds +5.3%.",
+     "detail": "Real upgrade: about +5.2 pts a week in your lineup the rest of the way, title odds +5.4%.",
      "tab": "waivers"
     },
     {
@@ -83,7 +83,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-15T15:43:40Z",
+   "at": "2026-12-15T16:10:51Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -97,7 +97,7 @@
      "urgent": false,
      "icon": "\ud83e\ude79",
      "title": "Trevor Lawrence might not play (70%)",
-     "detail": "If he's ruled out, Anthony Richardson Sr. is the best pickup.",
+     "detail": "If he's ruled out, Cam Ward is the best pickup.",
      "tab": "home"
     },
     {
@@ -121,7 +121,7 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-15T15:43:17Z",
+   "at": "2026-12-15T16:10:30Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -147,9 +147,9 @@
     },
     {
      "urgent": false,
-     "icon": "\ud83c\udfc6",
-     "title": "Playoff stash: add Anthony Richardson Sr., drop Jordyn Tyson",
-     "detail": "+6.8 lineup pts over weeks 15, 16, 17 (@TEN, CIN, @CLE). Grab him before someone else does.",
+     "icon": "\ud83d\udce5",
+     "title": "Claim Tyler Warren, drop AJ Barner",
+     "detail": "Real upgrade: about +3.0 pts a week in your lineup the rest of the way.",
      "tab": "waivers"
     }
    ]

@@ -1343,6 +1343,11 @@
    "at": "2026-12-15T14:47:16.024033+00:00",
    "n": 11,
    "sha256": "4af7afb1f92f3a9523b2b07951d62275e304639f6b4f224271158b834c5c85c2"
+  },
+  {
+   "at": "2026-12-15T16:11:58.039422+00:00",
+   "n": 1,
+   "sha256": "9e0c4a259ac7326c9795c370c0fc8ade758026ed7b88a43c007126cb70ec397b"
   }
  ],
  "kal_best": [
@@ -8093,6 +8098,16 @@
    "at": "2026-12-15T14:47:17.628388+00:00",
    "ch": "KALSHI",
    "id": "1582408714873348131"
+  },
+  {
+   "at": "2026-12-15T16:11:58.784107+00:00",
+   "ch": "RECEIPTS",
+   "id": "1582430025339379764"
+  },
+  {
+   "at": "2026-12-15T16:11:59.647305+00:00",
+   "ch": "RESULTS",
+   "id": "1582430031127253115"
   }
  ],
  "parlay_days": {
@@ -10470,9 +10485,10 @@
   "2026-12-10": 0,
   "2026-12-11": 0,
   "2026-12-12": 0,
-  "2026-12-13": 8
+  "2026-12-13": 8,
+  "2026-12-14": 1
  },
- "receipt_at": "2026-12-15T14:47:16.024033+00:00",
+ "receipt_at": "2026-12-15T16:11:58.039422+00:00",
  "receipted": [
   "Aaron Jones|Carries",
   "Ameer Abdullah|Anytime TD",
@@ -11327,6 +11343,7 @@
   "KA|KXNFLTOTAL-26DEC20JACHOU-45|Yes",
   "KA|KXNFLTOTAL-26DEC20JACHOU-47|Yes",
   "KA|KXNFLTOTAL-26DEC20JACHOU-48|Yes",
+  "KA|KXNFLTOTAL-26DEC20MIAGB-35|No",
   "KA|KXNFLTOTAL-26DEC20MIAGB-43|No",
   "KA|KXNFLTOTAL-26DEC20MIAGB-47|No",
   "KA|KXNFLTOTAL-26DEC21NEKC-33|No",
