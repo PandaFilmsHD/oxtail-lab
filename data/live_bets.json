@@ -16226,5 +16226,30 @@
    220.6
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLSPREAD-26DEC14PITJAC-JAC3",
+  "side": "No",
+  "label": "JAX not by 3+",
+  "stat": "spread",
+  "strike": 2.5,
+  "cost": 38,
+  "fee": 2.0,
+  "p": 53.4,
+  "edge": 15.4,
+  "ev": 33.6,
+  "at": "2026-12-15T01:45:51+00:00",
+  "date": "2026-12-14",
+  "q": 1,
+  "clock": "3:30",
+  "score": "PIT 3, JAX 0",
+  "game": "PIT @ JAX",
+  "home": "JAX",
+  "away": "PIT",
+  "week": 14,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": null,
+  "team": "JAX",
+  "posted": false
  }
 ]
