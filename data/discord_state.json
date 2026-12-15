@@ -1792,6 +1792,9 @@
   "14|KA|KXNFLSPREAD-26DEC13NYGSEA-SEA17|Yes",
   "14|KA|KXNFLSPREAD-26DEC13NYGSEA-SEA8|Yes",
   "14|KA|KXNFLSPREAD-26DEC13TENDET-DET8|No",
+  "14|KA|KXNFLSPREAD-26DEC14PITJAC-JAC14|Yes",
+  "14|KA|KXNFLSPREAD-26DEC14PITJAC-JAC15|Yes",
+  "14|KA|KXNFLSPREAD-26DEC14PITJAC-JAC18|Yes",
   "14|KA|KXNFLTOTAL-26DEC10MINNE-34|No",
   "14|KA|KXNFLTOTAL-26DEC10MINNE-46|Yes",
   "14|KA|KXNFLTOTAL-26DEC10MINNE-49|Yes",
@@ -1850,7 +1853,14 @@
   "14|KA|KXNFLTOTAL-26DEC13TBBAL-42|No",
   "14|KA|KXNFLTOTAL-26DEC13TBBAL-43|No",
   "14|KA|KXNFLTOTAL-26DEC13TENDET-43|Yes",
-  "14|KA|KXNFLTOTAL-26DEC13TENDET-58|Yes"
+  "14|KA|KXNFLTOTAL-26DEC13TENDET-58|Yes",
+  "14|KA|KXNFLTOTAL-26DEC14PITJAC-32|No",
+  "14|KA|KXNFLTOTAL-26DEC14PITJAC-35|No",
+  "14|KA|KXNFLTOTAL-26DEC14PITJAC-38|No",
+  "14|KA|KXNFLTOTAL-26DEC14PITJAC-39|No",
+  "14|KA|KXNFLTOTAL-26DEC14PITJAC-40|No",
+  "14|KA|KXNFLTOTAL-26DEC14PITJAC-47|No",
+  "14|KA|KXNFLTOTAL-26DEC14PITJAC-50|No"
  ],
  "kal_shown": [
   "KA|KXNFLGAME-26DEC13ATLCLE-ATL|Yes",
@@ -2436,6 +2446,12 @@
   },
   "KXNFLGAME-26DEC13TENDET-TEN|Yes": {
    "actual": "24.0-31.0",
+   "kind": "game",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLGAME-26DEC14PITJAC-PIT|Yes": {
+   "actual": "9.0-27.0",
    "kind": "game",
    "u": -1,
    "win": false
@@ -4894,6 +4910,12 @@
    "u": -1,
    "win": false
   },
+  "KXNFLSPREAD-26DEC14PITJAC-JAC3|No": {
+   "actual": "9.0-27.0",
+   "kind": "game",
+   "u": -1,
+   "win": false
+  },
   "KXNFLSPREAD-26NOV22MINSF-SF8|Yes": {
    "actual": "10.0-35.0",
    "kind": "game",
@@ -5170,6 +5192,12 @@
    "u": -1,
    "win": false
   },
+  "KXNFLTOTAL-26DEC14PITJAC-38|Yes": {
+   "actual": "9.0-27.0",
+   "kind": "game",
+   "u": -1,
+   "win": false
+  },
   "KXNFLTOTAL-26NOV22MINSF-55|No": {
    "actual": "10.0-35.0",
    "kind": "game",
@@ -5280,8 +5308,8 @@
   }
  },
  "live_rec": {
-  "l": 330,
-  "u": -10.618,
+  "l": 333,
+  "u": -13.618,
   "w": 166
  },
  "msgs": [
@@ -7939,6 +7967,26 @@
    "at": "2026-12-14T23:54:50.908619+00:00",
    "ch": "PARLAYS",
    "id": "1582184123911508122"
+  },
+  {
+   "at": "2026-12-15T05:08:22.191525+00:00",
+   "ch": "RESULTS",
+   "id": "1582263024570335233"
+  },
+  {
+   "at": "2026-12-15T05:08:23.006379+00:00",
+   "ch": "RESULTS",
+   "id": "1582263027967856742"
+  },
+  {
+   "at": "2026-12-15T05:08:23.930817+00:00",
+   "ch": "RESULTS",
+   "id": "1582263032019689534"
+  },
+  {
+   "at": "2026-12-15T05:08:24.713676+00:00",
+   "ch": "RESULTS",
+   "id": "1582263035223867433"
   }
  ],
  "parlay_days": {
@@ -8886,11 +8934,15 @@
    "week": "14"
   },
   "G|JAX|tot|Under": {
+   "actual": null,
    "at": "2026-12-14T23:54:48.243554+00:00",
    "ch": "best",
+   "graded_at": "2026-12-15T05:08:21.914822+00:00",
    "kick": "2026-12-15T01:15:00Z",
    "price": -112,
+   "result": "win",
    "text": "PIT @ JAX: Under 37.5",
+   "u": 0.446,
    "units": 0.5,
    "week": "14"
   },
@@ -11280,8 +11332,8 @@
  "record": {
   "l": 30,
   "p": 0,
-  "u": 2.006,
-  "w": 30
+  "u": 2.452,
+  "w": 31
  },
  "record_by": {
   "best": {
@@ -11323,6 +11375,7 @@
   "2026-12-13T18:00:00Z": "2026-12-13T22:04:13.089886+00:00",
   "2026-12-13T21:05:00Z": "2026-12-14T01:08:21.933801+00:00",
   "2026-12-13T21:25:00Z": "2026-12-14T01:08:21.933801+00:00",
-  "2026-12-14T01:20:00Z": "2026-12-14T06:07:33.594718+00:00"
+  "2026-12-14T01:20:00Z": "2026-12-14T06:07:33.594718+00:00",
+  "2026-12-15T01:15:00Z": "2026-12-15T05:08:21.914822+00:00"
  }
 }
