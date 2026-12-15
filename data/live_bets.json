@@ -16311,5 +16311,30 @@
    234.4
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLTOTAL-26DEC14PITJAC-38",
+  "side": "Yes",
+  "label": "PIT @ JAX over 37.5",
+  "stat": "total",
+  "strike": 37.5,
+  "cost": 36,
+  "fee": 2.0,
+  "p": 46.4,
+  "edge": 10.4,
+  "ev": 22.2,
+  "at": "2026-12-15T01:58:39+00:00",
+  "date": "2026-12-14",
+  "q": 2,
+  "clock": "15:00",
+  "score": "PIT 3, JAX 3",
+  "game": "PIT @ JAX",
+  "home": "JAX",
+  "away": "PIT",
+  "week": 14,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": null,
+  "team": null,
+  "posted": false
  }
 ]
