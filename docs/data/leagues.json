@@ -5,8 +5,8 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 14,
-   "at": "2026-12-15T02:22:33Z",
-   "champ_pct": 20.3,
+   "at": "2026-12-15T02:31:58Z",
+   "champ_pct": 20.2,
    "todo": [
     {
      "urgent": false,
@@ -45,8 +45,8 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-15T02:22:55Z",
-   "champ_pct": 14.5,
+   "at": "2026-12-15T02:32:21Z",
+   "champ_pct": 14.6,
    "todo": [
     {
      "urgent": false,
@@ -83,14 +83,14 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-15T02:23:04Z",
+   "at": "2026-12-15T02:32:31Z",
    "champ_pct": 0.0,
    "todo": [
     {
      "urgent": true,
      "icon": "\ud83e\ude79",
      "title": "Darren Waller might not play (0%)",
-     "detail": "Add Dalton Kincaid and drop David Montgomery (+8.0 pts).",
+     "detail": "Add Dalton Kincaid and drop David Montgomery (+8.1 pts).",
      "tab": "home"
     },
     {
@@ -107,7 +107,7 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-15T02:22:44Z",
+   "at": "2026-12-15T02:32:10Z",
    "champ_pct": 19.6,
    "todo": [
     {
@@ -128,7 +128,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Luther Burden III or Jaylen Warren",
-     "detail": "Luther Burden III 13.1 vs Jaylen Warren 12.8. Matchups: Luther Burden III vs #16, Jaylen Warren vs #1 (32 = easiest).",
+     "detail": "Luther Burden III 13.1 vs Jaylen Warren 12.9. Matchups: Luther Burden III vs #16, Jaylen Warren vs #1 (32 = easiest).",
      "tab": "home"
     }
    ]
