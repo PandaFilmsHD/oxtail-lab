@@ -5,7 +5,7 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 15,
-   "at": "2026-12-15T08:19:19Z",
+   "at": "2026-12-15T08:49:10Z",
    "champ_pct": 22.9,
    "todo": [
     {
@@ -18,18 +18,18 @@
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
-     "title": "Two healthy TEs: drop Cade Otton",
-     "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
-     "tab": "waivers",
-     "pos": "TE"
-    },
-    {
-     "urgent": false,
-     "icon": "\u2702\ufe0f",
      "title": "Two healthy D/STs: drop Chargers D/ST",
      "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
      "pos": "D"
+    },
+    {
+     "urgent": false,
+     "icon": "\u2702\ufe0f",
+     "title": "Two healthy TEs: drop Cade Otton",
+     "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "tab": "waivers",
+     "pos": "TE"
     },
     {
      "urgent": false,
@@ -45,7 +45,7 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-15T08:19:45Z",
+   "at": "2026-12-15T08:49:36Z",
    "champ_pct": 15.4,
    "todo": [
     {
@@ -76,7 +76,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-15T08:19:54Z",
+   "at": "2026-12-15T08:49:48Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -104,7 +104,7 @@
      "urgent": false,
      "icon": "\ud83c\udfc6",
      "title": "Playoff stash: add Cam Ward, drop David Montgomery",
-     "detail": "+5.7 lineup pts over weeks 15, 16 (IND, @LV). Grab him before someone else does.",
+     "detail": "+5.4 lineup pts over weeks 15, 16 (IND, @LV). Grab him before someone else does.",
      "tab": "waivers"
     }
    ]
@@ -114,7 +114,7 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-15T08:19:32Z",
+   "at": "2026-12-15T08:49:23Z",
    "champ_pct": 0.0,
    "todo": [
     {
