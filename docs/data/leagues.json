@@ -5,17 +5,9 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 14,
-   "at": "2026-12-15T01:54:34Z",
+   "at": "2026-12-15T02:03:53Z",
    "champ_pct": 20.3,
    "todo": [
-    {
-     "urgent": false,
-     "icon": "\u2702\ufe0f",
-     "title": "Two healthy D/STs: drop Chargers D/ST",
-     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
-     "tab": "waivers",
-     "pos": "D"
-    },
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
@@ -23,6 +15,14 @@
      "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
      "pos": "TE"
+    },
+    {
+     "urgent": false,
+     "icon": "\u2702\ufe0f",
+     "title": "Two healthy D/STs: drop Chargers D/ST",
+     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "tab": "waivers",
+     "pos": "D"
     },
     {
      "urgent": false,
@@ -45,8 +45,8 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-15T01:54:55Z",
-   "champ_pct": 14.6,
+   "at": "2026-12-15T02:04:17Z",
+   "champ_pct": 14.5,
    "todo": [
     {
      "urgent": false,
@@ -83,7 +83,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-15T01:55:07Z",
+   "at": "2026-12-15T02:04:28Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -107,21 +107,21 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-15T01:54:44Z",
+   "at": "2026-12-15T02:04:05Z",
    "champ_pct": 19.6,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Seahawks D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +3.7 pts a week in your lineup the rest of the way, title odds +3.5%.",
+     "detail": "Real upgrade: about +3.7 pts a week in your lineup the rest of the way, title odds +4.0%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Puka Nacua, drop Jordyn Tyson",
-     "detail": "Real upgrade: about +3.7 pts a week in your lineup the rest of the way, title odds +7.6%.",
+     "detail": "Real upgrade: about +3.7 pts a week in your lineup the rest of the way, title odds +8.0%.",
      "tab": "waivers"
     },
     {
