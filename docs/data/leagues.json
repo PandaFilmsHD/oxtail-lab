@@ -5,7 +5,7 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 15,
-   "at": "2026-12-15T17:33:27Z",
+   "at": "2026-12-15T18:54:44Z",
    "champ_pct": 20.6,
    "todo": [
     {
@@ -45,7 +45,7 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-15T18:01:07Z",
+   "at": "2026-12-15T18:55:04Z",
    "champ_pct": 16.3,
    "todo": [
     {
@@ -61,13 +61,6 @@
      "title": "Claim Anthony Richardson Sr., drop Joe Milton III",
      "detail": "Real upgrade: about +5.2 pts a week in your lineup the rest of the way, title odds +5.0%.",
      "tab": "waivers"
-    },
-    {
-     "urgent": false,
-     "icon": "\ud83e\udd14",
-     "title": "Toss-up at FLEX: Travis Etienne Jr. or KC Concepcion",
-     "detail": "Travis Etienne Jr. 11.5 vs KC Concepcion 10.7. KC Concepcion has the higher ceiling (16.9 vs 13.4). Go with him if you need a big week.",
-     "tab": "home"
     }
    ]
   },
@@ -76,7 +69,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-15T18:28:23Z",
+   "at": "2026-12-15T18:55:13Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -114,7 +107,7 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-15T17:33:38Z",
+   "at": "2026-12-15T18:54:54Z",
    "champ_pct": 10.9,
    "todo": [
     {
@@ -142,7 +135,7 @@
      "urgent": false,
      "icon": "\ud83c\udfc6",
      "title": "Playoff stash: add Anthony Richardson Sr., drop Jordyn Tyson",
-     "detail": "+6.4 lineup pts over weeks 15, 16, 17 (@TEN, CIN, @CLE). Grab him before someone else does.",
+     "detail": "+6.5 lineup pts over weeks 15, 16, 17 (@TEN, CIN, @CLE). Grab him before someone else does.",
      "tab": "waivers"
     }
    ]
