@@ -6,7 +6,7 @@
    "team": "They Hit The Second Bower",
    "week": 15,
    "at": "2026-12-15T18:54:44Z",
-   "champ_pct": 20.6,
+   "champ_pct": 20.2,
    "todo": [
     {
      "urgent": false,
@@ -18,14 +18,6 @@
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
-     "title": "Two healthy TEs: drop Cade Otton",
-     "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
-     "tab": "waivers",
-     "pos": "TE"
-    },
-    {
-     "urgent": false,
-     "icon": "\u2702\ufe0f",
      "title": "Two healthy D/STs: drop Chargers D/ST",
      "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
@@ -33,9 +25,17 @@
     },
     {
      "urgent": false,
+     "icon": "\u2702\ufe0f",
+     "title": "Two healthy TEs: drop Cade Otton",
+     "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "tab": "waivers",
+     "pos": "TE"
+    },
+    {
+     "urgent": false,
      "icon": "\ud83e\ude79",
      "title": "D'Andre Swift might not play (70%)",
-     "detail": "If he's ruled out, start Dylan Sampson (8.9).",
+     "detail": "If he's ruled out, start Dylan Sampson (9.0).",
      "tab": "home"
     }
    ]
@@ -46,7 +46,7 @@
    "team": "Alex's Astounding Team",
    "week": 15,
    "at": "2026-12-15T18:55:04Z",
-   "champ_pct": 16.3,
+   "champ_pct": 17.5,
    "todo": [
     {
      "urgent": false,
@@ -59,7 +59,7 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Anthony Richardson Sr., drop Joe Milton III",
-     "detail": "Real upgrade: about +5.2 pts a week in your lineup the rest of the way, title odds +5.0%.",
+     "detail": "Real upgrade: about +5.3 pts a week in your lineup the rest of the way, title odds +5.1%.",
      "tab": "waivers"
     }
    ]
@@ -97,7 +97,7 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Buccaneers D/ST, drop Bills D/ST",
-     "detail": "Real upgrade: about +2.8 pts a week in your lineup the rest of the way.",
+     "detail": "Real upgrade: about +3.1 pts a week in your lineup the rest of the way.",
      "tab": "waivers"
     }
    ]
@@ -108,7 +108,7 @@
    "team": "Alex's Astounding Team",
    "week": 15,
    "at": "2026-12-15T18:54:54Z",
-   "champ_pct": 10.9,
+   "champ_pct": 11.2,
    "todo": [
     {
      "urgent": false,
@@ -128,7 +128,7 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Seahawks D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +3.4 pts a week in your lineup the rest of the way, title odds +3.0%.",
+     "detail": "Real upgrade: about +4.9 pts a week in your lineup the rest of the way, title odds +4.3%.",
      "tab": "waivers"
     },
     {
