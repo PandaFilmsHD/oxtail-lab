@@ -5,8 +5,8 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 14,
-   "at": "2026-12-15T01:26:32Z",
-   "champ_pct": 20.2,
+   "at": "2026-12-15T01:35:53Z",
+   "champ_pct": 20.3,
    "todo": [
     {
      "urgent": false,
@@ -45,8 +45,8 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-15T01:26:51Z",
-   "champ_pct": 14.9,
+   "at": "2026-12-15T01:36:14Z",
+   "champ_pct": 14.7,
    "todo": [
     {
      "urgent": false,
@@ -83,7 +83,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-15T01:27:00Z",
+   "at": "2026-12-15T01:36:24Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -107,28 +107,28 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-15T01:26:42Z",
+   "at": "2026-12-15T01:36:03Z",
    "champ_pct": 19.8,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Seahawks D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +3.7 pts a week in your lineup the rest of the way, title odds +3.6%.",
+     "detail": "Real upgrade: about +3.7 pts a week in your lineup the rest of the way, title odds +3.5%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Puka Nacua, drop Jordyn Tyson",
-     "detail": "Real upgrade: about +3.7 pts a week in your lineup the rest of the way, title odds +7.8%.",
+     "detail": "Real upgrade: about +3.7 pts a week in your lineup the rest of the way, title odds +7.7%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Luther Burden III or Jaylen Warren",
-     "detail": "Luther Burden III 13.1 vs Jaylen Warren 12.6. Keeping Luther Burden III gives you a 60% chance to win vs 60% with Jaylen Warren.",
+     "detail": "Luther Burden III 13.1 vs Jaylen Warren 12.4. Keeping Luther Burden III gives you a 59% chance to win vs 58% with Jaylen Warren.",
      "tab": "home"
     }
    ]
