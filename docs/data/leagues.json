@@ -5,17 +5,9 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 14,
-   "at": "2026-12-15T02:41:04Z",
+   "at": "2026-12-15T02:50:06Z",
    "champ_pct": 20.2,
    "todo": [
-    {
-     "urgent": false,
-     "icon": "\u2702\ufe0f",
-     "title": "Two healthy D/STs: drop Chargers D/ST",
-     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
-     "tab": "waivers",
-     "pos": "D"
-    },
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
@@ -23,6 +15,14 @@
      "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
      "pos": "TE"
+    },
+    {
+     "urgent": false,
+     "icon": "\u2702\ufe0f",
+     "title": "Two healthy D/STs: drop Chargers D/ST",
+     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "tab": "waivers",
+     "pos": "D"
     },
     {
      "urgent": false,
@@ -45,7 +45,7 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-15T02:41:28Z",
+   "at": "2026-12-15T02:50:26Z",
    "champ_pct": 14.8,
    "todo": [
     {
@@ -83,7 +83,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-15T02:41:40Z",
+   "at": "2026-12-15T02:50:34Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -107,7 +107,7 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 14,
-   "at": "2026-12-15T02:41:16Z",
+   "at": "2026-12-15T02:50:16Z",
    "champ_pct": 19.6,
    "todo": [
     {
@@ -128,7 +128,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Luther Burden III or Jaylen Warren",
-     "detail": "Luther Burden III 13.1 vs Jaylen Warren 12.9. Matchups: Luther Burden III vs #16, Jaylen Warren vs #1 (32 = easiest).",
+     "detail": "Luther Burden III 13.1 vs Jaylen Warren 12.7. Keeping Luther Burden III gives you a 58% chance to win vs 57% with Jaylen Warren.",
      "tab": "home"
     }
    ]
