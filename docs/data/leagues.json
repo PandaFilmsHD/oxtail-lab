@@ -5,7 +5,7 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 15,
-   "at": "2026-12-15T15:13:33Z",
+   "at": "2026-12-15T15:43:07Z",
    "champ_pct": 26.5,
    "todo": [
     {
@@ -18,18 +18,18 @@
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
-     "title": "Two healthy D/STs: drop Chargers D/ST",
-     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
-     "tab": "waivers",
-     "pos": "D"
-    },
-    {
-     "urgent": false,
-     "icon": "\u2702\ufe0f",
      "title": "Two healthy TEs: drop Cade Otton",
      "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
      "pos": "TE"
+    },
+    {
+     "urgent": false,
+     "icon": "\u2702\ufe0f",
+     "title": "Two healthy D/STs: drop Chargers D/ST",
+     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "tab": "waivers",
+     "pos": "D"
     },
     {
      "urgent": false,
@@ -45,7 +45,7 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-15T15:13:57Z",
+   "at": "2026-12-15T15:43:29Z",
    "champ_pct": 15.4,
    "todo": [
     {
@@ -59,7 +59,7 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Anthony Richardson Sr., drop Joe Milton III",
-     "detail": "Real upgrade: about +5.2 pts a week in your lineup the rest of the way, title odds +5.4%.",
+     "detail": "Real upgrade: about +5.2 pts a week in your lineup the rest of the way, title odds +5.3%.",
      "tab": "waivers"
     },
     {
@@ -73,7 +73,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Travis Etienne Jr. or KC Concepcion",
-     "detail": "Travis Etienne Jr. 11.5 vs KC Concepcion 10.8. KC Concepcion has the higher ceiling (16.9 vs 13.4). Go with him if you need a big week.",
+     "detail": "Travis Etienne Jr. 11.5 vs KC Concepcion 10.7. KC Concepcion has the higher ceiling (16.9 vs 13.4). Go with him if you need a big week.",
      "tab": "home"
     }
    ]
@@ -83,7 +83,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-15T15:14:07Z",
+   "at": "2026-12-15T15:43:40Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -121,7 +121,7 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-15T15:13:44Z",
+   "at": "2026-12-15T15:43:17Z",
    "champ_pct": 0.0,
    "todo": [
     {
