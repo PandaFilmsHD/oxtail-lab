@@ -16371,5 +16371,40 @@
    1.6
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLREC-26DEC14PITJAC-PITPFREIERMUTH88-5",
+  "side": "No",
+  "label": "Pat Freiermuth under 5 catches",
+  "stat": "rec",
+  "strike": 4.5,
+  "cost": 26,
+  "fee": 2.0,
+  "p": 40.8,
+  "edge": 14.8,
+  "ev": 45.9,
+  "at": "2026-12-15T03:11:20+00:00",
+  "date": "2026-12-14",
+  "q": 3,
+  "clock": "8:50",
+  "score": "PIT 9, JAX 17",
+  "game": "PIT @ JAX",
+  "home": "JAX",
+  "away": "PIT",
+  "week": 14,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": "Pat Freiermuth",
+  "team": "PIT",
+  "had": 4.0,
+  "proj_full": 2.6,
+  "proj_left": 1.4,
+  "line": 5,
+  "need": 0.5,
+  "range": [
+   0.0,
+   1.2,
+   2.0
+  ],
+  "posted": false
  }
 ]
