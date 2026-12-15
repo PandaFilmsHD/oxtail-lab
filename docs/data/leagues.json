@@ -11,14 +11,6 @@
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
-     "title": "Two healthy TEs: drop Cade Otton",
-     "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
-     "tab": "waivers",
-     "pos": "TE"
-    },
-    {
-     "urgent": false,
-     "icon": "\u2702\ufe0f",
      "title": "Two healthy D/STs: drop Chargers D/ST",
      "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
@@ -26,9 +18,17 @@
     },
     {
      "urgent": false,
+     "icon": "\u2702\ufe0f",
+     "title": "Two healthy TEs: drop Cade Otton",
+     "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "tab": "waivers",
+     "pos": "TE"
+    },
+    {
+     "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Puka Nacua, drop Konata Mumpfield",
-     "detail": "Real upgrade: about +8.6 pts a week in your lineup the rest of the way, title odds +11.1%.",
+     "detail": "Real upgrade: about +8.6 pts a week in your lineup the rest of the way, title odds +11.5%.",
      "tab": "waivers"
     },
     {
@@ -46,20 +46,20 @@
    "team": "Alex's Astounding Team",
    "week": 14,
    "at": "2026-12-15T06:28:44Z",
-   "champ_pct": 15.0,
+   "champ_pct": 14.9,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Pat Bryant, drop DeMario Douglas",
-     "detail": "Real upgrade: about +2.2 pts a week in your lineup the rest of the way, title odds +1.9%.",
+     "detail": "Real upgrade: about +2.2 pts a week in your lineup the rest of the way, title odds +2.3%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Bo Nix, drop Joe Milton III",
-     "detail": "Real upgrade: about +1.4 pts a week in your lineup the rest of the way, title odds +1.5%.",
+     "detail": "Real upgrade: about +1.4 pts a week in your lineup the rest of the way, title odds +1.0%.",
      "tab": "waivers"
     },
     {
@@ -104,7 +104,7 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Puka Nacua, drop DeMario Douglas",
-     "detail": "Real upgrade: about +4.6 pts a week in your lineup the rest of the way.",
+     "detail": "Real upgrade: about +4.5 pts a week in your lineup the rest of the way.",
      "tab": "waivers"
     }
    ]
@@ -128,21 +128,21 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Seahawks D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +3.7 pts a week in your lineup the rest of the way, title odds +3.0%.",
+     "detail": "Real upgrade: about +3.7 pts a week in your lineup the rest of the way, title odds +3.9%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Puka Nacua, drop Jordyn Tyson",
-     "detail": "Real upgrade: about +3.7 pts a week in your lineup the rest of the way, title odds +7.8%.",
+     "detail": "Real upgrade: about +3.7 pts a week in your lineup the rest of the way, title odds +7.9%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Luther Burden III or Jaylen Warren",
-     "detail": "Luther Burden III 13.2 vs Jaylen Warren 12.3. Keeping Luther Burden III gives you a 54% chance to win vs 53% with Jaylen Warren.",
+     "detail": "Luther Burden III 13.1 vs Jaylen Warren 12.3. Keeping Luther Burden III gives you a 54% chance to win vs 53% with Jaylen Warren.",
      "tab": "home"
     }
    ]
