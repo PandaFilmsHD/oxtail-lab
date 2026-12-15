@@ -16191,5 +16191,40 @@
    24.8
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLPASSYDS-26DEC14PITJAC-PITMRUDOLPH2-175",
+  "side": "Yes",
+  "label": "Mason Rudolph 175+ pass yds",
+  "stat": "pass_yds",
+  "strike": 174.5,
+  "cost": 50,
+  "fee": 2.0,
+  "p": 67.8,
+  "edge": 17.8,
+  "ev": 30.3,
+  "at": "2026-12-15T01:34:21+00:00",
+  "date": "2026-12-14",
+  "q": 1,
+  "clock": "9:03",
+  "score": "PIT 0, JAX 0",
+  "game": "PIT @ JAX",
+  "home": "JAX",
+  "away": "PIT",
+  "week": 14,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": "Mason Rudolph",
+  "team": "PIT",
+  "had": 28.0,
+  "proj_full": 179.3,
+  "proj_left": 179.1,
+  "line": 175,
+  "need": 146.5,
+  "range": [
+   133.4,
+   175.4,
+   220.6
+  ],
+  "posted": false
  }
 ]
