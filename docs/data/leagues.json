@@ -5,7 +5,7 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 15,
-   "at": "2026-12-15T20:47:04Z",
+   "at": "2026-12-15T21:42:17Z",
    "champ_pct": 20.2,
    "todo": [
     {
@@ -18,14 +18,6 @@
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
-     "title": "Two healthy D/STs: drop Chargers D/ST",
-     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
-     "tab": "waivers",
-     "pos": "D"
-    },
-    {
-     "urgent": false,
-     "icon": "\u2702\ufe0f",
      "title": "Two healthy TEs: drop Cade Otton",
      "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
@@ -33,8 +25,16 @@
     },
     {
      "urgent": false,
+     "icon": "\u2702\ufe0f",
+     "title": "Two healthy D/STs: drop Chargers D/ST",
+     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "tab": "waivers",
+     "pos": "D"
+    },
+    {
+     "urgent": false,
      "icon": "\ud83e\ude79",
-     "title": "D'Andre Swift might not play (70%)",
+     "title": "Jahmyr Gibbs might not play (70%)",
      "detail": "If he's ruled out, start Dylan Sampson (9.0).",
      "tab": "home"
     }
@@ -45,7 +45,7 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-15T20:47:29Z",
+   "at": "2026-12-15T21:42:42Z",
    "champ_pct": 17.7,
    "todo": [
     {
@@ -69,7 +69,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-15T20:47:41Z",
+   "at": "2026-12-15T21:42:55Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -83,7 +83,7 @@
      "urgent": false,
      "icon": "\ud83e\ude79",
      "title": "Trevor Lawrence might not play (70%)",
-     "detail": "If he's ruled out, Bryce Young is the best pickup.",
+     "detail": "If he's ruled out, Cam Ward is the best pickup.",
      "tab": "home"
     },
     {
@@ -107,7 +107,7 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-15T20:47:16Z",
+   "at": "2026-12-15T21:42:29Z",
    "champ_pct": 11.4,
    "todo": [
     {
@@ -128,7 +128,7 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Seahawks D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +4.5 pts a week in your lineup the rest of the way, title odds +4.0%.",
+     "detail": "Real upgrade: about +4.5 pts a week in your lineup the rest of the way, title odds +4.1%.",
      "tab": "waivers"
     },
     {
