@@ -282,6 +282,7 @@ def main():
         if (x["ticker"], x["side"]) in done: why = "already ordered"
         elif lead < R["min_lead_min"]: why = "too close to kickoff"
         elif lead > (R.get("angle_lead_hours", 72) if x.get("angle") else R["max_lead_hours"]) * 60: why = "too far out"
+        elif x.get("kind") == "total_no" and x.get("wx") is False: why = "under without bad weather"   # these lost ~13% on Kalshi in 2025 and 2026
         elif istot(x.get("label")) and game in tot_game: why = "already have a total in this game"   # one rung per game: stacking the ladder isn't extra edge
         elif any(SKIP_NEWS.search(n or "") for n in x.get("news") or []): why = "injury news"
         elif per_game.get(game, 0) >= R["max_per_game"]: why = "game limit"

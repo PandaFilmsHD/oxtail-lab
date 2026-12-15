@@ -237,6 +237,14 @@ def run():
     assert "T-M1" not in tk and "T-O1" not in tk and "T-N1" in tk, tk
     print("ok  catches and rec yds props skipped")
 
+    # 8c. game-total unders need the bad-weather angle
+    wu, nu = pick("A @ B under 46.5", "T-WU", 66, None, "G4"), pick("C @ D under 46.5", "T-NU", 66, None, "G5")
+    wu.update(type="game", kind="total_no", wx=True); nu.update(type="game", kind="total_no", wx=False)
+    setup([wu, nu]); bot.main()
+    tk = [o["ticker"] for o in orders()]
+    assert "T-WU" in tk and "T-NU" not in tk, tk
+    print("ok  unders without bad weather skipped")
+
     # 9. live is refused without the confirm phrase, even with live keys present
     os.environ.update(KALSHI_ENV="live", KALSHI_LIVE_KEY_ID="kid", KALSHI_LIVE_PRIVATE_KEY=PEM)
     setup([pick("L", "T-L", 66, "L", "G")])

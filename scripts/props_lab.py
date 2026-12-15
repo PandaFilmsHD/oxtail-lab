@@ -672,7 +672,7 @@ def main():
             def kadd(lab, pk_, c_, tick, kind, side="Yes"):
                 if c_ and 0.03 <= c_ <= 0.97:
                     KBUY.append({"why": gwhy + [f"💸 Kalshi: this share costs {round(100 * c_)}¢ plus about {round(100 * kfee(c_), 1)}¢ fee. Our sims say {round(100 * pk_)}%." + ("" if (angles or s_angles) else " No weather or schedule angle here, so this edge is Kalshi's price drifting from the sportsbooks' consensus.")], "label": lab, "side": side, "p": round(100 * pk_, 1), "cost": round(100 * c_), "fee": round(100 * kfee(c_), 1), "ev": round(100 * kbuy(pk_, c_), 1),
-                                 "edge": round(100 * (pk_ - c_), 1), "kick": k_, "ticker": tick, "type": "game", "kind": kind, "home": h, "away": a, "game": "-".join(sorted((h, a))),
+                                 "edge": round(100 * (pk_ - c_), 1), "kick": k_, "ticker": tick, "type": "game", "kind": kind, "home": h, "away": a, "game": "-".join(sorted((h, a))), "wx": bool(wx_angles),
                                  "angle": (bool(wx_angles) and tick == ang_tick and side == "No") if kind.startswith("total") else bool(s_angles)})   # weather angle: only the one under rung ~3 pts above the total
                 if wx_angles and kind.startswith("total") and tick == ang_tick and side == "No":
                     KBUY[-1]["why"] = list(KBUY[-1].get("why") or []) + ["⏰ Bet this early, one per game. On Kalshi (2025 to now) wind unders made about +8% at the main line and about +13% on this rung (about 3 pts above the total, ~60¢), bought 1 to 3 days out (the under gets about 1¢ pricier each day). Only +7 to 11% at kickoff because the price catches up to the forecast."]
@@ -1341,6 +1341,11 @@ def main():
     for x in KBUY:
         kal_apply(x, CAL)
     print(f"props_lab: Kalshi calibration from {CAL['n']} graded buys, overall {CAL.get('all')}: " + ", ".join(f"{k} {v['s']}" for k, v in CAL.get("bands", {}).items() if v["n"]))
+    # Dec 15 2026: no game-total UNDERS unless the bad-weather angle is on. Kalshi 2025-26, one bet per game, after fees: unders in every other
+    # game lost 13% at the line (407 games: -14.6% 2025, -10.3% 2026) and 6 to 10% on higher rungs; SNF/MNF and "Kalshi line above the books" unders
+    # did no better (-16%, 114). These slipped in through the SNF/MNF sim nudge or small price gaps (BUF @ GB under, week 14).
+    liq_ = liq
+    liq = lambda x: liq_(x) and not (x.get("kind") == "total_no" and not x.get("wx"))
     kal_out = {"at": KAL.get("at"), "n": len(KBUY), "calib": {k: v for k, v in CAL.items() if k != "band"},
                "buys": best_per(sorted([x for x in KBUY if 20 <= x["p"] <= 80 and x["edge"] >= 3 and x["ev"] >= 4 and liq(x)], key=lambda x: -x["edge"]))[:40],
                "safe": best_per(sorted([x for x in KBUY if x["p"] > 80 and x["edge"] >= 2.5 and x["ev"] >= 2 and liq(x)], key=lambda x: -x["edge"]))[:20],

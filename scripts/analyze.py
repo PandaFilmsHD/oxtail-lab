@@ -1195,7 +1195,19 @@ REM = [m for m in M["sched"] if CUR <= m[0] <= REG]
 # ---------------- live points this week (used by the season sim and the live card) ----------------
 import datetime as _dtl
 LV = M.get("live") or {}
-_kick = (json.loads((ROOT / "data" / "usage.json").read_text()).get("kick") or {}).get(str(CUR), {}) if (ROOT / "data" / "usage.json").exists() else {}
+_kick = KICK.get(CUR) or {}   # this week's kickoffs, in ESPN team codes (LAR, WSH)
+def this_week_game(g_, k_):
+    """Dec 15 2026: ESPN's scoreboard keeps showing LAST week's finished games until midweek. Those made every starter look done with 0 points,
+    so from Tuesday on this week's matchups (and the title odds) were decided by nothing. Only trust a game that kicks off when this week's does."""
+    if not g_ or not _kick:
+        return g_
+    if not k_:
+        return None   # bye this week: the scoreboard game is from another week
+    ts = lambda z: _dtl.datetime.fromisoformat(z.replace("Z", "+00:00"))
+    try:
+        return g_ if abs((ts(g_["kick"]) - ts(k_)).total_seconds()) < 3 * 86400 else None
+    except Exception:
+        return g_
 PID = {p["id"]: n for n, p in P.items() if p.get("id") is not None}
 _nowl = _dtl.datetime.now(_dtl.timezone.utc)
 GAME_H = 3.25
@@ -1211,6 +1223,7 @@ def side_live(t):
         k_ = _kick.get(nfl)
         proj = ev(n, CUR) if n else 0.0
         g_ = (M.get("nfl_now") or {}).get(nfl) or (M.get("nfl_now") or {}).get({"WAS": "WSH", "LA": "LAR"}.get(nfl or "", ""))
+        g_ = this_week_game(g_, k_)
         gdet = None
         if g_:   # ESPN's real game status beats guessing from the kickoff time
             k_ = g_.get("kick") or k_
@@ -2264,13 +2277,24 @@ ARCH = json.loads(ARCH_P.read_text()) if ARCH_P.exists() else {}
 snap_ = {"players": {}, "teams": {str(t): r1(base[t]["means"][CUR]) for t in IDS}, "games": []}
 for n, p in P.items():
     if p["pos"] in ("QB", "RB", "WR", "TE") and V[n].get("model_cur") is not None and (p["t"] or (p.get("proj") or 0) >= 5):
-        snap_["players"][n] = [V[n]["model_cur"], p.get("proj"), SLP.get(n), PROPS.get(n)]
+        snap_["players"][n] = [V[n]["model_cur"], p.get("proj"), SLP.get(n), PROPS.get(n), V2P.get(n), V[n]["v"].get(CUR)]   # last two (v2 model, the final number we show) saved from week 15 on so the blend itself can be graded
 for wk, h, a in REM:
     if wk == CUR:
         snap_["games"].append([h, a, r1(base[h]["wk"])])
 _has_e = lambda sn: sum(1 for v in sn["players"].values() if v[1] is not None)
-if str(CUR) not in ARCH or _has_e(snap_) >= _has_e(ARCH[str(CUR)]):   # once games start ESPN drops its projections; keep the pre-kickoff snapshot
+_nowz = _dtl.datetime.now(_dtl.timezone.utc).strftime("%Y-%m-%dT%H:%M")
+_off = {t for t, k in (KICK.get(CUR) or {}).items() if k and k[:16] <= _nowz}   # teams already kicked off this week
+if str(CUR) not in ARCH:
     ARCH[str(CUR)] = snap_
+else:
+    # Dec 15 2026: player by player. The old all-or-nothing check (update only if the new snapshot has as many players) froze week 13 on Tuesday
+    # morning after a few drops, so the report card and the learned weights graded stale numbers. Now each player keeps updating until his own kickoff.
+    _old = ARCH[str(CUR)]
+    if not _off or _has_e(snap_) >= _has_e(_old):
+        _old["teams"], _old["games"] = snap_["teams"], snap_["games"]
+    for n, v_ in snap_["players"].items():
+        if n not in _old["players"] or (v_[1] is not None and P[n]["nfl"] not in _off):
+            _old["players"][n] = v_
 ARCH_P.write_text(json.dumps(ARCH, separators=(",", ":")))
 report = []
 for wk_s, sn in sorted(ARCH.items(), key=lambda x: int(x[0])):
