@@ -5,22 +5,23 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 15,
-   "at": "2026-12-16T00:55:14Z",
-   "champ_pct": 20.6,
+   "at": "2026-12-16T01:22:29Z",
+   "champ_pct": 20.7,
    "todo": [
-    {
-     "urgent": true,
-     "icon": "\ud83d\udce3",
-     "title": "Status change: D'Andre Swift",
-     "detail": "QUESTIONABLE \u2192 ACTIVE. Recheck your lineup.",
-     "tab": "home"
-    },
     {
      "urgent": false,
      "icon": "\ud83d\udd12",
      "title": "Set your lineup by Thu 5:15 PM PT",
      "detail": "49ers D/ST plays first. Players lock when their game starts.",
      "tab": "home"
+    },
+    {
+     "urgent": false,
+     "icon": "\u2702\ufe0f",
+     "title": "Two healthy D/STs: drop Chargers D/ST",
+     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "tab": "waivers",
+     "pos": "D"
     },
     {
      "urgent": false,
@@ -32,11 +33,10 @@
     },
     {
      "urgent": false,
-     "icon": "\u2702\ufe0f",
-     "title": "Two healthy D/STs: drop Chargers D/ST",
-     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
-     "tab": "waivers",
-     "pos": "D"
+     "icon": "\ud83e\ude79",
+     "title": "Jahmyr Gibbs might not play (70%)",
+     "detail": "If he's ruled out, start Dylan Sampson (9.0).",
+     "tab": "home"
     }
    ]
   },
@@ -45,8 +45,8 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-16T00:55:35Z",
-   "champ_pct": 17.8,
+   "at": "2026-12-16T01:22:48Z",
+   "champ_pct": 17.9,
    "todo": [
     {
      "urgent": false,
@@ -69,7 +69,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-16T00:55:45Z",
+   "at": "2026-12-16T01:22:57Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -107,8 +107,8 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-16T00:55:25Z",
-   "champ_pct": 12.1,
+   "at": "2026-12-16T01:22:38Z",
+   "champ_pct": 12.0,
    "todo": [
     {
      "urgent": false,
