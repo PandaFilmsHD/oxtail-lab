@@ -45,8 +45,8 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-16T07:32:06Z",
-   "champ_pct": 17.6,
+   "at": "2026-12-16T08:26:09Z",
+   "champ_pct": 16.7,
    "todo": [
     {
      "urgent": false,
@@ -59,14 +59,7 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Baker Mayfield, drop Joe Milton III",
-     "detail": "Real upgrade: about +5.0 pts a week in your lineup the rest of the way, title odds +5.1%.",
-     "tab": "waivers"
-    },
-    {
-     "urgent": false,
-     "icon": "\ud83c\udfc6",
-     "title": "Playoff stash: add Kedon Slovis, drop Austin Ekeler",
-     "detail": "+16.9 lineup pts over weeks 15, 16, 17 (NYJ, @NO, LV). Grab him before someone else does.",
+     "detail": "Real upgrade: about +5.1 pts a week in your lineup the rest of the way, title odds +5.3%.",
      "tab": "waivers"
     }
    ]
@@ -76,7 +69,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-16T07:32:19Z",
+   "at": "2026-12-16T08:26:21Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -90,7 +83,7 @@
      "urgent": false,
      "icon": "\ud83e\ude79",
      "title": "Trevor Lawrence might not play (70%)",
-     "detail": "If he's ruled out, Bryce Young is the best pickup.",
+     "detail": "If he's ruled out, Bo Nix is the best pickup.",
      "tab": "home"
     },
     {
@@ -115,7 +108,7 @@
    "team": "Alex's Astounding Team",
    "week": 15,
    "at": "2026-12-16T07:31:55Z",
-   "champ_pct": 11.6,
+   "champ_pct": 12.3,
    "todo": [
     {
      "urgent": false,
@@ -135,14 +128,14 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Seahawks D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +4.8 pts a week in your lineup the rest of the way, title odds +4.1%.",
+     "detail": "Real upgrade: about +4.8 pts a week in your lineup the rest of the way, title odds +4.7%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
-     "icon": "\ud83d\udce5",
-     "title": "Claim Tyler Warren, drop AJ Barner",
-     "detail": "Real upgrade: about +2.9 pts a week in your lineup the rest of the way, title odds +2.3%.",
+     "icon": "\ud83c\udfc6",
+     "title": "Playoff stash: add Baker Mayfield, drop Jordyn Tyson",
+     "detail": "+5.8 lineup pts over weeks 15, 16, 17 (NO, @ATL, LAR). Grab him before someone else does.",
      "tab": "waivers"
     }
    ]
