@@ -5,7 +5,7 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 15,
-   "at": "2026-12-16T21:37:16Z",
+   "at": "2026-12-16T22:04:38Z",
    "champ_pct": 19.4,
    "todo": [
     {
@@ -45,8 +45,8 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-16T21:37:36Z",
-   "champ_pct": 16.9,
+   "at": "2026-12-16T22:05:05Z",
+   "champ_pct": 16.6,
    "todo": [
     {
      "urgent": false,
@@ -59,7 +59,7 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Kedon Slovis, drop Joe Milton III",
-     "detail": "Real upgrade: about +8.5 pts a week in your lineup the rest of the way, title odds +8.4%.",
+     "detail": "Real upgrade: about +8.5 pts a week in your lineup the rest of the way, title odds +8.3%.",
      "tab": "waivers"
     },
     {
@@ -83,16 +83,9 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-16T21:37:45Z",
+   "at": "2026-12-16T22:05:16Z",
    "champ_pct": 0.0,
    "todo": [
-    {
-     "urgent": true,
-     "icon": "\ud83d\udce3",
-     "title": "Status change: Tony Pollard",
-     "detail": "ACTIVE \u2192 QUESTIONABLE. Recheck your lineup.",
-     "tab": "home"
-    },
     {
      "urgent": false,
      "icon": "\ud83d\udd12",
@@ -113,6 +106,13 @@
      "title": "Tony Pollard might not play (70%)",
      "detail": "If he's ruled out, start Kyren Williams (12.6).",
      "tab": "home"
+    },
+    {
+     "urgent": false,
+     "icon": "\ud83e\ude79",
+     "title": "Darren Waller might not play (70%)",
+     "detail": "If he's ruled out, Cade Otton is the best pickup.",
+     "tab": "home"
     }
    ]
   },
@@ -121,7 +121,7 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-16T21:37:26Z",
+   "at": "2026-12-16T22:04:52Z",
    "champ_pct": 15.0,
    "todo": [
     {
