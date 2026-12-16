@@ -1,57 +1,57 @@
 {
  "RB": {
-  "test_n": 5614,
+  "test_n": 5706,
   "test_seasons": "2023-2026",
   "td_rate": 23.9,
-  "logloss_model": 0.4706,
-  "logloss_base": 0.4929,
-  "brier_model": 0.1534,
+  "logloss_model": 0.47,
+  "logloss_base": 0.4927,
+  "brier_model": 0.1531,
   "brier_base": 0.1597,
-  "auc_model": 0.761,
+  "auc_model": 0.762,
   "auc_base": 0.739,
   "calibration": [
    [
     7.5,
     5.0,
-    1235
+    1272
    ],
    [
     14.2,
-    15.0,
-    1902
+    15.1,
+    1919
    ],
    [
     24.5,
-    28.4,
-    821
+    28.2,
+    831
    ],
    [
-    34.7,
-    36.7,
-    610
+    34.6,
+    36.6,
+    620
    ],
    [
     44.9,
-    42.0,
-    450
+    42.1,
+    454
    ],
    [
     61.0,
-    58.2,
-    596
+    58.4,
+    610
    ]
   ],
   "weights": {
-   "car_sh": 0.495,
+   "car_sh": 0.497,
    "imp": 0.195,
    "tgt_sh": 0.15,
-   "td_rate": 0.143,
+   "td_rate": 0.142,
    "ez_tgt": -0.046,
-   "opp": 0.043,
+   "opp": 0.044,
    "rz_car": -0.037,
    "team_rz": 0.034,
    "gl_car": -0.023,
-   "rz_tgt": -0.005
+   "rz_tgt": -0.008
   },
   "by_season": [
    [
@@ -66,75 +66,75 @@
    ],
    [
     2025,
-    0.4788,
+    0.4789,
     0.498
    ],
    [
     2026,
-    0.4548,
-    0.4756
+    0.4531,
+    0.4759
    ]
   ],
   "calibration_check": {
-   "logloss_raw": 0.4714,
-   "logloss_calibrated": 0.4697,
-   "a": 1.286,
-   "b": 0.322
+   "logloss_raw": 0.4704,
+   "logloss_calibrated": 0.4684,
+   "a": 1.289,
+   "b": 0.325
   }
  },
  "WR": {
-  "test_n": 8999,
+  "test_n": 9133,
   "test_seasons": "2023-2026",
   "td_rate": 18.2,
-  "logloss_model": 0.432,
-  "logloss_base": 0.4467,
-  "brier_model": 0.1364,
-  "brier_base": 0.1402,
-  "auc_model": 0.716,
-  "auc_base": 0.687,
+  "logloss_model": 0.4325,
+  "logloss_base": 0.4476,
+  "brier_model": 0.1366,
+  "brier_base": 0.1405,
+  "auc_model": 0.717,
+  "auc_base": 0.688,
   "calibration": [
    [
     7.7,
     6.3,
-    2521
+    2556
    ],
    [
     14.1,
-    14.2,
-    3554
+    14.3,
+    3594
    ],
    [
     24.7,
-    28.5,
-    1460
+    28.3,
+    1475
    ],
    [
-    34.3,
-    35.9,
-    894
+    34.2,
+    36.3,
+    912
    ],
    [
-    44.2,
-    38.4,
-    393
+    44.1,
+    38.0,
+    403
    ],
    [
-    56.1,
-    46.3,
-    177
+    56.0,
+    45.6,
+    193
    ]
   ],
   "weights": {
-   "tgt_sh": 0.481,
+   "tgt_sh": 0.485,
    "imp": 0.175,
-   "td_rate": 0.115,
-   "car_sh": 0.042,
-   "ez_tgt": 0.039,
-   "rz_tgt": -0.026,
-   "gl_car": -0.024,
-   "team_rz": -0.013,
-   "rz_car": -0.002,
-   "opp": 0.001
+   "td_rate": 0.116,
+   "car_sh": 0.04,
+   "ez_tgt": 0.037,
+   "rz_tgt": -0.028,
+   "gl_car": -0.023,
+   "team_rz": -0.011,
+   "opp": 0.002,
+   "rz_car": -0.001
   },
   "by_season": [
    [
@@ -154,65 +154,65 @@
    ],
    [
     2026,
-    0.419,
-    0.4383
+    0.4224,
+    0.4429
    ]
   ],
   "calibration_check": {
-   "logloss_raw": 0.4183,
-   "logloss_calibrated": 0.4182,
-   "a": 1.056,
-   "b": 0.03
+   "logloss_raw": 0.4198,
+   "logloss_calibrated": 0.4197,
+   "a": 1.061,
+   "b": 0.042
   }
  },
  "TE": {
-  "test_n": 4577,
+  "test_n": 4661,
   "test_seasons": "2023-2026",
-  "td_rate": 15.0,
-  "logloss_model": 0.3946,
-  "logloss_base": 0.406,
-  "brier_model": 0.1199,
-  "brier_base": 0.1228,
-  "auc_model": 0.688,
+  "td_rate": 14.9,
+  "logloss_model": 0.393,
+  "logloss_base": 0.4047,
+  "brier_model": 0.1194,
+  "brier_base": 0.1223,
+  "auc_model": 0.689,
   "auc_base": 0.648,
   "calibration": [
    [
     7.9,
     7.1,
-    1685
+    1753
    ],
    [
     13.8,
-    14.4,
-    1855
+    14.5,
+    1861
    ],
    [
     24.3,
-    25.5,
-    709
+    25.3,
+    715
    ],
    [
-    33.6,
-    36.1,
-    227
+    33.7,
+    36.2,
+    229
    ],
    [
     44.5,
-    37.8,
-    74
+    38.7,
+    75
    ]
   ],
   "weights": {
-   "tgt_sh": 0.386,
+   "tgt_sh": 0.389,
    "imp": 0.211,
-   "car_sh": 0.097,
-   "td_rate": 0.062,
-   "ez_tgt": 0.043,
-   "rz_car": 0.035,
-   "team_rz": -0.026,
-   "gl_car": -0.02,
-   "opp": 0.005,
-   "rz_tgt": 0.0
+   "car_sh": 0.094,
+   "td_rate": 0.061,
+   "ez_tgt": 0.047,
+   "rz_car": 0.039,
+   "team_rz": -0.025,
+   "gl_car": -0.022,
+   "rz_tgt": -0.005,
+   "opp": 0.005
   },
   "by_season": [
    [
@@ -222,25 +222,25 @@
    ],
    [
     2024,
-    0.3764,
+    0.3763,
     0.3846
    ],
    [
     2025,
-    0.4163,
+    0.4164,
     0.4299
    ],
    [
     2026,
-    0.4017,
-    0.4199
+    0.3941,
+    0.4131
    ]
   ],
   "calibration_check": {
-   "logloss_raw": 0.4109,
-   "logloss_calibrated": 0.4118,
-   "a": 1.138,
-   "b": 0.122
+   "logloss_raw": 0.4073,
+   "logloss_calibrated": 0.408,
+   "a": 1.146,
+   "b": 0.13
   }
  }
 }
