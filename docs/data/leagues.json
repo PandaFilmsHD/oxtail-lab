@@ -5,7 +5,7 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 15,
-   "at": "2026-12-16T08:53:09Z",
+   "at": "2026-12-16T09:47:39Z",
    "champ_pct": 18.9,
    "todo": [
     {
@@ -18,18 +18,18 @@
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
-     "title": "Two healthy D/STs: drop Chargers D/ST",
-     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
-     "tab": "waivers",
-     "pos": "D"
-    },
-    {
-     "urgent": false,
-     "icon": "\u2702\ufe0f",
      "title": "Two healthy TEs: drop Cade Otton",
      "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
      "pos": "TE"
+    },
+    {
+     "urgent": false,
+     "icon": "\u2702\ufe0f",
+     "title": "Two healthy D/STs: drop Chargers D/ST",
+     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "tab": "waivers",
+     "pos": "D"
     },
     {
      "urgent": false,
@@ -45,7 +45,7 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-16T08:53:33Z",
+   "at": "2026-12-16T09:48:04Z",
    "champ_pct": 16.9,
    "todo": [
     {
@@ -59,7 +59,7 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Baker Mayfield, drop Joe Milton III",
-     "detail": "Real upgrade: about +5.0 pts a week in your lineup the rest of the way, title odds +5.0%.",
+     "detail": "Real upgrade: about +5.0 pts a week in your lineup the rest of the way, title odds +4.9%.",
      "tab": "waivers"
     },
     {
@@ -76,7 +76,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-16T08:53:43Z",
+   "at": "2026-12-16T09:48:16Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -114,7 +114,7 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-16T08:53:21Z",
+   "at": "2026-12-16T09:47:51Z",
    "champ_pct": 14.1,
    "todo": [
     {
