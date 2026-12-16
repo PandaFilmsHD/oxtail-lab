@@ -5,8 +5,8 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 15,
-   "at": "2026-12-16T22:04:38Z",
-   "champ_pct": 19.4,
+   "at": "2026-12-16T22:28:23Z",
+   "champ_pct": 19.7,
    "todo": [
     {
      "urgent": false,
@@ -18,18 +18,18 @@
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
-     "title": "Two healthy TEs: drop Cade Otton",
-     "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
-     "tab": "waivers",
-     "pos": "TE"
-    },
-    {
-     "urgent": false,
-     "icon": "\u2702\ufe0f",
      "title": "Two healthy D/STs: drop Chargers D/ST",
      "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
      "pos": "D"
+    },
+    {
+     "urgent": false,
+     "icon": "\u2702\ufe0f",
+     "title": "Two healthy TEs: drop Cade Otton",
+     "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "tab": "waivers",
+     "pos": "TE"
     },
     {
      "urgent": false,
@@ -45,8 +45,8 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-16T22:05:05Z",
-   "champ_pct": 16.6,
+   "at": "2026-12-16T22:28:48Z",
+   "champ_pct": 16.7,
    "todo": [
     {
      "urgent": false,
@@ -59,7 +59,7 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Kedon Slovis, drop Joe Milton III",
-     "detail": "Real upgrade: about +8.5 pts a week in your lineup the rest of the way, title odds +8.3%.",
+     "detail": "Real upgrade: about +8.5 pts a week in your lineup the rest of the way, title odds +8.4%.",
      "tab": "waivers"
     },
     {
@@ -83,7 +83,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-16T22:05:16Z",
+   "at": "2026-12-16T22:28:57Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -121,8 +121,8 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-16T22:04:52Z",
-   "champ_pct": 15.0,
+   "at": "2026-12-16T22:28:35Z",
+   "champ_pct": 15.2,
    "todo": [
     {
      "urgent": false,
