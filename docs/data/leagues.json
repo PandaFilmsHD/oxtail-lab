@@ -5,7 +5,7 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 15,
-   "at": "2026-12-17T01:20:03Z",
+   "at": "2026-12-17T01:49:22Z",
    "champ_pct": 19.2,
    "todo": [
     {
@@ -45,8 +45,8 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-17T01:20:35Z",
-   "champ_pct": 16.5,
+   "at": "2026-12-17T01:49:49Z",
+   "champ_pct": 16.4,
    "todo": [
     {
      "urgent": true,
@@ -83,7 +83,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-17T01:20:48Z",
+   "at": "2026-12-17T01:50:00Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -121,7 +121,7 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-17T01:20:20Z",
+   "at": "2026-12-17T01:49:36Z",
    "champ_pct": 15.0,
    "todo": [
     {
@@ -147,9 +147,9 @@
     },
     {
      "urgent": false,
-     "icon": "\ud83c\udfc6",
-     "title": "Playoff stash: add Kedon Slovis, drop Jordyn Tyson",
-     "detail": "+6.5 lineup pts over weeks 15, 16, 17 (NYJ, @NO, LV). Grab him before someone else does.",
+     "icon": "\ud83d\udce5",
+     "title": "Claim Kedon Slovis, drop Jordyn Tyson",
+     "detail": "Real upgrade: about +2.2 pts a week in your lineup the rest of the way, title odds +2.6%.",
      "tab": "waivers"
     }
    ]
