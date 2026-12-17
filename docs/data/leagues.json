@@ -5,11 +5,11 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 15,
-   "at": "2026-12-17T00:51:30Z",
+   "at": "2026-12-17T01:20:03Z",
    "champ_pct": 19.2,
    "todo": [
     {
-     "urgent": false,
+     "urgent": true,
      "icon": "\ud83d\udd12",
      "title": "Set your lineup by Thu 5:15 PM PT",
      "detail": "49ers D/ST plays first. Players lock when their game starts.",
@@ -45,11 +45,11 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-17T00:51:52Z",
-   "champ_pct": 16.4,
+   "at": "2026-12-17T01:20:35Z",
+   "champ_pct": 16.5,
    "todo": [
     {
-     "urgent": false,
+     "urgent": true,
      "icon": "\ud83d\udd12",
      "title": "Set your lineup by Thu 5:15 PM PT",
      "detail": "49ers D/ST plays first. Players lock when their game starts.",
@@ -83,11 +83,11 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-17T00:52:03Z",
+   "at": "2026-12-17T01:20:48Z",
    "champ_pct": 0.0,
    "todo": [
     {
-     "urgent": false,
+     "urgent": true,
      "icon": "\ud83d\udd12",
      "title": "Set your lineup by Thu 5:15 PM PT",
      "detail": "Ladd McConkey plays first. Players lock when their game starts.",
@@ -121,11 +121,11 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-17T00:51:41Z",
+   "at": "2026-12-17T01:20:20Z",
    "champ_pct": 15.0,
    "todo": [
     {
-     "urgent": false,
+     "urgent": true,
      "icon": "\ud83d\udd12",
      "title": "Set your lineup by Thu 5:15 PM PT",
      "detail": "Christian McCaffrey plays first. Players lock when their game starts.",
@@ -147,9 +147,9 @@
     },
     {
      "urgent": false,
-     "icon": "\ud83d\udce5",
-     "title": "Claim Kedon Slovis, drop Jordyn Tyson",
-     "detail": "Real upgrade: about +2.4 pts a week in your lineup the rest of the way, title odds +2.6%.",
+     "icon": "\ud83c\udfc6",
+     "title": "Playoff stash: add Kedon Slovis, drop Jordyn Tyson",
+     "detail": "+6.5 lineup pts over weeks 15, 16, 17 (NYJ, @NO, LV). Grab him before someone else does.",
      "tab": "waivers"
     }
    ]
