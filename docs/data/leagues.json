@@ -5,8 +5,8 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 15,
-   "at": "2026-12-17T22:39:40Z",
-   "champ_pct": 18.9,
+   "at": "2026-12-17T23:08:25Z",
+   "champ_pct": 19.0,
    "todo": [
     {
      "urgent": true,
@@ -18,18 +18,18 @@
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
-     "title": "Two healthy TEs: drop Cade Otton",
-     "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
-     "tab": "waivers",
-     "pos": "TE"
-    },
-    {
-     "urgent": false,
-     "icon": "\u2702\ufe0f",
      "title": "Two healthy D/STs: drop Chargers D/ST",
      "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
      "pos": "D"
+    },
+    {
+     "urgent": false,
+     "icon": "\u2702\ufe0f",
+     "title": "Two healthy TEs: drop Cade Otton",
+     "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "tab": "waivers",
+     "pos": "TE"
     },
     {
      "urgent": false,
@@ -45,7 +45,7 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-17T22:40:09Z",
+   "at": "2026-12-17T23:08:49Z",
    "champ_pct": 16.5,
    "todo": [
     {
@@ -83,7 +83,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-17T22:40:21Z",
+   "at": "2026-12-17T23:08:59Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -104,7 +104,7 @@
      "urgent": true,
      "icon": "\ud83e\ude79",
      "title": "Darren Waller might not play (0%)",
-     "detail": "Add Tommy Tremble and drop David Montgomery (+10.0 pts).",
+     "detail": "Add Tommy Tremble and drop David Montgomery (+9.9 pts).",
      "tab": "home"
     },
     {
@@ -121,8 +121,8 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-17T22:39:55Z",
-   "champ_pct": 13.5,
+   "at": "2026-12-17T23:08:37Z",
+   "champ_pct": 13.4,
    "todo": [
     {
      "urgent": true,
