@@ -18,18 +18,18 @@
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
-     "title": "Two healthy D/STs: drop Chargers D/ST",
-     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
-     "tab": "waivers",
-     "pos": "D"
-    },
-    {
-     "urgent": false,
-     "icon": "\u2702\ufe0f",
      "title": "Two healthy TEs: drop Cade Otton",
      "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
      "pos": "TE"
+    },
+    {
+     "urgent": false,
+     "icon": "\u2702\ufe0f",
+     "title": "Two healthy D/STs: drop Chargers D/ST",
+     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "tab": "waivers",
+     "pos": "D"
     },
     {
      "urgent": false,
@@ -59,7 +59,7 @@
      "urgent": false,
      "icon": "\ud83e\ude79",
      "title": "Bhayshul Tuten might not play (70%)",
-     "detail": "If he's ruled out, start Emmett Johnson (7.1).",
+     "detail": "If he's ruled out, start Austin Ekeler (7.0).",
      "tab": "home"
     },
     {
@@ -71,10 +71,10 @@
     },
     {
      "urgent": false,
-     "icon": "\ud83d\udce5",
-     "title": "Claim Mason Rudolph, drop Austin Ekeler",
-     "detail": "Fills a hole this week (+3.0 pts). You can drop him again after.",
-     "tab": "waivers"
+     "icon": "\ud83e\udd14",
+     "title": "Toss-up at FLEX: Travis Etienne Jr. or KC Concepcion",
+     "detail": "Travis Etienne Jr. 11.6 vs KC Concepcion 10.9. KC Concepcion has the higher ceiling (16.9 vs 13.4). Go with him if you need a big week.",
+     "tab": "home"
     }
    ]
   },
@@ -104,7 +104,7 @@
      "urgent": false,
      "icon": "\ud83e\ude79",
      "title": "Tony Pollard might not play (70%)",
-     "detail": "If he's ruled out, start Kyren Williams (13.4).",
+     "detail": "If he's ruled out, start Kyren Williams (13.5).",
      "tab": "home"
     },
     {
@@ -122,7 +122,7 @@
    "team": "Alex's Astounding Team",
    "week": 15,
    "at": "2026-12-17T01:49:36Z",
-   "champ_pct": 15.0,
+   "champ_pct": 14.9,
    "todo": [
     {
      "urgent": true,
@@ -147,9 +147,9 @@
     },
     {
      "urgent": false,
-     "icon": "\ud83d\udce5",
-     "title": "Claim Kedon Slovis, drop Jordyn Tyson",
-     "detail": "Real upgrade: about +2.2 pts a week in your lineup the rest of the way, title odds +2.6%.",
+     "icon": "\ud83c\udfc6",
+     "title": "Playoff stash: add Kedon Slovis, drop Jordyn Tyson",
+     "detail": "+6.7 lineup pts over weeks 15, 16, 17 (NYJ, @NO, LV). Grab him before someone else does.",
      "tab": "waivers"
     }
    ]
