@@ -18,18 +18,18 @@
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
-     "title": "Two healthy D/STs: drop Chargers D/ST",
-     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
-     "tab": "waivers",
-     "pos": "D"
-    },
-    {
-     "urgent": false,
-     "icon": "\u2702\ufe0f",
      "title": "Two healthy TEs: drop Cade Otton",
      "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
      "pos": "TE"
+    },
+    {
+     "urgent": false,
+     "icon": "\u2702\ufe0f",
+     "title": "Two healthy D/STs: drop Chargers D/ST",
+     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "tab": "waivers",
+     "pos": "D"
     },
     {
      "urgent": false,
@@ -46,7 +46,7 @@
    "team": "Alex's Astounding Team",
    "week": 15,
    "at": "2026-12-17T04:35:58Z",
-   "champ_pct": 16.5,
+   "champ_pct": 16.4,
    "todo": [
     {
      "urgent": true,
