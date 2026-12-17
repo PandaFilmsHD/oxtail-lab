@@ -1378,6 +1378,11 @@
    "at": "2026-12-16T23:25:52.419271+00:00",
    "n": 23,
    "sha256": "065723f3f67e49ecad55d6abda8cbcdafc8493143c9194cbe48df9820892d8ac"
+  },
+  {
+   "at": "2026-12-17T00:53:36.584066+00:00",
+   "n": 2,
+   "sha256": "ead677c7a6a21ebef52a0503560066233cba422b345f35cb51e98ad004fd29b6"
   }
  ],
  "kal_best": [
@@ -8184,6 +8189,11 @@
    "at": "2026-12-16T23:25:52.873401+00:00",
    "ch": "RECEIPTS",
    "id": "1582901609829113896"
+  },
+  {
+   "at": "2026-12-17T00:53:36.989395+00:00",
+   "ch": "RECEIPTS",
+   "id": "1582923689144352960"
   }
  ],
  "parlay_days": {
@@ -10581,7 +10591,7 @@
   "2026-12-14": 1,
   "2026-12-15": 0
  },
- "receipt_at": "2026-12-16T23:25:52.419271+00:00",
+ "receipt_at": "2026-12-17T00:53:36.584066+00:00",
  "receipted": [
   "AJ Barner|Rec yds",
   "Aaron Jones|Carries",
@@ -10589,6 +10599,7 @@
   "Andrei Iosivas|Catches",
   "Andrei Iosivas|Rec yds",
   "Anthony Gould|Rec yds",
+  "Anthony Richardson|Pass TDs",
   "Anthony Richardson|Pass yds",
   "Anthony Richardson|Rush yds",
   "Austin Ekeler|Catches",
@@ -10702,6 +10713,7 @@
   "Javonte Williams|Rush yds",
   "Jaxon Smith-Njigba|Rec yds",
   "Jayden Daniels|Carries",
+  "Jayden Daniels|Pass yds",
   "Jaylen Warren|Carries",
   "Jaylen Warren|Catches",
   "Jaylen Warren|Rush yds",
