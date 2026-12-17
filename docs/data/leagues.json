@@ -5,9 +5,16 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 15,
-   "at": "2026-12-17T21:13:59Z",
+   "at": "2026-12-17T21:42:38Z",
    "champ_pct": 19.0,
    "todo": [
+    {
+     "urgent": true,
+     "icon": "\ud83d\udce3",
+     "title": "Status change: Rhamondre Stevenson",
+     "detail": "ACTIVE \u2192 QUESTIONABLE. Recheck your lineup.",
+     "tab": "home"
+    },
     {
      "urgent": true,
      "icon": "\ud83d\udd12",
@@ -30,13 +37,6 @@
      "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
      "pos": "D"
-    },
-    {
-     "urgent": false,
-     "icon": "\ud83e\ude79",
-     "title": "Jahmyr Gibbs might not play (69%)",
-     "detail": "If he's ruled out, start Dylan Sampson (9.0).",
-     "tab": "home"
     }
    ]
   },
@@ -45,8 +45,8 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-17T21:14:22Z",
-   "champ_pct": 16.4,
+   "at": "2026-12-17T21:43:05Z",
+   "champ_pct": 16.5,
    "todo": [
     {
      "urgent": true,
@@ -83,14 +83,14 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-17T21:14:32Z",
+   "at": "2026-12-17T21:43:16Z",
    "champ_pct": 0.0,
    "todo": [
     {
      "urgent": true,
      "icon": "\ud83d\udce3",
-     "title": "Status change: Tony Pollard",
-     "detail": "QUESTIONABLE \u2192 ACTIVE. Recheck your lineup.",
+     "title": "Status change: Darren Waller",
+     "detail": "QUESTIONABLE \u2192 DOUBTFUL. Recheck your lineup.",
      "tab": "home"
     },
     {
@@ -108,10 +108,10 @@
      "tab": "home"
     },
     {
-     "urgent": false,
+     "urgent": true,
      "icon": "\ud83e\ude79",
-     "title": "Darren Waller might not play (56%)",
-     "detail": "If he's ruled out, Cade Otton is the best pickup.",
+     "title": "Darren Waller might not play (3%)",
+     "detail": "Add Cade Otton and drop David Montgomery (+8.8 pts).",
      "tab": "home"
     }
    ]
@@ -121,8 +121,8 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-17T21:14:10Z",
-   "champ_pct": 13.2,
+   "at": "2026-12-17T21:42:52Z",
+   "champ_pct": 14.0,
    "todo": [
     {
      "urgent": true,
@@ -142,14 +142,14 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Kedon Slovis, drop Jordyn Tyson",
-     "detail": "Real upgrade: about +3.2 pts a week in your lineup the rest of the way, title odds +3.7%.",
+     "detail": "Real upgrade: about +3.2 pts a week in your lineup the rest of the way, title odds +3.3%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Jets D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +3.3 pts a week in your lineup the rest of the way, title odds +3.1%.",
+     "detail": "Real upgrade: about +3.3 pts a week in your lineup the rest of the way, title odds +2.9%.",
      "tab": "waivers"
     }
    ]
