@@ -1398,6 +1398,11 @@
    "at": "2026-12-17T11:34:35.119714+00:00",
    "n": 1,
    "sha256": "af24d30f88fd9314e974a2931878bea5735c6a24d3035e2b68c6170ff33d9fa8"
+  },
+  {
+   "at": "2026-12-17T13:00:11.125190+00:00",
+   "n": 2,
+   "sha256": "bc7c1aba17b957066b9874f4954810d8bd097a98ec083547a32526976a46a475"
   }
  ],
  "kal_best": [
@@ -8224,6 +8229,11 @@
    "at": "2026-12-17T11:34:35.900228+00:00",
    "ch": "RECEIPTS",
    "id": "1583084996585984133"
+  },
+  {
+   "at": "2026-12-17T13:00:11.897418+00:00",
+   "ch": "RECEIPTS",
+   "id": "1583106539324055665"
   }
  ],
  "parlay_days": {
@@ -10621,7 +10631,7 @@
   "2026-12-14": 1,
   "2026-12-15": 0
  },
- "receipt_at": "2026-12-17T11:34:35.119714+00:00",
+ "receipt_at": "2026-12-17T13:00:11.125190+00:00",
  "receipted": [
   "AJ Barner|Rec yds",
   "Aaron Jones|Carries",
@@ -11504,6 +11514,8 @@
   "KA|KXNFLTOTAL-26DEC20MIAGB-46|No",
   "KA|KXNFLTOTAL-26DEC20MIAGB-47|No",
   "KA|KXNFLTOTAL-26DEC20NYJARI-48|Yes",
+  "KA|KXNFLTOTAL-26DEC20NYJARI-49|Yes",
+  "KA|KXNFLTOTAL-26DEC20NYJARI-52|Yes",
   "KA|KXNFLTOTAL-26DEC21NEKC-33|No",
   "KA|KXNFLTOTAL-26DEC21NEKC-36|No",
   "KA|KXNFLTOTAL-26DEC21NEKC-37|No",
