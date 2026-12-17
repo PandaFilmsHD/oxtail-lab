@@ -1393,6 +1393,11 @@
    "at": "2026-12-17T10:07:05.512637+00:00",
    "n": 1,
    "sha256": "b9c1dc5fccfccd726afd790299ba328ec5f93def3c1033931ea4053294d14eaf"
+  },
+  {
+   "at": "2026-12-17T11:34:35.119714+00:00",
+   "n": 1,
+   "sha256": "af24d30f88fd9314e974a2931878bea5735c6a24d3035e2b68c6170ff33d9fa8"
   }
  ],
  "kal_best": [
@@ -8214,6 +8219,11 @@
    "at": "2026-12-17T10:07:05.830089+00:00",
    "ch": "RECEIPTS",
    "id": "1583062977286774966"
+  },
+  {
+   "at": "2026-12-17T11:34:35.900228+00:00",
+   "ch": "RECEIPTS",
+   "id": "1583084996585984133"
   }
  ],
  "parlay_days": {
@@ -10611,7 +10621,7 @@
   "2026-12-14": 1,
   "2026-12-15": 0
  },
- "receipt_at": "2026-12-17T10:07:05.512637+00:00",
+ "receipt_at": "2026-12-17T11:34:35.119714+00:00",
  "receipted": [
   "AJ Barner|Rec yds",
   "Aaron Jones|Carries",
@@ -10729,6 +10739,7 @@
   "Jakobi Meyers|Rec yds",
   "Jalen Nailor|Catches",
   "James Cook|Rush yds",
+  "Jared Goff|Pass yds",
   "Jauan Jennings|Catches",
   "Javonte Williams|Rush yds",
   "Jaxon Smith-Njigba|Rec yds",
