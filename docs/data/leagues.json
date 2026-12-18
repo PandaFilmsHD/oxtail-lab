@@ -5,7 +5,7 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 15,
-   "at": "2026-12-18T15:57:06Z",
+   "at": "2026-12-18T16:04:15Z",
    "champ_pct": 19.2,
    "todo": [
     {
@@ -45,7 +45,7 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-18T15:57:30Z",
+   "at": "2026-12-18T16:04:38Z",
    "champ_pct": 16.1,
    "todo": [
     {
@@ -83,16 +83,9 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-18T15:57:41Z",
+   "at": "2026-12-18T16:04:50Z",
    "champ_pct": 0.0,
    "todo": [
-    {
-     "urgent": true,
-     "icon": "\ud83d\udce3",
-     "title": "Status change: Trevor Lawrence",
-     "detail": "QUESTIONABLE \u2192 OUT. Recheck your lineup.",
-     "tab": "home"
-    },
     {
      "urgent": true,
      "icon": "\ud83e\ude79",
@@ -113,6 +106,13 @@
      "title": "Bhayshul Tuten might not play (69%)",
      "detail": "If he's ruled out, start Kyren Williams (13.4).",
      "tab": "home"
+    },
+    {
+     "urgent": false,
+     "icon": "\ud83c\udfc6",
+     "title": "Playoff stash: add Cam Ward, drop David Montgomery",
+     "detail": "+22.9 lineup pts over weeks 15, 16 (IND, @LV). Grab him before someone else does.",
+     "tab": "waivers"
     }
    ]
   },
@@ -121,16 +121,9 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-18T15:57:18Z",
+   "at": "2026-12-18T16:04:27Z",
    "champ_pct": 11.2,
    "todo": [
-    {
-     "urgent": true,
-     "icon": "\ud83d\udce3",
-     "title": "Status change: Trevor Lawrence",
-     "detail": "QUESTIONABLE \u2192 OUT. Recheck your lineup.",
-     "tab": "home"
-    },
     {
      "urgent": true,
      "icon": "\ud83e\ude79",
@@ -151,6 +144,13 @@
      "title": "Playoff stash: add Kedon Slovis, drop Jordyn Tyson",
      "detail": "+25.9 lineup pts over weeks 15, 16, 17 (NYJ, @NO, LV). Grab him before someone else does.",
      "tab": "waivers"
+    },
+    {
+     "urgent": false,
+     "icon": "\ud83e\udd14",
+     "title": "Toss-up at FLEX: Jaylen Warren or Luther Burden III",
+     "detail": "Jaylen Warren 14.1 vs Luther Burden III 13.8. ",
+     "tab": "home"
     }
    ]
   }
