@@ -1429,6 +1429,11 @@
    "at": "2026-12-17T22:42:10.730147+00:00",
    "n": 2,
    "sha256": "b3ad4a78bca54fae2fee985c0ccd7e047bdadefe3ffed78f07e8842835a251cf"
+  },
+  {
+   "at": "2026-12-18T01:11:43.281814+00:00",
+   "n": 1,
+   "sha256": "c6cf7c2cbc2944270413e4a51814b431e89e5c7d4c804f6b61d191ce8883717d"
   }
  ],
  "kal_best": [
@@ -8297,6 +8302,11 @@
    "at": "2026-12-17T23:39:09.441230+00:00",
    "ch": "KALSHI",
    "id": "1583267338743189638"
+  },
+  {
+   "at": "2026-12-18T01:11:43.923499+00:00",
+   "ch": "RECEIPTS",
+   "id": "1583290635727675554"
   }
  ],
  "parlay_days": {
@@ -10705,7 +10715,7 @@
   "2026-12-15": 0,
   "2026-12-16": 0
  },
- "receipt_at": "2026-12-17T22:42:10.730147+00:00",
+ "receipt_at": "2026-12-18T01:11:43.281814+00:00",
  "receipted": [
   "AJ Barner|Rec yds",
   "Aaron Jones|Carries",
@@ -10832,6 +10842,7 @@
   "Jaxon Smith-Njigba|Rec yds",
   "Jayden Daniels|Carries",
   "Jayden Daniels|Pass yds",
+  "Jayden Daniels|Rush yds",
   "Jaylen Warren|Carries",
   "Jaylen Warren|Catches",
   "Jaylen Warren|Rush yds",
