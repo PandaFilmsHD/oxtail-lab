@@ -16571,5 +16571,30 @@
    33.6
   ],
   "posted": false
+ },
+ {
+  "ticker": "KXNFLGAME-26DEC17SFLAC-SF",
+  "side": "No",
+  "label": "SF to lose",
+  "stat": "ml",
+  "strike": null,
+  "cost": 10,
+  "fee": 1.0,
+  "p": 26.8,
+  "edge": 16.8,
+  "ev": 143.3,
+  "at": "2026-12-18T01:28:10+00:00",
+  "date": "2026-12-17",
+  "q": 1,
+  "clock": "10:54",
+  "score": "SF 0, LAC 0",
+  "game": "SF @ LAC",
+  "home": "LAC",
+  "away": "SF",
+  "week": 15,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": null,
+  "team": "SF",
+  "posted": false
  }
 ]
