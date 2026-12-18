@@ -16596,5 +16596,40 @@
   "player": null,
   "team": "SF",
   "posted": false
+ },
+ {
+  "ticker": "KXNFLRECYDS-26DEC17SFLAC-SFDSAMUEL19-20",
+  "side": "No",
+  "label": "Deebo Samuel Sr. under 20 rec yds",
+  "stat": "rec_yds",
+  "strike": 19.5,
+  "cost": 6,
+  "fee": 1.0,
+  "p": 34.9,
+  "edge": 28.9,
+  "ev": 398.6,
+  "at": "2026-12-18T02:01:25+00:00",
+  "date": "2026-12-17",
+  "q": 2,
+  "clock": "12:15",
+  "score": "SF 14, LAC 7",
+  "game": "SF @ LAC",
+  "home": "LAC",
+  "away": "SF",
+  "week": 15,
+  "how": "\u26a1 Live update (model trained on 10 seasons of play-by-play)",
+  "player": "Deebo Samuel Sr.",
+  "team": "SF",
+  "had": 4.0,
+  "proj_full": 43.4,
+  "proj_left": 28.1,
+  "line": 20,
+  "need": 15.5,
+  "range": [
+   11.0,
+   23.0,
+   38.9
+  ],
+  "posted": false
  }
 ]
