@@ -1449,6 +1449,11 @@
    "at": "2026-12-18T15:59:26.635243+00:00",
    "n": 1,
    "sha256": "ea86a34e06ebc8bf2c8141fc231c5ad4197a5c30e01eabdbe8d207b728898db0"
+  },
+  {
+   "at": "2026-12-18T21:12:33.307512+00:00",
+   "n": 2,
+   "sha256": "e4308287240b384e6efcf789b8bd06b719ceba6b31a2c25719a5b10450cbd1e2"
   }
  ],
  "kal_best": [
@@ -8395,6 +8400,11 @@
    "at": "2026-12-18T15:59:27.099496+00:00",
    "ch": "RECEIPTS",
    "id": "1583514037378088983"
+  },
+  {
+   "at": "2026-12-18T21:12:33.712041+00:00",
+   "ch": "RECEIPTS",
+   "id": "1583592834370633750"
   }
  ],
  "parlay_days": {
@@ -10804,7 +10814,7 @@
   "2026-12-16": 0,
   "2026-12-17": 0
  },
- "receipt_at": "2026-12-18T15:59:26.635243+00:00",
+ "receipt_at": "2026-12-18T21:12:33.307512+00:00",
  "receipted": [
   "AJ Barner|Rec yds",
   "Aaron Jones|Carries",
@@ -10918,6 +10928,8 @@
   "Jacory Croskey-Merritt|Rush yds",
   "Jadarian Price|Anytime TD",
   "Jadarian Price|Rush yds",
+  "Jahmyr Gibbs|Catches",
+  "Jahmyr Gibbs|Rec yds",
   "Jahmyr Gibbs|Rush yds",
   "Jakobi Meyers|Anytime TD",
   "Jakobi Meyers|Catches",

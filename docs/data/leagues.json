@@ -5,9 +5,16 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 15,
-   "at": "2026-12-18T20:41:35Z",
-   "champ_pct": 19.3,
+   "at": "2026-12-18T21:10:21Z",
+   "champ_pct": 20.0,
    "todo": [
+    {
+     "urgent": true,
+     "icon": "\ud83d\udce3",
+     "title": "Status change: Jahmyr Gibbs",
+     "detail": "QUESTIONABLE \u2192 ACTIVE. Recheck your lineup.",
+     "tab": "home"
+    },
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
@@ -27,13 +34,6 @@
     {
      "urgent": false,
      "icon": "\ud83e\ude79",
-     "title": "Jahmyr Gibbs might not play (69%)",
-     "detail": "If he's ruled out, start Dylan Sampson (12.0).",
-     "tab": "home"
-    },
-    {
-     "urgent": false,
-     "icon": "\ud83e\ude79",
      "title": "Brock Bowers might not play (69%)",
      "detail": "If he's ruled out, start Cade Otton (8.9).",
      "tab": "home"
@@ -45,21 +45,21 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-18T20:42:00Z",
-   "champ_pct": 16.1,
+   "at": "2026-12-18T21:10:43Z",
+   "champ_pct": 16.2,
    "todo": [
     {
-     "urgent": false,
-     "icon": "\ud83e\ude79",
-     "title": "Bhayshul Tuten might not play (69%)",
-     "detail": "If he's ruled out, start Emmett Johnson (7.1).",
+     "urgent": true,
+     "icon": "\ud83d\udce3",
+     "title": "Status change: Bhayshul Tuten",
+     "detail": "QUESTIONABLE \u2192 ACTIVE. Recheck your lineup.",
      "tab": "home"
     },
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Kedon Slovis, drop Joe Milton III",
-     "detail": "Real upgrade: about +8.5 pts a week in your lineup the rest of the way, title odds +8.9%.",
+     "detail": "Real upgrade: about +8.5 pts a week in your lineup the rest of the way, title odds +8.5%.",
      "tab": "waivers"
     },
     {
@@ -83,7 +83,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-18T20:42:11Z",
+   "at": "2026-12-18T21:10:53Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -106,6 +106,13 @@
      "title": "Playoff stash: add Cam Ward, drop David Montgomery",
      "detail": "+23.7 lineup pts over weeks 15, 16 (IND, @LV). Grab him before someone else does.",
      "tab": "waivers"
+    },
+    {
+     "urgent": false,
+     "icon": "\ud83e\udd14",
+     "title": "Toss-up at FLEX: Kyren Williams or Bhayshul Tuten",
+     "detail": "Kyren Williams 13.4 vs Bhayshul Tuten 13.4. Matchups: Kyren Williams vs #31, Bhayshul Tuten vs #11 (32 = easiest).",
+     "tab": "home"
     }
    ]
   },
@@ -114,28 +121,28 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-18T20:41:47Z",
-   "champ_pct": 17.1,
+   "at": "2026-12-18T21:10:31Z",
+   "champ_pct": 17.3,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Jets D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +3.2 pts a week in your lineup the rest of the way, title odds +2.7%.",
+     "detail": "Real upgrade: about +3.2 pts a week in your lineup the rest of the way, title odds +2.4%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Kedon Slovis, drop Geno Smith",
-     "detail": "Real upgrade: about +3.4 pts a week in your lineup the rest of the way, title odds +2.8%.",
+     "detail": "Real upgrade: about +3.4 pts a week in your lineup the rest of the way, title odds +2.3%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Jaylen Warren or Luther Burden III",
-     "detail": "Jaylen Warren 14.0 vs Luther Burden III 13.9. ",
+     "detail": "Jaylen Warren 14.2 vs Luther Burden III 13.9. ",
      "tab": "home"
     }
    ]
