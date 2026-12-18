@@ -5,7 +5,7 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 15,
-   "at": "2026-12-18T07:36:36Z",
+   "at": "2026-12-18T08:33:39Z",
    "champ_pct": 18.9,
    "todo": [
     {
@@ -45,7 +45,7 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-18T07:37:06Z",
+   "at": "2026-12-18T08:34:07Z",
    "champ_pct": 16.2,
    "todo": [
     {
@@ -83,7 +83,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-18T08:05:36Z",
+   "at": "2026-12-18T08:34:20Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -114,7 +114,7 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-18T07:36:51Z",
+   "at": "2026-12-18T08:33:53Z",
    "champ_pct": 15.7,
    "todo": [
     {
@@ -128,7 +128,7 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Kedon Slovis, drop Jordyn Tyson",
-     "detail": "Real upgrade: about +3.2 pts a week in your lineup the rest of the way, title odds +1.5%.",
+     "detail": "Real upgrade: about +3.2 pts a week in your lineup the rest of the way, title odds +1.4%.",
      "tab": "waivers"
     },
     {
@@ -141,8 +141,8 @@
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
-     "title": "Toss-up at FLEX: Jaylen Warren or Luther Burden III",
-     "detail": "Jaylen Warren 14.1 vs Luther Burden III 13.8. ",
+     "title": "Toss-up at WR: DeVonta Smith or Luther Burden III",
+     "detail": "DeVonta Smith 14.2 vs Luther Burden III 13.8. DeVonta Smith is safer (floor 12.5 vs 8.5).",
      "tab": "home"
     }
    ]
