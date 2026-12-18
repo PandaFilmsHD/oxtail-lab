@@ -5,8 +5,8 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 15,
-   "at": "2026-12-18T14:32:02Z",
-   "champ_pct": 18.9,
+   "at": "2026-12-18T15:57:06Z",
+   "champ_pct": 19.2,
    "todo": [
     {
      "urgent": false,
@@ -45,8 +45,8 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-18T14:32:26Z",
-   "champ_pct": 16.2,
+   "at": "2026-12-18T15:57:30Z",
+   "champ_pct": 16.1,
    "todo": [
     {
      "urgent": false,
@@ -59,7 +59,7 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Kedon Slovis, drop Joe Milton III",
-     "detail": "Real upgrade: about +8.5 pts a week in your lineup the rest of the way, title odds +8.9%.",
+     "detail": "Real upgrade: about +8.5 pts a week in your lineup the rest of the way, title odds +8.7%.",
      "tab": "waivers"
     },
     {
@@ -83,29 +83,36 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-18T14:32:38Z",
+   "at": "2026-12-18T15:57:41Z",
    "champ_pct": 0.0,
    "todo": [
     {
-     "urgent": false,
+     "urgent": true,
+     "icon": "\ud83d\udce3",
+     "title": "Status change: Trevor Lawrence",
+     "detail": "QUESTIONABLE \u2192 OUT. Recheck your lineup.",
+     "tab": "home"
+    },
+    {
+     "urgent": true,
      "icon": "\ud83e\ude79",
-     "title": "Trevor Lawrence might not play (56%)",
-     "detail": "If he's ruled out, Cam Ward is the best pickup.",
+     "title": "Trevor Lawrence might not play (0%)",
+     "detail": "Add Cam Ward and drop David Montgomery (+17.8 pts).",
      "tab": "home"
     },
     {
      "urgent": true,
      "icon": "\ud83e\ude79",
      "title": "Darren Waller might not play (0%)",
-     "detail": "Add Tommy Tremble and drop David Montgomery (+9.9 pts).",
+     "detail": "Check his status before kickoff.",
      "tab": "home"
     },
     {
      "urgent": false,
-     "icon": "\ud83c\udfc6",
-     "title": "Playoff stash: add Cam Ward, drop David Montgomery",
-     "detail": "+8.8 lineup pts over weeks 15, 16 (IND, @LV). Grab him before someone else does.",
-     "tab": "waivers"
+     "icon": "\ud83e\ude79",
+     "title": "Bhayshul Tuten might not play (69%)",
+     "detail": "If he's ruled out, start Kyren Williams (13.4).",
+     "tab": "home"
     }
    ]
   },
@@ -114,36 +121,36 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-18T14:32:15Z",
-   "champ_pct": 15.8,
+   "at": "2026-12-18T15:57:18Z",
+   "champ_pct": 11.2,
    "todo": [
     {
-     "urgent": false,
-     "icon": "\ud83e\ude79",
-     "title": "Trevor Lawrence might not play (56%)",
-     "detail": "If he's ruled out, Geno Smith is the best pickup.",
+     "urgent": true,
+     "icon": "\ud83d\udce3",
+     "title": "Status change: Trevor Lawrence",
+     "detail": "QUESTIONABLE \u2192 OUT. Recheck your lineup.",
      "tab": "home"
     },
     {
-     "urgent": false,
-     "icon": "\ud83d\udce5",
-     "title": "Claim Kedon Slovis, drop Jordyn Tyson",
-     "detail": "Real upgrade: about +3.3 pts a week in your lineup the rest of the way, title odds +1.7%.",
-     "tab": "waivers"
+     "urgent": true,
+     "icon": "\ud83e\ude79",
+     "title": "Trevor Lawrence might not play (0%)",
+     "detail": "Add Geno Smith and drop Jordyn Tyson (+16.6 pts).",
+     "tab": "home"
     },
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Jets D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +3.3 pts a week in your lineup the rest of the way, title odds +2.3%.",
+     "detail": "Real upgrade: about +3.3 pts a week in your lineup the rest of the way.",
      "tab": "waivers"
     },
     {
      "urgent": false,
-     "icon": "\ud83e\udd14",
-     "title": "Toss-up at FLEX: Jaylen Warren or Luther Burden III",
-     "detail": "Jaylen Warren 14.1 vs Luther Burden III 13.8. ",
-     "tab": "home"
+     "icon": "\ud83c\udfc6",
+     "title": "Playoff stash: add Kedon Slovis, drop Jordyn Tyson",
+     "detail": "+25.9 lineup pts over weeks 15, 16, 17 (NYJ, @NO, LV). Grab him before someone else does.",
+     "tab": "waivers"
     }
    ]
   }
