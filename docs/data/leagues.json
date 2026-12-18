@@ -5,8 +5,8 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 15,
-   "at": "2026-12-18T23:04:56Z",
-   "champ_pct": 34.4,
+   "at": "2026-12-18T23:37:12Z",
+   "champ_pct": 19.8,
    "todo": [
     {
      "urgent": false,
@@ -27,8 +27,8 @@
     {
      "urgent": false,
      "icon": "\ud83e\ude79",
-     "title": "Rhamondre Stevenson might not play (70%)",
-     "detail": "If he's ruled out, start Dylan Sampson (12.3).",
+     "title": "Rhamondre Stevenson might not play (69%)",
+     "detail": "If he's ruled out, start Dylan Sampson (12.2).",
      "tab": "home"
     }
    ]
@@ -38,28 +38,21 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-18T23:05:14Z",
-   "champ_pct": 24.0,
+   "at": "2026-12-18T23:37:36Z",
+   "champ_pct": 15.9,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
-     "title": "Claim Baker Mayfield, drop Joe Milton III",
-     "detail": "Real upgrade: about +4.3 pts a week in your lineup the rest of the way, title odds +3.0%.",
-     "tab": "waivers"
-    },
-    {
-     "urgent": false,
-     "icon": "\ud83d\udce5",
-     "title": "Claim Matthew Stafford, drop Austin Ekeler",
-     "detail": "Fills a hole this week (+5.2 pts). You can drop him again after.",
+     "title": "Claim Kedon Slovis, drop Joe Milton III",
+     "detail": "Real upgrade: about +8.5 pts a week in your lineup the rest of the way, title odds +8.6%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
-     "title": "Toss-up at FLEX: Emeka Egbuka or Travis Etienne Jr.",
-     "detail": "Emeka Egbuka 12.3 vs Travis Etienne Jr. 11.9. ",
+     "title": "Toss-up at FLEX: Travis Etienne Jr. or KC Concepcion",
+     "detail": "Travis Etienne Jr. 11.7 vs KC Concepcion 11.4. KC Concepcion has the higher ceiling (16.9 vs 13.4). Go with him if you need a big week.",
      "tab": "home"
     }
    ]
@@ -69,7 +62,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-18T23:05:22Z",
+   "at": "2026-12-18T23:37:46Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -90,14 +83,14 @@
      "urgent": false,
      "icon": "\ud83c\udfc6",
      "title": "Playoff stash: add Cam Ward, drop David Montgomery",
-     "detail": "+28.6 lineup pts over weeks 15, 16 (IND, @LV). Grab him before someone else does.",
+     "detail": "+23.6 lineup pts over weeks 15, 16 (IND, @LV). Grab him before someone else does.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Bhayshul Tuten or Kyren Williams",
-     "detail": "Bhayshul Tuten 14.6 vs Kyren Williams 13.7. Bhayshul Tuten is safer (floor 11.1 vs 9.1).",
+     "detail": "Bhayshul Tuten 14.1 vs Kyren Williams 13.5. Bhayshul Tuten is safer (floor 11.1 vs 9.1).",
      "tab": "home"
     }
    ]
@@ -107,21 +100,28 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-18T23:05:05Z",
-   "champ_pct": 12.6,
+   "at": "2026-12-18T23:37:24Z",
+   "champ_pct": 17.2,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
-     "title": "Claim Browns D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +4.6 pts a week in your lineup the rest of the way, title odds +3.5%.",
+     "title": "Claim Jets D/ST, drop Eagles D/ST",
+     "detail": "Real upgrade: about +3.3 pts a week in your lineup the rest of the way, title odds +2.5%.",
+     "tab": "waivers"
+    },
+    {
+     "urgent": false,
+     "icon": "\ud83d\udce5",
+     "title": "Claim Kedon Slovis, drop Geno Smith",
+     "detail": "Real upgrade: about +3.4 pts a week in your lineup the rest of the way, title odds +2.4%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at WR: DeVonta Smith or Luther Burden III",
-     "detail": "DeVonta Smith 14.4 vs Luther Burden III 13.8. DeVonta Smith is safer (floor 12.5 vs 8.5).",
+     "detail": "DeVonta Smith 14.3 vs Luther Burden III 13.9. DeVonta Smith is safer (floor 12.5 vs 8.5).",
      "tab": "home"
     }
    ]
