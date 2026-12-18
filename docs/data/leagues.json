@@ -5,7 +5,7 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 15,
-   "at": "2026-12-18T03:07:24Z",
+   "at": "2026-12-18T03:18:34Z",
    "champ_pct": 19.4,
    "todo": [
     {
@@ -45,8 +45,8 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-18T03:07:44Z",
-   "champ_pct": 15.9,
+   "at": "2026-12-18T03:18:57Z",
+   "champ_pct": 16.0,
    "todo": [
     {
      "urgent": false,
@@ -76,7 +76,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-18T03:07:52Z",
+   "at": "2026-12-18T03:19:08Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -107,8 +107,8 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-18T03:07:34Z",
-   "champ_pct": 17.2,
+   "at": "2026-12-18T03:18:46Z",
+   "champ_pct": 16.6,
    "todo": [
     {
      "urgent": false,
@@ -134,8 +134,8 @@
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
-     "title": "Toss-up at WR: DeVonta Smith or Luther Burden III",
-     "detail": "DeVonta Smith 14.1 vs Luther Burden III 13.8. DeVonta Smith is safer (floor 12.5 vs 8.5).",
+     "title": "Toss-up at FLEX: Jaylen Warren or Luther Burden III",
+     "detail": "Jaylen Warren 14.1 vs Luther Burden III 13.8. ",
      "tab": "home"
     }
    ]
