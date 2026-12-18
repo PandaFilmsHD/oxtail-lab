@@ -3008,6 +3008,12 @@
    "u": 0.923,
    "win": true
   },
+  "KXNFLPASSYDS-26DEC17SFLAC-SFBPURDY13-350|Yes": {
+   "actual": 327,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
   "KXNFLPASSYDS-26NOV22MINSF-MINKCOUSINS8-250|No": {
    "actual": 235,
    "kind": "player",
@@ -4160,6 +4166,12 @@
    "u": -1,
    "win": false
   },
+  "KXNFLRECYDS-26DEC17SFLAC-SFDSAMUEL19-20|No": {
+   "actual": 51,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
   "KXNFLRECYDS-26NOV22MINSF-MINJJEFFERSON18-60|No": {
    "actual": 86,
    "kind": "player",
@@ -4618,6 +4630,18 @@
   },
   "KXNFLRSHYDS-26DEC13TENDET-TENCWARD1-40|Yes": {
    "actual": 33,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLRSHYDS-26DEC17SFLAC-LACKMITCHELL34-20|Yes": {
+   "actual": 6,
+   "kind": "player",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLRSHYDS-26DEC17SFLAC-SFDSAMUEL19-30|Yes": {
+   "actual": 4,
    "kind": "player",
    "u": -1,
    "win": false
@@ -5482,8 +5506,8 @@
   }
  },
  "live_rec": {
-  "l": 338,
-  "u": -12.989,
+  "l": 342,
+  "u": -16.989,
   "w": 170
  },
  "msgs": [
@@ -8336,6 +8360,11 @@
    "at": "2026-12-18T05:04:43.399205+00:00",
    "ch": "RESULTS",
    "id": "1583349270533247070"
+  },
+  {
+   "at": "2026-12-18T06:11:44.232517+00:00",
+   "ch": "RESULTS",
+   "id": "1583366134797959170"
   }
  ],
  "parlay_days": {

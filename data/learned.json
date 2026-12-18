@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T05:58:32+00:00",
+ "at": "2026-12-18T06:11:43+00:00",
  "buckets": {
   "GL|tot": {
    "evidence": 0.071,
@@ -876,21 +876,21 @@
   },
   "PR|Carries|Under": {
    "evidence": 0.025,
-   "hit_pct": 42.1,
-   "k": 0.915,
-   "n": 19,
-   "price_pct": 51.0,
-   "said_pct": 54.7,
-   "u": -4.03
+   "hit_pct": 40.0,
+   "k": 0.898,
+   "n": 20,
+   "price_pct": 50.9,
+   "said_pct": 54.5,
+   "u": -5.03
   },
   "PR|Catches|Over": {
-   "evidence": 0.085,
-   "hit_pct": 62.2,
-   "k": 1.179,
-   "n": 45,
+   "evidence": 0.086,
+   "hit_pct": 63.0,
+   "k": 1.199,
+   "n": 46,
    "price_pct": 48.1,
    "said_pct": 52.6,
-   "u": 11.05
+   "u": 12.1
   },
   "PR|Catches|Under": {
    "evidence": 0.024,
@@ -930,12 +930,12 @@
   },
   "PR|Rec yds|Over": {
    "evidence": 0.055,
-   "hit_pct": 63.2,
-   "k": 1.13,
-   "n": 38,
+   "hit_pct": 64.1,
+   "k": 1.147,
+   "n": 39,
    "price_pct": 50.0,
-   "said_pct": 53.9,
-   "u": 7.52
+   "said_pct": 53.8,
+   "u": 8.4
   },
   "PR|Rec yds|Under": {
    "evidence": 0.007,
