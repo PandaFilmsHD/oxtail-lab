@@ -5,17 +5,9 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 15,
-   "at": "2026-12-18T02:25:03Z",
+   "at": "2026-12-18T02:36:01Z",
    "champ_pct": 19.8,
    "todo": [
-    {
-     "urgent": false,
-     "icon": "\u2702\ufe0f",
-     "title": "Two healthy D/STs: drop Chargers D/ST",
-     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
-     "tab": "waivers",
-     "pos": "D"
-    },
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
@@ -23,6 +15,14 @@
      "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
      "pos": "TE"
+    },
+    {
+     "urgent": false,
+     "icon": "\u2702\ufe0f",
+     "title": "Two healthy D/STs: drop Chargers D/ST",
+     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "tab": "waivers",
+     "pos": "D"
     },
     {
      "urgent": false,
@@ -45,7 +45,7 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-18T02:25:25Z",
+   "at": "2026-12-18T02:36:26Z",
    "champ_pct": 16.0,
    "todo": [
     {
@@ -76,7 +76,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-18T02:25:34Z",
+   "at": "2026-12-18T02:36:38Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -95,13 +95,6 @@
     },
     {
      "urgent": false,
-     "icon": "\ud83e\ude79",
-     "title": "Bhayshul Tuten might not play (69%)",
-     "detail": "If he's ruled out, start Kyren Williams (13.4).",
-     "tab": "home"
-    },
-    {
-     "urgent": false,
      "icon": "\ud83c\udfc6",
      "title": "Playoff stash: add Cam Ward, drop David Montgomery",
      "detail": "+8.8 lineup pts over weeks 15, 16 (IND, @LV). Grab him before someone else does.",
@@ -114,8 +107,8 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-18T02:25:14Z",
-   "champ_pct": 16.6,
+   "at": "2026-12-18T02:36:14Z",
+   "champ_pct": 16.5,
    "todo": [
     {
      "urgent": false,
@@ -128,21 +121,21 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Kedon Slovis, drop Jordyn Tyson",
-     "detail": "Real upgrade: about +3.2 pts a week in your lineup the rest of the way, title odds +1.2%.",
+     "detail": "Real upgrade: about +3.2 pts a week in your lineup the rest of the way, title odds +1.7%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Jets D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +3.3 pts a week in your lineup the rest of the way, title odds +2.1%.",
+     "detail": "Real upgrade: about +3.3 pts a week in your lineup the rest of the way, title odds +2.3%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
-     "title": "Toss-up at FLEX: Jaylen Warren or Luther Burden III",
-     "detail": "Jaylen Warren 14.1 vs Luther Burden III 13.8. ",
+     "title": "Toss-up at WR: DeVonta Smith or Luther Burden III",
+     "detail": "DeVonta Smith 14.1 vs Luther Burden III 13.8. DeVonta Smith is safer (floor 12.5 vs 8.5).",
      "tab": "home"
     }
    ]
