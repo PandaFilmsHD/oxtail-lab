@@ -1978,7 +1978,8 @@
   "14|KA|KXNFLTOTAL-26DEC14PITJAC-39|No",
   "14|KA|KXNFLTOTAL-26DEC14PITJAC-40|No",
   "14|KA|KXNFLTOTAL-26DEC14PITJAC-47|No",
-  "14|KA|KXNFLTOTAL-26DEC14PITJAC-50|No"
+  "14|KA|KXNFLTOTAL-26DEC14PITJAC-50|No",
+  "15|KA|KXNFLSPREAD-26DEC17SFLAC-SF4|No"
  ],
  "kal_shown": [
   "KA|KXNFLGAME-26DEC13ATLCLE-ATL|Yes",
@@ -2571,6 +2572,12 @@
   },
   "KXNFLGAME-26DEC14PITJAC-PIT|Yes": {
    "actual": "9.0-27.0",
+   "kind": "game",
+   "u": -1,
+   "win": false
+  },
+  "KXNFLGAME-26DEC17SFLAC-SF|No": {
+   "actual": "31.0-21.0",
    "kind": "game",
    "u": -1,
    "win": false
@@ -5071,6 +5078,12 @@
    "u": -1,
    "win": false
   },
+  "KXNFLSPREAD-26DEC17SFLAC-SF3|No": {
+   "actual": "31.0-21.0",
+   "kind": "game",
+   "u": -1,
+   "win": false
+  },
   "KXNFLSPREAD-26NOV22MINSF-SF8|Yes": {
    "actual": "10.0-35.0",
    "kind": "game",
@@ -5353,6 +5366,12 @@
    "u": -1,
    "win": false
   },
+  "KXNFLTOTAL-26DEC17SFLAC-56|No": {
+   "actual": "31.0-21.0",
+   "kind": "game",
+   "u": 1.381,
+   "win": true
+  },
   "KXNFLTOTAL-26NOV22MINSF-55|No": {
    "actual": "10.0-35.0",
    "kind": "game",
@@ -5463,9 +5482,9 @@
   }
  },
  "live_rec": {
-  "l": 336,
-  "u": -12.37,
-  "w": 169
+  "l": 338,
+  "u": -12.989,
+  "w": 170
  },
  "msgs": [
   {
@@ -8307,6 +8326,16 @@
    "at": "2026-12-18T01:11:43.923499+00:00",
    "ch": "RECEIPTS",
    "id": "1583290635727675554"
+  },
+  {
+   "at": "2026-12-18T05:04:42.472657+00:00",
+   "ch": "RESULTS",
+   "id": "1583349266678677505"
+  },
+  {
+   "at": "2026-12-18T05:04:43.399205+00:00",
+   "ch": "RESULTS",
+   "id": "1583349270533247070"
   }
  ],
  "parlay_days": {

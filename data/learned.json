@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T05:00:31+00:00",
+ "at": "2026-12-18T05:04:42+00:00",
  "buckets": {
   "GL|tot": {
    "evidence": 0.071,
@@ -317,13 +317,13 @@
    "u": -1.0
   },
   "KA|spread_no|No|25-50c": {
-   "evidence": 0.006,
-   "hit_pct": 75.0,
-   "k": 1.06,
-   "n": 4,
-   "price_pct": 34.8,
-   "said_pct": 38.5,
-   "u": 4.39
+   "evidence": 0.008,
+   "hit_pct": 60.0,
+   "k": 1.049,
+   "n": 5,
+   "price_pct": 32.8,
+   "said_pct": 36.5,
+   "u": 3.39
   },
   "KA|spread_no|No|75c+": {
    "evidence": 0.005,
