@@ -5,16 +5,9 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 15,
-   "at": "2026-12-18T00:59:28Z",
-   "champ_pct": 19.0,
+   "at": "2026-12-18T01:19:43Z",
+   "champ_pct": 19.4,
    "todo": [
-    {
-     "urgent": true,
-     "icon": "\ud83d\udd12",
-     "title": "Set your lineup by Thu 5:15 PM PT",
-     "detail": "49ers D/ST plays first. Players lock when their game starts.",
-     "tab": "home"
-    },
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
@@ -37,6 +30,13 @@
      "title": "Jahmyr Gibbs might not play (69%)",
      "detail": "If he's ruled out, start Dylan Sampson (10.2).",
      "tab": "home"
+    },
+    {
+     "urgent": false,
+     "icon": "\ud83e\ude79",
+     "title": "Brock Bowers might not play (69%)",
+     "detail": "If he's ruled out, start Cade Otton (8.9).",
+     "tab": "home"
     }
    ]
   },
@@ -45,16 +45,9 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-18T00:31:55Z",
+   "at": "2026-12-18T01:20:08Z",
    "champ_pct": 16.4,
    "todo": [
-    {
-     "urgent": true,
-     "icon": "\ud83d\udd12",
-     "title": "Set your lineup by Thu 5:15 PM PT",
-     "detail": "49ers D/ST plays first. Players lock when their game starts.",
-     "tab": "home"
-    },
     {
      "urgent": false,
      "icon": "\ud83e\ude79",
@@ -66,7 +59,7 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Kedon Slovis, drop Joe Milton III",
-     "detail": "Real upgrade: about +8.5 pts a week in your lineup the rest of the way, title odds +8.6%.",
+     "detail": "Real upgrade: about +8.5 pts a week in your lineup the rest of the way, title odds +8.7%.",
      "tab": "waivers"
     },
     {
@@ -83,16 +76,9 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-18T00:32:03Z",
+   "at": "2026-12-18T01:20:19Z",
    "champ_pct": 0.0,
    "todo": [
-    {
-     "urgent": true,
-     "icon": "\ud83d\udd12",
-     "title": "Set your lineup by Thu 5:15 PM PT",
-     "detail": "Ladd McConkey plays first. Players lock when their game starts.",
-     "tab": "home"
-    },
     {
      "urgent": false,
      "icon": "\ud83e\ude79",
@@ -113,6 +99,13 @@
      "title": "Bhayshul Tuten might not play (69%)",
      "detail": "If he's ruled out, start Kyren Williams (13.4).",
      "tab": "home"
+    },
+    {
+     "urgent": false,
+     "icon": "\ud83c\udfc6",
+     "title": "Playoff stash: add Cam Ward, drop David Montgomery",
+     "detail": "+8.8 lineup pts over weeks 15, 16 (IND, @LV). Grab him before someone else does.",
+     "tab": "waivers"
     }
    ]
   },
@@ -121,16 +114,9 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-18T00:59:40Z",
-   "champ_pct": 13.0,
+   "at": "2026-12-18T01:19:55Z",
+   "champ_pct": 13.1,
    "todo": [
-    {
-     "urgent": true,
-     "icon": "\ud83d\udd12",
-     "title": "Set your lineup by Thu 5:15 PM PT",
-     "detail": "Christian McCaffrey plays first. Players lock when their game starts.",
-     "tab": "home"
-    },
     {
      "urgent": false,
      "icon": "\ud83e\ude79",
@@ -142,15 +128,22 @@
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Kedon Slovis, drop Jordyn Tyson",
-     "detail": "Real upgrade: about +3.2 pts a week in your lineup the rest of the way, title odds +3.2%.",
+     "detail": "Real upgrade: about +3.2 pts a week in your lineup the rest of the way, title odds +1.1%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Jets D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +3.3 pts a week in your lineup the rest of the way, title odds +2.9%.",
+     "detail": "Real upgrade: about +3.3 pts a week in your lineup the rest of the way, title odds +1.8%.",
      "tab": "waivers"
+    },
+    {
+     "urgent": false,
+     "icon": "\ud83e\udd14",
+     "title": "Toss-up at FLEX: Jaylen Warren or Luther Burden III",
+     "detail": "Jaylen Warren 14.1 vs Luther Burden III 13.8. ",
+     "tab": "home"
     }
    ]
   }
