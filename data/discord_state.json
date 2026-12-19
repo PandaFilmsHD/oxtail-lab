@@ -1464,6 +1464,11 @@
    "at": "2026-12-19T02:37:06.938922+00:00",
    "n": 1,
    "sha256": "796ba284b175603b2a92c5a46267dbdadecf606d797b51cf18fa4be0ea96dd08"
+  },
+  {
+   "at": "2026-12-19T18:25:22.794080+00:00",
+   "n": 1,
+   "sha256": "e37f3238c3ce1f11ff257373b2c8bb5088f7270deb685fd7934cac97b67f251c"
   }
  ],
  "kal_best": [
@@ -8430,6 +8435,11 @@
    "at": "2026-12-19T17:27:49.551542+00:00",
    "ch": "RESULTS",
    "id": "1583898666303754291"
+  },
+  {
+   "at": "2026-12-19T18:25:23.145711+00:00",
+   "ch": "RECEIPTS",
+   "id": "1583913151177695254"
   }
  ],
  "parlay_days": {
@@ -10840,7 +10850,7 @@
   "2026-12-17": 0,
   "2026-12-18": 0
  },
- "receipt_at": "2026-12-19T02:37:06.938922+00:00",
+ "receipt_at": "2026-12-19T18:25:22.794080+00:00",
  "receipted": [
   "AJ Barner|Rec yds",
   "Aaron Jones|Carries",
@@ -11834,6 +11844,7 @@
   "Laquon Treadwell|Rec yds",
   "Makai Lemon|Catches",
   "Makai Lemon|Rec yds",
+  "Malik Willis|Rush yds",
   "Mark Andrews|Rec yds",
   "Marlin Klein|Catches",
   "Marvin Harrison Jr.|Catches",
