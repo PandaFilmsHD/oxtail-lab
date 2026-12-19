@@ -5,17 +5,9 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 15,
-   "at": "2026-12-19T19:19:47Z",
+   "at": "2026-12-19T19:36:39Z",
    "champ_pct": 19.8,
    "todo": [
-    {
-     "urgent": false,
-     "icon": "\u2702\ufe0f",
-     "title": "Two healthy D/STs: drop Chargers D/ST",
-     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
-     "tab": "waivers",
-     "pos": "D"
-    },
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
@@ -23,6 +15,14 @@
      "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
      "pos": "TE"
+    },
+    {
+     "urgent": false,
+     "icon": "\u2702\ufe0f",
+     "title": "Two healthy D/STs: drop Chargers D/ST",
+     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "tab": "waivers",
+     "pos": "D"
     },
     {
      "urgent": false,
@@ -38,7 +38,7 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-19T19:20:14Z",
+   "at": "2026-12-19T19:37:07Z",
    "champ_pct": 15.9,
    "todo": [
     {
@@ -62,14 +62,14 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-19T19:20:26Z",
+   "at": "2026-12-19T19:37:19Z",
    "champ_pct": 0.0,
    "todo": [
     {
      "urgent": true,
      "icon": "\ud83e\ude79",
      "title": "Trevor Lawrence might not play (0%)",
-     "detail": "Add Cam Ward and drop David Montgomery (+17.8 pts).",
+     "detail": "Add Cam Ward and drop David Montgomery (+17.7 pts).",
      "tab": "home"
     },
     {
@@ -100,7 +100,7 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-19T19:20:00Z",
+   "at": "2026-12-19T19:36:53Z",
    "champ_pct": 16.8,
    "todo": [
     {
