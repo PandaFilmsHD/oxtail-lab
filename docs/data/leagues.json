@@ -5,8 +5,8 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 15,
-   "at": "2026-12-19T00:30:56Z",
-   "champ_pct": 19.8,
+   "at": "2026-12-19T01:27:18Z",
+   "champ_pct": 19.7,
    "todo": [
     {
      "urgent": false,
@@ -38,7 +38,7 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-19T00:31:22Z",
+   "at": "2026-12-19T01:27:44Z",
    "champ_pct": 15.9,
    "todo": [
     {
@@ -62,7 +62,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-19T00:31:34Z",
+   "at": "2026-12-19T01:27:56Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -100,28 +100,28 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-19T00:31:10Z",
-   "champ_pct": 17.2,
+   "at": "2026-12-19T01:27:31Z",
+   "champ_pct": 16.9,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Jets D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +3.3 pts a week in your lineup the rest of the way, title odds +2.5%.",
+     "detail": "Real upgrade: about +3.3 pts a week in your lineup the rest of the way, title odds +2.8%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Kedon Slovis, drop Geno Smith",
-     "detail": "Real upgrade: about +3.4 pts a week in your lineup the rest of the way, title odds +2.4%.",
+     "detail": "Real upgrade: about +3.4 pts a week in your lineup the rest of the way, title odds +1.9%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at WR: DeVonta Smith or Luther Burden III",
-     "detail": "DeVonta Smith 14.3 vs Luther Burden III 13.9. DeVonta Smith is safer (floor 12.5 vs 8.5).",
+     "detail": "DeVonta Smith 14.3 vs Luther Burden III 13.8. DeVonta Smith is safer (floor 12.5 vs 8.5).",
      "tab": "home"
     }
    ]
