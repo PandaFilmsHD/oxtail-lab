@@ -5,17 +5,9 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 15,
-   "at": "2026-12-19T14:11:49Z",
+   "at": "2026-12-19T14:41:08Z",
    "champ_pct": 19.8,
    "todo": [
-    {
-     "urgent": false,
-     "icon": "\u2702\ufe0f",
-     "title": "Two healthy TEs: drop Cade Otton",
-     "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
-     "tab": "waivers",
-     "pos": "TE"
-    },
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
@@ -23,6 +15,14 @@
      "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
      "pos": "D"
+    },
+    {
+     "urgent": false,
+     "icon": "\u2702\ufe0f",
+     "title": "Two healthy TEs: drop Cade Otton",
+     "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "tab": "waivers",
+     "pos": "TE"
     },
     {
      "urgent": false,
@@ -38,7 +38,7 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-19T13:43:07Z",
+   "at": "2026-12-19T14:41:35Z",
    "champ_pct": 15.9,
    "todo": [
     {
@@ -62,7 +62,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-19T13:43:18Z",
+   "at": "2026-12-19T14:41:48Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -100,21 +100,21 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-19T13:42:55Z",
+   "at": "2026-12-19T14:41:21Z",
    "champ_pct": 16.9,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Jets D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +3.4 pts a week in your lineup the rest of the way, title odds +2.7%.",
+     "detail": "Real upgrade: about +3.3 pts a week in your lineup the rest of the way, title odds +2.4%.",
      "tab": "waivers"
     },
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Kedon Slovis, drop Geno Smith",
-     "detail": "Real upgrade: about +3.4 pts a week in your lineup the rest of the way, title odds +1.9%.",
+     "detail": "Real upgrade: about +3.4 pts a week in your lineup the rest of the way, title odds +2.1%.",
      "tab": "waivers"
     },
     {
