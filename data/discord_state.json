@@ -1459,6 +1459,11 @@
    "at": "2026-12-18T22:38:39.816416+00:00",
    "n": 2,
    "sha256": "2e1f4c4b0dec8f2bac2003697696f5e1f472555b46290e0936816c688ec80fd8"
+  },
+  {
+   "at": "2026-12-19T02:37:06.938922+00:00",
+   "n": 1,
+   "sha256": "796ba284b175603b2a92c5a46267dbdadecf606d797b51cf18fa4be0ea96dd08"
   }
  ],
  "kal_best": [
@@ -8415,6 +8420,11 @@
    "at": "2026-12-18T22:38:40.209787+00:00",
    "ch": "RECEIPTS",
    "id": "1583614504581996628"
+  },
+  {
+   "at": "2026-12-19T02:37:07.912199+00:00",
+   "ch": "RECEIPTS",
+   "id": "1583674515186130997"
   }
  ],
  "parlay_days": {
@@ -10824,7 +10834,7 @@
   "2026-12-16": 0,
   "2026-12-17": 0
  },
- "receipt_at": "2026-12-18T22:38:39.816416+00:00",
+ "receipt_at": "2026-12-19T02:37:06.938922+00:00",
  "receipted": [
   "AJ Barner|Rec yds",
   "Aaron Jones|Carries",
@@ -11876,6 +11886,7 @@
   "Tre Tucker|Rec yds",
   "Trevor Lawrence|Pass yds",
   "Tutu Atwell|Rec yds",
+  "Tyler Higbee|Catches",
   "Tyler Shough|Pass yds",
   "Tyrone Tracy Jr.|Anytime TD",
   "Woody Marks|Carries",
