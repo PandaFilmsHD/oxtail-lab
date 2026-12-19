@@ -5,17 +5,9 @@
    "name": "Od from oxtail",
    "team": "They Hit The Second Bower",
    "week": 15,
-   "at": "2026-12-19T16:56:31Z",
+   "at": "2026-12-19T17:25:25Z",
    "champ_pct": 19.8,
    "todo": [
-    {
-     "urgent": false,
-     "icon": "\u2702\ufe0f",
-     "title": "Two healthy D/STs: drop Chargers D/ST",
-     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
-     "tab": "waivers",
-     "pos": "D"
-    },
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
@@ -23,6 +15,14 @@
      "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
      "pos": "TE"
+    },
+    {
+     "urgent": false,
+     "icon": "\u2702\ufe0f",
+     "title": "Two healthy D/STs: drop Chargers D/ST",
+     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "tab": "waivers",
+     "pos": "D"
     },
     {
      "urgent": false,
@@ -38,7 +38,7 @@
    "name": "Andrew League",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-19T16:56:55Z",
+   "at": "2026-12-19T17:25:49Z",
    "champ_pct": 15.9,
    "todo": [
     {
@@ -52,7 +52,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at FLEX: Travis Etienne Jr. or KC Concepcion",
-     "detail": "Travis Etienne Jr. 11.8 vs KC Concepcion 11.4. KC Concepcion has the higher ceiling (16.9 vs 13.4). Go with him if you need a big week.",
+     "detail": "Travis Etienne Jr. 11.7 vs KC Concepcion 11.4. KC Concepcion has the higher ceiling (16.9 vs 13.4). Go with him if you need a big week.",
      "tab": "home"
     }
    ]
@@ -62,7 +62,7 @@
    "name": "BGC Gang ",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-19T16:57:06Z",
+   "at": "2026-12-19T17:26:00Z",
    "champ_pct": 0.0,
    "todo": [
     {
@@ -100,14 +100,14 @@
    "name": "Family Fantasy ",
    "team": "Alex's Astounding Team",
    "week": 15,
-   "at": "2026-12-19T16:56:43Z",
+   "at": "2026-12-19T17:25:37Z",
    "champ_pct": 16.9,
    "todo": [
     {
      "urgent": false,
      "icon": "\ud83d\udce5",
      "title": "Claim Jets D/ST, drop Eagles D/ST",
-     "detail": "Real upgrade: about +3.4 pts a week in your lineup the rest of the way, title odds +2.1%.",
+     "detail": "Real upgrade: about +3.3 pts a week in your lineup the rest of the way, title odds +2.1%.",
      "tab": "waivers"
     },
     {
