@@ -11,18 +11,18 @@
     {
      "urgent": false,
      "icon": "\u2702\ufe0f",
-     "title": "Two healthy D/STs: drop Chargers D/ST",
-     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
-     "tab": "waivers",
-     "pos": "D"
-    },
-    {
-     "urgent": false,
-     "icon": "\u2702\ufe0f",
      "title": "Two healthy TEs: drop Cade Otton",
      "detail": "Keep Brock Bowers (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
      "tab": "waivers",
      "pos": "TE"
+    },
+    {
+     "urgent": false,
+     "icon": "\u2702\ufe0f",
+     "title": "Two healthy D/STs: drop Chargers D/ST",
+     "detail": "Keep 49ers D/ST (more points rest of season and playoffs). You only need one, so use the spot on a bench bat.",
+     "tab": "waivers",
+     "pos": "D"
     },
     {
      "urgent": false,
@@ -69,7 +69,7 @@
      "urgent": true,
      "icon": "\ud83e\ude79",
      "title": "Trevor Lawrence might not play (0%)",
-     "detail": "Add Cam Ward and drop David Montgomery (+17.8 pts).",
+     "detail": "Add Cam Ward and drop David Montgomery (+17.7 pts).",
      "tab": "home"
     },
     {
@@ -121,7 +121,7 @@
      "urgent": false,
      "icon": "\ud83e\udd14",
      "title": "Toss-up at WR: DeVonta Smith or Luther Burden III",
-     "detail": "DeVonta Smith 14.4 vs Luther Burden III 13.8. DeVonta Smith is safer (floor 12.5 vs 8.5).",
+     "detail": "DeVonta Smith 14.3 vs Luther Burden III 13.8. DeVonta Smith is safer (floor 12.5 vs 8.5).",
      "tab": "home"
     }
    ]
